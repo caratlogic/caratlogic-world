@@ -16,20 +16,20 @@ const PLANS: Plan[] = [
         name: "Standard Package",
         desc: "For a small team managing one inventory module.",
         price: "€150",
-        features: ["1 inventory module of your choice", "Up to 3 active users", "1 free API key", "All 9 core platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 3 active users", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Premium Package",
         desc: "For teams that need more users on one inventory module.",
         price: "€200",
-        features: ["1 inventory module of your choice", "Up to 7 active users", "1 free API key", "All 9 core platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 5 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Enterprise Package",
-        desc: "For teams that need every platform feature, with customer and supplier KYC included.",
+        desc: "For larger teams that need the most users and media per stone.",
         price: "€250",
         hl: true,
-        features: ["1 inventory module of your choice", "Up to 7 active users", "1 free API key", "All 17 platform features", "KYC application included", "Custom roles and permissions", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 7 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
 ];
 
@@ -38,15 +38,17 @@ const MODULES = ["Gem Inventory", "Natural Diamond Inventory", "Lab Grown Diamon
 const ADDONS = [
     { name: "Extra inventory module", price: "+€50", desc: "Every package includes one inventory module. Add any of the other modules for €50 per module, per month.", tags: MODULES },
     { name: "Extra API key", price: "+€25", desc: "Every package includes 1 free API key. Each additional API key is €25 per key, per month.", tags: [] },
+    { name: "Extra user", price: "+€25", desc: "Need more people than your package includes? Each additional active user is €25 per user, per month.", tags: [] },
+    { name: "KYC application", price: "+€50", desc: "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals.", tags: [] },
 ];
 
 const QA: [string, string][] = [
     ["How do I access the €0 trial?", "Book a free demo first. After the walkthrough, the Carat Logic team can help arrange access to the trial."],
-    ["What is included in every package?", "Every package includes one inventory module of your choice—Gem, Natural Diamond or Lab Grown Diamond—plus 1 free API key, custom roles and permissions, and unlimited stones and documents."],
+    ["What is included in every package?", "Every package includes one inventory module of your choice—Gem, Natural Diamond or Lab Grown Diamond—plus all 17 platform features, 1 free API key, custom roles and permissions, and unlimited stones and documents."],
     ["How is the package price calculated?", "Each price is the package fee plus €50 for one inventory module: Standard is €100 + €50 = €150, Premium is €150 + €50 = €200 and Enterprise is €200 + €50 = €250 per month."],
-    ["Can I add more inventory modules or API keys?", "Yes. On any package, each extra inventory module is €50 per month and each extra API key is €25 per month."],
-    ["Are stones or documents limited by package?", "No. All three paid packages include unlimited stones and documents."],
-    ["Which package should I choose?", "Choose Standard for up to 3 users. Choose Premium if you need up to 7 users. Choose Enterprise if you also need all 17 platform features and customer and supplier KYC. Add extra inventory modules or API keys to any package."],
+    ["Can I add KYC, more inventory modules, API keys or users?", "Yes. On any package, the KYC application is €50 per month, each extra inventory module is €50 per month, each extra API key is €25 per month and each extra user is €25 per month. KYC has one plan, so the price is the same whichever package you choose."],
+    ["Are stones, documents or media limited by package?", "Stones and documents are unlimited on every package. Media per stone depends on the package: Standard allows 2 images and 1 video, Premium 5 images and 2 videos, and Enterprise 10 images and 5 videos. Videos can be up to 50 MB each on Standard and Premium, and up to 100 MB each on Enterprise."],
+    ["Which package should I choose?", "Choose Standard for up to 3 users. Choose Premium if you need up to 5 users or more media per stone. Choose Enterprise if you need up to 7 users and the most media per stone. All 17 platform features are included in every package. Add KYC, extra inventory modules, API keys or users to any package."],
 ];
 
 const ROWS = [{ hidden: false }, { hidden: true }];
@@ -82,22 +84,19 @@ const included = (
         <path d="m5 12 5 5 9-10" />
     </svg>
 );
-const notIncluded = (
-    <span aria-label="Not included" style={{ color: "#a3aaa6" }}>
-        —
-    </span>
-);
 
 const CMP_ROWS: { label: string; cells: [ReactNode, ReactNode, ReactNode] }[] = [
     { label: "Monthly price", cells: ["€150", "€200", "€250"] },
-    { label: "Price breakdown", cells: ["€100 + €50", "€150 + €50", "€200 + €50"] },
     { label: "Inventory modules included", cells: ["1 of choice", "1 of choice", "1 of choice"] },
-    { label: "Extra inventory module", cells: ["+€50 / mo", "+€50 / mo", "+€50 / mo"] },
-    { label: "Active users", cells: ["Up to 3", "Up to 7", "Up to 7"] },
+    { label: "Active users", cells: ["Up to 3", "Up to 5", "Up to 7"] },
+    { label: "Images per stone", cells: ["2", "5", "10"] },
+    { label: "Videos per stone", cells: ["1", "2", "5"] },
+    { label: "Max video size", cells: ["50 MB", "50 MB", "100 MB"] },
     { label: "API keys included", cells: ["1 free", "1 free", "1 free"] },
     { label: "Extra API key", cells: ["+€25 / mo", "+€25 / mo", "+€25 / mo"] },
-    { label: "Platform features", cells: ["9 core features", "9 core features", "All 17 features"] },
-    { label: "Customer and supplier KYC", cells: [notIncluded, notIncluded, included] },
+    { label: "Extra user", cells: ["+€25 / mo", "+€25 / mo", "+€25 / mo"] },
+    { label: "Platform features", cells: ["All 17", "All 17", "All 17"] },
+    { label: "Customer and supplier KYC", cells: ["+€50 / month", "+€50 / month", "+€50 / month"] },
     { label: "Custom roles and permissions", cells: [included, included, included] },
     { label: "Stones and documents", cells: ["Unlimited", "Unlimited", "Unlimited"] },
 ];

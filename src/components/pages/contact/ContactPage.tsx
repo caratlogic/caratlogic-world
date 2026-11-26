@@ -18,7 +18,7 @@ const INTERESTS: [Interest, string, string][] = [
     ["kyc", "KYC", "KYC"],
 ];
 const BUSINESS_TYPES = ["Diamond dealer", "Gemstone trader", "Wholesaler", "Manufacturer", "Jewellery business", "Other"];
-const TEAM_SIZES = ["1–3 users", "4–7 users", "More than 7 users"];
+const TEAM_SIZES = ["1–3 users", "4–5 users", "6–7 users", "More than 7 users"];
 const TOPICS = ["General question", "Pricing and packages", "Inventory", "KYC", "Integrations", "Support"];
 const BULLETS = ["A walkthrough focused on what you trade", "Inventory, KYC or both", "Help choosing the right package"];
 

@@ -242,7 +242,7 @@ function FeaturesPanel() {
                 ))}
             </div>
             <Col i={3} style={{ marginTop: 28, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, padding: "16px 20px", borderRadius: 16, background: "#f6f7f7" }}>
-                <span style={{ fontSize: 14, color: "#3a403d" }}>Get both products and all features with the Enterprise package.</span>
+                <span style={{ fontSize: 14, color: "#3a403d" }}>Every package includes all platform features. Add KYC to any package for €50 per month.</span>
                 <span style={{ display: "flex", gap: 22 }}>
                     <Link href={ROUTES.pricing} style={{ fontSize: 14, fontWeight: 600, color: "#245c3e" }}>
                         Compare packages →
