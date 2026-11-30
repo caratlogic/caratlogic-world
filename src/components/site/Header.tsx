@@ -34,6 +34,8 @@ export const ROUTES = {
     kycDocuments: "/features/kyc-documents",
     kycReview: "/features/kyc-review",
     integrations: INTEGRATIONS_INDEX_HREF,
+    terms: "/terms",
+    privacy: "/privacy-policy",
 } as const;
 
 /** Integration pages, in the order the design lists them (Features menu, mobile menu). */

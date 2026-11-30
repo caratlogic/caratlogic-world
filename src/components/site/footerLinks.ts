@@ -7,7 +7,7 @@ export type FooterColumn = {
     copy?: boolean;
 };
 
-/** Footer link columns from the design. "Privacy Policy" is left out until that page exists. */
+/** Footer link columns from the design. */
 export const FOOTER_COLUMNS: FooterColumn[] = [
     {
         title: "Products",
@@ -49,6 +49,8 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
         links: [
             { label: "Contact Us", href: ROUTES.contact },
             { label: "Book a Demo", href: ROUTES.demo },
+            { label: "Terms and Conditions", href: ROUTES.terms },
+            { label: "Privacy Policy", href: ROUTES.privacy },
         ],
     },
 ];
