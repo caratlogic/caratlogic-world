@@ -20,21 +20,21 @@ type PlanInput = {
 const PLANS: PlanInput[] = [
     {
         name: "Standard Package",
-        price: "€150",
+        price: "€200",
         users: 3,
         desc: "For a small team managing diamond or gemstone inventory.",
         features: ["1 inventory module of your choice", "Up to 3 active users", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Premium Package",
-        price: "€200",
+        price: "€250",
         users: 5,
         desc: "For teams that need more users on one inventory module.",
         features: ["1 inventory module of your choice", "Up to 5 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Enterprise Package",
-        price: "€250",
+        price: "€300",
         users: 7,
         featured: true,
         tag: "Most users and media",
