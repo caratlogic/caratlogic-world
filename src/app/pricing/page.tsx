@@ -6,7 +6,7 @@ import { PricingPageMobile } from "@/components/pages/pricing/PricingPageMobile"
 export const metadata: Metadata = {
     title: "Pricing | Carat Logic",
     description:
-        "Compare Carat Logic packages for diamond and gemstone businesses: Standard (€200), Premium (€250) and Enterprise (€300) per month, with optional KYC (€50), inventory modules, API keys and extra users.",
+        "Compare Carat Logic packages for diamond and gemstone businesses: Standard (€150), Premium (€200) and Enterprise (€250) per month, with optional KYC (€50), inventory modules, API keys and extra users.",
 };
 
 export default function Page() {

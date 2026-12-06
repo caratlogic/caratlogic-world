@@ -5,7 +5,7 @@ import { useRef, useState, type CSSProperties } from "react";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
 import "./pricing-mobile.css";
 
-const MAXU = 7;
+const MAXU = 5;
 
 type PlanInput = {
     name: string;
@@ -22,28 +22,28 @@ const PLANS: PlanInput[] = [
     {
         name: "Standard Package",
         short: "Standard",
-        price: "€200",
-        users: 3,
-        desc: "For a small team managing diamond or gemstone inventory.",
-        features: ["1 inventory module of your choice", "Up to 3 active users", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        price: "€150",
+        users: 1,
+        desc: "For a single user managing diamond or gemstone inventory.",
+        features: ["1 inventory module of your choice", "1 active user", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Premium Package",
         short: "Premium",
-        price: "€250",
-        users: 5,
+        price: "€200",
+        users: 3,
         desc: "For teams that need more users on one inventory module.",
-        features: ["1 inventory module of your choice", "Up to 5 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 3 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Enterprise Package",
         short: "Enterprise",
-        price: "€300",
-        users: 7,
+        price: "€250",
+        users: 5,
         featured: true,
         tag: "Most users and media",
         desc: "For larger teams that need the most users and media per stone.",
-        features: ["1 inventory module of your choice", "Up to 7 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 5 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Unlimited stones and documents"],
     },
 ];
 
@@ -102,6 +102,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
     const reduce = useReducedMotion();
     const featured = !!plan.featured;
     const pct = ((plan.users - 1) / (MAXU - 1)) * 100;
+    const usersLabel = plan.users === 1 ? "1 active user" : `Up to ${plan.users} active users`;
     const dots = Array.from({ length: MAXU }, (_, k) => k + 1);
     const trackRef = useRef<HTMLDivElement>(null);
     const trackInView = useInView(trackRef, { once: true, amount: 0.6 });
@@ -122,7 +123,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
 
             {/* user capacity track */}
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                <div ref={trackRef} role="img" aria-label={`Up to ${plan.users} of ${MAXU} active users`} style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", height: 22 }}>
+                <div ref={trackRef} role="img" aria-label={usersLabel} style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", height: 22 }}>
                     <span style={{ position: "absolute", left: 8, right: 8, top: 9, height: 4, borderRadius: 999, background: "#e3e6e5" }} />
                     <motion.span
                         style={{ position: "absolute", left: 8, top: 9, height: 4, borderRadius: 999, background: "#317a51", width: `calc((100% - 16px) * ${pct / 100})`, transformOrigin: "left center" }}
@@ -141,7 +142,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                         <path d="M16 4.5a3.5 3.5 0 0 1 0 7" />
                         <path d="M21.5 20a6.5 6.5 0 0 0-4-6" />
                     </svg>
-                    {`Up to ${plan.users} active users`}
+                    {usersLabel}
                 </span>
             </div>
 
