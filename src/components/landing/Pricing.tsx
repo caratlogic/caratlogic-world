@@ -5,7 +5,7 @@ import { useRef, type CSSProperties } from "react";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
 import "./pricing.css";
 
-const MAXU = 7;
+const MAXU = 5;
 
 type PlanInput = {
     name: string;
@@ -21,25 +21,25 @@ const PLANS: PlanInput[] = [
     {
         name: "Standard Package",
         price: "€150",
-        users: 3,
-        desc: "For a small team managing diamond or gemstone inventory.",
-        features: ["1 inventory module of your choice", "Up to 3 active users", "1 free API key", "All 9 core platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        users: 1,
+        desc: "For a single user managing diamond or gemstone inventory.",
+        features: ["1 inventory module of your choice", "1 active user", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Premium Package",
         price: "€200",
-        users: 7,
+        users: 3,
         desc: "For teams that need more users on one inventory module.",
-        features: ["1 inventory module of your choice", "Up to 7 active users", "1 free API key", "All 9 core platform features", "Custom roles and permissions", "Unlimited stones and documents"],
+        features: ["1 inventory module of your choice", "Up to 3 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
     },
     {
         name: "Enterprise Package",
         price: "€250",
-        users: 7,
+        users: 5,
         featured: true,
-        tag: "Inventory + KYC",
-        desc: "For teams that need every platform feature, with customer and supplier KYC included.",
-        features: ["1 inventory module of your choice", "Up to 7 active users", "1 free API key", "All 17 platform features", "KYC application included", "Unlimited stones and documents"],
+        tag: "Most users and media",
+        desc: "For larger teams that need the most users and media per stone.",
+        features: ["1 inventory module of your choice", "Up to 5 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Unlimited stones and documents"],
     },
 ];
 
@@ -48,6 +48,8 @@ const MODULES = ["Gem Inventory", "Natural Diamond Inventory", "Lab Grown Diamon
 const ADDONS = [
     { name: "Extra inventory module", price: "+€50", desc: "Every package includes one inventory module. Add any of the other modules for €50 per module, per month.", tags: MODULES },
     { name: "Extra API key", price: "+€25", desc: "Every package includes 1 free API key. Each additional API key is €25 per key, per month.", tags: [] },
+    { name: "Extra user", price: "+€25", desc: "Need more people than your package includes? Each additional active user is €25 per user, per month.", tags: [] },
+    { name: "KYC application", price: "+€50", desc: "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals.", tags: [] },
 ];
 
 function dotStyle(i: number, users: number): CSSProperties {
@@ -105,6 +107,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
     const reduce = useReducedMotion();
     const featured = !!plan.featured;
     const pct = ((plan.users - 1) / (MAXU - 1)) * 100;
+    const usersLabel = plan.users === 1 ? "1 active user" : `Up to ${plan.users} active users`;
     const dots = Array.from({ length: MAXU }, (_, k) => k + 1);
     const trackRef = useRef<HTMLDivElement>(null);
     const trackInView = useInView(trackRef, { once: true, amount: 0.6 });
@@ -125,7 +128,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
 
             {/* user capacity track */}
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                <div ref={trackRef} role="img" aria-label={`Up to ${plan.users} of ${MAXU} active users`} style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", height: 22 }}>
+                <div ref={trackRef} role="img" aria-label={usersLabel} style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", height: 22 }}>
                     <span style={{ position: "absolute", left: 8, right: 8, top: 9, height: 4, borderRadius: 999, background: "#e3e6e5" }} />
                     <motion.span
                         style={{ position: "absolute", left: 8, top: 9, height: 4, borderRadius: 999, background: "#317a51", width: `calc((100% - 16px) * ${pct / 100})`, transformOrigin: "left center" }}
@@ -144,7 +147,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                         <path d="M16 4.5a3.5 3.5 0 0 1 0 7" />
                         <path d="M21.5 20a6.5 6.5 0 0 0-4-6" />
                     </svg>
-                    {`Up to ${plan.users} active users`}
+                    {usersLabel}
                 </span>
             </div>
 
@@ -185,7 +188,7 @@ export function Pricing() {
                         Simple Pricing. <span style={{ color: "#6b6b75" }}>Choose What Your Business Needs.</span>
                     </h2>
                     <p style={{ margin: 0, maxWidth: 620, fontSize: "clamp(17px, 1.6vw, 20px)", lineHeight: 1.55, color: "#5f6663" }}>
-                        Every package includes one inventory module and 1 free API key. Add more modules for €50 or API keys for €25 a month.
+                        Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.
                     </p>
                 </Reveal>
 
@@ -236,7 +239,7 @@ export function Pricing() {
                         </span>
                         <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                             <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>Unlimited Stones and Documents Across Every Package.</h3>
-                            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>Choose your package based on user capacity and onboarding tools, then add the inventory modules and API keys your business needs.</p>
+                            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>Choose your package based on user capacity and onboarding tools, then add the inventory modules, API keys and users your business needs.</p>
                         </div>
                     </motion.div>
                     <motion.div variants={itemVariants} style={{ display: "flex", flexDirection: "column", gap: 18, justifyContent: "space-between", padding: 32, borderRadius: 24, background: "#111827", color: "#ffffff", boxSizing: "border-box" }}>
