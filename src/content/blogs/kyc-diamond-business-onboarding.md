@@ -62,4 +62,4 @@ Software can organize submissions and support a review workflow. Your business s
 ## Build a process your team can follow
 A clear customer and supplier onboarding process helps a diamond business request relevant information, review submissions, follow up on missing documents, and keep records organized. Start by defining what your business needs from each type of relationship, then assign responsibility for review and renewals.
 
-If your team is looking for a way to organize these steps, [book a Carat Logic demo](/contact?tab=demo) to see how its KYC application handles customer and supplier submissions.
+If your team is looking for a way to organize these steps, [book a Carat Logic demo](/contact-us?tab=demo) to see how its KYC application handles customer and supplier submissions.

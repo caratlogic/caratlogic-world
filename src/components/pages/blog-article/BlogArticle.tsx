@@ -107,7 +107,7 @@ export function BlogArticle({ post, blocks }: { post: BlogMeta; blocks: MdBlock[
                     {/* demo card (feature-page style) */}
                     <section className="mt-16 flex flex-col items-start gap-6 rounded-[22px] bg-[#111827] p-7 md:flex-row md:items-center md:justify-between md:p-8">
                         <h2 className="max-w-[420px] text-[22px] font-semibold leading-[1.25] tracking-[-0.02em] text-white md:text-[24px]">See how Carat Logic KYC organises customer and supplier onboarding</h2>
-                        <Link href="/contact?tab=demo" className="group flex flex-none items-center gap-3.5 rounded-full bg-white py-[7px] pl-6 pr-[7px] text-[16px] font-semibold text-[#111827] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#317a51]">
+                        <Link href="/contact-us?tab=demo" className="group flex flex-none items-center gap-3.5 rounded-full bg-white py-[7px] pl-6 pr-[7px] text-[16px] font-semibold text-[#111827] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#317a51]">
                             Book a demo
                             <span className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-[#317a51] text-white transition-transform group-hover:translate-x-0.5">
                                 <Arrow />

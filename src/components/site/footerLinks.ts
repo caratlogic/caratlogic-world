@@ -1,4 +1,4 @@
-import { ROUTES } from "./Header";
+import { INVENTORY_FEATURE_LINKS, ROUTES } from "./Header";
 
 export type FooterColumn = {
     title: string;
@@ -19,13 +19,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
     },
     {
         title: "Inventory Features",
-        links: [
-            { label: "Diamond Inventory", href: ROUTES.diamond },
-            { label: "Gem Inventory", href: ROUTES.gem },
-            { label: "Financial Operations", href: ROUTES.finance },
-            { label: "Manufacturing", href: ROUTES.manufacturing },
-            { label: "Business Contacts & Partners", href: ROUTES.contacts },
-        ],
+        links: INVENTORY_FEATURE_LINKS.map(({ label, href }) => ({ label, href })),
     },
     {
         title: "KYC Features",
@@ -42,6 +36,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
         links: [
             { label: "Blogs", href: ROUTES.blogs },
             { label: "Product Guides", href: ROUTES.guides },
+            { label: "Product Walkthrough", href: ROUTES.walkthrough },
         ],
     },
     {

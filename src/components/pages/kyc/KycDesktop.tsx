@@ -3,9 +3,8 @@
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useId, useState, type CSSProperties, type ReactNode } from "react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { VideoSlot } from "@/components/site/VideoSlot";
 import "./kyc.css";
-
-const LOGO = "/design/a0624d387c799bef34880b03ced88e69.webp";
 
 /* ---------- shared bits ---------- */
 
@@ -139,18 +138,6 @@ const P = {
 /* ---------- hero ---------- */
 
 const AUDIENCE = ["B2B", "B2C", "Manufacturers"];
-const SIDEBAR = ["Dashboard", "KYC Submissions", "Form Builder", "Business Contacts", "Documents", "Renewals"];
-const FILTERS = ["All", "In review", "Approved", "Docs pending", "Renewals"];
-const ROWS: [string, string, string, string, string][] = [
-    ["Shah Diamonds", "Customer", "B2B", "KYC v3", "Approved"],
-    ["Gemline LLP", "Supplier", "B2B", "KYC v3", "In review"],
-    ["Aurum Jewels", "Customer", "B2C", "KYC v2", "Docs pending"],
-    ["Navkar Gems", "Supplier", "Manufacturer", "KYC v3", "Renewal due"],
-    ["Orion Jewellers", "Customer", "B2B", "KYC v3", "Form sent"],
-    ["Meridian Stones", "Supplier", "Manufacturer", "KYC v3", "Approved"],
-];
-const tableGrid: CSSProperties = { display: "grid", gridTemplateColumns: "1.6fr 1fr 1fr 0.8fr 1fr", gap: 12 };
-const floatCard: CSSProperties = { position: "absolute", zIndex: 2, width: 230, padding: "14px 16px", borderRadius: 20, background: "rgba(255,255,255,0.92)", border: "1px solid #ffffff", boxShadow: "0 24px 48px rgba(28,72,48,0.16), 0 4px 12px rgba(28,72,48,0.08)", backdropFilter: "blur(14px)", WebkitBackdropFilter: "blur(14px)", display: "flex", boxSizing: "border-box", textAlign: "left" };
 const ctaBtn: CSSProperties = { display: "flex", alignItems: "center", gap: 16, padding: "10px 10px 10px 30px", borderRadius: 999, color: "#ffffff", fontSize: 19, fontWeight: 600 };
 const ctaKnob: CSSProperties = { width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
 
@@ -168,7 +155,7 @@ function Hero() {
                     Manage forms, documents and reviews for B2B, B2C and manufacturing teams <span style={{ color: "#111114" }}>across the jewellery, diamond and gemstone industries.</span>
                 </motion.p>
                 <motion.div {...rise(2)} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 12 }}>
-                    <a href="/contact?tab=demo" className="cl-btn" style={{ ...ctaBtn, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
+                    <a href="/contact-us?tab=demo" className="cl-btn" style={{ ...ctaBtn, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
                         <span style={{ color: "#ffffff" }}>Book a Demo</span>
                         <span style={ctaKnob}>
                             <Arrow size={18} stroke="#245c3e" width={2.2} />
@@ -195,113 +182,14 @@ function Hero() {
                 </motion.ul>
             </div>
 
-            {/* product frame: KYC submissions */}
+            {/* product video (full width) */}
             <motion.div
-                style={{ position: "relative", maxWidth: 1140, margin: "72px auto 0" }}
-                initial={reduce ? false : { opacity: 0, y: 48 }}
-                animate={{ opacity: 1, y: 0 }}
+                style={{ margin: "72px -24px 0" }}
+                initial={reduce ? false : { opacity: 0 }}
+                animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <div style={{ padding: 16, borderRadius: 24, background: "linear-gradient(180deg, #e9ebea, #f3f4f4)", border: "1px solid #e3e6e5", boxShadow: "0 30px 60px rgba(16,24,20,0.14)" }}>
-                    <div style={{ background: "#ffffff", borderRadius: 12, overflow: "hidden" }}>
-                        <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "12px 16px", borderBottom: "1px solid #eef0f4" }}>
-                            {["#ff5f57", "#febc2e", "#28c840"].map((c) => (
-                                <span key={c} style={{ width: 11, height: 11, borderRadius: 999, background: c }} />
-                            ))}
-                        </div>
-                        <div style={{ display: "flex", minHeight: 520, textAlign: "left" }}>
-                            <div style={{ width: 210, flex: "none", borderRight: "1px solid #eef1ef", padding: "20px 14px", display: "flex", flexDirection: "column", gap: 4 }}>
-                                {/* eslint-disable-next-line @next/next/no-img-element */}
-                                <img src={LOGO} alt="" style={{ height: 30, width: "auto", alignSelf: "flex-start", margin: "0 0 18px 6px" }} />
-                                {SIDEBAR.map((s) =>
-                                    s === "KYC Submissions" ? (
-                                        <span key={s} style={{ padding: "8px 10px", borderRadius: 9, fontSize: 13, background: "#2f7a50", color: "#ffffff", fontWeight: 600 }}>
-                                            {s}
-                                        </span>
-                                    ) : (
-                                        <span key={s} style={{ padding: "8px 10px", borderRadius: 9, fontSize: 13, color: "#5f6663" }}>
-                                            {s}
-                                        </span>
-                                    ),
-                                )}
-                            </div>
-                            <div style={{ flex: 1, padding: "24px 28px", display: "flex", flexDirection: "column", gap: 18 }}>
-                                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                                    <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                                        <span style={{ fontSize: 22, fontWeight: 600, color: "#0c0c10" }}>KYC Submissions</span>
-                                        <span style={{ fontSize: 13, color: "#6b736f" }}>Customers and suppliers across your business</span>
-                                    </span>
-                                    <span style={{ padding: "9px 16px", borderRadius: 10, background: "#2f7a50", color: "#ffffff", fontSize: 14, fontWeight: 600 }}>+ Assign Form</span>
-                                </div>
-                                <div style={{ display: "flex", gap: 8 }}>
-                                    {FILTERS.map((f, i) => (
-                                        <span key={f} style={{ display: "inline-block", padding: "4px 10px", borderRadius: 999, background: i === 0 ? "#2f7a50" : "#ffffff", color: i === 0 ? "#ffffff" : "#3a403d", fontSize: 12, fontWeight: 600, whiteSpace: "nowrap" }}>
-                                            {f}
-                                        </span>
-                                    ))}
-                                </div>
-                                <div style={{ border: "1px solid #e6e9e8", borderRadius: 12, overflow: "hidden" }}>
-                                    <div style={{ ...tableGrid, padding: "11px 18px", background: "#f4f6f5", fontSize: 13, fontWeight: 600, color: "#4a514e" }}>
-                                        <span>Business contact</span>
-                                        <span>Type</span>
-                                        <span>Segment</span>
-                                        <span>Form</span>
-                                        <span>Status</span>
-                                    </div>
-                                    {ROWS.map(([name, type, seg, form, status], i) => (
-                                        <motion.div
-                                            key={name}
-                                            initial={reduce ? false : { opacity: 0, x: -8 }}
-                                            animate={{ opacity: 1, x: 0 }}
-                                            transition={{ duration: 0.5, ease: EASE, delay: 0.9 + i * 0.07 }}
-                                            style={{ ...tableGrid, alignItems: "center", padding: "13px 18px", borderTop: "1px solid #eef1ef", fontSize: 14 }}
-                                        >
-                                            <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                                                <span style={{ width: 30, height: 30, borderRadius: 999, background: "#e3f1e7", color: "#245c3e", fontWeight: 700, fontSize: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>{name[0]}</span>
-                                                <span style={{ fontWeight: 600, color: "#1d2320" }}>{name}</span>
-                                            </span>
-                                            <span style={{ color: "#5f6663" }}>{type}</span>
-                                            <span style={{ color: "#5f6663" }}>{seg}</span>
-                                            <span style={{ color: "#1f4fa8" }}>{form}</span>
-                                            <span>
-                                                <Chip label={status} big />
-                                            </span>
-                                        </motion.div>
-                                    ))}
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div className="cl-bob" aria-hidden="true" style={{ ...floatCard, left: -56, top: 150, flexDirection: "column", gap: 9, transform: "rotate(-4deg)" }}>
-                    <span style={{ display: "flex", justifyContent: "space-between", fontSize: 13, fontWeight: 600, color: "#0c0c10" }}>
-                        <span>Upload documents</span>
-                        <span style={{ fontSize: 11, fontWeight: 500, color: "#6b736f" }}>Page 2 of 3</span>
-                    </span>
-                    <span style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#3a403d" }}>
-                        <span>Business registration</span>
-                        <span style={{ color: "#317a51", fontWeight: 700 }}>✓</span>
-                    </span>
-                    <span style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#3a403d" }}>
-                        <span>Owner ID proof</span>
-                        <span style={{ color: "#317a51", fontWeight: 700 }}>✓</span>
-                    </span>
-                    <span style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#3a403d" }}>
-                        <span>Bank reference</span>
-                        <span style={{ color: "#8a5300", fontWeight: 600 }}>Pending</span>
-                    </span>
-                </div>
-                <div className="cl-bob2" aria-hidden="true" style={{ ...floatCard, right: -48, top: 300, alignItems: "center", gap: 12, transform: "rotate(4deg)" }}>
-                    <span style={{ flex: "none", width: 36, height: 36, borderRadius: 10, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 6px 14px rgba(44,111,75,0.35)" }}>
-                        <Svg size={18} stroke="#ffffff" width={2.2} hidden={false}>
-                            {P.shield}
-                        </Svg>
-                    </span>
-                    <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                        <span style={{ fontSize: 13, fontWeight: 500, color: "#5b6360" }}>Submission</span>
-                        <span style={{ fontSize: 17, fontWeight: 700, color: "#0c0c10" }}>Approved</span>
-                    </span>
-                </div>
+                <VideoSlot video="kyc" ambient label="Carat Logic KYC product walkthrough video" />
             </motion.div>
         </section>
     );
@@ -747,7 +635,7 @@ function Faq() {
                             <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>FAQs About Carat Logic KYC</h2>
                         </Reveal>
                         <Reveal delay={0.1} style={{ alignSelf: "flex-start", marginTop: 8 }}>
-                            <a href="/contact?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                            <a href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
                                 <span style={{ color: "#ffffff" }}>Book a Demo</span>
                                 <span style={{ width: 34, height: 34, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Arrow size={14} stroke="#ffffff" width={2.4} />

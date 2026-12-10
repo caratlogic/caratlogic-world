@@ -71,7 +71,7 @@ export function NotFoundView() {
                             <Arrow stroke="#111827" />
                         </span>
                     </Link>
-                    <Link href="/contact" className="site-404-btn site-404-btn-green">
+                    <Link href="/contact-us" className="site-404-btn site-404-btn-green">
                         <span style={{ color: "#ffffff" }}>Contact us</span>
                         <span className="site-404-knob">
                             <Arrow stroke="#245c3e" />

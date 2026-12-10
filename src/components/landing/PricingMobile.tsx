@@ -154,7 +154,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                 ))}
             </ul>
 
-            <a className="cl-btn" href="/contact?tab=demo" style={btnStyle(featured)}>
+            <a className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
                 <span style={{ color: "#ffffff" }}>Book a Demo</span>
                 <span style={{ width: 42, height: 42, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={featured ? "#245c3e" : "#111827"} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

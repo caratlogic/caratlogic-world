@@ -21,7 +21,7 @@ export const INTEGRATIONS: Integration[] = [
 ];
 
 export const INTEGRATIONS_INDEX_HREF = "/integrations";
-export const REQUEST_INTEGRATION_HREF = "/contact?tab=query";
+export const REQUEST_INTEGRATION_HREF = "/contact-us?tab=query";
 
 /** Route for a hub node's slug; unknown slugs ("request") go to the enquiry form. */
 export function integrationHref(slug: string): string {

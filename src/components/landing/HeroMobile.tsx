@@ -21,13 +21,13 @@ export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     const knob = { flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" } as const;
     return (
         <>
-            <a href="/contact" style={{ ...base, background: "#111827", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" } : {}) }}>
+            <a href="/contact-us" style={{ ...base, background: "#111827", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" } : {}) }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
                 <span style={knob}>
                     <Arrow stroke="#111827" />
                 </span>
             </a>
-            <a href="/contact?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
+            <a href="/contact-us?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
                 <span style={knob}>
                     <Arrow stroke="#245c3e" />

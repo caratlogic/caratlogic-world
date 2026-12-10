@@ -3,7 +3,8 @@
 import { useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
-import { AUDIENCE, BLOCKS, DIAMOND_SHOT, DOCS, GEM_SHOT, MEMO_ROWS, MEMO_STEPS, QA, TALLY, TALLY_ROWS, type Block, type BlockKey } from "./data";
+import { VideoSlot } from "@/components/site/VideoSlot";
+import { AUDIENCE, BLOCKS, DIAMOND_SHOT, GEM_SHOT, INVOICE_DOCS, INVOICING_HREF, MEMO_CARDS, MEMO_INTRO, MEMO_TITLE, QA, TALLY, TALLY_ROWS, type Block, type BlockKey } from "./data";
 import "./inventory-mobile.css";
 
 function Icon({ size, stroke, width, children }: { size: number; stroke: string; width: number; children: ReactNode }) {
@@ -161,13 +162,13 @@ function ActionBar() {
             transition={{ duration: 0.6, ease: EASE, delay: 0.6 }}
             style={{ position: "sticky", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
         >
-            <a href="/contact" className="cl-cta" style={{ ...base, background: "#111827", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+            <a href="/contact-us" className="cl-cta" style={{ ...base, background: "#111827", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
                 <span style={knob}>
                     <Arrow size={16} stroke="#111827" />
                 </span>
             </a>
-            <a href="/contact?tab=demo" className="cl-cta" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+            <a href="/contact-us?tab=demo" className="cl-cta" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
                 <span style={knob}>
                     <Arrow size={16} stroke="#245c3e" />
@@ -299,98 +300,6 @@ function TallyCard() {
     );
 }
 
-function MemoCard() {
-    const ref = useRef<HTMLDivElement>(null);
-    const inView = useInView(ref, { once: true, amount: 0.6 });
-    const reduce = useReducedMotion();
-    return (
-        <div style={visCard}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 }}>
-                <span style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                    <span style={{ display: "flex", gap: 6 }}>
-                        <span style={{ padding: "3px 9px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 11, fontWeight: 600 }}>Memo Out</span>
-                        <span style={{ padding: "3px 9px", borderRadius: 999, background: "#f1f3f2", color: "#3a403d", fontSize: 11, fontWeight: 600 }}>Memo In</span>
-                    </span>
-                    <span style={{ fontSize: 15, fontWeight: 600, color: "#0c0c10" }}>MO-2291 · Shah Diamonds</span>
-                </span>
-                <span style={{ flex: "none", padding: "5px 10px", borderRadius: 999, background: "#fdf0d8", color: "#8a5300", fontSize: 11, fontWeight: 600 }}>Due in 4 days</span>
-            </div>
-            <div ref={ref} style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0,1fr))", position: "relative" }}>
-                <span aria-hidden="true" style={{ position: "absolute", left: "12%", right: "12%", top: 11, height: 2, background: "#dfe5e1" }}>
-                    <motion.span
-                        style={{ position: "absolute", left: 0, top: 0, bottom: 0, background: "#317a51" }}
-                        initial={reduce ? false : { width: "0%" }}
-                        animate={reduce || inView ? { width: "66%" } : { width: "0%" }}
-                        transition={{ duration: 1.1, ease: EASE, delay: 0.2 }}
-                    />
-                </span>
-                {MEMO_STEPS.map((m) => (
-                    <span key={m.label} style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", gap: 6, textAlign: "center" }}>
-                        <span style={m.dot} />
-                        <span style={{ fontSize: 10, fontWeight: 600, color: "#1d2320", lineHeight: 1.25 }}>{m.label}</span>
-                    </span>
-                ))}
-            </div>
-            <div style={{ border: "1px solid #eceeed", borderRadius: 12, overflow: "hidden", fontSize: 12 }}>
-                {MEMO_ROWS.map((r) => (
-                    <div key={r.id} style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "center", padding: "10px 12px", borderTop: "1px solid #f0f2f1" }}>
-                        <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontWeight: 600, color: "#1d2320" }}>{r.id}</span>
-                            <span style={{ fontSize: 11, color: "#6b736f" }}>{r.desc}</span>
-                        </span>
-                        <span style={r.style}>{r.status}</span>
-                    </div>
-                ))}
-            </div>
-            <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "5px 5px 5px 16px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e, #317a51 55%, #3f9463)", color: "#ffffff", fontSize: 13, fontWeight: 600 }}>
-                Move approved to invoice{" "}
-                <span style={{ width: 30, height: 30, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                    <Arrow size={16} stroke="#245c3e" />
-                </span>
-            </span>
-        </div>
-    );
-}
-
-const FLOW_M: { label: string; meta: string; done: boolean; mark: string }[] = [
-    { label: "Enquiry", meta: "Received", done: true, mark: "✓" },
-    { label: "Quotation", meta: "Accepted", done: true, mark: "✓" },
-    { label: "Memo or direct sale", meta: "Approved", done: true, mark: "✓" },
-    { label: "Invoice", meta: "Ready", done: false, mark: "4" },
-];
-
-function OrdersCard() {
-    const eyebrow: CSSProperties = { fontSize: 11, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" };
-    const mark: CSSProperties = { flex: "none", width: 26, height: 26, borderRadius: 999, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 12, fontWeight: 700 };
-    return (
-        <div style={visCard}>
-            <span style={eyebrow}>Sales flow</span>
-            <div style={{ position: "relative", display: "flex", flexDirection: "column", marginTop: -4 }}>
-                <span aria-hidden="true" style={{ position: "absolute", left: 12, top: 22, bottom: 22, width: 2, background: "#cfe3d6" }} />
-                <Stagger style={{ position: "relative", display: "flex", flexDirection: "column" }} stagger={0.1}>
-                    {FLOW_M.map((f) => (
-                        <StaggerItem key={f.label} style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0" }}>
-                            <span style={{ ...mark, ...(f.done ? { background: "#317a51", color: "#ffffff" } : { background: "#ffffff", border: "2px solid #317a51", color: "#317a51" }) }}>{f.mark}</span>
-                            <span style={{ flex: 1, fontSize: 14, fontWeight: 600, color: "#0c0c10" }}>{f.label}</span>
-                            <span style={{ fontSize: 12, color: "#6b736f" }}>{f.meta}</span>
-                        </StaggerItem>
-                    ))}
-                </Stagger>
-            </div>
-            <div style={{ height: 1, background: "#eef0ef" }} />
-            <span style={eyebrow}>Documents</span>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                {DOCS.map((d) => (
-                    <span key={d} style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 12px", borderRadius: 999, background: "#f6f7f7", border: "1px solid #e6e9e8", fontSize: 12, fontWeight: 600, color: "#1d2320", whiteSpace: "nowrap" }}>
-                        <span style={{ width: 6, height: 6, borderRadius: 999, background: "#317a51" }} />
-                        {d}
-                    </span>
-                ))}
-            </div>
-        </div>
-    );
-}
-
 function Visual({ k }: { k: BlockKey }) {
     switch (k) {
         case "diamond":
@@ -399,10 +308,6 @@ function Visual({ k }: { k: BlockKey }) {
             return <Shot src={GEM_SHOT} alt="Carat Logic Gem Inventory screen" />;
         case "control":
             return <TallyCard />;
-        case "memo":
-            return <MemoCard />;
-        case "orders":
-            return <OrdersCard />;
     }
 }
 
@@ -441,6 +346,69 @@ function BlockM({ block }: { block: Block }) {
                 View Details <span aria-hidden="true">→</span>
             </a>
         </div>
+    );
+}
+
+/* ---------- memo management (memo video, full width) ---------- */
+
+function MemoBlockM() {
+    return (
+        <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+            <Reveal as="span" style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, border: "1px solid rgba(49,122,81,0.35)", background: "#eef6f0", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>
+                Memo Management
+            </Reveal>
+            <Reveal delay={0.05}>
+                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{MEMO_TITLE}</h2>
+            </Reveal>
+            <Reveal delay={0.1}>
+                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{MEMO_INTRO}</p>
+            </Reveal>
+            <Reveal style={{ margin: "6px -20px" }}>
+                <VideoSlot video="memo" ambient label="Carat Logic memo out, memo in and hold walkthrough video" />
+            </Reveal>
+            <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
+                {MEMO_CARDS.map((c) => (
+                    <StaggerItem key={c.tag} style={{ display: "flex", flexDirection: "column", gap: 10, padding: 18, borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8" }}>
+                        <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                            <span style={{ flex: "none", width: 36, height: 36, borderRadius: 10, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                                <Icon size={18} stroke="#2c6f4b" width={2}>
+                                    {c.icon}
+                                </Icon>
+                            </span>
+                            <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.06em", textTransform: "uppercase", color: "#245c3e" }}>{c.tag}</span>
+                        </span>
+                        <h3 style={{ margin: 0, fontSize: 18, fontWeight: 600, color: "#0c0c10" }}>{c.title}</h3>
+                        <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "#5f6663" }}>{c.desc}</p>
+                    </StaggerItem>
+                ))}
+            </Stagger>
+        </div>
+    );
+}
+
+/* ---------- invoicing & transactions (links to its own page) ---------- */
+
+function InvoicingBlockM() {
+    return (
+        <Reveal style={{ display: "flex", flexDirection: "column", gap: 16, padding: "26px 20px", borderRadius: 22, background: "#111827", color: "#ffffff" }}>
+            <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600 }}>Invoicing &amp; Transactions</span>
+            <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#ffffff" }}>Turn approved stones into invoices</h2>
+            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>Invoices, quotations, proforma invoices, credit notes and debit notes are connected to the same stock records.</p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                {INVOICE_DOCS.map((d) => (
+                    <span key={d} style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 12px", borderRadius: 999, background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.14)", fontSize: 12, fontWeight: 600, color: "#ffffff", whiteSpace: "nowrap" }}>
+                        <span style={{ width: 6, height: 6, borderRadius: 999, background: "#8fe0a5" }} />
+                        {d}
+                    </span>
+                ))}
+            </div>
+            <a href={INVOICING_HREF} className="cl-cta" style={{ minHeight: 48, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 15, fontWeight: 600 }}>
+                <span style={{ color: "#111827" }}>See invoicing &amp; transactions</span>
+                <span style={{ flex: "none", width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                    <Arrow size={16} stroke="#ffffff" />
+                </span>
+            </a>
+        </Reveal>
     );
 }
 
@@ -508,11 +476,17 @@ export function InventoryMobile() {
         <div className="pg-inv-m">
             <Hero />
             <ActionBar />
+            {/* product video (full width) */}
+            <Reveal style={{ marginTop: 22 }}>
+                <VideoSlot video="inventory" ambient label="Carat Logic Diamond and Gem Inventory product walkthrough video" />
+            </Reveal>
             <Control />
-            <section style={{ padding: "16px 20px 72px", display: "flex", flexDirection: "column", gap: 72 }}>
+            <section style={{ padding: "16px 20px 72px", display: "flex", flexDirection: "column", gap: 72, overflowX: "clip" }}>
                 {BLOCKS.map((b) => (
                     <BlockM key={b.key} block={b} />
                 ))}
+                <MemoBlockM />
+                <InvoicingBlockM />
             </section>
             <Faq />
         </div>

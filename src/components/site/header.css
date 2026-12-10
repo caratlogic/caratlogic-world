@@ -157,3 +157,42 @@
         height: 111px;
     }
 }
+
+/* Top strip: three-part layout on wide screens, scrolling announcement below 1100px (mobile design) */
+.site-header .cl-strip-full {
+    display: grid;
+}
+.site-header .cl-strip-mq {
+    display: none;
+}
+@media (max-width: 1100px) {
+    .site-header .cl-strip-full {
+        display: none;
+    }
+    .site-header .cl-strip-mq {
+        display: flex;
+    }
+}
+.site-header .cl-announce a.cl-sl {
+    transition: opacity 0.15s ease;
+}
+@media (hover: hover) {
+    .site-header .cl-announce a.cl-sl:hover {
+        opacity: 0.85;
+    }
+    .site-header .cl-lang-btn:hover {
+        background: rgba(255, 255, 255, 0.14) !important;
+    }
+    .site-header .cl-lang-opt:hover {
+        background: #f6f7f7;
+    }
+}
+.site-header .cl-announce a:focus-visible,
+.site-header .cl-lang-btn:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+}
+.site-header .cl-lang-opt:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: -3px;
+}

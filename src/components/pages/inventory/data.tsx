@@ -9,14 +9,6 @@ const G = chip("#e3f1e7", "#245c3e");
 const A = chip("#fdf0d8", "#8a5300");
 const R = chip("#fde7e7", "#a12c2c");
 const B = chip("#e6eefc", "#1f4fa8");
-const N = chip("#f0f2f1", "#3a403d");
-
-export function dot(state: "done" | "now" | "next"): CSSProperties {
-    const base: CSSProperties = { width: 24, height: 24, borderRadius: 999, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 700 };
-    if (state === "done") return { ...base, background: "#317a51", color: "#ffffff" };
-    if (state === "now") return { ...base, background: "#ffffff", border: "3px solid #317a51", color: "#317a51" };
-    return { ...base, background: "#ffffff", border: "2px solid #d6dfda", color: "#8a908d" };
-}
 
 export const TALLY: { label: string; value: string; numStyle: CSSProperties }[] = [
     { label: "Scanned", value: "248", numStyle: { fontSize: 24, fontWeight: 700, color: "#245c3e" } },
@@ -31,28 +23,43 @@ export const TALLY_ROWS: { id: string; loc: string; status: string; style: CSSPr
     { id: "DM-1088", loc: "In transfer", status: "Transfer", style: B },
 ];
 
-export const MEMO_STEPS: { label: string; dot: CSSProperties }[] = [
-    { label: "Dispatched", dot: dot("done") },
-    { label: "On memo", dot: dot("done") },
-    { label: "Partial return", dot: dot("now") },
-    { label: "Invoice", dot: dot("next") },
+/* ---------- memo management (design block 4: memo video + four cards) ---------- */
+
+export const MEMO_CARDS: { tag: string; title: string; desc: string; icon: ReactNode }[] = [
+    {
+        tag: "Memo Out",
+        title: "Send stones out on consignment",
+        desc: "Choose the customer, set the return date and any discount, and add stones, including just part of a parcel priced per carat. You can see which stones are already out on memo, and every item stays marked as not returned until it comes back.",
+        icon: (<><path d="M7 17 17 7" /><path d="M8 7h9v9" /></>),
+    },
+    {
+        tag: "Memo Return",
+        title: "Return all or part of a memo",
+        desc: "Bring a whole memo back into inventory, or set the carats and pieces coming back and the memo keeps track of what is still out. Every return is logged, and approved stones can be converted straight into an invoice in one click.",
+        icon: (<><path d="M9 14 4 9l5-5" /><path d="M4 9h11a5 5 0 0 1 0 10h-3" /></>),
+    },
+    {
+        tag: "Memo In",
+        title: "Receive stones on approval",
+        desc: "Record stones a supplier sends you on approval, with the return due date, payment terms and any files they send. The memo page keeps the total, the due date and your uploads together, and goods go back to the supplier the same way.",
+        icon: (<><path d="M17 7 7 17" /><path d="M16 17H7V8" /></>),
+    },
+    {
+        tag: "Hold",
+        title: "Reserve stones for a client",
+        desc: "Hold reserves gems and diamonds for a client without moving them. Set how long the hold lasts, and the held stones are ready to be converted into a sale when the client decides.",
+        icon: (<><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></>),
+    },
 ];
 
-export const MEMO_ROWS: { id: string; desc: string; status: string; style: CSSProperties }[] = [
-    { id: "DM-1042", desc: "Round · natural", status: "Approved for sale", style: G },
-    { id: "DM-0977", desc: "Oval · lab-grown", status: "Returned to stock", style: N },
-    { id: "GM-0381", desc: "Sapphire · parcel", status: "On memo", style: A },
-];
+export const MEMO_TITLE = "Out on Memo, In on Approval, On Hold";
+export const MEMO_INTRO =
+    "Not every stone that leaves your safe is sold. Carat Logic tracks stones sent to customers on consignment, stones received from suppliers on approval, and stones held for a client, from the moment they move until they come back or become a sale.";
 
-const flowBase: CSSProperties = { padding: "9px 12px", borderRadius: 10, background: "#f6f7f7", border: "1px solid #e6e9e8", fontSize: 13, fontWeight: 600, color: "#1d2320" };
-export const FLOW: { label: string; wire: boolean; style: CSSProperties }[] = [
-    { label: "Enquiry", wire: true, style: flowBase },
-    { label: "Quotation", wire: true, style: flowBase },
-    { label: "Memo / Direct sale", wire: true, style: flowBase },
-    { label: "Invoice", wire: false, style: { padding: "9px 14px", borderRadius: 10, background: "#317a51", fontSize: 13, fontWeight: 600, color: "#ffffff" } },
-];
+/* ---------- invoicing & transactions card (design block 5) ---------- */
 
-export const DOCS = ["Sales invoice", "Proforma invoice", "Credit note", "Payment record", "Purchase order"];
+export const INVOICING_HREF = "/features/invoicing-transactions";
+export const INVOICE_DOCS = ["Invoice", "Quotation", "Proforma invoice", "Credit note", "Debit note", "Payment record"];
 
 export const QA: [string, string][] = [
     ["What is Carat Logic Inventory?", "Carat Logic Inventory is inventory and operations software for diamond and gemstone businesses. It connects stone records with stock control, memos, orders, invoices and physical stock checks."],
@@ -69,7 +76,7 @@ export const QA: [string, string][] = [
 /* ---------- feature blocks ---------- */
 
 export type Bullet = { icon: ReactNode; title: string; desc: string };
-export type BlockKey = "diamond" | "gem" | "control" | "memo" | "orders";
+export type BlockKey = "diamond" | "gem" | "control";
 export type Block = { key: BlockKey; tag: string; title: string; intro: string; href: string; bullets: Bullet[] };
 
 export const BLOCKS: Block[] = [
@@ -107,30 +114,6 @@ export const BLOCKS: Block[] = [
             { icon: (<><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" /><circle cx="12" cy="10" r="2.5" /></>), title: "Track Stock Locations", desc: "See where items are held across your business." },
             { icon: (<><path d="M4 7V5a1 1 0 0 1 1-1h2" /><path d="M17 4h2a1 1 0 0 1 1 1v2" /><path d="M20 17v2a1 1 0 0 1-1 1h-2" /><path d="M7 20H5a1 1 0 0 1-1-1v-2" /><path d="M8 8v8M12 8v8M16 8v8" /></>), title: "Check Physical Inventory", desc: "Use barcode or RFID scanning to compare physical stock with system records." },
             { icon: (<><path d="M3 21V10l6 4V10l6 4V6l6 4v11z" /><path d="M3 21h18" /></>), title: "Follow Production Stock", desc: "Move completed stones from rough-to-polished production into active inventory." },
-        ],
-    },
-    {
-        key: "memo",
-        tag: "Memo Management",
-        title: "Keep Memo Stock Moving",
-        intro: "Track stones sent to customers and goods received from suppliers, from dispatch through return or sale.",
-        href: "#",
-        bullets: [
-            { icon: (<><path d="m22 2-7 20-4-9-9-4z" /><path d="M22 2 11 13" /></>), title: "Monitor Memo Activity", desc: "See which items are on Memo In or Memo Out and follow due dates." },
-            { icon: (<><path d="M9 14 4 9l5-5" /><path d="M4 9h11a5 5 0 0 1 0 10h-3" /></>), title: "Record Returns", desc: "Update stock when customers return all or part of a memo." },
-            { icon: (<><path d="M5 12h14" /><path d="m13 6 6 6-6 6" /></>), title: "Move Approved Stones Forward", desc: "Convert memo items approved by a customer into an invoice." },
-        ],
-    },
-    {
-        key: "orders",
-        tag: "Orders & Invoicing",
-        title: "Connect Quotations, Sales and Payments",
-        intro: "Keep selected stones connected to the transaction as a customer enquiry moves toward a completed sale.",
-        href: "/features/financial-operations",
-        bullets: [
-            { icon: (<><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5" /><path d="M9 13h6" /><path d="M9 17h4" /></>), title: "Prepare Quotations", desc: "Create a quote and move accepted selections into a memo or invoice." },
-            { icon: (<><rect x="2" y="5" width="20" height="14" rx="2" /><path d="M2 10h20" /></>), title: "Record Invoices and Payments", desc: "Manage sales documents and keep payment records connected to transactions." },
-            { icon: (<><path d="M3 3v18h18" /><path d="m7 15 4-4 3 3 6-6" /></>), title: "Review Business Balances", desc: "See stock value, memo exposure and outstanding receivables in your dashboards." },
         ],
     },
 ];

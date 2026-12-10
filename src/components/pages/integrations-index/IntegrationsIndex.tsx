@@ -86,7 +86,7 @@ export function IntegrationsIndex() {
                         <p className="cl-lead">Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.</p>
                     </Reveal>
                     <Reveal delay={0.16} style={{ marginTop: 8 }}>
-                        <motion.a href="/contact?tab=demo" className="cl-btn cl-btn-green" whileHover={reduce ? undefined : "hover"}>
+                        <motion.a href="/contact-us?tab=demo" className="cl-btn cl-btn-green" whileHover={reduce ? undefined : "hover"}>
                             <span style={{ color: "#ffffff" }}>Book a demo</span>
                             <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob">
                                 <Arrow stroke="#245c3e" size={17} width={2.2} />
@@ -134,7 +134,7 @@ export function IntegrationsIndex() {
                 {/* ============ DEMO CARD (feature-page style) ============ */}
                 <Reveal as="section" className="cl-cta">
                     <h2 className="cl-cta-title">See how these integrations fit your workflow</h2>
-                    <motion.a href="/contact?tab=demo" className="cl-btn cl-btn-white" whileHover={reduce ? undefined : "hover"}>
+                    <motion.a href="/contact-us?tab=demo" className="cl-btn cl-btn-white" whileHover={reduce ? undefined : "hover"}>
                         <span style={{ color: "#111827" }}>Book a demo</span>
                         <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob cl-btn-knob-green">
                             <Arrow stroke="#ffffff" size={16} />

@@ -268,7 +268,7 @@ export function DiamondInventoryDesktop() {
                         </Reveal>
                         <Reveal delay={0.16} style={{ alignSelf: "center", marginTop: 8 }}>
                             <a
-                                href="/contact?tab=demo"
+                                href="/contact-us?tab=demo"
                                 className="cl-btn"
                                 style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}
                             >

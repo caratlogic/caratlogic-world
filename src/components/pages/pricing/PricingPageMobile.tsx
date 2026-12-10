@@ -244,7 +244,7 @@ export function PricingPageMobile() {
                     </div>
                 </Reveal>
                 <Reveal y={14} style={{ marginTop: 24, display: "flex", justifyContent: "center" }}>
-                    <a href="/contact?tab=demo" className="cl-btn" style={{ minHeight: 54, display: "flex", alignItems: "center", gap: 14, padding: "6px 6px 6px 24px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 16, fontWeight: 600, boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #dfe3e1, 0 12px 24px rgba(17,24,39,0.2)" }}>
+                    <a href="/contact-us?tab=demo" className="cl-btn" style={{ minHeight: 54, display: "flex", alignItems: "center", gap: 14, padding: "6px 6px 6px 24px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 16, fontWeight: 600, boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #dfe3e1, 0 12px 24px rgba(17,24,39,0.2)" }}>
                         <span style={{ color: "#ffffff" }}>Book a demo</span>
                         <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Arrow stroke="#111827" />
@@ -325,7 +325,7 @@ export function PricingPageMobile() {
                 <Reveal y={18} style={{ padding: "28px 22px", borderRadius: 22, background: "#111827", display: "flex", flexDirection: "column", gap: 12 }}>
                     <h2 style={{ margin: 0, fontSize: 26, lineHeight: 1.18, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>See Carat Logic in a demo</h2>
                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.75)" }}>Book a free demo to explore the platform and find the package that fits your team.</p>
-                    <a href="/contact?tab=demo" className="cl-btn" style={{ marginTop: 8, minHeight: 54, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
+                    <a href="/contact-us?tab=demo" className="cl-btn" style={{ marginTop: 8, minHeight: 54, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
                         <span style={{ color: "#111827" }}>Book a free demo</span>
                         <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Arrow stroke="#ffffff" />

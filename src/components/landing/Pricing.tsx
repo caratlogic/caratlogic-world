@@ -159,7 +159,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                 ))}
             </ul>
 
-            <a className="cl-btn" href="/contact?tab=demo" style={btnStyle(featured)}>
+            <a className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
                 <span style={{ color: "#ffffff" }}>Book a Demo</span>
                 <span style={{ width: 42, height: 42, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <ArrowRight stroke={featured ? "#245c3e" : "#111827"} />
@@ -246,7 +246,7 @@ export function Pricing() {
                                 Tell us what you trade, how many users need access and whether you need KYC. Explore the right package for your business in a product demo.
                             </p>
                         </div>
-                        <a className="cl-btn" href="/contact?tab=demo" style={{ alignSelf: "flex-start", display: "flex", alignItems: "center", gap: 14, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 700 }}>
+                        <a className="cl-btn" href="/contact-us?tab=demo" style={{ alignSelf: "flex-start", display: "flex", alignItems: "center", gap: 14, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 700 }}>
                             <span style={{ color: "#111827" }}>Book a Demo</span>
                             <span style={{ width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <ArrowRight stroke="#ffffff" />

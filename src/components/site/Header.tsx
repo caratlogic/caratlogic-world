@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from "motion/react";
 import { EASE } from "@/components/landing/motion";
@@ -19,14 +19,17 @@ export const ROUTES = {
     inventory: "/inventory",
     kyc: "/kyc",
     pricing: "/pricing",
-    contact: "/contact",
-    demo: "/contact?tab=demo",
+    contact: "/contact-us",
+    demo: "/contact-us?tab=demo",
     blogs: "/blogs",
     guides: "/product-guides",
     faq: "/#faq",
     diamond: "/features/diamond-inventory",
     gem: "/features/gem-inventory",
-    finance: "/features/financial-operations",
+    finance: "/features/invoicing-transactions",
+    layouts: "/features/layouts",
+    customisations: "/features/customisations",
+    walkthrough: "/product-walkthrough",
     manufacturing: "/features/manufacturing",
     contacts: "/features/business-contacts",
     kycForms: "/features/kyc-forms",
@@ -189,12 +192,23 @@ function ProductsPanel() {
 
 /* ---------------------------------------------------------------- Features menu (NavFeatures design) */
 
+/** Carat Logic Inventory feature pages, in the design's order (Features menu, mobile menu, footer). */
+export const INVENTORY_FEATURE_LINKS: LinkItem[] = [
+    L("Diamond Inventory", ROUTES.diamond),
+    L("Gem Inventory", ROUTES.gem),
+    L("Layouts", ROUTES.layouts),
+    L("Invoicing & Transactions", ROUTES.finance),
+    L("Manufacturing", ROUTES.manufacturing),
+    L("Business Contacts & Partners", ROUTES.contacts),
+    L("Customisations", ROUTES.customisations),
+];
+
 const FEATURE_GROUPS: { kicker: string; product: string; all?: string; allLabel?: string; links: LinkItem[] }[] = [
     {
         kicker: "Inventory features",
         product: "Carat Logic Inventory",
         all: ROUTES.inventory,
-        links: [L("Diamond Inventory", ROUTES.diamond), L("Gem Inventory", ROUTES.gem), L("Financial Operations", ROUTES.finance), L("Manufacturing", ROUTES.manufacturing), L("Business Contacts & Partners", ROUTES.contacts)],
+        links: INVENTORY_FEATURE_LINKS,
     },
     {
         kicker: "Marketplaces & e-invoicing",
@@ -259,7 +273,7 @@ const LEARN = [
     {
         title: "Product Walkthrough",
         desc: "Watch Inventory and KYC in action, step by step.",
-        href: ROUTES.guides,
+        href: ROUTES.walkthrough,
         dark: true,
         icon: (
             <svg width="16" height="16" viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true">
@@ -354,7 +368,7 @@ function ResourcesPanel() {
             {/* col 3: featured walkthrough */}
             <Col i={2} className="cl-feat" style={{ display: "flex", flexDirection: "column", gap: 16 }}>
                 <span style={kickerStyle}>Featured</span>
-                <Link className="cl-vid" href={ROUTES.guides} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+                <Link className="cl-vid" href={ROUTES.walkthrough} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <span style={{ position: "relative", display: "block", aspectRatio: "16 / 10", borderRadius: 18, overflow: "hidden", background: "#eef1ef", border: "1px solid #e3e6e5" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={OVR} alt="Carat Logic business overview dashboard" style={cropStyle("left top")} />
@@ -394,11 +408,7 @@ const MOBILE_ITEMS: MobileItem[] = [
         label: "Features",
         links: [
             H("Carat Logic Inventory"),
-            L("Diamond Inventory", ROUTES.diamond),
-            L("Gem Inventory", ROUTES.gem),
-            L("Financial Operations", ROUTES.finance),
-            L("Manufacturing", ROUTES.manufacturing),
-            L("Business Contacts & Partners", ROUTES.contacts),
+            ...INVENTORY_FEATURE_LINKS,
             H("Integrations"),
             ...INTEGRATION_LINKS.map((l) => L(l.label, l.href)),
             L("All integrations", ROUTES.integrations),
@@ -409,7 +419,7 @@ const MOBILE_ITEMS: MobileItem[] = [
             L("Review & Status Tracking", ROUTES.kycReview),
         ],
     },
-    { key: "resources", label: "Resources", links: [L("Blogs", ROUTES.blogs), L("Product Guides", ROUTES.guides)] },
+    { key: "resources", label: "Resources", links: [L("Blogs", ROUTES.blogs), L("Product Guides", ROUTES.guides), L("Product Walkthrough", ROUTES.walkthrough)] },
     { key: "pricing", label: "Pricing", href: ROUTES.pricing },
     { key: "contact", label: "Contact Us", href: ROUTES.contact },
 ];
@@ -551,6 +561,37 @@ function MobileMenu({ onClose }: { onClose: () => void }) {
                         +32 499 71 27 25
                     </a>
                 </motion.div>
+
+                {/* language */}
+                <motion.div
+                    initial={reduce ? false : { opacity: 0, y: 10 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.35, ease: EASE, delay: 0.4 }}
+                    style={{ marginTop: 24, display: "flex", flexDirection: "column", gap: 10 }}
+                >
+                    <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#6b736f" }}>Language</span>
+                    <ul aria-label="Choose language" style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 8 }}>
+                        {LANGUAGES.map((l) => {
+                            const current = l.code === "en";
+                            return (
+                                <li key={l.code}>
+                                    <a
+                                        href={`?lang=${l.code}`}
+                                        lang={l.code}
+                                        aria-current={current || undefined}
+                                        style={{ minHeight: 52, display: "flex", flexDirection: "column", justifyContent: "center", gap: 1, padding: "8px 10px", borderRadius: 12, border: `1px solid ${current ? "#317a51" : "#e3e6e5"}`, background: current ? "#eef6f0" : "#ffffff", boxSizing: "border-box" }}
+                                    >
+                                        <span style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 12, fontWeight: 700, letterSpacing: "0.04em", color: "#245c3e" }}>
+                                            {l.code.toUpperCase()}
+                                            {current && <CheckIcon />}
+                                        </span>
+                                        <span style={{ fontSize: 14, fontWeight: 500, color: "#1d2320" }}>{l.label}</span>
+                                    </a>
+                                </li>
+                            );
+                        })}
+                    </ul>
+                </motion.div>
             </nav>
 
             {/* bottom actions */}
@@ -566,31 +607,173 @@ function MobileMenu({ onClose }: { onClose: () => void }) {
     );
 }
 
-/* ---------------------------------------------------------------- Announcement bar (from the previous site header) */
+/* ---------------------------------------------------------------- Top strip (design: "top strip: book an appointment · announcement · language") */
 
+/** Site languages offered by the design's switcher. Only English exists so far; the others link to `?lang=xx` like the design. */
+export const LANGUAGES: { code: string; label: string }[] = [
+    { code: "en", label: "English" },
+    { code: "nl", label: "Nederlands" },
+    { code: "fr", label: "Français" },
+    { code: "de", label: "Deutsch" },
+    { code: "it", label: "Italiano" },
+    { code: "es", label: "Español" },
+];
+
+const ANNOUNCEMENT = "Unlock the power of real-time multi-location diamond inventory control – ";
+
+function GlobeIcon() {
+    return (
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18" />
+            <path d="M12 3a14 14 0 0 1 0 18" />
+            <path d="M12 3a14 14 0 0 0 0 18" />
+        </svg>
+    );
+}
+
+function CheckIcon() {
+    return (
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="m5 12 5 5L20 7" />
+        </svg>
+    );
+}
+
+/** Language dropdown at the right of the top strip. */
+function LanguageMenu({ disabled }: { disabled: boolean }) {
+    const reduce = useReducedMotion();
+    const [openState, setOpen] = useState(false);
+    const ref = useRef<HTMLDivElement>(null);
+    // The strip collapses on scroll; a collapsed strip never shows the menu.
+    const open = openState && !disabled;
+
+    useEffect(() => {
+        if (!open) return;
+        const onDown = (e: PointerEvent) => {
+            if (!ref.current?.contains(e.target as Node)) setOpen(false);
+        };
+        const onKey = (e: KeyboardEvent) => {
+            if (e.key === "Escape") setOpen(false);
+        };
+        document.addEventListener("pointerdown", onDown);
+        document.addEventListener("keydown", onKey);
+        return () => {
+            document.removeEventListener("pointerdown", onDown);
+            document.removeEventListener("keydown", onKey);
+        };
+    }, [open]);
+
+    return (
+        <div ref={ref} style={{ position: "relative", justifySelf: "end" }}>
+            <button
+                type="button"
+                className="cl-lang-btn"
+                aria-haspopup="true"
+                aria-expanded={open}
+                aria-label="Change language, current language English"
+                onClick={() => setOpen((o) => !o)}
+                tabIndex={disabled ? -1 : undefined}
+                style={{ display: "flex", alignItems: "center", gap: 7, minHeight: 32, padding: "0 12px", borderRadius: 999, border: "1px solid rgba(255,255,255,0.35)", background: open ? "rgba(255,255,255,0.14)" : "transparent", fontFamily: "inherit", fontSize: 14, fontWeight: 600, color: "#ffffff", cursor: "pointer" }}
+            >
+                <GlobeIcon />
+                <span>English</span>
+                <motion.svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.2, ease: "easeOut" }}>
+                    <path d="m6 9 6 6 6-6" />
+                </motion.svg>
+            </button>
+            <AnimatePresence>
+                {open && (
+                    <motion.ul
+                        key="langs"
+                        initial={reduce ? { opacity: 0 } : { opacity: 0, y: -4, scale: 0.97 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        exit={reduce ? { opacity: 0 } : { opacity: 0, y: -4, scale: 0.97 }}
+                        transition={{ duration: 0.16, ease: EASE }}
+                        style={{ position: "absolute", right: 0, top: "calc(100% + 8px)", zIndex: 40, listStyle: "none", margin: 0, padding: 6, width: 210, borderRadius: 16, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 48px rgba(16,24,20,0.16)", boxSizing: "border-box", transformOrigin: "top right" }}
+                    >
+                        {LANGUAGES.map((l) => {
+                            const current = l.code === "en";
+                            return (
+                                <li key={l.code}>
+                                    <a
+                                        href={`?lang=${l.code}`}
+                                        lang={l.code}
+                                        aria-current={current || undefined}
+                                        className="cl-lang-opt"
+                                        onClick={() => setOpen(false)}
+                                        style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, minHeight: 40, padding: "8px 12px", borderRadius: 10, fontSize: 15, fontWeight: current ? 600 : 500, color: "#1d2320" }}
+                                    >
+                                        <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                                            <span style={{ width: 26, fontSize: 12, fontWeight: 700, letterSpacing: "0.04em", color: "#6b736f" }}>{l.code.toUpperCase()}</span>
+                                            {l.label}
+                                        </span>
+                                        {current && <CheckIcon />}
+                                    </a>
+                                </li>
+                            );
+                        })}
+                    </motion.ul>
+                )}
+            </AnimatePresence>
+        </div>
+    );
+}
+
+/** Green strip above the nav: shown only while the page is scrolled to the very top. */
 function AnnouncementBar({ show }: { show: boolean }) {
     const reduce = useReducedMotion();
+    // Clip while collapsing/expanding; let the language menu overflow once fully open.
+    const [settled, setSettled] = useState(show);
+
+    const discover = (tab: boolean) => (
+        <Link href={ROUTES.inventory} className="cl-sl" tabIndex={tab ? undefined : -1} style={{ color: "#ffffff", fontWeight: 600, textDecoration: "underline", textUnderlineOffset: 3 }}>
+            Discover more
+        </Link>
+    );
+
     return (
         <motion.div
             initial={false}
             animate={{ height: show ? 44 : 0, opacity: show ? 1 : 0 }}
             transition={{ duration: reduce ? 0 : 0.4, ease: [0.32, 0.72, 0, 1] }}
+            onAnimationStart={() => setSettled(false)}
+            onAnimationComplete={() => setSettled(show)}
             className="cl-announce"
+            role="region"
+            aria-label="Announcement"
             aria-hidden={!show}
-            style={{ overflow: "hidden", background: "#2c6f4b", color: "#ffffff" }}
+            style={{ position: "relative", zIndex: 30, overflow: show && settled ? "visible" : "hidden", background: "#245c3e", color: "#ffffff", pointerEvents: show ? undefined : "none" }}
         >
-            <div style={{ height: 44, display: "flex", alignItems: "center", overflow: "hidden", whiteSpace: "nowrap" }}>
+            {/* wide screens: book an appointment · announcement · language */}
+            <div className="cl-strip-full" style={{ maxWidth: 1280, margin: "0 auto", padding: "6px 24px", height: 44, gridTemplateColumns: "minmax(0,1fr) auto minmax(0,1fr)", alignItems: "center", gap: 24, boxSizing: "border-box" }}>
+                <Link href={ROUTES.demo} className="cl-sl" tabIndex={show ? undefined : -1} style={{ justifySelf: "start", display: "flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 600, color: "#ffffff" }}>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="16" rx="2" />
+                        <path d="M16 3v4" />
+                        <path d="M8 3v4" />
+                        <path d="M3 11h18" />
+                    </svg>
+                    Book an appointment
+                </Link>
+                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.4, color: "#ffffff", textAlign: "center", whiteSpace: "nowrap" }}>
+                    {ANNOUNCEMENT}
+                    {discover(show)}
+                </p>
+                <LanguageMenu disabled={!show} />
+            </div>
+
+            {/* narrow screens: scrolling announcement (mobile design) */}
+            <div className="cl-strip-mq" style={{ height: 44, alignItems: "center", overflow: "hidden", whiteSpace: "nowrap" }}>
                 <motion.div
-                    style={{ display: "flex", alignItems: "center", gap: 32, minWidth: "max-content", paddingRight: 32 }}
+                    style={{ display: "flex", alignItems: "center", minWidth: "max-content" }}
                     animate={reduce ? undefined : { x: ["0%", "-50%"] }}
                     transition={{ repeat: Infinity, ease: "linear", duration: 25 }}
                 >
                     {[0, 1, 2, 3].map((i) => (
-                        <span key={i} aria-hidden={i > 0 || undefined} style={{ fontSize: 14 }}>
-                            Unlock the power of real-time multi-location diamond inventory control -{" "}
-                            <Link href={ROUTES.contact} tabIndex={show && i === 0 ? undefined : -1} style={{ marginLeft: 4, color: "#ffffff", textDecoration: "underline", textUnderlineOffset: 4 }}>
-                                Discover more
-                            </Link>
+                        <span key={i} aria-hidden={i > 0 || undefined} style={{ fontSize: 13, paddingLeft: 16, paddingRight: 32 }}>
+                            {ANNOUNCEMENT}
+                            {discover(show && i === 0)}
                         </span>
                     ))}
                 </motion.div>
