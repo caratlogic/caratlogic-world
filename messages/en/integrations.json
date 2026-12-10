@@ -1,0 +1,813 @@
+{
+    "index": {
+        "meta": {
+            "title": "Integrations: Diamond Marketplaces and E-Invoicing | Carat Logic",
+            "description": "Connect Carat Logic Inventory with Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF and GST e-invoicing. Send stock and invoices out and bring updates back in."
+        },
+        "kicker": "Integrations",
+        "title": "Connect Carat Logic with Your Marketplaces and E-Invoicing",
+        "lead": "Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.",
+        "groups": {
+            "marketplace": {
+                "kicker": "Diamond marketplaces",
+                "title": "Share stock where buyers search",
+                "intro": "Send stock out to the marketplaces you trade on and bring their updates back into your Carat Logic inventory."
+            },
+            "e-invoicing": {
+                "kicker": "E-invoicing",
+                "title": "Exchange e-invoices with your trading partners",
+                "intro": "Send structured e-invoices through national and cross-border networks and receive incoming invoices straight into Carat Logic."
+            }
+        },
+        "cardLabel": "{name} integration",
+        "viewIntegration": "View integration",
+        "request": {
+            "title": "Need another connection?",
+            "desc": "Trade on another marketplace or use a different e-invoicing or billing system? Tell us which connections matter to your business.",
+            "button": "Request a connection"
+        },
+        "ctaTitle": "See how these integrations fit your workflow"
+    },
+    "rapnet": {
+        "meta": {
+            "title": "Rapaport Trade (RapNet) Integration | Carat Logic",
+            "description": "Manage your natural diamond inventory in Carat Logic and connect it with your Rapaport Trade (formerly RapNet) marketplace workflow. Send stock to the marketplace and bring marketplace updates back into Carat Logic."
+        },
+        "doc": {
+            "key": "int-rapaport-trade-rapnet",
+            "title": "Connect Carat Logic with Rapaport Trade",
+            "intro": "Manage your natural diamond inventory in Carat Logic and connect it with your Rapaport Trade (formerly RapNet) marketplace workflow. Send stock to the marketplace and bring marketplace updates back into Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Keep your marketplace workflow connected to your inventory",
+                    "paragraphs": [
+                        "When inventory and marketplace activity sit in separate workflows, teams can spend time checking information in more than one place. Carat Logic connects your natural diamond inventory with Rapaport Trade, helping your team manage stock and marketplace activity as part of its inventory workflow."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Send stock to Rapaport Trade"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connect Carat Logic inventory with your Rapaport Trade marketplace workflow. Your team can manage diamond stock in Carat Logic and send stock to the marketplace from there."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Bring marketplace updates back into Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Keep marketplace activity connected to your inventory records. Updates from Rapaport Trade can flow back into Carat Logic, giving your team a clearer view of stock across its workflow."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Review Rap pricing alongside inventory"
+                        },
+                        {
+                            "type": "p",
+                            "text": "For teams using Rapaport Trade, Carat Logic also provides Rap price list lookup and calculates a diamond’s Back %—its discount or premium relative to Rap—along with its total valuation. This gives your team pricing context when reviewing inventory or preparing a price for a buyer."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Manage diamond inventory in Carat Logic.",
+                                    "text": "Keep your natural diamond stock and its records in your inventory workflow."
+                                },
+                                {
+                                    "strong": "Connect your marketplace workflow.",
+                                    "text": "Set up the Rapaport Trade connection with the Carat Logic team."
+                                },
+                                {
+                                    "strong": "Send stock and receive updates.",
+                                    "text": "Share stock with Rapaport Trade and bring marketplace updates back into Carat Logic."
+                                },
+                                {
+                                    "strong": "Review inventory and pricing context.",
+                                    "text": "Use Rap price lookup and valuation details when reviewing stock."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "Built for diamond businesses using Rapaport Trade",
+                    "paragraphs": [
+                        "The integration is designed for diamond dealers, suppliers and manufacturers who manage natural diamond stock in Carat Logic and use Rapaport Trade to connect with marketplace buyers and sellers.",
+                        "Keep inventory management and marketplace activity linked as your team sources, prices and sells diamonds."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Is RapNet the same as Rapaport Trade?",
+                    "Yes. RapNet has officially transitioned to the Rapaport Trade name. The marketplace’s trading and sourcing capabilities continue under the new brand."
+                ],
+                [
+                    "What does the Carat Logic integration do?",
+                    "Carat Logic can send stock to Rapaport Trade and bring marketplace updates back into Carat Logic."
+                ],
+                [
+                    "Can I review Rap pricing in Carat Logic?",
+                    "Yes. Carat Logic provides Rap price list lookup and calculates Back % and total valuation for diamond inventory."
+                ],
+                [
+                    "Is this integration for natural diamonds?",
+                    "This integration page is for natural diamond marketplace workflows. Rapaport Trade describes its platform as focused on the natural diamond industry."
+                ],
+                [
+                    "How do I connect my account?",
+                    "Book a Carat Logic demo to discuss your inventory workflow and the setup requirements for your Rapaport Trade account."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "vdb": {
+        "meta": {
+            "title": "VDB Marketplace Integration for Inventory | Carat Logic",
+            "description": "Share stock with VDB and receive marketplace activity back in your Carat Logic inventory. Keep your stock and marketplace workflow connected as your team lists and manages inventory."
+        },
+        "doc": {
+            "key": "int-vdb",
+            "title": "Connect Carat Logic with VDB",
+            "intro": "Share stock with VDB and receive marketplace activity back in your Carat Logic inventory. Keep your stock and marketplace workflow connected as your team lists and manages inventory.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Keep marketplace activity connected to your inventory",
+                    "paragraphs": [
+                        "When your team shares stock through VDB, it helps to keep marketplace activity connected to the inventory records your team manages. Carat Logic links the two workflows, so stock can be shared with VDB and marketplace activity can flow back into your inventory."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the VDB integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Share stock with VDB"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connect your Carat Logic inventory with your VDB marketplace workflow. Share stock from Carat Logic with VDB as part of the process your team uses to list inventory."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Receive marketplace activity in your inventory"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Bring marketplace activity back into your Carat Logic inventory workflow. Your team can review updates alongside the stock records it manages."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep inventory operations together"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic gives your team a place to manage diamond and gemstone stock. Connecting VDB helps link that inventory workflow with marketplace activity."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How the connection works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Manage stock in Carat Logic.",
+                                    "text": "Keep inventory records in the system your team uses to manage stock."
+                                },
+                                {
+                                    "strong": "Share stock with VDB.",
+                                    "text": "Connect your Carat Logic inventory to your VDB marketplace workflow."
+                                },
+                                {
+                                    "strong": "Receive marketplace activity back.",
+                                    "text": "Bring VDB activity into your inventory workflow in Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For teams that sell through VDB",
+                    "paragraphs": [
+                        "The integration is for diamond and jewellery businesses that manage stock in Carat Logic and use VDB to reach marketplace buyers. VDB’s marketplace serves trade buyers and sellers across diamonds, gemstones and jewellery.",
+                        "Keep your marketplace workflow connected to the inventory your team works with every day."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What is VDB?",
+                    "VDB is a jewellery technology provider with a marketplace for buyers and sellers in the jewellery trade. The marketplace supports sourcing and listing inventory across diamonds, gemstones and jewellery."
+                ],
+                [
+                    "What does the VDB integration do?",
+                    "It lets your team share stock with VDB and receive marketplace activity back into its Carat Logic inventory workflow."
+                ],
+                [
+                    "Can I manage my inventory in Carat Logic and use VDB as my marketplace?",
+                    "Yes. Carat Logic manages your inventory, while the integration connects that workflow with VDB marketplace activity."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your inventory workflow and confirm the connection setup for your VDB account."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "nivoda": {
+        "meta": {
+            "title": "Nivoda Integration for Diamond Inventory | Carat Logic",
+            "description": "List stock on Nivoda and keep marketplace updates flowing back into your Carat Logic inventory. Connect your inventory workflow with the marketplace activity your team needs to manage."
+        },
+        "doc": {
+            "key": "int-nivoda",
+            "title": "Connect Carat Logic with Nivoda",
+            "intro": "List stock on Nivoda and keep marketplace updates flowing back into your Carat Logic inventory. Connect your inventory workflow with the marketplace activity your team needs to manage.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Keep your Nivoda listings connected to your inventory",
+                    "paragraphs": [
+                        "Managing stock across an inventory system and a marketplace can mean checking both to stay up to date. Carat Logic connects your inventory with Nivoda, so your team can list stock on the marketplace and bring updates back into its inventory workflow."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the Nivoda integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "List stock on Nivoda"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connect Carat Logic inventory with your Nivoda marketplace workflow. Share stock from Carat Logic for listing on Nivoda."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep updates flowing back"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Bring marketplace updates back into your Carat Logic inventory. Your team can review those updates alongside the stock it manages."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Connect marketplace activity with inventory work"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic helps your team manage diamond and gemstone stock. Connecting Nivoda gives your team a link between inventory management and marketplace activity."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Manage stock in Carat Logic.",
+                                    "text": "Keep inventory records in the system your team uses to manage stock."
+                                },
+                                {
+                                    "strong": "Connect your Nivoda workflow.",
+                                    "text": "Set up the marketplace connection with the Carat Logic team."
+                                },
+                                {
+                                    "strong": "List stock on Nivoda.",
+                                    "text": "Share stock through the connected workflow."
+                                },
+                                {
+                                    "strong": "Receive updates in Carat Logic.",
+                                    "text": "Keep marketplace updates flowing back into your inventory."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For teams listing stock on Nivoda",
+                    "paragraphs": [
+                        "Nivoda is an online marketplace for diamonds and gemstones, connecting buyers with suppliers. Carat Logic connects that marketplace workflow with the inventory your team manages."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What does the Nivoda integration do?",
+                    "It lets your team list stock on Nivoda and keep marketplace updates flowing back into your Carat Logic inventory."
+                ],
+                [
+                    "What is Nivoda?",
+                    "Nivoda is an online diamond and gemstone marketplace where buyers can source from multiple suppliers."
+                ],
+                [
+                    "Do marketplace updates come back into Carat Logic?",
+                    "Yes. The integration is designed to keep updates flowing back into your Carat Logic inventory."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your inventory workflow and confirm the setup for your Nivoda connection."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "idex": {
+        "meta": {
+            "title": "IDEX Online Integration for Diamond Inventory | Carat Logic",
+            "description": "Send stock to IDEX and receive trading updates back into Carat Logic. Keep your inventory workflow connected to the marketplace activity your team manages."
+        },
+        "doc": {
+            "key": "int-idex",
+            "title": "Connect Carat Logic with IDEX",
+            "intro": "Send stock to IDEX and receive trading updates back into Carat Logic. Keep your inventory workflow connected to the marketplace activity your team manages.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Connect your inventory with IDEX trading",
+                    "paragraphs": [
+                        "When your team lists stock on IDEX, it helps to keep trading activity connected to the inventory records you manage. Carat Logic links your inventory workflow with IDEX, so stock can be sent to the platform and trading updates can flow back into Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the IDEX integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Send stock to IDEX"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connect your Carat Logic inventory with your IDEX trading workflow. Share stock from Carat Logic for listing on IDEX."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Receive trading updates in Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Keep trading updates flowing back into your inventory. Your team can review marketplace activity alongside the stock records it manages."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep inventory and trading activity connected"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Manage your stock in Carat Logic while using IDEX to connect with diamond buyers and sellers. The integration links the two workflows."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Manage stock in Carat Logic.",
+                                    "text": "Keep your inventory records in the system your team uses to manage stock."
+                                },
+                                {
+                                    "strong": "Connect your IDEX workflow.",
+                                    "text": "Set up the connection with the Carat Logic team."
+                                },
+                                {
+                                    "strong": "Send stock to IDEX.",
+                                    "text": "Share stock through the connected workflow."
+                                },
+                                {
+                                    "strong": "Receive trading updates.",
+                                    "text": "Keep updates flowing back into your Carat Logic inventory."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For diamond businesses trading through IDEX",
+                    "paragraphs": [
+                        "IDEX is an online diamond-trading platform for professional diamond traders and jewellery retailers. It lets members search diamond listings, post stock and contact sellers.",
+                        "Carat Logic connects your IDEX trading workflow with the inventory your team manages."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What does the IDEX integration do?",
+                    "It lets your team send stock to IDEX and receive trading updates back into Carat Logic."
+                ],
+                [
+                    "What is IDEX?",
+                    "IDEX Online is a diamond-trading platform where industry professionals can search listings, post diamonds and connect with sellers."
+                ],
+                [
+                    "Do trading updates come back into Carat Logic?",
+                    "Yes. The connection is designed to bring trading updates back into your Carat Logic inventory workflow."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your inventory workflow and confirm the setup for your IDEX connection."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "peppol": {
+        "meta": {
+            "title": "Peppol E-Invoicing Integration | Carat Logic",
+            "description": "Send e-invoices to your European trading partners and receive their incoming e-invoices directly in Carat Logic. Keep invoice exchange connected to your team’s financial workflow."
+        },
+        "doc": {
+            "key": "int-peppol-e-invoicing",
+            "title": "Send and receive Peppol e-invoices in Carat Logic",
+            "intro": "Send e-invoices to your European trading partners and receive their incoming e-invoices directly in Carat Logic. Keep invoice exchange connected to your team’s financial workflow.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Connect outgoing and incoming e-invoices",
+                    "paragraphs": [
+                        "Sending and receiving invoices across different systems can add extra steps to a trading team’s workflow. With the Peppol connection, Carat Logic supports sending e-invoices to European trading partners and receiving incoming e-invoices directly into Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the Peppol integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Send e-invoices to trading partners"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Send e-invoices from Carat Logic to European business partners through Peppol. Keep invoice exchange connected to your existing workflow."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Receive incoming e-invoices in Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Receive e-invoices from your trading partners directly in Carat Logic, giving your team a clear place to handle incoming invoice activity."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep invoice exchange connected to your operations"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Manage invoices as part of your Carat Logic workflow for diamond and gemstone business transactions."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Prepare an e-invoice in Carat Logic.",
+                                    "text": "Create the invoice for your trading partner."
+                                },
+                                {
+                                    "strong": "Send it through Peppol.",
+                                    "text": "Exchange the e-invoice with your partner through the connected network."
+                                },
+                                {
+                                    "strong": "Receive incoming e-invoices.",
+                                    "text": "Invoices sent to your business through Peppol arrive directly in Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "peppol",
+                    "toc": "What is Peppol?",
+                    "title": "What is Peppol?",
+                    "paragraphs": [
+                        "Peppol is a framework for exchanging business documents, including e-invoices, between connected organisations. E-invoices use structured data that can be processed by business systems; they are more than a PDF sent by email."
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For diamond and gemstone businesses working with European partners",
+                    "paragraphs": [
+                        "Carat Logic connects Peppol e-invoicing with the financial workflows used by diamond and gemstone businesses. Send invoices to trading partners and receive their incoming e-invoices directly in Carat Logic."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What is Peppol e-invoicing?",
+                    "Peppol supports the standardised exchange of business documents, including e-invoices, between organisations using compatible systems."
+                ],
+                [
+                    "Can I send e-invoices to European trading partners through Carat Logic?",
+                    "Yes. The Peppol integration lets you send e-invoices to European trading partners through Carat Logic."
+                ],
+                [
+                    "Can incoming e-invoices be received in Carat Logic?",
+                    "Yes. Incoming e-invoices can be received directly in Carat Logic."
+                ],
+                [
+                    "Is an emailed PDF the same as a Peppol e-invoice?",
+                    "No. A Peppol e-invoice uses structured data designed for electronic processing. A PDF sent by email does not, by itself, provide that structured exchange."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your invoicing workflow and the setup for your Peppol connection."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "ksef": {
+        "meta": {
+            "title": "KSeF E-Invoicing Integration for Poland | Carat Logic",
+            "description": "Issue and receive structured e-invoices through Poland’s National e-Invoicing System (KSeF). Keep electronic invoice exchange connected to your invoicing workflow in Carat Logic."
+        },
+        "doc": {
+            "key": "int-ksef",
+            "title": "Connect Carat Logic with KSeF",
+            "intro": "Issue and receive structured e-invoices through Poland’s National e-Invoicing System (KSeF). Keep electronic invoice exchange connected to your invoicing workflow in Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Connect your invoices with Poland’s national system",
+                    "paragraphs": [
+                        "KSeF is Poland’s system for issuing, sending, receiving and storing structured invoices. Carat Logic connects your invoice workflow with KSeF, so your team can exchange structured e-invoices through the system and manage them in Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the KSeF integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Issue structured e-invoices"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Send structured e-invoices through KSeF from your Carat Logic workflow."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Receive incoming e-invoices"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Receive structured invoices through KSeF and manage them in Carat Logic."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep invoice exchange connected to your business"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Handle invoice exchange alongside the financial workflows your team uses to manage diamond and gemstone transactions."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Prepare an invoice in Carat Logic."
+                                },
+                                {
+                                    "strong": "Issue it through the KSeF connection."
+                                },
+                                {
+                                    "strong": "Receive incoming e-invoices through KSeF."
+                                },
+                                {
+                                    "strong": "Manage your invoice workflow in Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For businesses exchanging e-invoices in Poland",
+                    "paragraphs": [
+                        "Connect Carat Logic with Poland’s National e-Invoicing System to issue and receive structured e-invoices as part of your business workflow."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What is KSeF?",
+                    "KSeF stands for Krajowy System e-Faktur, Poland’s National e-Invoicing System. It supports the issuing, sending, receiving and storage of structured invoices."
+                ],
+                [
+                    "What does the Carat Logic KSeF integration do?",
+                    "It connects Carat Logic with KSeF so your business can issue and receive structured e-invoices through the system."
+                ],
+                [
+                    "Does KSeF apply to every business?",
+                    "Applicability depends on current Polish rules and the circumstances of the business. Check the official KSeF guidance or consult a qualified tax professional about your requirements."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your invoicing workflow and the setup for your KSeF connection."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    },
+    "gst": {
+        "meta": {
+            "title": "GST E-Invoicing Integration for India | Carat Logic",
+            "description": "Send invoices for GST e-invoice registration and receive the registered details back on your invoice. Keep the registration step connected to your invoicing workflow in Carat Logic."
+        },
+        "doc": {
+            "key": "int-gst-e-invoicing",
+            "title": "Register GST e-invoices from Carat Logic",
+            "intro": "Send invoices for GST e-invoice registration and receive the registered details back on your invoice. Keep the registration step connected to your invoicing workflow in Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Workflow overview",
+                    "title": "Connect invoice registration with your workflow",
+                    "paragraphs": [
+                        "Under India’s GST e-invoicing system, details of applicable invoices are reported to an Invoice Registration Portal (IRP). The portal returns registration details, including an Invoice Reference Number (IRN) and QR code.",
+                        "Carat Logic connects this registration step to your invoice workflow. Send an invoice for registration and receive the registered details back on the invoice."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "What the integration does",
+                    "title": "What the GST e-invoicing integration helps you do",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Send invoices for registration"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Submit invoice details from Carat Logic for GST e-invoice registration through the connected workflow."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Receive registration details back"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Bring the registration response back to the invoice in Carat Logic. This can include the IRN and QR code returned through the e-invoicing process."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Keep invoice records together"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Keep the invoice and its registration details connected in Carat Logic, so your team can refer to them while managing its invoicing workflow."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "How it works",
+                    "title": "How it works",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Prepare the invoice in Carat Logic."
+                                },
+                                {
+                                    "strong": "Send its details for GST e-invoice registration."
+                                },
+                                {
+                                    "strong": "Receive the registration response.",
+                                    "text": "The IRP returns the relevant registered details, such as the IRN and QR code."
+                                },
+                                {
+                                    "strong": "Keep the details with the invoice in Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Who it’s for",
+                    "title": "For businesses using GST e-invoicing in India",
+                    "paragraphs": [
+                        "This integration supports the GST e-invoice registration workflow for Carat Logic users. E-invoicing applies to specified taxpayers and documents under current GST rules, so confirm that it applies to your business before using the process."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "What is GST e-invoicing?",
+                    "GST e-invoicing involves reporting details of applicable GST documents to an Invoice Registration Portal and obtaining an IRN. The invoice is prepared in the business’s own billing or accounting system; the portal registers the reported details."
+                ],
+                [
+                    "What details are returned after registration?",
+                    "The IRP returns an IRN and a QR code for a successfully registered invoice. Carat Logic’s integration returns registered details to the invoice."
+                ],
+                [
+                    "Does the integration determine whether my business must use e-invoicing?",
+                    "No. Applicability depends on current GST rules and your business circumstances. Confirm your requirements with a qualified tax professional or the GST portal."
+                ],
+                [
+                    "How do I get started?",
+                    "Book a Carat Logic demo to discuss your invoice workflow and the setup for GST e-invoicing."
+                ]
+            ],
+            "cta": {
+                "title": "See Carat Logic in a demo"
+            }
+        }
+    }
+}

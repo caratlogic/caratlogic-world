@@ -5,51 +5,10 @@ import { useId, useState, type CSSProperties, type ReactNode } from "react";
 import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion";
 import { CLIENTS } from "@/components/site/clients";
 import { ClientChip } from "@/components/site/ClientChip";
+import { Link } from "@/i18n/navigation";
+import { useTranslations } from "next-intl";
+import { HL_INDEX, usePricing } from "./pricing-data";
 import "./pricing-page.css";
-
-/* ---------- data ---------- */
-
-type Plan = { name: string; desc: string; price: string; features: string[]; hl?: boolean };
-
-const PLANS: Plan[] = [
-    {
-        name: "Standard Package",
-        desc: "For a single user managing one inventory module.",
-        price: "€150",
-        features: ["1 inventory module of your choice", "1 active user", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
-    },
-    {
-        name: "Premium Package",
-        desc: "For teams that need more users on one inventory module.",
-        price: "€200",
-        features: ["1 inventory module of your choice", "Up to 3 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
-    },
-    {
-        name: "Enterprise Package",
-        desc: "For larger teams that need the most users and media per stone.",
-        price: "€250",
-        hl: true,
-        features: ["1 inventory module of your choice", "Up to 5 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
-    },
-];
-
-const MODULES = ["Gem Inventory", "Natural Diamond Inventory", "Lab Grown Diamond Inventory"];
-
-const ADDONS = [
-    { name: "Extra inventory module", price: "+€50", desc: "Every package includes one inventory module. Add any of the other modules for €50 per module, per month.", tags: MODULES },
-    { name: "Extra API key", price: "+€25", desc: "Every package includes 1 free API key. Each additional API key is €25 per key, per month.", tags: [] },
-    { name: "Extra user", price: "+€25", desc: "Need more people than your package includes? Each additional active user is €25 per user, per month.", tags: [] },
-    { name: "KYC application", price: "+€50", desc: "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals.", tags: [] },
-];
-
-const QA: [string, string][] = [
-    ["How do I access the €0 trial?", "Book a free demo first. After the walkthrough, the Carat Logic team can help arrange access to the trial."],
-    ["What is included in every package?", "Every package includes one inventory module of your choice—Gem, Natural Diamond or Lab Grown Diamond—plus all 17 platform features, 1 free API key, custom roles and permissions, and unlimited stones and documents."],
-    ["How is the package price calculated?", "Each price is the package fee plus €50 for one inventory module: Standard is €100 + €50 = €150, Premium is €150 + €50 = €200 and Enterprise is €200 + €50 = €250 per month."],
-    ["Can I add KYC, more inventory modules, API keys or users?", "Yes. On any package, the KYC application is €50 per month, each extra inventory module is €50 per month, each extra API key is €25 per month and each extra user is €25 per month. KYC has one plan, so the price is the same whichever package you choose."],
-    ["Are stones, documents or media limited by package?", "Stones and documents are unlimited on every package. Media per stone depends on the package: Standard allows 2 images and 1 video, Premium 5 images and 2 videos, and Enterprise 10 images and 5 videos. Videos can be up to 50 MB each on Standard and Premium, and up to 100 MB each on Enterprise."],
-    ["Which package should I choose?", "Choose Standard for a single user. Choose Premium if you need up to 3 users or more media per stone. Choose Enterprise if you need up to 5 users and the most media per stone. All 17 platform features are included in every package. Add KYC, extra inventory modules, API keys or users to any package."],
-];
 
 /**
  * One set of the 9 client chips (~2,900px) can be narrower than very wide screens; each marquee half
@@ -77,35 +36,6 @@ function Arrow({ stroke }: { stroke: string }) {
         </svg>
     );
 }
-
-const included = (
-    <span style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "#245c3e", fontWeight: 600 }}>
-        <Check />
-        Included
-    </span>
-);
-
-const CMP_ROWS: { label: string; cells: [ReactNode, ReactNode, ReactNode] }[] = [
-    { label: "Monthly price", cells: ["€150", "€200", "€250"] },
-    { label: "Inventory modules included", cells: ["1 of your choice", "1 of your choice", "1 of your choice"] },
-    { label: "Active users", cells: ["1", "Up to 3", "Up to 5"] },
-    { label: "Images per stone", cells: ["2", "5", "10"] },
-    { label: "Videos per stone", cells: ["1", "2", "5"] },
-    { label: "Max video size", cells: ["50 MB", "50 MB", "100 MB"] },
-    { label: "API keys included", cells: ["1 free", "1 free", "1 free"] },
-    { label: "Extra API key", cells: ["+€25 / month", "+€25 / month", "+€25 / month"] },
-    { label: "Extra user", cells: ["+€25 / month", "+€25 / month", "+€25 / month"] },
-    { label: "Platform features", cells: ["All 17 features", "All 17 features", "All 17 features"] },
-    { label: "Customer and supplier KYC", cells: ["+€50 / month", "+€50 / month", "+€50 / month"] },
-    { label: "Custom roles and permissions", cells: [included, included, included] },
-    { label: "Stones and documents", cells: ["Unlimited", "Unlimited", "Unlimited"] },
-];
-
-const CMP_HEAD = [
-    { name: "Standard", price: "€150" },
-    { name: "Premium", price: "€200" },
-    { name: "Enterprise", price: "€250", hl: true },
-];
 
 /* ---------- FAQ item ---------- */
 
@@ -172,6 +102,15 @@ export function PricingPageDesktop() {
     const [open, setOpen] = useState(0);
     const baseId = useId();
     const reduce = useReducedMotion();
+    const { t, plans: PLANS, addons: ADDONS, cmpHead: CMP_HEAD, cmpRows, qa: QA } = usePricing();
+    const tc = useTranslations("common.cta");
+    const included = (
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 8, color: "#245c3e", fontWeight: 600 }}>
+            <Check />
+            {t("compare.included")}
+        </span>
+    );
+    const CMP_ROWS: { label: string; cells: ReactNode[] }[] = cmpRows.map((row) => ({ label: row.label, cells: row.included ? [included, included, included] : row.cells }));
 
     return (
         <div className="pg-pricing" style={{ color: "#111114", background: "#ffffff" }}>
@@ -184,7 +123,7 @@ export function PricingPageDesktop() {
                         transition={{ duration: 0.8, ease: EASE }}
                         style={{ margin: 0, fontSize: 68, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}
                     >
-                        Clear Pricing for Diamond and Gemstone Businesses
+                        {t("title")}
                     </motion.h1>
                 </div>
             </section>
@@ -193,16 +132,16 @@ export function PricingPageDesktop() {
             <section style={{ padding: "88px 24px 24px" }}>
                 <div style={{ maxWidth: 1200, margin: "0 auto" }}>
                     <Reveal>
-                        <h2 style={{ margin: "0 0 40px", fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>Choose your package</h2>
+                        <h2 style={{ margin: "0 0 40px", fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("choose")}</h2>
                     </Reveal>
                     <Stagger className="cl-plans" stagger={0.12}>
-                        {PLANS.map((p) => (
-                            <motion.article key={p.name} className={p.hl ? "cl-plan hl" : "cl-plan"} variants={itemVariants}>
+                        {PLANS.map((p, pi) => (
+                            <motion.article key={pi} className={p.hl ? "cl-plan hl" : "cl-plan"} variants={itemVariants}>
                                 <h3 style={{ margin: 0, fontSize: 26, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{p.name}</h3>
                                 <p style={{ margin: "10px 0 0", minHeight: 48, fontSize: 15, lineHeight: 1.55, color: "#5f6663" }}>{p.desc}</p>
                                 <div style={{ marginTop: 28, display: "flex", alignItems: "baseline", gap: 8 }}>
                                     <span style={{ fontSize: 56, lineHeight: 1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{p.price}</span>
-                                    <span style={{ fontSize: 16, color: "#5f6663" }}>/ month</span>
+                                    <span style={{ fontSize: 16, color: "#5f6663" }}>{t("perMonth")}</span>
                                 </div>
                                 <ul style={{ listStyle: "none", margin: "32px 0 0", padding: "28px 0 0", borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 14 }}>
                                     {p.features.map((f) => (
@@ -216,7 +155,7 @@ export function PricingPageDesktop() {
                         ))}
                     </Stagger>
                     <Reveal y={16} style={{ marginTop: 56 }}>
-                        <h3 style={{ margin: "0 0 20px", fontSize: 28, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.025em", color: "#0c0c10" }}>Add-ons for any package</h3>
+                        <h3 style={{ margin: "0 0 20px", fontSize: 28, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.025em", color: "#0c0c10" }}>{t("addons.title")}</h3>
                         <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 20 }}>
                             {ADDONS.map((a) => (
                                 <div key={a.name} style={{ padding: "28px 32px", borderRadius: 24, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 10 }}>
@@ -224,15 +163,15 @@ export function PricingPageDesktop() {
                                         <h4 style={{ margin: 0, fontSize: 20, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{a.name}</h4>
                                         <span style={{ flex: "none", fontSize: 26, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>
                                             {a.price}
-                                            <span style={{ fontSize: 14, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> / month</span>
+                                            <span style={{ fontSize: 14, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> {t("perMonth")}</span>
                                         </span>
                                     </div>
                                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#3f4643" }}>{a.desc}</p>
                                     {a.tags.length > 0 && (
-                                        <ul aria-label="Available inventory modules" style={{ listStyle: "none", margin: "6px 0 0", padding: 0, display: "flex", flexWrap: "wrap", gap: 8 }}>
-                                            {a.tags.map((t) => (
-                                                <li key={t} style={{ padding: "6px 12px", borderRadius: 999, background: "#ffffff", border: "1px solid #e6e9e8", fontSize: 14, fontWeight: 500, color: "#245c3e" }}>
-                                                    {t}
+                                        <ul aria-label={t("addons.modulesLabel")} style={{ listStyle: "none", margin: "6px 0 0", padding: 0, display: "flex", flexWrap: "wrap", gap: 8 }}>
+                                            {a.tags.map((tag) => (
+                                                <li key={tag} style={{ padding: "6px 12px", borderRadius: 999, background: "#ffffff", border: "1px solid #e6e9e8", fontSize: 14, fontWeight: 500, color: "#245c3e" }}>
+                                                    {tag}
                                                 </li>
                                             ))}
                                         </ul>
@@ -242,14 +181,14 @@ export function PricingPageDesktop() {
                         </div>
                     </Reveal>
                     <Reveal y={16} style={{ marginTop: 48, display: "flex", justifyContent: "center" }}>
-                        <a href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #dfe3e1, 0 12px 26px rgba(17,24,39,0.22)" }}>
-                            <span style={{ color: "#ffffff" }}>Book a demo</span>
+                        <Link href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #dfe3e1, 0 12px 26px rgba(17,24,39,0.22)" }}>
+                            <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
                             <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <Arrow stroke="#111827" />
                             </span>
-                        </a>
+                        </Link>
                     </Reveal>
-                    <p style={{ margin: "24px 0 0", textAlign: "center", fontSize: 14, color: "#6b736f", fontStyle: "italic" }}>Paid package and add-on prices are shown per month in euros.</p>
+                    <p style={{ margin: "24px 0 0", textAlign: "center", fontSize: 14, color: "#6b736f", fontStyle: "italic" }}>{t("priceNote")}</p>
                 </div>
             </section>
 
@@ -257,7 +196,7 @@ export function PricingPageDesktop() {
             <section style={{ padding: "72px 0 24px" }}>
                 <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 36 }}>
                     <Reveal y={16}>
-                        <p style={{ margin: 0, padding: "0 24px", textAlign: "center", fontSize: 17, fontWeight: 500, color: "#111114" }}>Trusted by diamond and gemstone businesses worldwide</p>
+                        <p style={{ margin: 0, padding: "0 24px", textAlign: "center", fontSize: 17, fontWeight: 500, color: "#111114" }}>{t("trusted")}</p>
                     </Reveal>
                     <Reveal className="cl-strip" delay={0.1} y={16} style={{ position: "relative", width: "100%", overflow: "hidden", WebkitMaskImage: stripMask, maskImage: stripMask }}>
                         <div className="cl-track" style={{ display: "flex", width: "max-content", animationDuration: `${44 * SET_REPEATS}s` }}>
@@ -277,11 +216,11 @@ export function PricingPageDesktop() {
             <section style={{ padding: "80px 24px 24px" }}>
                 <div style={{ maxWidth: 1200, margin: "0 auto" }}>
                     <Reveal>
-                        <h2 style={{ margin: "0 0 32px", fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>Compare Carat Logic packages</h2>
+                        <h2 style={{ margin: "0 0 32px", fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("compare.title")}</h2>
                     </Reveal>
                     <Reveal className="cl-cmp" delay={0.08} style={{ border: "1px solid #eceeed", borderRadius: 24, overflow: "hidden" }}>
                         <table className="cl-tbl">
-                            <caption style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0 0 0 0)" }}>Carat Logic package comparison</caption>
+                            <caption style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0 0 0 0)" }}>{t("compare.caption")}</caption>
                             <colgroup>
                                 <col style={{ width: "31%" }} />
                                 <col />
@@ -291,14 +230,14 @@ export function PricingPageDesktop() {
                             <thead>
                                 <tr>
                                     <th scope="col" style={{ verticalAlign: "bottom" }}>
-                                        <span style={{ fontSize: 15, fontWeight: 600, color: "#6b736f" }}>Feature</span>
+                                        <span style={{ fontSize: 15, fontWeight: 600, color: "#6b736f" }}>{t("compare.feature")}</span>
                                     </th>
                                     {CMP_HEAD.map((h) => (
                                         <th key={h.name} scope="col" className={h.hl ? "hl" : undefined}>
                                             <span style={{ display: "block", fontSize: 18, fontWeight: 600, color: "#0c0c10" }}>{h.name}</span>
                                             <span style={{ display: "block", marginTop: 8, fontSize: 32, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>
                                                 {h.price}
-                                                <span style={{ fontSize: 14, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> / month</span>
+                                                <span style={{ fontSize: 14, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> {t("perMonth")}</span>
                                             </span>
                                         </th>
                                     ))}
@@ -309,7 +248,7 @@ export function PricingPageDesktop() {
                                     <tr key={row.label}>
                                         <th scope="row">{row.label}</th>
                                         {row.cells.map((c, i) => (
-                                            <td key={i} className={i === 2 ? "hl" : undefined}>
+                                            <td key={i} className={i === HL_INDEX ? "hl" : undefined}>
                                                 {c}
                                             </td>
                                         ))}
@@ -325,8 +264,8 @@ export function PricingPageDesktop() {
             <section style={{ padding: "112px 24px 40px" }}>
                 <div className="cl-faq" style={{ maxWidth: 1200, margin: "0 auto" }}>
                     <Reveal style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                        <h2 style={{ margin: 0, fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>Frequently asked questions</h2>
-                        <p style={{ margin: 0, fontSize: 17, lineHeight: 1.65, color: "#5f6663" }}>Questions about the trial, packages and what each one includes.</p>
+                        <h2 style={{ margin: 0, fontSize: 44, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("faq.title")}</h2>
+                        <p style={{ margin: 0, fontSize: 17, lineHeight: 1.65, color: "#5f6663" }}>{t("faq.lead")}</p>
                     </Reveal>
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.06}>
                         {QA.map(([q, a], i) => (
@@ -340,15 +279,15 @@ export function PricingPageDesktop() {
             <section style={{ padding: "72px 24px 112px" }}>
                 <Reveal style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 32, padding: "48px 48px", borderRadius: 28, background: "#111827" }}>
                     <div style={{ display: "flex", flexDirection: "column", gap: 12, maxWidth: 640 }}>
-                        <h2 style={{ margin: 0, fontSize: 38, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>See Carat Logic in a demo</h2>
-                        <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "rgba(255,255,255,0.75)" }}>Book a free demo to explore the platform and find the package that fits your team.</p>
+                        <h2 style={{ margin: 0, fontSize: 38, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>{t("closing.title")}</h2>
+                        <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "rgba(255,255,255,0.75)" }}>{t("closing.lead")}</p>
                     </div>
-                    <a href="/contact-us?tab=demo" className="cl-btn" style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
-                        <span style={{ color: "#111827" }}>Book a free demo</span>
+                    <Link href="/contact-us?tab=demo" className="cl-btn" style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
+                        <span style={{ color: "#111827" }}>{t("closing.button")}</span>
                         <span style={{ width: 40, height: 40, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Arrow stroke="#ffffff" />
                         </span>
-                    </a>
+                    </Link>
                 </Reveal>
             </section>
         </div>

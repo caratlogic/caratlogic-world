@@ -1,0 +1,131 @@
+{
+    "meta": {
+        "title": "Software de gestión de inventario de gemas | Carat Logic",
+        "description": "Gestione gemas individuales, lotes, pares a juego y conjuntos en un único sistema de inventario. Mantenga vinculados a cada piedra sus datos gemológicos, certificados, precios, imágenes, ubicaciones de stock y presentaciones para clientes."
+    },
+    "hero": {
+        "title": "Software de gestión de inventario de gemas",
+        "lead": "Gestione gemas individuales, lotes, pares a juego y conjuntos en un único sistema de inventario. Mantenga vinculados a cada piedra sus datos gemológicos, certificados, precios, imágenes, ubicaciones de stock y presentaciones para clientes."
+    },
+    "toc": {
+        "label": "En esta página",
+        "items": [
+            "Registros y atributos de gemas",
+            "Personalice el inventario de gemas",
+            "Piedras sueltas, lotes, pares y conjuntos",
+            "Certificados, imágenes y envío a clientes",
+            "Precios y base de coste",
+            "Ubicaciones y auditorías físicas",
+            "Fusión y división de lotes",
+            "Composiciones de gemas",
+            "Producción del bruto al pulido",
+            "Flujos de compra y venta",
+            "Preguntas frecuentes"
+        ]
+    },
+    "sections": [
+        {
+            "title": "Registre los datos gemológicos de cada gema",
+            "body": [
+                "Cree registros de inventario para rubíes, zafiros, esmeraldas, espinelas, alejandritas, turmalinas y otras gemas de color. Registre datos como la variedad o especie, el origen, el tratamiento, la intensidad del color, la pureza, el estilo de talla, las dimensiones y el peso en quilates.",
+                "Registre el largo, el ancho y la profundidad de cada gema junto con su peso y su clasificación. Así el equipo dispone de más información para comparar piedras, responder a un comprador o preparar una selección a juego."
+            ]
+        },
+        {
+            "title": "Adapte el inventario de gemas a su negocio",
+            "body": [
+                "Personalice las columnas que se usan para registrar y consultar los datos de las gemas, para que su equipo se centre en la información que necesita de cada piedra. La configuración de gemas, como variedades, colores, formas, orígenes, grados de pureza, tratamientos y laboratorios, puede ajustarse a sus estándares de catalogación.",
+                "Puede elegir qué datos aparecen en las etiquetas de código de barras y QR, y seleccionar las columnas de las listas de stock exportadas. Los permisos basados en roles pueden restringir la información sensible, como los precios de coste o los datos de proveedores."
+            ],
+            "note": "Por ejemplo, un equipo de ventas puede centrarse en la variedad, el origen, el tratamiento, las dimensiones, el certificado y la disponibilidad, mientras que la información de costes solo es visible para los usuarios autorizados."
+        },
+        {
+            "title": "Gestione piedras sueltas, lotes, pares y conjuntos",
+            "body": [
+                "Carat Logic admite distintos tipos de stock de gemas, como piedras individuales, lotes, pares y conjuntos. Organice cada artículo o grupo según la forma en que su empresa lo compra, lo procesa y lo vende.",
+                "Cuando haya que dividir un lote, divídalo en piedras individuales o en lotes más pequeños y asigne a cada uno la parte correspondiente de su base de coste. Cuando se combinan lotes restantes similares, sus registros y la conciliación de costes siguen vinculados al stock de origen."
+            ]
+        },
+        {
+            "title": "Reúna certificados, imágenes y envíos a clientes",
+            "body": [
+                "Guarde los datos del certificado con la gema correspondiente, incluidos el número de informe y la fecha de emisión. Carat Logic admite informes de GRS, GIA, Gübelin, SSEF, Lotus y AGL, con enlaces de verificación descargables desde el registro.",
+                "Añada fotografías de alta resolución, vídeos de 360 grados y diagramas de inclusiones para ayudar a su equipo a revisar y presentar las piedras. Cuando esté listo para compartir una selección, cree un enlace para el cliente con su marca. Los enlaces pueden ser abiertos o estar protegidos con contraseña, y muestran los datos, vídeos y certificados de las piedras sin revelar los costes internos ni la información de proveedores."
+            ]
+        },
+        {
+            "title": "Controle los precios y la base de coste de sus gemas",
+            "body": [
+                "Registre el coste por quilate y la base de coste total junto con los precios mayoristas y de venta al público. Los márgenes objetivo sirven de referencia al equipo para fijar precios según el tipo de comprador."
+            ],
+            "note": "Por ejemplo, cuando se recibe una gema nueva, el equipo puede registrar su coste de compra y utilizar la base de coste resultante para fijar un precio mayorista o preparar una oferta de venta al público."
+        },
+        {
+            "title": "Sepa dónde están sus gemas y concilie el stock",
+            "body": [
+                "Asigne las gemas a almacenes o sucursales y, después, registre una ubicación más concreta, como una caja fuerte, una caja o un estante. Documente los traslados entre ubicaciones para que el equipo pueda confirmar el envío y la recepción.",
+                "Para los recuentos físicos, defina el recuento por almacén, caja fuerte, tipo de stock o titularidad y, después, escanee las etiquetas de las piedras mediante código de barras o RFID. El recuento muestra qué registros coinciden, cuáles están pendientes y dónde se ha detectado una discrepancia. En el caso de los lotes, una discrepancia puede ser una diferencia entre el peso en quilates contado y el registrado. El historial de sesiones guarda un registro de cada recuento."
+            ]
+        },
+        {
+            "title": "Cree composiciones de gemas a juego",
+            "body": [
+                "Agrupe gemas en composiciones (layouts) con nombre para pares a juego, collares, pulseras o aderezos graduados. Carat Logic calcula el peso total en quilates, el tamaño medio de las piedras, el coste total y el precio de venta del conjunto.",
+                "Las piedras incluidas en una composición se marcan como reservadas, lo que ayuda a evitar que se vendan por separado por error. Puede usar una ficha de la composición y un enlace de presentación pública para compartir la selección terminada con un cliente."
+            ]
+        },
+        {
+            "title": "Siga las gemas en bruto a lo largo de la producción",
+            "body": [
+                "Para los fabricantes de gemas, Carat Logic conecta el inventario con un flujo de producción del bruto al pulido. Siga los lotes en bruto a través de etapas como la recepción, la clasificación, el preformado, la talla, el tratamiento, el pulido, la gradación, la certificación y el rendimiento final.",
+                "Registre el peso y los costes de procesamiento a medida que un lote avanza en la producción. Carat Logic calcula el rendimiento del pulido y la pérdida de peso, y las piedras terminadas pueden pasar al inventario activo de gemas con sus costes de producción. Los equipos también pueden registrar el artesano, subcontratista o máquina responsable de cada etapa, junto con el tiempo y el coste del proceso."
+            ],
+            "note": "Por ejemplo, un lote de zafiros en bruto puede registrarse en la recepción, seguirse durante la talla y el tratamiento y evaluarse después del pulido. Las piedras terminadas pueden añadirse al inventario con sus pesos resultantes y sus costes de producción."
+        },
+        {
+            "title": "Conecte el inventario de gemas con las compras y las ventas",
+            "body": [
+                "Cree órdenes de compra de gemas o lotes en bruto. Cuando se recibe la mercancía, los registros de inventario pueden crearse a partir de la compra, con las aduanas, el flete y el seguro incluidos en el coste de importación. Los gastos adicionales, como la certificación, el retallado, el pulido o el envío, pueden asignarse a una piedra o a un lote para mantener actualizada su base de coste.",
+                "Cuando un comprador quiera examinar gemas, cree un memo para las piedras seleccionadas. Controle las devoluciones, incluidas las parciales, y convierta los artículos aprobados del memo en una factura sin volver a introducir sus datos. La mercancía de proveedores recibida en memo también puede controlarse con fechas límite de devolución y la opción de devolverla o convertirla en una compra.",
+                "Para las ferias, asigne las gemas seleccionadas a un evento y contrólelas por separado del stock habitual del almacén. Registre las ventas de la feria y, después, devuelva las piedras no vendidas a su ubicación habitual. Las gemas vendidas, devueltas o dadas de baja pueden trasladarse al archivo, donde los datos históricos, como los precios de venta, las copias de los certificados y las transacciones con clientes, siguen siendo accesibles."
+            ]
+        }
+    ],
+    "example": {
+        "badge": "Ejemplo",
+        "title": "Prepare una selección de zafiros a juego",
+        "body": [
+            "Un comprador pide un par de zafiros con un origen, un tratamiento, un color y un tamaño concretos. El equipo busca en su inventario de gemas, compara las piedras disponibles y revisa sus dimensiones, certificados, fotografías y vídeos.",
+            "Las piedras seleccionadas se agrupan en una composición con nombre, donde el equipo puede revisar el peso total y el precio del conjunto. Después puede compartir un enlace con su marca con el comprador, manteniendo en privado los costes internos y la información de proveedores."
+        ]
+    },
+    "faq": {
+        "title": "Preguntas frecuentes",
+        "items": [
+            [
+                "¿Qué hace un software de gestión de inventario de gemas?",
+                "Ayuda a las empresas de gemas a registrar datos gemológicos, gestionar certificados y contenido multimedia, controlar precios y ubicaciones de stock, y organizar las piedras en lotes, pares, conjuntos y composiciones."
+            ],
+            [
+                "¿Puede Carat Logic gestionar distintas variedades de gemas?",
+                "Sí. Carat Logic puede gestionar variedades como rubíes, zafiros, esmeraldas, espinelas, alejandritas y turmalinas, con campos para datos como el origen, el tratamiento, el color, la pureza y las dimensiones."
+            ],
+            [
+                "¿Puedo gestionar lotes, pares y conjuntos de gemas?",
+                "Sí. Carat Logic admite piedras individuales, lotes, pares y conjuntos. Los equipos también pueden dividir o fusionar lotes y agrupar piedras en composiciones."
+            ],
+            [
+                "¿Qué certificados de gemas puedo guardar?",
+                "Carat Logic admite información de certificados de GRS, GIA, Gübelin, SSEF, Lotus y AGL, incluidos los números de informe, las fechas de emisión y los enlaces de verificación descargables."
+            ],
+            [
+                "¿Puedo compartir los datos de una gema con un comprador?",
+                "Sí. Cree enlaces para clientes con su marca para mostrar los datos de las piedras, imágenes, vídeos de 360 grados y certificados. Los enlaces pueden ser abiertos o estar protegidos con contraseña, y no muestran los costes internos ni la información de proveedores."
+            ],
+            [
+                "¿Puede Carat Logic seguir la fabricación de gemas?",
+                "Sí. Los fabricantes pueden seguir los lotes de gemas en bruto a lo largo de las etapas de producción, registrar el peso y los costes de procesamiento y trasladar las piedras terminadas al inventario activo."
+            ]
+        ]
+    }
+}

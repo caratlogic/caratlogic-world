@@ -2,8 +2,10 @@
 
 import { useRef, useState, type CSSProperties } from "react";
 import { AnimatePresence, motion, useAnimationFrame, useInView, useReducedMotion, type Variants } from "motion/react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { EASE, Reveal } from "./motion";
-import { integrationHref } from "@/components/site/integrations";
+import { integrationHref, useIntegrationText } from "@/components/site/integrations";
 import "./integrations-mobile.css";
 
 /* Diagram artboard: 350 × 440, hub at (175, 220). Positions are converted to % so the stage can shrink on narrow phones. */
@@ -12,19 +14,33 @@ const H = 440;
 const HX = 175;
 const HY = 220;
 
-type NodeData = { x: number; y: number; mono: string; label: string; slug: string; category: string; title: string; desc: string; req?: boolean };
+/** Partner nodes carry their (untranslated) brand label and title; the two enquiry nodes name their text in home.integrations.extra. */
+type NodeData = { x: number; y: number; mono: string; label?: string; slug: string; title?: string; extra?: Extra; req?: boolean };
 
 const NODES: NodeData[] = [
-    { x: 60, y: 58, mono: "RN", label: "RapNet", slug: "rapnet", category: "Diamond Marketplace", title: "Rapaport Trade / RapNet", desc: "Send stock to Rapaport Trade / RapNet and bring marketplace updates back into Carat Logic." },
-    { x: 175, y: 58, mono: "VDB", label: "VDB", slug: "vdb", category: "Diamond Marketplace", title: "VDB", desc: "Share stock with VDB and receive marketplace activity back into your inventory." },
-    { x: 290, y: 58, mono: "NV", label: "Nivoda", slug: "nivoda", category: "Diamond Marketplace", title: "Nivoda", desc: "List stock on Nivoda and keep updates flowing back into your Carat Logic inventory." },
-    { x: 105, y: 140, mono: "IDX", label: "IDEX", slug: "idex", category: "Diamond Marketplace", title: "IDEX", desc: "Send stock to IDEX and receive trading updates back into Carat Logic." },
-    { x: 245, y: 140, mono: "+", label: "More", slug: "request", category: "Diamond Marketplace", title: "More Marketplaces", desc: "Trade on another marketplace? Tell us which one and we’ll discuss the connection in your demo.", req: true },
-    { x: 45, y: 362, mono: "PP", label: "Peppol", slug: "peppol", category: "E-Invoicing · Europe", title: "Peppol", desc: "Send e-invoices to European trading partners and receive their incoming e-invoices directly in Carat Logic." },
-    { x: 130, y: 362, mono: "KSeF", label: "KSeF", slug: "ksef", category: "E-Invoicing · Poland", title: "KSeF", desc: "Send e-invoices through Poland’s National e-Invoicing System (KSeF) and receive incoming invoices from your Polish trading partners." },
-    { x: 220, y: 362, mono: "GST", label: "GST", slug: "gst-e-invoicing", category: "E-Invoicing · India", title: "GST E-Invoicing", desc: "Send invoices for GST e-invoice registration and receive the registered details back on your invoice." },
-    { x: 305, y: 362, mono: "+", label: "Request", slug: "request", category: "E-Invoicing", title: "Request a Connection", desc: "Need another e-invoicing or billing system? Let us know which connections matter to your business.", req: true },
+    { x: 60, y: 58, mono: "RN", label: "RapNet", slug: "rapnet", title: "Rapaport Trade / RapNet" },
+    { x: 175, y: 58, mono: "VDB", label: "VDB", slug: "vdb", title: "VDB" },
+    { x: 290, y: 58, mono: "NV", label: "Nivoda", slug: "nivoda", title: "Nivoda" },
+    { x: 105, y: 140, mono: "IDX", label: "IDEX", slug: "idex", title: "IDEX" },
+    { x: 245, y: 140, mono: "+", slug: "request", extra: "moreMarketplaces", req: true },
+    { x: 45, y: 362, mono: "PP", label: "Peppol", slug: "peppol", title: "Peppol" },
+    { x: 130, y: 362, mono: "KSeF", label: "KSeF", slug: "ksef", title: "KSeF" },
+    { x: 220, y: 362, mono: "GST", label: "GST", slug: "gst-e-invoicing", title: "GST E-Invoicing" },
+    { x: 305, y: 362, mono: "+", slug: "request", extra: "requestConnection", req: true },
 ];
+
+type Extra = "moreMarketplaces" | "requestConnection";
+
+/** Node text in the current language: partner names stay as is; category / description come from common.integrations, the two enquiry nodes from home.integrations.extra. */
+function useNodes() {
+    const t = useTranslations("home.integrations");
+    const it = useIntegrationText();
+    return NODES.map((n) =>
+        n.extra
+            ? { ...n, label: t(`extra.${n.extra}.labelShort`), title: t(`extra.${n.extra}.title`), category: t(`extra.${n.extra}.category`), desc: t(`extra.${n.extra}.desc`) }
+            : { ...n, label: n.label ?? "", title: n.title ?? "", category: it.category(n.slug), desc: it.desc(n.slug) },
+    );
+}
 
 /* Connector from each node to the hub: straight when vertically aligned, otherwise an S-curve. */
 const LINES = NODES.map(({ x, y }) => {
@@ -82,6 +98,8 @@ const tile: CSSProperties = { width: 52, height: 52, borderRadius: 16, backgroun
 
 export function IntegrationsMobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.integrations");
+    const nodes = useNodes();
     const [sel, setSel] = useState(0);
     const stageRef = useRef<HTMLDivElement>(null);
     const pathRefs = useRef<(SVGPathElement | null)[]>([]);
@@ -105,8 +123,8 @@ export function IntegrationsMobile() {
         });
     });
 
-    const r = NODES[sel];
-    const cta = r.req ? "Tell us what you need" : "View details";
+    const r = nodes[sel];
+    const cta = r.req ? t("ctaRequest") : t("ctaDetails");
     const stageState = reduce || entered ? "show" : "hidden";
 
     return (
@@ -114,8 +132,8 @@ export function IntegrationsMobile() {
             <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
                 {/* heading */}
                 <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-                    <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Your Marketplaces and E-Invoicing. Connected Both Ways.</h2>
-                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.</p>
+                    <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                 </Reveal>
 
                 {/* vertical hub diagram */}
@@ -163,14 +181,14 @@ export function IntegrationsMobile() {
                     </motion.div>
 
                     {/* nodes */}
-                    {NODES.map((n, i) => {
+                    {nodes.map((n, i) => {
                         const on = i === sel;
                         return (
                             <motion.button
                                 key={`${n.slug}-${i}`}
                                 type="button"
                                 className="cl-node"
-                                aria-label={`${n.title} integration details`}
+                                aria-label={t("nodeDetailsAria", { name: n.title })}
                                 aria-pressed={on}
                                 onClick={() => setSel(i)}
                                 variants={nodeVariants}
@@ -209,9 +227,9 @@ export function IntegrationsMobile() {
                             <path d="M9 11V6a2 2 0 0 1 4 0v5" />
                             <path d="M13 10a2 2 0 0 1 4 0v2a7 7 0 0 1-7 7H9a5 5 0 0 1-4-2l-2-3a2 2 0 0 1 3-2l3 2" />
                         </svg>
-                        Tap a connection to see details
+                        {t("tapHint")}
                     </span>
-                    <a href={integrationHref(r.slug)} aria-live="polite" style={{ display: "block", borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 18px 40px rgba(16,24,20,0.1)", overflow: "hidden", color: "#111114" }}>
+                    <Link href={integrationHref(r.slug)} aria-live="polite" style={{ display: "block", borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 18px 40px rgba(16,24,20,0.1)", overflow: "hidden", color: "#111114" }}>
                         <AnimatePresence mode="wait" initial={false}>
                             <motion.span
                                 key={sel}
@@ -252,7 +270,7 @@ export function IntegrationsMobile() {
                                 </span>
                             </motion.span>
                         </AnimatePresence>
-                    </a>
+                    </Link>
                 </Reveal>
 
             </div>

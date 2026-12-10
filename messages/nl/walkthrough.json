@@ -1,0 +1,114 @@
+{
+    "meta": {
+        "title": "Productrondleiding | Carat Logic",
+        "description": "Een korte rondleiding langs alles wat Carat Logic doet voor diamant-, edelsteen- en juwelenbedrijven, functie per functie. Lees kort over elke functie en bekijk ze daarna in actie."
+    },
+    "hero": {
+        "pill": "{count} korte video's",
+        "title": "Productrondleiding Carat Logic",
+        "lead": "Een korte rondleiding langs alles wat Carat Logic doet voor diamant-, edelsteen- en juwelenbedrijven, functie per functie. Lees kort over elke functie en bekijk ze daarna in actie."
+    },
+    "chaptersNav": "Hoofdstukken van de rondleiding",
+    "chapters": {
+        "inventory": {
+            "nav": "Voorraad",
+            "kicker": "01 · Voorraad",
+            "title": "Edelsteen- en diamantvoorraad",
+            "text": "Houd elke diamant, edelsteen en partij bij in één voorraad, met specificaties, certificaten, prijzen, afbeeldingen en voorraadlocatie. Zoek en filter op de details waar kopers naar vragen, en zie in één oogopslag wat in voorraad is, in memo staat of verkocht is.",
+            "points": [
+                "Natuurlijke en labgekweekte diamanten, gekleurde edelstenen en partijen",
+                "Certificaten, prijzen en afbeeldingen bij elke steen",
+                "Voorraadlocaties, barcodelabels en fysieke voorraadcontroles"
+            ],
+            "link": "Ontdek Carat Logic Inventory"
+        },
+        "memo": {
+            "nav": "Memo",
+            "kicker": "02 · Memo",
+            "title": "Memo uit, Memo in en Reservering",
+            "text": "Niet elke steen die uw kluis verlaat, is verkocht. Volg stenen die u in memo aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, tot ze terugkomen of verkocht worden.",
+            "points": [
+                "Geef stenen in memo mee, ook een deel van een partij",
+                "Registreer volledige of gedeeltelijke retouren, of zet een memo om in een factuur",
+                "Ontvang goederen van leveranciers op zicht en reserveer stenen voor klanten"
+            ],
+            "link": "Bekijk memo op de pagina Inventory"
+        },
+        "layouts": {
+            "nav": "Layouts",
+            "kicker": "03 · Layouts",
+            "title": "Layouts voor stukken en klantselecties",
+            "text": "Stel stenen uit uw voorraad samen tot een halssnoer, een armband of een selectie voor een klant. Elke layout toont de afbeelding, elke steen erin en de totale waarde, en u deelt hem met één klik.",
+            "points": [
+                "Stel layouts rechtstreeks uit de voorraad samen",
+                "Eén steen kan in meerdere layouts zitten",
+                "Deel een publieke weergave via link of WhatsApp, of print een QR-code"
+            ],
+            "link": "Ontdek Layouts"
+        },
+        "split": {
+            "nav": "Splitsen, samenvoegen en partners",
+            "kicker": "04 · Splitsen, samenvoegen en partners",
+            "title": "Splitsen, samenvoegen en partnervoorraad",
+            "text": "Splits een steen of partij in delen met elk een eigen stock-ID en prijs, of voeg stenen weer samen tot één, waarbij elke karaat verantwoord blijft. Voor stenen in mede-eigendom legt u het aandeel en de kapitaalinbreng van elke partner vast.",
+            "points": [
+                "Splitsen en samenvoegen tot op de karaat",
+                "Een volledige historiek van elke splitsing en samenvoeging",
+                "Aandelen, inbreng en analyses per partner"
+            ],
+            "link": "Ontdek Zakelijke contacten en partners"
+        },
+        "invoicing": {
+            "nav": "Facturatie",
+            "kicker": "05 · Facturatie",
+            "title": "Facturatie zonder spreadsheets",
+            "text": "Kies een klant, stel de valuta in, voeg stenen toe uit een lijst, een memo of met een barcodescan, en laat Carat Logic btw, kortingen en totalen berekenen. Volg daarna elke factuur op en verstuur een PDF in uw huisstijl.",
+            "points": [
+                "Elke valuta en wisselkoers",
+                "Verkoop een deel van een partij, de prijs wordt voor u berekend",
+                "Openstaand saldo en status op elke factuur"
+            ],
+            "link": "Ontdek Facturatie en transacties"
+        },
+        "transactions": {
+            "nav": "Transacties",
+            "kicker": "06 · Transacties",
+            "title": "Offertes, pro-forma, credit- en debetnota's",
+            "text": "Offertes en pro-formafacturen gaan aan de verkoop vooraf. Creditnota's en debetnota's volgen erna. Elk document blijft gekoppeld aan de factuur waartoe het behoort.",
+            "points": [
+                "Offertes per e-mail naar klanten verstuurd",
+                "Pro-formafacturen omgezet in definitieve facturen",
+                "Creditnota's voor retouren, debetnota's voor makelaarscommissie"
+            ],
+            "link": "Ontdek Facturatie en transacties"
+        },
+        "customisations": {
+            "nav": "Aanpassingen",
+            "kicker": "07 · Aanpassingen",
+            "title": "Instellingen die bij uw bedrijf passen",
+            "text": "Stem Carat Logic af op uw manier van werken: uw eigen stamgegevens voor edelstenen en diamanten, labelopmaak, documentnummering, sjablonen per regio, exportkolommen, e-mailsjablonen en auditlogging.",
+            "points": [
+                "Stamgegevens voor edelstenen en diamanten",
+                "Barcodelabels, nummering en documentsjablonen",
+                "Exportkolommen, e-mailsjablonen en auditlog"
+            ],
+            "link": "Ontdek Aanpassingen"
+        },
+        "kyc": {
+            "nav": "KYC",
+            "kicker": "08 · KYC",
+            "title": "Carat Logic KYC",
+            "text": "Stel een KYC-formulier op, stuur het naar een klant of leverancier, verzamel hun documenten en beoordeel de indiening tot het zakelijke contact geverifieerd is.",
+            "points": [
+                "Eigen KYC-formulieren",
+                "Onboarding van zakelijke contacten en documenten verzamelen",
+                "Beoordeling en statusopvolging"
+            ],
+            "link": "Ontdek Carat Logic KYC"
+        }
+    },
+    "closing": {
+        "title": "Bekijk Carat Logic met uw eigen voorraad",
+        "text": "Plan een demo en wij tonen u de functies die voor uw bedrijf het belangrijkst zijn."
+    }
+}

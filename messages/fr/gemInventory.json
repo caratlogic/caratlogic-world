@@ -1,0 +1,131 @@
+{
+    "meta": {
+        "title": "Logiciel de gestion d’inventaire de pierres précieuses | Carat Logic",
+        "description": "Gérez pierres précieuses individuelles, lots, paires assorties et parures dans un seul système d’inventaire. Gardez les données gemmologiques, certificats, prix, images, emplacements de stock et présentations clients liés à chaque pierre."
+    },
+    "hero": {
+        "title": "Logiciel de gestion d’inventaire de pierres précieuses",
+        "lead": "Gérez pierres précieuses individuelles, lots, paires assorties et parures dans un seul système d’inventaire. Gardez les données gemmologiques, certificats, prix, images, emplacements de stock et présentations clients liés à chaque pierre."
+    },
+    "toc": {
+        "label": "Sur cette page",
+        "items": [
+            "Fiches et caractéristiques des pierres",
+            "Personnaliser l’inventaire",
+            "Pierres seules, lots, paires et parures",
+            "Certificats, images et partage client",
+            "Prix et coût de revient",
+            "Emplacements et inventaires physiques",
+            "Fusion et division de lots",
+            "Compositions de pierres précieuses",
+            "Production du brut au poli",
+            "Achats et ventes",
+            "FAQ"
+        ]
+    },
+    "sections": [
+        {
+            "title": "Enregistrez les données gemmologiques de chaque pierre",
+            "body": [
+                "Créez des fiches d’inventaire pour vos rubis, saphirs, émeraudes, spinelles, alexandrites, tourmalines et autres pierres de couleur. Saisissez notamment la variété ou l’espèce, l’origine, le traitement, l’intensité de la couleur, la pureté, le type de taille, les dimensions et le poids en carats.",
+                "Enregistrez la longueur, la largeur et la profondeur d’une pierre avec son poids et sa classification. Votre équipe dispose ainsi de davantage d’informations pour comparer des pierres, répondre à un acheteur ou préparer une sélection assortie."
+            ]
+        },
+        {
+            "title": "Adaptez l’inventaire de pierres précieuses à votre activité",
+            "body": [
+                "Personnalisez les colonnes utilisées pour saisir et afficher les données des pierres, afin que votre équipe se concentre sur l’essentiel pour chacune. Les paramètres des pierres précieuses, comme les variétés, couleurs, formes, origines, puretés, traitements et laboratoires, peuvent être configurés selon vos normes de catalogage.",
+                "Vous choisissez les informations affichées sur les étiquettes code-barres et QR, ainsi que les colonnes des listes de stock exportées. Des autorisations par rôle peuvent restreindre l’accès aux informations sensibles comme les prix de revient ou les fournisseurs."
+            ],
+            "note": "Par exemple, une équipe commerciale peut se concentrer sur la variété, l’origine, le traitement, les dimensions, le certificat et la disponibilité, tandis que les coûts restent visibles uniquement par les utilisateurs autorisés."
+        },
+        {
+            "title": "Gérez pierres seules, lots, paires et parures",
+            "body": [
+                "Carat Logic prend en charge différents types de stock de pierres précieuses : pierres individuelles, lots, paires et parures. Organisez chaque article ou groupe selon la manière dont votre entreprise l’achète, le transforme et le vend.",
+                "Lorsqu’un lot doit être divisé, répartissez-le en pierres individuelles ou en lots plus petits et attribuez à chacun sa part du coût de revient. Lorsque des lots restants similaires sont regroupés, leurs fiches et le rapprochement des coûts restent liés au stock d’origine."
+            ]
+        },
+        {
+            "title": "Réunissez certificats, images et partage client",
+            "body": [
+                "Conservez les données du certificat avec la pierre concernée, y compris le numéro de rapport et la date d’émission. Carat Logic prend en charge les rapports GRS, GIA, Gübelin, SSEF, Lotus et AGL, avec des liens de vérification téléchargeables depuis la fiche.",
+                "Ajoutez des photos haute résolution, des vidéos à 360 degrés et des diagrammes d’inclusions pour aider votre équipe à examiner et présenter les pierres. Lorsque vous êtes prêt à partager une sélection, créez un lien client à vos couleurs. Les liens peuvent être ouverts ou protégés par mot de passe et affichent les caractéristiques, vidéos et certificats des pierres sans révéler vos coûts internes ni vos fournisseurs."
+            ]
+        },
+        {
+            "title": "Suivez les prix et le coût de revient de vos pierres",
+            "body": [
+                "Enregistrez le coût par carat et le coût de revient total à côté des prix de gros et de détail. Des marges cibles servent de référence à l’équipe pour fixer les prix selon les différents types d’acheteurs."
+            ],
+            "note": "Par exemple, à la réception d’une nouvelle pierre, l’équipe peut enregistrer son coût d’achat et s’appuyer sur le coût de revient obtenu pour fixer un prix de gros ou préparer une offre au détail."
+        },
+        {
+            "title": "Sachez où se trouvent vos pierres et rapprochez le stock",
+            "body": [
+                "Affectez les pierres à des entrepôts ou succursales, puis précisez l’emplacement : coffre, boîte ou étagère. Documentez les transferts entre emplacements pour que l’équipe puisse confirmer l’expédition et la réception.",
+                "Pour un inventaire physique, définissez le comptage par entrepôt, coffre, type de stock ou propriété, puis scannez les étiquettes des pierres par code-barres ou RFID. Le comptage indique quelles fiches concordent, lesquelles sont en attente et où un écart a été constaté. Pour les lots, un écart peut correspondre à une différence entre le poids compté et le poids enregistré. L’historique des sessions conserve une trace de chaque contrôle."
+            ]
+        },
+        {
+            "title": "Créez des compositions de pierres assorties",
+            "body": [
+                "Regroupez vos pierres en compositions nommées pour des paires assorties, colliers, bracelets ou parures en dégradé. Carat Logic calcule le poids total en carats, la taille moyenne des pierres, le coût total et le prix de vente de l’ensemble.",
+                "Les pierres incluses dans une composition sont marquées comme réservées, ce qui évite de les vendre séparément par erreur. Une fiche détaillée et un lien de présentation public permettent de partager la sélection finale avec un client."
+            ]
+        },
+        {
+            "title": "Suivez les pierres brutes tout au long de la production",
+            "body": [
+                "Pour les fabricants, Carat Logic relie l’inventaire à un processus de production du brut au poli. Suivez les lots bruts à travers des étapes telles que la réception, le tri, le préformage, la taille, le traitement, le polissage, la classification, la certification et le rendement final.",
+                "Enregistrez le poids et les coûts de transformation à chaque étape. Carat Logic calcule le rendement poli et la perte de poids, et les pierres terminées peuvent entrer dans l’inventaire actif avec leurs coûts de production. Les équipes peuvent aussi indiquer l’artisan, le sous-traitant ou la machine responsable de chaque étape, ainsi que le temps et le coût de traitement."
+            ],
+            "note": "Par exemple, un lot de saphirs bruts peut être enregistré à sa réception, suivi pendant la taille et le traitement, puis évalué après polissage. Les pierres finies peuvent être ajoutées à l’inventaire avec leur poids final et leurs coûts de production."
+        },
+        {
+            "title": "Reliez l’inventaire de pierres précieuses aux achats et aux ventes",
+            "body": [
+                "Créez des bons de commande pour des pierres précieuses ou des lots bruts. À la réception de la marchandise, les fiches d’inventaire peuvent être créées à partir de l’achat, avec douane, fret et assurance intégrés au coût de revient. Les frais supplémentaires, comme la certification, la retaille, le polissage ou l’expédition, peuvent être affectés à une pierre ou un lot pour tenir son coût de revient à jour.",
+                "Lorsqu’un acheteur souhaite examiner des pierres, créez un mémo pour les pierres sélectionnées. Suivez les retours, y compris partiels, et convertissez les articles acceptés en facture sans ressaisir leurs données. La marchandise reçue en mémo de vos fournisseurs peut aussi être suivie, avec des échéances de retour et la possibilité de la retourner ou de la convertir en achat.",
+                "Pour les salons, affectez les pierres sélectionnées à un événement et suivez-les séparément du stock habituel de l’entrepôt. Enregistrez les ventes réalisées sur le salon, puis transférez les pierres invendues vers leur emplacement habituel. Les pierres vendues, retournées ou retirées du stock peuvent être archivées ; les données historiques, comme les prix de vente, les copies de certificats et les transactions clients, restent accessibles."
+            ]
+        }
+    ],
+    "example": {
+        "badge": "Exemple",
+        "title": "Préparer une sélection de saphirs assortis",
+        "body": [
+            "Un acheteur demande une paire de saphirs d’une origine, d’un traitement, d’une couleur et d’une taille précis. L’équipe recherche dans son inventaire de pierres précieuses, compare les pierres disponibles et examine leurs dimensions, certificats, photos et vidéos.",
+            "Les pierres sélectionnées sont regroupées dans une composition nommée, où l’équipe peut vérifier le poids total et le prix de l’ensemble. Elle peut ensuite partager un lien à ses couleurs avec l’acheteur, tout en gardant confidentiels ses coûts internes et ses fournisseurs."
+        ]
+    },
+    "faq": {
+        "title": "Questions fréquentes",
+        "items": [
+            [
+                "À quoi sert un logiciel de gestion d’inventaire de pierres précieuses ?",
+                "Il aide les entreprises de pierres précieuses à enregistrer les données gemmologiques, à gérer certificats et médias, à suivre les prix et emplacements de stock, et à organiser les pierres en lots, paires, parures et compositions."
+            ],
+            [
+                "Carat Logic gère-t-il différentes variétés de pierres précieuses ?",
+                "Oui. Carat Logic gère des variétés comme le rubis, le saphir, l’émeraude, le spinelle, l’alexandrite et la tourmaline, avec des champs pour l’origine, le traitement, la couleur, la pureté et les dimensions."
+            ],
+            [
+                "Puis-je gérer des lots, paires et parures de pierres précieuses ?",
+                "Oui. Carat Logic prend en charge les pierres individuelles, les lots, les paires et les parures. Les équipes peuvent aussi diviser ou fusionner des lots et regrouper des pierres en compositions."
+            ],
+            [
+                "Quels certificats de pierres précieuses puis-je conserver ?",
+                "Carat Logic prend en charge les informations de certificats GRS, GIA, Gübelin, SSEF, Lotus et AGL, y compris les numéros de rapport, dates d’émission et liens de vérification téléchargeables."
+            ],
+            [
+                "Puis-je partager les détails d’une pierre avec un acheteur ?",
+                "Oui. Créez des liens clients à vos couleurs pour présenter les caractéristiques, images, vidéos à 360 degrés et certificats. Les liens peuvent être ouverts ou protégés par mot de passe et ne révèlent ni vos coûts internes ni vos fournisseurs."
+            ],
+            [
+                "Carat Logic peut-il suivre la fabrication de pierres précieuses ?",
+                "Oui. Les fabricants peuvent suivre les lots de pierres brutes à travers les étapes de production, enregistrer le poids et les coûts de transformation, et transférer les pierres terminées dans l’inventaire actif."
+            ]
+        ]
+    }
+}

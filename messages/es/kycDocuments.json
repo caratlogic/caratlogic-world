@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "title": "Recopilación de documentos KYC | Carat Logic",
+        "description": "Solicite documentos empresariales durante el alta KYC, controle lo que se ha presentado y haga el seguimiento cuando la información esté incompleta o los documentos estén a punto de caducar. Carat Logic KYC da soporte a empresas de joyería, diamantes y gemas que trabajan con clientes, proveedores, brókeres y socios."
+    },
+    "title": "Recopile y haga el seguimiento de los documentos KYC",
+    "intro": "Solicite documentos empresariales durante el alta KYC, controle lo que se ha presentado y haga el seguimiento cuando la información esté incompleta o los documentos estén a punto de caducar. Carat Logic KYC da soporte a empresas de joyería, diamantes y gemas que trabajan con clientes, proveedores, brókeres y socios.",
+    "sections": [
+        {
+            "toc": "Solicitar documentos",
+            "title": "Solicite los documentos que necesita cada alta",
+            "body": "Añada campos de carga de documentos a sus formularios KYC y elija si cada documento es obligatorio u opcional. También puede especificar los formatos de archivo admitidos. Según su proceso, las solicitudes pueden incluir el registro mercantil de la empresa, licencias comerciales o justificantes de domicilio."
+        },
+        {
+            "toc": "Documentos con las solicitudes",
+            "title": "Mantenga los documentos junto al formulario",
+            "body": "Los contactos pueden subir documentos junto con sus respuestas KYC. Conservar los archivos con la solicitud ayuda a su equipo a revisar los documentos en el contexto de la información facilitada en el formulario."
+        },
+        {
+            "toc": "Datos y caducidad de documentos",
+            "title": "Controle los datos y la caducidad de los documentos",
+            "body": "Registre la fecha de caducidad de los documentos que la tengan, como licencias o certificados. Así su equipo puede ver qué documentos pueden requerir seguimiento dentro de un proceso KYC continuo."
+        },
+        {
+            "toc": "Seguimiento y recordatorios",
+            "title": "Haga el seguimiento de documentos incompletos o a punto de caducar",
+            "body": "Carat Logic KYC admite recordatorios para formularios incompletos y documentos próximos a caducar. Si falta información o un documento concreto, su equipo puede solicitar los datos adicionales necesarios para continuar la revisión."
+        },
+        {
+            "toc": "Revisión antes del resultado",
+            "title": "Revise los documentos antes de registrar un resultado",
+            "body": "Revise la información y los documentos presentados como parte del proceso KYC. Su equipo puede comprobar si los elementos solicitados están presentes y son legibles, y pedir una sustitución o más información cuando sea necesario. La carga de un documento o un recordatorio no verifican por sí solos el documento; su equipo sigue siendo responsable de revisarlo.",
+            "example": {
+                "label": "Ejemplo:",
+                "text": "Al dar de alta a un proveedor, su equipo puede solicitar una licencia comercial y registrar su fecha de caducidad. Si el formulario está incompleto o la licencia está a punto de caducar, un recordatorio puede impulsar el seguimiento. Su equipo revisa cualquier documento actualizado antes de registrar el resultado KYC."
+            }
+        }
+    ],
+    "faq": [
+        [
+            "¿Qué documentos pueden subir los contactos a través de Carat Logic KYC?",
+            "Puede añadir campos de carga de documentos a los formularios KYC. Por ejemplo, el registro mercantil de la empresa, licencias comerciales y justificantes de domicilio, según su proceso."
+        ],
+        [
+            "¿Puedo hacer que la solicitud de un documento sea obligatoria u opcional?",
+            "Sí. Puede configurar los campos de documentos del formulario como obligatorios u opcionales."
+        ],
+        [
+            "¿Puede Carat Logic KYC controlar la fecha de caducidad de los documentos?",
+            "Sí. Se pueden registrar fechas de caducidad para los documentos presentados, lo que ayuda a su equipo a saber cuándo puede ser necesario un seguimiento."
+        ],
+        [
+            "¿Avisa Carat Logic KYC a los equipos de formularios incompletos o documentos que van a caducar?",
+            "Carat Logic KYC admite recordatorios para formularios incompletos y documentos próximos a caducar."
+        ],
+        [
+            "¿Subir un documento lo verifica automáticamente?",
+            "No. La carga recopila el documento para su revisión. Su equipo lo revisa y decide si se necesita más información o una sustitución."
+        ]
+    ],
+    "ctaTitle": "Descubra cómo Carat Logic KYC facilita la recopilación y revisión de documentos"
+}

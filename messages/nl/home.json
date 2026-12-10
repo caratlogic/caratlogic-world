@@ -1,0 +1,340 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamant-ERP en voorraadsoftware voor de handel",
+        "description": "Cloudgebaseerde diamant-ERP voor groothandels, juweliersateliers en edelsteenhandelaars. Beheer voorraad, memo's, verkoop en WhatsApp in één platform."
+    },
+    "hero": {
+        "pill": "Cloudsoftware voor diamant- en edelsteenvoorraad",
+        "title": "Diamant- en edelsteenvoorraad, verkoop en KYC.",
+        "titleMuted": "Alles op één plek.",
+        "lead": "Volg elke steen, beheer memo's en orders, houd betalingen in het oog en onboard klanten en leveranciers met <dark>aanpasbare KYC-werkwijzen.</dark>",
+        "getStartedFree": "Gratis aan de slag",
+        "dashboardAlt": "Carat Logic-dashboard Bedrijfsoverzicht met voorraadwaarde, uitstaande memo's, vorderingen en kapitaalpositie",
+        "phoneAlt": "Carat Logic Bedrijfsoverzicht op mobiel, met nettowaarde, kapitaalpositie en blootstelling per partner",
+        "chips": {
+            "totalCost": "Totaal in eigendom tegen kostprijs",
+            "stockSummary": "{stock} voorraad · {carats} ct",
+            "outOnMemo": "In memo",
+            "memos": "{count} memo's",
+            "invoicePaid": "Factuur betaald",
+            "receivablesUpdated": "Vorderingen bijgewerkt"
+        }
+    },
+    "logos": {
+        "title": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd"
+    },
+    "platform": {
+        "pill": "Het Carat Logic-platform",
+        "title": "Meer grip op elke steen, verkoop en betaling.",
+        "lead": "Vind beschikbare voorraad, beheer transacties, blijf in contact met kopers en volg uw bedrijf op, allemaal binnen Carat Logic.",
+        "cards": [
+            {
+                "title": "Vind sneller de juiste steen",
+                "desc": "Doorzoek uw voorraad diamanten en edelstenen op specificaties, certificering en beschikbaarheid. Volg voorraad over locaties heen en houd prijzen altijd bij de hand."
+            },
+            {
+                "title": "Houd verkoop en memo's in beweging",
+                "desc": "Maak offertes, pas klantspecifieke prijzen toe en beheer memo's tot en met de facturatie. Blijf memo-vervaldata voor met automatische meldingen."
+            },
+            {
+                "title": "Deel voorraad met uw kopers",
+                "desc": "Deel live voorraad via WhatsApp en uw klantenportaal. Bepaal wie welke prijzen ziet en houd opvolging bij klanten bij."
+            },
+            {
+                "title": "Weet wat openstaat. Zie wat rendeert.",
+                "desc": "Bekijk omzet, openstaande saldi en voorraadwaarde op uw dashboard. Volg de winstgevendheid per steen en exporteer rapporten als basis voor uw volgende zakelijke beslissing."
+            },
+            {
+                "title": "Bescherm uw gegevens. Beheer de toegang van uw team.",
+                "desc": "Bepaal met rollen en rechten wie uw bedrijfsgegevens kan bekijken en bijwerken. Uw gegevens blijven beschermd met versleutelde cloudopslag en automatische back-ups."
+            }
+        ]
+    },
+    "section2": {
+        "title": "Nooit meer achter voorraadupdates, memo's en betalingen aanlopen.",
+        "lead": "Carat Logic brengt uw voorraad, zakelijke contacten en transacties samen, zodat u weet wat beschikbaar is, wat in memo staat en wat nog openstaat.",
+        "steps": [
+            {
+                "title": "Organiseer uw voorraad",
+                "text": "Houd steengegevens, prijzen en beschikbaarheid overzichtelijk, zodat u vindt wat een koper zoekt."
+            },
+            {
+                "title": "Onboard uw klanten en leveranciers",
+                "text": "Verzamel bedrijfsgegevens, KYC-formulieren en bewijsstukken en volg daarna beoordeling en goedkeuring op."
+            },
+            {
+                "title": "Volg uw memo's op",
+                "text": "Zie welke stenen in memo zijn en volg hun status."
+            },
+            {
+                "title": "Beheer uw orders en verkopen",
+                "text": "Houd orders en verkopen overzichtelijk naast uw voorraad en zakelijke contacten."
+            },
+            {
+                "title": "Zie wat openstaat",
+                "text": "Volg betalingen, openstaande facturen en belangrijke bedrijfscijfers op uw dashboard."
+            }
+        ],
+        "cards": {
+            "inventory": "Voorraad",
+            "available": "Beschikbaar",
+            "kycReview": "KYC-beoordeling",
+            "open": "{count} open",
+            "customer": "Klant",
+            "supplier": "Leverancier",
+            "documents": "Documenten",
+            "memos": "Memo's",
+            "outOnMemo": "In memo",
+            "stones": "{count} stenen · {carats} ct",
+            "out": "Uit",
+            "dueSoon": "Binnenkort te retourneren",
+            "orders": "Orders en verkopen",
+            "thisWeek": "Deze week",
+            "shipped": "Verzonden",
+            "packed": "Verpakt",
+            "confirmed": "Bevestigd",
+            "receivables": "Vorderingen",
+            "paid": "Betaald",
+            "outstanding": "Openstaand",
+            "overdue": "Achterstallig"
+        },
+        "benefits": [
+            {
+                "title": "Klaar wanneer kopers vragen",
+                "text": "Vind beschikbare stenen en hun gegevens zodra er een aanvraag binnenkomt."
+            },
+            {
+                "title": "Houd uw memo's onder controle",
+                "text": "Weet wat in memo is en welke transacties uw aandacht nodig hebben."
+            },
+            {
+                "title": "Houd openstaande betalingen zichtbaar",
+                "text": "Zie wat betaald is en wat nog openstaat terwijl u uw volgende stap plant."
+            }
+        ]
+    },
+    "products": {
+        "inventory": {
+            "title": "Beheer uw voorraad, memo's en verkoop op één plek.",
+            "intro": "Houd gegevens van diamanten en edelstenen, zakelijke contacten en transacties overzichtelijk, met een helder beeld van uw voorraad en openstaande betalingen.",
+            "features": [
+                {
+                    "title": "Weet wat u kunt verkopen",
+                    "desc": "Bewaar steengegevens, prijzen en voorraadstatus samen. Controleer wat beschikbaar, in memo of verkocht is wanneer een koper iets vraagt."
+                },
+                {
+                    "title": "Houd memo's en orders overzichtelijk",
+                    "desc": "Volg stenen die in memo zijn meegegeven, beheer orders en verkopen, en houd klant- en leveranciersgegevens bij de hand."
+                },
+                {
+                    "title": "Zie hoe u er financieel voor staat",
+                    "desc": "Volg facturen, betalingen en openstaande saldi. Bekijk voorraadwaarde, vorderingen en schulden op het bedrijfsdashboard."
+                }
+            ]
+        },
+        "kyc": {
+            "title": "Beheer KYC van eerste aanvraag tot goedkeuring.",
+            "intro": "Maak formulieren, verzamel documenten en volg de onboarding van klanten en leveranciers via beoordeling, goedkeuring en verlenging.",
+            "features": [
+                {
+                    "title": "Formulieren afgestemd op uw vereisten",
+                    "desc": "Maak eigen KYC-formulieren met meerdere pagina's, met de velden en documentaanvragen die uw bedrijf nodig heeft. Beheer gepubliceerde versies wanneer uw vereisten veranderen."
+                },
+                {
+                    "title": "Verstuur formulieren en verzamel documenten",
+                    "desc": "Wijs formulieren toe aan zakelijke contacten en verstuur uitnodigingen per e-mail. Contacten bevestigen hun toegang, vullen hun gegevens in, uploaden documenten en kunnen later verdergaan waar ze gebleven waren."
+                },
+                {
+                    "title": "Houd beoordelingen en verlengingen in beweging",
+                    "desc": "Volg elke indiening door uw beoordelings- en goedkeuringsproces. Gebruik herinneringen voor onvolledige formulieren en volg verlengingsaanvragen op."
+                }
+            ]
+        },
+        "screensLabel": "Voorraadschermen",
+        "slides": {
+            "overview": "Bedrijfsoverzicht",
+            "overviewShort": "Overzicht",
+            "overviewAlt": "Carat Logic-dashboard Bedrijfsoverzicht",
+            "gem": "Edelsteenvoorraad",
+            "gemShort": "Edelstenen",
+            "gemAlt": "Scherm Edelsteenvoorraad in Carat Logic met edelstenen per vorm, soort, karaat en voorraadtype",
+            "diamond": "Diamantvoorraad",
+            "diamondShort": "Diamanten",
+            "diamondAlt": "Scherm Diamantvoorraad in Carat Logic met natuurlijke diamanten per vorm, kleur, voorraadtype en status"
+        },
+        "callouts": {
+            "stockValue": "Voorraadwaarde tegen kostprijs",
+            "stockOnMemo": "Voorraad in memo",
+            "outstanding": "Openstaande saldi"
+        },
+        "kycScreen": {
+            "newForm": "+ Nieuw formulier",
+            "newShort": "+ Nieuw",
+            "renewals": "Verlengingen",
+            "contactsCount": "{count} zakelijke contacten",
+            "colContact": "Zakelijk contact",
+            "colType": "Type",
+            "colForm": "Formulier",
+            "colStatus": "Status",
+            "customer": "Klant",
+            "supplier": "Leverancier",
+            "invited": "Uitgenodigd",
+            "reminderSent": "Herinnering verstuurd",
+            "uploadDocs": "Documenten uploaden",
+            "pageOf": "Pagina {page} van {total}",
+            "businessRegistration": "Handelsregister",
+            "ownerId": "Identiteitsbewijs eigenaar",
+            "bankLetter": "Bankreferentiebrief",
+            "pending": "In afwachting"
+        }
+    },
+    "integrations": {
+        "title": "Uw marktplaatsen en e-facturatie. In beide richtingen gekoppeld.",
+        "lead": "Stuur gegevens vanuit Carat Logic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
+        "extra": {
+            "moreMarketplaces": {
+                "label": "Meer marktplaatsen",
+                "labelShort": "Meer",
+                "title": "Meer marktplaatsen",
+                "category": "Diamantmarktplaats",
+                "desc": "Handelt u op een andere marktplaats? Laat ons weten welke, dan bespreken we de koppeling tijdens uw demo."
+            },
+            "requestConnection": {
+                "label": "Koppeling aanvragen",
+                "labelShort": "Aanvragen",
+                "title": "Koppeling aanvragen",
+                "category": "E-facturatie",
+                "desc": "Hebt u een ander systeem voor e-facturatie of facturering nodig? Laat ons weten welke koppelingen belangrijk zijn voor uw bedrijf."
+            }
+        },
+        "nodeAria": "Integratie {name}",
+        "nodeDetailsAria": "Details integratie {name}",
+        "popAriaRequest": "{title}: laat ons weten wat u nodig hebt",
+        "popAriaDetails": "{title}: details bekijken",
+        "ctaRequest": "Laat ons weten wat u nodig hebt",
+        "ctaDetails": "Details bekijken",
+        "tapHint": "Tik op een koppeling voor details"
+    },
+    "pricing": {
+        "title": "Eenvoudige prijzen.",
+        "titleMuted": "Kies wat uw bedrijf nodig heeft.",
+        "lead": "Elk pakket bevat één voorraadmodule en 1 gratis API-sleutel. Voeg extra modules toe voor €50, of extra API-sleutels en gebruikers voor €25 per stuk per maand.",
+        "perMonth": "/ maand",
+        "users": "{count, plural, =1 {1 actieve gebruiker} other {Tot # actieve gebruikers}}",
+        "choosePackage": "Kies een pakket",
+        "plans": [
+            {
+                "name": "Standard-pakket",
+                "short": "Standard",
+                "desc": "Voor één gebruiker die een diamant- of edelsteenvoorraad beheert.",
+                "features": [
+                    "1 voorraadmodule naar keuze",
+                    "1 actieve gebruiker",
+                    "2 afbeeldingen en 1 video per steen (tot 50 MB)",
+                    "1 gratis API-sleutel",
+                    "Alle 17 platformfuncties",
+                    "Eigen rollen en rechten",
+                    "Onbeperkt stenen en documenten"
+                ]
+            },
+            {
+                "name": "Premium-pakket",
+                "short": "Premium",
+                "desc": "Voor teams die meer gebruikers nodig hebben op één voorraadmodule.",
+                "features": [
+                    "1 voorraadmodule naar keuze",
+                    "Tot 3 actieve gebruikers",
+                    "5 afbeeldingen en 2 video's per steen (elk tot 50 MB)",
+                    "1 gratis API-sleutel",
+                    "Alle 17 platformfuncties",
+                    "Eigen rollen en rechten",
+                    "Onbeperkt stenen en documenten"
+                ]
+            },
+            {
+                "name": "Enterprise-pakket",
+                "short": "Enterprise",
+                "tag": "Meeste gebruikers en media",
+                "desc": "Voor grotere teams die de meeste gebruikers en media per steen nodig hebben.",
+                "features": [
+                    "1 voorraadmodule naar keuze",
+                    "Tot 5 actieve gebruikers",
+                    "10 afbeeldingen en 5 video's per steen (elk tot 100 MB)",
+                    "1 gratis API-sleutel",
+                    "Alle 17 platformfuncties",
+                    "Onbeperkt stenen en documenten"
+                ]
+            }
+        ],
+        "addonsTitle": "Uitbreidingen voor elk pakket",
+        "addons": [
+            {
+                "name": "Extra voorraadmodule",
+                "desc": "Elk pakket bevat één voorraadmodule. Voeg een van de andere modules toe voor €50 per module, per maand."
+            },
+            {
+                "name": "Extra API-sleutel",
+                "desc": "Elk pakket bevat 1 gratis API-sleutel. Elke extra API-sleutel kost €25 per sleutel, per maand."
+            },
+            {
+                "name": "Extra gebruiker",
+                "desc": "Meer mensen nodig dan uw pakket bevat? Elke extra actieve gebruiker kost €25 per gebruiker, per maand."
+            },
+            {
+                "name": "KYC-applicatie",
+                "desc": "KYC voor klanten en leveranciers is een aparte uitbreiding met één abonnement voor elk pakket: €50 per maand voor onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen."
+            }
+        ],
+        "modulesLabel": "Beschikbare voorraadmodules",
+        "modules": [
+            "Edelsteenvoorraad",
+            "Voorraad natuurlijke diamanten",
+            "Voorraad labgekweekte diamanten"
+        ],
+        "unlimited": {
+            "title": "Onbeperkt stenen en documenten in elk pakket.",
+            "text": "Kies uw pakket op basis van het aantal gebruikers en de onboardingtools, en voeg daarna de voorraadmodules, API-sleutels en gebruikers toe die uw bedrijf nodig heeft."
+        },
+        "help": {
+            "title": "Hulp nodig bij uw keuze?",
+            "text": "Vertel ons wat u verhandelt, hoeveel gebruikers toegang nodig hebben en of u KYC nodig hebt. Ontdek in een productdemo welk pakket bij uw bedrijf past."
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Veelgestelde vragen",
+        "lead": "Antwoorden over de diamantvoorraadsoftware van Carat Logic, KYC voor klanten en leveranciers, integraties en prijzen.",
+        "helpTitle": "Een vraag over uw bedrijf?",
+        "helpText": "Bekijk in een productdemo de werkwijzen die voor uw team belangrijk zijn.",
+        "items": [
+            [
+                "Wat is Carat Logic en voor wie is het bedoeld?",
+                "Carat Logic biedt software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven. Het helpt handelaars, groothandels en handelsteams hun voorraad te organiseren, memo's en verkoop te beheren, betalingen op te volgen en de onboarding van klanten en leveranciers af te handelen."
+            ],
+            [
+                "Wat is het verschil tussen Carat Logic Inventory en Carat Logic KYC?",
+                "Carat Logic Inventory beheert steenrecords, prijzen, beschikbaarheid, memo's, orders en betalingen. Carat Logic KYC beheert onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen. KYC is een aparte uitbreiding die bij elk pakket beschikbaar is voor €50 per maand."
+            ],
+            [
+                "Kan ik stenen in memo en openstaande betalingen opvolgen?",
+                "Ja. Met Carat Logic Inventory volgt u stenen die in memo zijn meegegeven, volgt u hun status en beheert u de bijbehorende orders en facturen. U kunt ook betalingen en openstaande saldi bekijken om te zien welke transacties aandacht nodig hebben."
+            ],
+            [
+                "Kan ik KYC-formulieren aanpassen voor klanten en leveranciers?",
+                "Ja. Maak KYC-formulieren met meerdere pagina's, met de velden en documentaanvragen die uw bedrijf nodig heeft. Wijs gepubliceerde formulieren toe aan zakelijke contacten, verstuur uitnodigingen per e-mail en volg indieningen via beoordeling en goedkeuring. Contacten kunnen hun voortgang opslaan en later terugkeren om het formulier af te ronden."
+            ],
+            [
+                "Welke integraties met marktplaatsen en e-facturatie biedt Carat Logic?",
+                "Carat Logic biedt koppelingen met Rapaport Trade / RapNet, VDB, Nivoda en IDEX, naast integraties voor Peppol en Indiase GST-e-facturatie. Tijdens uw demo bespreken we welke koppelingen u nodig hebt, wat elke koppeling doet en welke configuratie uw bedrijf nodig heeft."
+            ],
+            [
+                "Wat kost Carat Logic en welk pakket moet ik kiezen?",
+                "Elk pakket bevat één voorraadmodule naar keuze (edelstenen, natuurlijke diamanten of labgekweekte diamanten), alle 17 platformfuncties, 1 gratis API-sleutel en onbeperkt stenen en documenten. Standard kost €150 per maand voor 1 actieve gebruiker, met 2 afbeeldingen en 1 video (tot 50 MB) per steen. Premium kost €200 per maand voor tot 3 actieve gebruikers, met 5 afbeeldingen en 2 video's (elk tot 50 MB) per steen. Enterprise kost €250 per maand voor tot 5 actieve gebruikers, met 10 afbeeldingen en 5 video's (elk tot 100 MB) per steen. De KYC-applicatie is een uitbreiding van €50 per maand met één abonnement voor elk pakket. Extra voorraadmodules kosten €50 per maand per stuk, en extra API-sleutels en extra gebruikers €25 per maand per stuk."
+            ],
+            [
+                "Kan ik Carat Logic bekijken voordat ik een pakket kies?",
+                "Ja. Plan een demo om Inventory, KYC of beide te verkennen. Vertel ons wat u verhandelt, hoeveel mensen toegang nodig hebben en welke integraties belangrijk zijn voor uw bedrijf, zodat de rondleiding op uw behoeften is afgestemd."
+            ]
+        ]
+    }
+}

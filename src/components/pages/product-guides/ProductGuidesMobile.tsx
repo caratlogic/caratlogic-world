@@ -2,7 +2,9 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { EASE, Reveal } from "@/components/landing/motion";
-import { GUIDES } from "./guides";
+import { useTranslations } from "next-intl";
+import { useGuides } from "./guides";
+import { Link } from "@/i18n/navigation";
 import "./product-guides-mobile.css";
 
 function Arrow({ stroke }: { stroke: string }) {
@@ -16,6 +18,9 @@ function Arrow({ stroke }: { stroke: string }) {
 
 export function ProductGuidesMobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("productGuides");
+    const tc = useTranslations("common.cta");
+    const GUIDES = useGuides();
 
     return (
         <div className="pg-guides-m" style={{ position: "relative", overflowX: "clip", boxSizing: "border-box", color: "#111114", background: "#ffffff" }}>
@@ -27,7 +32,7 @@ export function ProductGuidesMobile() {
                     transition={{ duration: 0.7, ease: EASE }}
                     style={{ margin: 0, fontSize: 40, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
                 >
-                    Product Guides
+                    {t("title")}
                 </motion.h1>
                 <div style={{ height: 110 }} />
             </section>
@@ -39,18 +44,18 @@ export function ProductGuidesMobile() {
                 transition={{ duration: 0.6, ease: EASE, delay: 0.35 }}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
-                <a href="/contact-us" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+                <Link href="/contact-us" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#111827" />
                     </span>
-                </a>
-                <a href="/contact-us?tab=demo" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+                </Link>
+                <Link href="/contact-us?tab=demo" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("bookDemo")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#245c3e" />
                     </span>
-                </a>
+                </Link>
             </motion.div>
 
             {/* posts */}

@@ -1,0 +1,195 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamond ERP & Inventory Software for the Trade",
+        "description": "Cloud-based diamond ERP software for wholesalers, jewelry manufacturers & gemstone traders. Manage inventory, memos, sales & WhatsApp — all in one platform."
+    },
+    "brand": {
+        "home": "Carat Logic home"
+    },
+    "cta": {
+        "getStarted": "Get started",
+        "getStartedTitle": "Get Started",
+        "bookDemo": "Book a demo",
+        "bookDemoTitle": "Book a Demo",
+        "viewDetails": "View Details",
+        "exploreFeatures": "Explore Features"
+    },
+    "nav": {
+        "main": "Main",
+        "menu": "Menu",
+        "openMenu": "Open menu",
+        "closeMenu": "Close menu",
+        "products": "Products",
+        "features": "Features",
+        "resources": "Resources",
+        "pricing": "Pricing",
+        "contact": "Contact Us"
+    },
+    "links": {
+        "inventory": "Carat Logic Inventory",
+        "kyc": "Carat Logic KYC",
+        "pricing": "Pricing",
+        "demo": "Book a Demo",
+        "contact": "Contact Us",
+        "blogs": "Blogs",
+        "guides": "Product Guides",
+        "walkthrough": "Product Walkthrough",
+        "faq": "FAQs",
+        "integrations": "Integrations",
+        "allIntegrations": "All integrations",
+        "terms": "Terms and Conditions",
+        "privacy": "Privacy Policy",
+        "diamond": "Diamond Inventory",
+        "gem": "Gem Inventory",
+        "layouts": "Layouts",
+        "finance": "Invoicing & Transactions",
+        "manufacturing": "Manufacturing",
+        "contacts": "Business Contacts & Partners",
+        "customisations": "Customisations",
+        "kycForms": "Custom KYC Forms",
+        "kycOnboarding": "Business Contact Onboarding",
+        "kycDocuments": "Document Collection",
+        "kycReview": "Review & Status Tracking",
+        "inventoryGuides": "Inventory guides",
+        "kycCompliance": "KYC & compliance",
+        "industryInsights": "Industry insights",
+        "productUpdates": "Product updates"
+    },
+    "linkDesc": {
+        "inventory": "Stock, memos, orders and payments",
+        "kyc": "Forms, documents, review and renewal"
+    },
+    "menu": {
+        "products": {
+            "kicker": "Our products",
+            "colProducts": "Products",
+            "colArticles": "Articles",
+            "colMore": "More",
+            "compare": "Compare packages",
+            "cardInventory": "Inventory",
+            "cardKyc": "KYC",
+            "diamondAlt": "Diamond inventory screen"
+        },
+        "kycScreen": {
+            "label": "KYC Submissions screen",
+            "title": "KYC Submissions",
+            "assign": "+ Assign",
+            "all": "All"
+        },
+        "features": {
+            "inventoryKicker": "Inventory features",
+            "integrationsKicker": "Marketplaces & e-invoicing",
+            "kycKicker": "KYC features",
+            "exploreAll": "Explore all features",
+            "viewAllIntegrations": "View all integrations",
+            "banner": "Every package includes all platform features. Add KYC to any package for €50 per month.",
+            "compare": "Compare packages →"
+        },
+        "resources": {
+            "learn": "Learn the platform",
+            "walkthroughDesc": "Watch Inventory and KYC in action, step by step.",
+            "faqDesc": "Quick answers on features, KYC and pricing.",
+            "integrationsDesc": "Marketplaces and e-invoicing connections.",
+            "blogsKicker": "Blogs & articles",
+            "viewAllArticles": "View all articles",
+            "minRead": "{minutes} min read",
+            "featured": "Featured",
+            "featuredAlt": "Carat Logic business overview dashboard",
+            "featuredBadge": "Inventory · KYC",
+            "featuredTitle": "See how Carat Logic fits your business",
+            "featuredText": "A short product walkthrough of stock, memos, payments and KYC.",
+            "watch": "Watch walkthrough"
+        },
+        "mobile": {
+            "talkToUs": "Talk to us",
+            "language": "Language",
+            "chooseLanguage": "Choose language"
+        }
+    },
+    "kycStatus": {
+        "approved": "Approved",
+        "inReview": "In review",
+        "docsPending": "Docs pending",
+        "renewalDue": "Renewal due",
+        "formSent": "Form sent"
+    },
+    "strip": {
+        "region": "Announcement",
+        "appointment": "Book an appointment",
+        "announcement": "Unlock the power of real-time multi-location diamond inventory control – ",
+        "discover": "Discover more",
+        "changeLanguage": "Change language, current language {language}"
+    },
+    "footer": {
+        "tagline": "Inventory management and KYC software for diamond and gemstone businesses.",
+        "questions": "Have questions? Let’s talk.",
+        "replyTime": "We usually reply within one business day.",
+        "emailUs": "Email us",
+        "callUs": "Call us",
+        "copyright": "© 2026 Carat Logic",
+        "cols": {
+            "products": "Products",
+            "inventoryFeatures": "Inventory Features",
+            "kycFeatures": "KYC Features",
+            "resources": "Resources",
+            "company": "Company"
+        }
+    },
+    "notFound": {
+        "meta": {
+            "title": "Page Not Found | Carat Logic"
+        },
+        "pill": "Error 404",
+        "title": "This Page Isn’t in Our Inventory.",
+        "titleMuted": "Let’s Get You Back on Track.",
+        "lead": "The page you’re looking for may have moved, or the link may be out of date. Head back home or explore the rest of Carat Logic below.",
+        "home": "Back to home",
+        "contact": "Contact us",
+        "popular": "Popular pages"
+    },
+    "videos": {
+        "inventory": "Gem and Diamond Inventory walkthrough video",
+        "memo": "Memo Out, Memo In and Hold walkthrough video",
+        "layouts": "Layouts walkthrough video",
+        "splitMerge": "Split, merge and partner stock walkthrough video",
+        "invoicing": "Invoicing walkthrough video",
+        "transactions": "Quotations, proforma invoices, credit notes and debit notes walkthrough video",
+        "customisations": "Settings and customisations walkthrough video",
+        "kyc": "Carat Logic KYC walkthrough video"
+    },
+    "integrations": {
+        "rapnet": {
+            "category": "Diamond Marketplace",
+            "desc": "Send stock to Rapaport Trade / RapNet and bring marketplace updates back into Carat Logic."
+        },
+        "vdb": {
+            "category": "Diamond Marketplace",
+            "desc": "Share stock with VDB and receive marketplace activity back into your inventory."
+        },
+        "nivoda": {
+            "category": "Diamond Marketplace",
+            "desc": "List stock on Nivoda and keep updates flowing back into your Carat Logic inventory."
+        },
+        "idex": {
+            "category": "Diamond Marketplace",
+            "desc": "Send stock to IDEX and receive trading updates back into Carat Logic."
+        },
+        "peppol": {
+            "category": "E-Invoicing · Europe",
+            "desc": "Send e-invoices to European trading partners and receive their incoming e-invoices directly in Carat Logic."
+        },
+        "ksef": {
+            "category": "E-Invoicing · Poland",
+            "desc": "Send e-invoices through Poland’s National e-Invoicing System (KSeF) and receive incoming invoices from your Polish trading partners."
+        },
+        "gst-e-invoicing": {
+            "category": "E-Invoicing · India",
+            "desc": "Send invoices for GST e-invoice registration and receive the registered details back on your invoice."
+        }
+    },
+    "doc": {
+        "onThisPage": "On this page",
+        "example": "Example",
+        "faqTitle": "Frequently asked questions"
+    }
+}

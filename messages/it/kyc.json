@@ -1,0 +1,260 @@
+{
+    "meta": {
+        "title": "Software di gestione KYC | Carat Logic",
+        "description": "Gestisca moduli, documenti e verifiche per team B2B, B2C e di produzione nei settori della gioielleria, dei diamanti e delle gemme."
+    },
+    "hero": {
+        "title": "Software di gestione",
+        "titleMuted": "KYC",
+        "lead": "Gestisca moduli, documenti e verifiche per team B2B, B2C e di produzione <dark>nei settori della gioielleria, dei diamanti e delle gemme.</dark>",
+        "audienceLabel": "Pensato per",
+        "audience": [
+            "B2B",
+            "B2C",
+            "Produttori"
+        ]
+    },
+    "phone": {
+        "title": "Invii KYC",
+        "subtitle": "Clienti e fornitori",
+        "assign": "+ Assegna",
+        "filters": [
+            "Tutti",
+            "In verifica",
+            "Approvati",
+            "Rinnovi"
+        ],
+        "rowTypes": [
+            "Cliente · B2B",
+            "Fornitore · B2B",
+            "Cliente · B2C",
+            "Fornitore · Produttore"
+        ],
+        "upload": "Carica documenti",
+        "businessRegistration": "Iscrizione al registro delle imprese",
+        "bankReference": "Referenza bancaria",
+        "pending": "In attesa",
+        "submission": "Invio"
+    },
+    "overview": {
+        "kicker": "Carat Logic KYC",
+        "title": "Ogni richiesta KYC, sempre in movimento",
+        "lead": "Gestisca il KYC per processi B2B, B2C e di produzione in aziende di gioielleria, diamanti e gemme.",
+        "cards": [
+            {
+                "title": "Moduli costruiti sul Suo processo",
+                "desc": "Crei moduli su più pagine con oltre 15 tipi di campo e scelga quali dati sono obbligatori."
+            },
+            {
+                "title": "Inviti i contatti giusti",
+                "desc": "Assegni i moduli pubblicati a clienti, fornitori, broker o partner e invii un invito via e-mail."
+            },
+            {
+                "title": "Raccolga documenti e controlli le scadenze",
+                "desc": "Conservi i file inviati con ogni pratica KYC e veda quando i documenti vanno rinnovati."
+            },
+            {
+                "title": "Verifichi gli invii passo dopo passo",
+                "desc": "Controlli le risposte campo per campo, richieda le informazioni mancanti e segua lo stato della verifica."
+            },
+            {
+                "title": "Un onboarding che non si ferma",
+                "desc": "Promemoria e salvataggio automatico pagina per pagina aiutano i contatti a completare i moduli e il team a seguirli."
+            }
+        ]
+    },
+    "blocks": {
+        "forms": {
+            "tag": "Moduli KYC",
+            "title": "Raccolga i dati di cui la Sua azienda ha bisogno",
+            "intro": "Crei un processo KYC chiaro per clienti, fornitori, broker e partner in aziende di gioielleria, diamanti e gemme.",
+            "features": [
+                {
+                    "title": "Moduli costruiti sul Suo processo",
+                    "desc": "Scelga le informazioni da richiedere a ogni contatto."
+                },
+                {
+                    "title": "Inviti i contatti a compilare i moduli",
+                    "desc": "Condivida un link affinché clienti e partner possano inviare i propri dati."
+                },
+                {
+                    "title": "Salvataggio dei progressi",
+                    "desc": "I contatti possono riprendere il modulo senza ricominciare da capo."
+                }
+            ]
+        },
+        "review": {
+            "tag": "Verifiche KYC",
+            "title": "Ogni verifica KYC, sempre in movimento",
+            "intro": "Veda a che punto è ogni invio e offra al team un metodo chiaro per verificare i dati e dare seguito.",
+            "features": [
+                {
+                    "title": "Monitori ogni fase della verifica",
+                    "desc": "Sappia quali richieste KYC richiedono attenzione."
+                },
+                {
+                    "title": "Verifichi i dati nel loro insieme",
+                    "desc": "Consulti le informazioni inviate e i documenti a supporto nel loro contesto."
+                },
+                {
+                    "title": "Richieda le informazioni mancanti",
+                    "desc": "Dia seguito quando un invio necessita di chiarimenti."
+                }
+            ]
+        },
+        "records": {
+            "tag": "Pratiche KYC",
+            "title": "Documenti e pratiche sempre aggiornati",
+            "intro": "Tenga insieme dati dei contatti e documenti a supporto, con scadenze più facili da monitorare.",
+            "features": [
+                {
+                    "title": "Documenti con ogni pratica",
+                    "desc": "Trovi i file a supporto accanto ai dati del contatto."
+                },
+                {
+                    "title": "Monitori le scadenze dei documenti",
+                    "desc": "Veda quali documenti potrebbero dover essere rinnovati."
+                },
+                {
+                    "title": "Anagrafiche dei contatti ordinate",
+                    "desc": "Riunisca in un unico posto i dati KYC di clienti, fornitori, broker e partner."
+                }
+            ]
+        }
+    },
+    "status": {
+        "published": "Pubblicato",
+        "checked": "✓ Verificato",
+        "needsInfo": "Info mancanti",
+        "valid": "Valido",
+        "expiringSoon": "In scadenza a breve",
+        "expiring": "In scadenza",
+        "renew": "Rinnova"
+    },
+    "formsMock": {
+        "invitationSent": "Invito inviato",
+        "progressSaved": "Progressi salvati",
+        "progressValue": "Pagina 2 di 3",
+        "title": "Modulo KYC fornitore",
+        "sub": "Editor moduli · 3 pagine",
+        "steps": [
+            "Azienda",
+            "Documenti",
+            "Dichiarazione"
+        ],
+        "pageHead": "Pagina 2 · Documenti",
+        "required": "Obbligatorio",
+        "fields": [
+            {
+                "name": "Ragione sociale",
+                "type": "Testo breve"
+            },
+            {
+                "name": "Numero di registrazione",
+                "type": "Testo breve"
+            },
+            {
+                "name": "Paese di costituzione",
+                "type": "Menu a tendina"
+            },
+            {
+                "name": "Licenza commerciale",
+                "type": "Caricamento file"
+            },
+            {
+                "name": "Lettera di referenza bancaria",
+                "type": "Caricamento file"
+            }
+        ],
+        "addField": "+ Aggiungi campo"
+    },
+    "reviewMock": {
+        "requestSent": "Richiesta inviata",
+        "requestValue": "Lettera di referenza bancaria",
+        "sub": "Fornitore · KYC v3",
+        "stages": [
+            "Inviato",
+            "In verifica",
+            "Approvato"
+        ],
+        "head": "Verifica dei campi",
+        "fields": [
+            "Ragione sociale",
+            "Certificato di registrazione",
+            "Documento d’identità del titolare",
+            "Lettera di referenza bancaria"
+        ],
+        "notProvided": "Non fornito",
+        "requestMissing": "Richiedi le informazioni mancanti",
+        "requestMissingShort": "Richiedi info mancanti",
+        "approve": "Approva"
+    },
+    "recordsMock": {
+        "reminderSent": "Promemoria inviato",
+        "reminderValue": "Rinnovo licenza commerciale",
+        "sub": "Fornitore · KYC approvato",
+        "stats": [
+            {
+                "k": "Tipo di contatto",
+                "v": "Fornitore"
+            },
+            {
+                "k": "Documenti",
+                "v": "4 in archivio"
+            },
+            {
+                "k": "Prossima scadenza",
+                "v": "21 giorni"
+            }
+        ],
+        "head": "Documenti a supporto",
+        "docs": [
+            {
+                "name": "Iscrizione al registro delle imprese",
+                "note": "Valido fino a mar 2028"
+            },
+            {
+                "name": "Documento d’identità del titolare",
+                "note": "Scade tra 21 giorni"
+            },
+            {
+                "name": "Licenza commerciale",
+                "note": "Scaduto 2 settimane fa"
+            },
+            {
+                "name": "Lettera di referenza bancaria",
+                "note": "Valido fino a gen 2027"
+            }
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Domande frequenti su Carat Logic KYC",
+        "items": [
+            [
+                "A cosa serve il software Carat Logic KYC?",
+                "Carat Logic KYC aiuta le aziende di gioielleria, diamanti e gemme a raccogliere informazioni e documenti KYC, verificare gli invii e mantenere ordinate le anagrafiche dei contatti."
+            ],
+            [
+                "Carat Logic KYC supporta processi B2B, B2C e di produzione?",
+                "Sì. Il team può gestire le richieste KYC per clienti, fornitori, broker e partner in processi B2B, B2C e di produzione."
+            ],
+            [
+                "Posso personalizzare i moduli KYC per la mia azienda?",
+                "Sì. Crei moduli basati sulle informazioni che la Sua azienda deve raccogliere dai diversi contatti."
+            ],
+            [
+                "I contatti possono caricare documenti insieme ai moduli KYC?",
+                "Sì. I contatti possono inviare documenti a supporto insieme ai moduli, e il team può esaminarli insieme alle informazioni fornite."
+            ],
+            [
+                "Posso monitorare le date di scadenza dei documenti?",
+                "Sì. Monitori le scadenze dei documenti per sapere quali pratiche potrebbero richiedere un aggiornamento."
+            ],
+            [
+                "Il mio team può richiedere altre informazioni dopo aver verificato un invio?",
+                "Sì. Se mancano dati o servono chiarimenti, il team può richiedere informazioni aggiuntive nell’ambito del processo di verifica."
+            ]
+        ]
+    }
+}

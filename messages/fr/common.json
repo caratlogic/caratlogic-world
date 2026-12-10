@@ -1,0 +1,195 @@
+{
+    "meta": {
+        "title": "CaratLogic | ERP et logiciel d’inventaire pour le négoce de diamants",
+        "description": "ERP diamantaire dans le cloud pour grossistes, fabricants de bijoux et négociants en pierres précieuses. Gérez inventaire, mémos, ventes et WhatsApp sur une seule plateforme."
+    },
+    "brand": {
+        "home": "Accueil Carat Logic"
+    },
+    "cta": {
+        "getStarted": "Commencer",
+        "getStartedTitle": "Commencer",
+        "bookDemo": "Réserver une démo",
+        "bookDemoTitle": "Réserver une démo",
+        "viewDetails": "Voir les détails",
+        "exploreFeatures": "Découvrir les fonctionnalités"
+    },
+    "nav": {
+        "main": "Principal",
+        "menu": "Menu",
+        "openMenu": "Ouvrir le menu",
+        "closeMenu": "Fermer le menu",
+        "products": "Produits",
+        "features": "Fonctionnalités",
+        "resources": "Ressources",
+        "pricing": "Tarifs",
+        "contact": "Contact"
+    },
+    "links": {
+        "inventory": "Carat Logic Inventory",
+        "kyc": "Carat Logic KYC",
+        "pricing": "Tarifs",
+        "demo": "Réserver une démo",
+        "contact": "Contact",
+        "blogs": "Blog",
+        "guides": "Guides produit",
+        "walkthrough": "Visite guidée",
+        "faq": "FAQ",
+        "integrations": "Intégrations",
+        "allIntegrations": "Toutes les intégrations",
+        "terms": "Conditions générales",
+        "privacy": "Politique de confidentialité",
+        "diamond": "Inventaire de diamants",
+        "gem": "Inventaire de pierres précieuses",
+        "layouts": "Compositions",
+        "finance": "Facturation et transactions",
+        "manufacturing": "Fabrication",
+        "contacts": "Contacts professionnels et partenaires",
+        "customisations": "Personnalisations",
+        "kycForms": "Formulaires KYC personnalisés",
+        "kycOnboarding": "Entrée en relation",
+        "kycDocuments": "Collecte de documents",
+        "kycReview": "Revue et suivi des statuts",
+        "inventoryGuides": "Guides inventaire",
+        "kycCompliance": "KYC et conformité",
+        "industryInsights": "Actualités du secteur",
+        "productUpdates": "Nouveautés produit"
+    },
+    "linkDesc": {
+        "inventory": "Stock, mémos, commandes et paiements",
+        "kyc": "Formulaires, documents, revue et renouvellement"
+    },
+    "menu": {
+        "products": {
+            "kicker": "Nos produits",
+            "colProducts": "Produits",
+            "colArticles": "Articles",
+            "colMore": "Plus",
+            "compare": "Comparer les formules",
+            "cardInventory": "Inventory",
+            "cardKyc": "KYC",
+            "diamondAlt": "Écran d’inventaire de diamants"
+        },
+        "kycScreen": {
+            "label": "Écran des dossiers KYC",
+            "title": "Dossiers KYC",
+            "assign": "+ Attribuer",
+            "all": "Tous"
+        },
+        "features": {
+            "inventoryKicker": "Fonctionnalités Inventory",
+            "integrationsKicker": "Places de marché et facturation électronique",
+            "kycKicker": "Fonctionnalités KYC",
+            "exploreAll": "Toutes les fonctionnalités",
+            "viewAllIntegrations": "Toutes les intégrations",
+            "banner": "Chaque formule inclut toutes les fonctionnalités de la plateforme. Ajoutez KYC à n’importe quelle formule pour €50 par mois.",
+            "compare": "Comparer les formules →"
+        },
+        "resources": {
+            "learn": "Découvrir la plateforme",
+            "walkthroughDesc": "Voyez Inventory et KYC en action, étape par étape.",
+            "faqDesc": "Réponses rapides sur les fonctionnalités, le KYC et les tarifs.",
+            "integrationsDesc": "Connexions aux places de marché et à la facturation électronique.",
+            "blogsKicker": "Blog et articles",
+            "viewAllArticles": "Tous les articles",
+            "minRead": "{minutes} min de lecture",
+            "featured": "À la une",
+            "featuredAlt": "Tableau de bord de synthèse de l’activité dans Carat Logic",
+            "featuredBadge": "Inventory · KYC",
+            "featuredTitle": "Découvrez comment Carat Logic s’adapte à votre activité",
+            "featuredText": "Une courte visite guidée du stock, des mémos, des paiements et du KYC.",
+            "watch": "Voir la visite guidée"
+        },
+        "mobile": {
+            "talkToUs": "Parlons-en",
+            "language": "Langue",
+            "chooseLanguage": "Choisir la langue"
+        }
+    },
+    "kycStatus": {
+        "approved": "Approuvé",
+        "inReview": "En revue",
+        "docsPending": "Documents en attente",
+        "renewalDue": "À renouveler",
+        "formSent": "Formulaire envoyé"
+    },
+    "strip": {
+        "region": "Annonce",
+        "appointment": "Prendre rendez-vous",
+        "announcement": "Maîtrisez en temps réel votre inventaire de diamants sur plusieurs sites – ",
+        "discover": "En savoir plus",
+        "changeLanguage": "Changer de langue, langue actuelle : {language}"
+    },
+    "footer": {
+        "tagline": "Logiciel de gestion d’inventaire et de KYC pour les entreprises du diamant et des pierres précieuses.",
+        "questions": "Des questions ? Parlons-en.",
+        "replyTime": "Nous répondons généralement sous un jour ouvrable.",
+        "emailUs": "Écrivez-nous",
+        "callUs": "Appelez-nous",
+        "copyright": "© 2026 Carat Logic",
+        "cols": {
+            "products": "Produits",
+            "inventoryFeatures": "Fonctionnalités Inventory",
+            "kycFeatures": "Fonctionnalités KYC",
+            "resources": "Ressources",
+            "company": "Société"
+        }
+    },
+    "notFound": {
+        "meta": {
+            "title": "Page introuvable | Carat Logic"
+        },
+        "pill": "Erreur 404",
+        "title": "Cette page ne figure pas dans notre inventaire.",
+        "titleMuted": "Remettons-vous sur la bonne voie.",
+        "lead": "La page que vous cherchez a peut-être été déplacée, ou le lien n’est plus à jour. Revenez à l’accueil ou découvrez le reste de Carat Logic ci-dessous.",
+        "home": "Retour à l’accueil",
+        "contact": "Nous contacter",
+        "popular": "Pages populaires"
+    },
+    "videos": {
+        "inventory": "Vidéo de présentation de l’inventaire de pierres précieuses et de diamants",
+        "memo": "Vidéo de présentation des Mémos sortants, Mémos entrants et Réservations",
+        "layouts": "Vidéo de présentation des compositions",
+        "splitMerge": "Vidéo de présentation de la division, de la fusion et du stock partenaire",
+        "invoicing": "Vidéo de présentation de la facturation",
+        "transactions": "Vidéo de présentation des devis, factures pro forma, notes de crédit et notes de débit",
+        "customisations": "Vidéo de présentation des paramètres et personnalisations",
+        "kyc": "Vidéo de présentation de Carat Logic KYC"
+    },
+    "integrations": {
+        "rapnet": {
+            "category": "Place de marché diamants",
+            "desc": "Envoyez votre stock vers Rapaport Trade / RapNet et rapatriez les mises à jour de la place de marché dans Carat Logic."
+        },
+        "vdb": {
+            "category": "Place de marché diamants",
+            "desc": "Partagez votre stock avec VDB et recevez l’activité de la place de marché directement dans votre inventaire."
+        },
+        "nivoda": {
+            "category": "Place de marché diamants",
+            "desc": "Publiez votre stock sur Nivoda et recevez les mises à jour en continu dans votre inventaire Carat Logic."
+        },
+        "idex": {
+            "category": "Place de marché diamants",
+            "desc": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic."
+        },
+        "peppol": {
+            "category": "Facturation électronique · Europe",
+            "desc": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans Carat Logic."
+        },
+        "ksef": {
+            "category": "Facturation électronique · Pologne",
+            "desc": "Envoyez vos factures électroniques via le système national polonais de facturation électronique (KSeF) et recevez les factures de vos partenaires commerciaux polonais."
+        },
+        "gst-e-invoicing": {
+            "category": "Facturation électronique · Inde",
+            "desc": "Soumettez vos factures à l’enregistrement GST e-invoice et recevez les données d’enregistrement directement sur votre facture."
+        }
+    },
+    "doc": {
+        "onThisPage": "Sur cette page",
+        "example": "Exemple",
+        "faqTitle": "Questions fréquentes"
+    }
+}

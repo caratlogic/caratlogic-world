@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "title": "Contacto | Carat Logic",
+        "description": "Reserve una demo para ver Carat Logic con sus propios flujos de trabajo, o envíenos una consulta sobre Inventory, KYC o precios."
+    },
+    "title": "Contacto",
+    "lead": "Reserve una demo para ver Carat Logic con sus propios flujos de trabajo, o envíenos una consulta sobre Inventory, KYC o precios.",
+    "bullets": ["Una demostración centrada en lo que usted comercializa", "Inventory, KYC o ambos", "Ayuda para elegir el paquete adecuado"],
+    "emailUs": "Escríbanos",
+    "callUs": "Llámenos",
+    "tabsLabel": "¿En qué podemos ayudarle?",
+    "tabs": {
+        "demo": "Reservar una demo",
+        "query": "Enviar una consulta"
+    },
+    "form": {
+        "demoTitle": "Reservar una demo",
+        "queryTitle": "Envíenos una consulta",
+        "demoLead": "Cuéntenos un poco sobre su negocio y organizaremos una demostración.",
+        "queryLead": "Pregúntenos por funciones, precios o soporte y nuestro equipo le responderá por correo electrónico."
+    },
+    "fields": {
+        "optional": "(opcional)",
+        "name": "Nombre completo",
+        "namePlaceholder": "Su nombre",
+        "email": "Correo electrónico profesional",
+        "emailPlaceholder": "usted@empresa.com",
+        "company": "Empresa",
+        "companyPlaceholder": "Nombre de la empresa",
+        "phone": "Teléfono",
+        "phonePlaceholder": "+32 ...",
+        "interested": "Me interesa",
+        "businessType": "Tipo de negocio",
+        "teamSize": "Tamaño del equipo",
+        "notes": "¿Qué le gustaría ver?",
+        "notesPlaceholder": "Háblenos de su stock, sus memos, su proceso KYC o cualquier aspecto que desee ver en la demo",
+        "topic": "Asunto",
+        "message": "Su mensaje",
+        "messagePlaceholder": "¿En qué podemos ayudarle?"
+    },
+    "interests": {
+        "inv": "Inventory",
+        "kyc": "KYC"
+    },
+    "options": {
+        "businessTypes": ["Comerciante de diamantes", "Comerciante de gemas", "Mayorista", "Fabricante", "Joyería", "Otro"],
+        "teamSizes": ["1 usuario", "2–3 usuarios", "4–5 usuarios", "Más de 5 usuarios"],
+        "topics": ["Consulta general", "Precios y paquetes", "Inventory", "KYC", "Integraciones", "Soporte"]
+    },
+    "privacy": "Solo utilizaremos sus datos para responder a su solicitud.",
+    "submit": {
+        "sending": "Enviando…",
+        "demo": "Solicitar una demo",
+        "query": "Enviar mensaje"
+    },
+    "sent": {
+        "demoTitle": "Gracias: hemos recibido su solicitud de demo.",
+        "queryTitle": "Gracias: hemos recibido su mensaje.",
+        "demoText": "Nos pondremos en contacto con usted para programar su demo de {which}.",
+        "queryText": "Nuestro equipo responderá a su correo electrónico lo antes posible.",
+        "which": {
+            "inv": "Inventory",
+            "kyc": "KYC",
+            "both": "Inventory y KYC"
+        },
+        "another": "Enviar otra solicitud"
+    },
+    "errors": {
+        "generic": "Se ha producido un error. Inténtelo de nuevo.",
+        "invalid": "Solicitud no válida.",
+        "nameEmail": "El nombre y el correo electrónico son obligatorios.",
+        "email": "Introduzca una dirección de correo electrónico válida.",
+        "nameEmailMessage": "El nombre, el correo electrónico y el mensaje son obligatorios.",
+        "failed": "No se ha podido enviar el mensaje. Inténtelo de nuevo más tarde."
+    }
+}

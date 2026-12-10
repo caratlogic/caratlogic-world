@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "title": "Pricing | Carat Logic",
+        "description": "Compare Carat Logic packages for diamond and gemstone businesses: Standard (€150), Premium (€200) and Enterprise (€250) per month, with optional KYC (€50), inventory modules, API keys and extra users."
+    },
+    "title": "Clear Pricing for Diamond and Gemstone Businesses",
+    "choose": "Choose your package",
+    "perMonth": "/ month",
+    "plans": [
+        {
+            "name": "Standard Package",
+            "desc": "For a single user managing one inventory module.",
+            "features": ["1 inventory module of your choice", "1 active user", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"]
+        },
+        {
+            "name": "Premium Package",
+            "desc": "For teams that need more users on one inventory module.",
+            "features": ["1 inventory module of your choice", "Up to 3 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"]
+        },
+        {
+            "name": "Enterprise Package",
+            "desc": "For larger teams that need the most users and media per stone.",
+            "features": ["1 inventory module of your choice", "Up to 5 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"]
+        }
+    ],
+    "addons": {
+        "title": "Add-ons for any package",
+        "modulesLabel": "Available inventory modules",
+        "modules": ["Gem Inventory", "Natural Diamond Inventory", "Lab Grown Diamond Inventory"],
+        "items": [
+            { "name": "Extra inventory module", "desc": "Every package includes one inventory module. Add any of the other modules for €50 per module, per month." },
+            { "name": "Extra API key", "desc": "Every package includes 1 free API key. Each additional API key is €25 per key, per month." },
+            { "name": "Extra user", "desc": "Need more people than your package includes? Each additional active user is €25 per user, per month." },
+            { "name": "KYC application", "desc": "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals." }
+        ]
+    },
+    "priceNote": "Paid package and add-on prices are shown per month in euros.",
+    "trusted": "Trusted by diamond and gemstone businesses worldwide",
+    "compare": {
+        "title": "Compare Carat Logic packages",
+        "caption": "Carat Logic package comparison",
+        "feature": "Feature",
+        "included": "Included",
+        "plans": ["Standard", "Premium", "Enterprise"],
+        "rows": [
+            { "label": "Monthly price", "cells": ["€150", "€200", "€250"] },
+            { "label": "Inventory modules included", "cells": ["1 of your choice", "1 of your choice", "1 of your choice"], "short": ["1 of choice", "1 of choice", "1 of choice"] },
+            { "label": "Active users", "cells": ["1", "Up to 3", "Up to 5"] },
+            { "label": "Images per stone", "cells": ["2", "5", "10"] },
+            { "label": "Videos per stone", "cells": ["1", "2", "5"] },
+            { "label": "Max video size", "cells": ["50 MB", "50 MB", "100 MB"] },
+            { "label": "API keys included", "cells": ["1 free", "1 free", "1 free"] },
+            { "label": "Extra API key", "cells": ["+€25 / month", "+€25 / month", "+€25 / month"], "short": ["+€25 / mo", "+€25 / mo", "+€25 / mo"] },
+            { "label": "Extra user", "cells": ["+€25 / month", "+€25 / month", "+€25 / month"], "short": ["+€25 / mo", "+€25 / mo", "+€25 / mo"] },
+            { "label": "Platform features", "cells": ["All 17 features", "All 17 features", "All 17 features"], "short": ["All 17", "All 17", "All 17"] },
+            { "label": "Customer and supplier KYC", "cells": ["+€50 / month", "+€50 / month", "+€50 / month"] },
+            { "label": "Custom roles and permissions", "cells": [], "included": true },
+            { "label": "Stones and documents", "cells": ["Unlimited", "Unlimited", "Unlimited"] }
+        ]
+    },
+    "faq": {
+        "title": "Frequently asked questions",
+        "lead": "Questions about the trial, packages and what each one includes.",
+        "items": [
+            ["How do I access the €0 trial?", "Book a free demo first. After the walkthrough, the Carat Logic team can help arrange access to the trial."],
+            ["What is included in every package?", "Every package includes one inventory module of your choice—Gem, Natural Diamond or Lab Grown Diamond—plus all 17 platform features, 1 free API key, custom roles and permissions, and unlimited stones and documents."],
+            ["How is the package price calculated?", "Each price is the package fee plus €50 for one inventory module: Standard is €100 + €50 = €150, Premium is €150 + €50 = €200 and Enterprise is €200 + €50 = €250 per month."],
+            ["Can I add KYC, more inventory modules, API keys or users?", "Yes. On any package, the KYC application is €50 per month, each extra inventory module is €50 per month, each extra API key is €25 per month and each extra user is €25 per month. KYC has one plan, so the price is the same whichever package you choose."],
+            ["Are stones, documents or media limited by package?", "Stones and documents are unlimited on every package. Media per stone depends on the package: Standard allows 2 images and 1 video, Premium 5 images and 2 videos, and Enterprise 10 images and 5 videos. Videos can be up to 50 MB each on Standard and Premium, and up to 100 MB each on Enterprise."],
+            ["Which package should I choose?", "Choose Standard for a single user. Choose Premium if you need up to 3 users or more media per stone. Choose Enterprise if you need up to 5 users and the most media per stone. All 17 platform features are included in every package. Add KYC, extra inventory modules, API keys or users to any package."]
+        ]
+    },
+    "closing": {
+        "title": "See Carat Logic in a demo",
+        "lead": "Book a free demo to explore the platform and find the package that fits your team.",
+        "button": "Book a free demo"
+    }
+}

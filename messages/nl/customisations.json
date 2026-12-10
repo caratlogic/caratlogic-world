@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "title": "Aanpassingen | Carat Logic Inventory",
+        "description": "Stel uw eigen stamgegevens voor edelstenen en diamanten, barcodelabels, documentnummering, document- en e-mailsjablonen, exportkolommen en auditlogging in. Eén keer instellen, en Carat Logic volgt elke dag uw regels."
+    },
+    "doc": {
+        "key": "customisations",
+        "title": "Stem Carat Logic af op de manier waarop uw bedrijf werkt",
+        "intro": "Stel uw eigen stamgegevens voor edelstenen en diamanten, barcodelabels, documentnummering, document- en e-mailsjablonen, exportkolommen en auditlogging in. Eén keer instellen, en Carat Logic volgt elke dag uw regels.",
+        "video": "customisations",
+        "sections": [
+            {
+                "id": "gems",
+                "toc": "Edelsteeninstellingen",
+                "title": "Stel uw stamgegevens voor edelstenen in",
+                "paragraphs": [
+                    "Edelsteeninstellingen bevatten de stamgegevens waaruit uw team dagelijks kiest: stock-ID-prefixen, edelsteensoorten, kleuren, zuiverheidsgraden, slijpvormen, certificeringslabs, behandelingen en herkomsten. Voeg de waarden toe die uw bedrijf gebruikt, zodat elk edelsteenrecord dezelfde standaard volgt."
+                ]
+            },
+            {
+                "id": "diamonds",
+                "toc": "Diamantinstellingen",
+                "title": "Leg elk detail van de diamantgradering vast",
+                "paragraphs": [
+                    "Diamantinstellingen doen hetzelfde voor diamanten: stock-ID-prefixen voor natuurlijke en labgekweekte stenen, slijpvormen, kleur- en zuiverheidsschalen, slijpkwaliteit, polijsting en fluorescentie."
+                ]
+            },
+            {
+                "id": "labels",
+                "toc": "Barcodelabels",
+                "title": "Ontwerp uw barcodelabels",
+                "paragraphs": [
+                    "Kies welke velden op uw barcodelabels verschijnen, in welke volgorde en op welk formaat, met opties zoals eenheden en afkortingen. Een live voorbeeld toont het label terwijl u het aanpast, en u print met één klik."
+                ]
+            },
+            {
+                "id": "numbering",
+                "toc": "Documentnummering",
+                "title": "Nummer documenten in uw eigen formaat",
+                "paragraphs": [
+                    "Stel het nummeringsformaat in voor facturen, creditnota's, debetnota's, offertes en memo's. Gebruik variabelen voor het jaar, de maand en het volgnummer, en zie meteen een voorbeeld van het volgende nummer."
+                ],
+                "callout": "Stel factuurnummers bijvoorbeeld samen uit een prefix, het jaar, de maand en een volgnummer, zodat iedereen in één oogopslag ziet wanneer een factuur is uitgegeven."
+            },
+            {
+                "id": "templates",
+                "toc": "Documentsjablonen",
+                "title": "Een documentsjabloon per regio of klant",
+                "paragraphs": [
+                    "Met Sjabloonconfiguraties bepaalt u hoe uw documenten eruitzien. Houd een apart sjabloon bij per regio of klant, kies wat erop komt en bekijk het resultaat vooraf.",
+                    "Een Nederlands factuursjabloon kan bijvoorbeeld uw bankgegevens en een QR-code bevatten, terwijl andere sjablonen hun eigen opmaak behouden. Hetzelfde geldt voor uw andere documentsjablonen."
+                ]
+            },
+            {
+                "id": "exports",
+                "toc": "Excel-exportkolommen",
+                "title": "Exporteer precies wat u kiest",
+                "paragraphs": [
+                    "Excel-exportkolommen bepalen precies welke velden het systeem verlaten. Exporteert u een memo, dan bevat de spreadsheet alleen de kolommen die u hebt gekozen, zodat interne gegevens zoals kostprijzen binnen Carat Logic blijven."
+                ]
+            },
+            {
+                "id": "emails",
+                "toc": "E-mailsjablonen",
+                "title": "Schrijf e-mails in uw eigen stijl",
+                "paragraphs": [
+                    "Bewerk de aanhef, het bericht, de highlights en de opmerkingen van de e-mails die Carat Logic verstuurt, met een live voorbeeld. De e-mail die uw klant ontvangt, ziet er precies zo uit als het voorbeeld."
+                ]
+            },
+            {
+                "id": "audit",
+                "toc": "Auditlogging",
+                "title": "Beheer uw audittrail",
+                "paragraphs": [
+                    "Met Logbeheer zet u logging per functie aan of uit, van facturen en betalingen tot voorraad, memo's en stamgegevens, zodat uw audittrail vastlegt wat uw bedrijf moet bewaren."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Voorbeeld",
+            "title": "Eén keer instellen, elke dag gebruiken",
+            "text": "Een handelaar met kantoren in Antwerpen en Dubai stelt zijn stamgegevens voor edelstenen en diamanten in, een labelopmaak voor zijn printers en een nummeringsformaat per documenttype. Hij houdt per regio een apart factuursjabloon bij, kiest welke kolommen in geëxporteerde memo-overzichten komen en schrijft zijn eigen e-mail voor betalingsherinneringen. Vanaf dan volgt elk record, label, document en elke e-mail dezelfde regels."
+        },
+        "faq": [
+            [
+                "Wat kan ik aanpassen in Carat Logic?",
+                "U kunt stamgegevens voor edelstenen en diamanten instellen, net als de opmaak van barcodelabels, nummeringsformaten voor documenten, documentsjablonen, Excel-exportkolommen, e-mailsjablonen en welke functies in het auditlog worden vastgelegd."
+            ],
+            [
+                "Kan ik mijn eigen graderingswaarden en stock-ID-prefixen gebruiken?",
+                "Ja. Met Edelsteeninstellingen en Diamantinstellingen voegt u de stock-ID-prefixen, soorten, slijpvormen, kleur- en zuiverheidsgraden, labs, behandelingen en herkomsten toe die uw bedrijf gebruikt, met aparte prefixen voor natuurlijke en labgekweekte diamanten."
+            ],
+            [
+                "Kan ik mijn eigen factuur- en documentnummers instellen?",
+                "Ja. Stel een nummeringsformaat in voor facturen, creditnota's, debetnota's, offertes en memo's, met variabelen voor het jaar, de maand en het volgnummer."
+            ],
+            [
+                "Kan ik verschillende factuursjablonen per land gebruiken?",
+                "Ja. Houd een sjabloon bij per regio of klant, bijvoorbeeld een Nederlandse factuur met uw bankgegevens en een QR-code, en bekijk het vooraf."
+            ],
+            [
+                "Kan ik bepalen wat er in een Excel-export komt?",
+                "Ja. Excel-exportkolommen bepalen welke velden worden opgenomen, zodat een geëxporteerde memo alleen de kolommen bevat die u hebt gekozen."
+            ]
+        ]
+    }
+}

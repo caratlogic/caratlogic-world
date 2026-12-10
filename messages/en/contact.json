@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "title": "Contact Us | Carat Logic",
+        "description": "Book a demo to see Carat Logic with your workflows, or send us a question about Inventory, KYC or pricing."
+    },
+    "title": "Contact Us",
+    "lead": "Book a demo to see Carat Logic with your workflows, or send us a question about Inventory, KYC or pricing.",
+    "bullets": ["A walkthrough focused on what you trade", "Inventory, KYC or both", "Help choosing the right package"],
+    "emailUs": "Email us",
+    "callUs": "Call us",
+    "tabsLabel": "What can we help with?",
+    "tabs": {
+        "demo": "Book a demo",
+        "query": "Send a query"
+    },
+    "form": {
+        "demoTitle": "Book a demo",
+        "queryTitle": "Send us a query",
+        "demoLead": "Tell us a little about your business and we’ll arrange a walkthrough.",
+        "queryLead": "Ask about features, pricing or support and our team will reply by email."
+    },
+    "fields": {
+        "optional": "(optional)",
+        "name": "Full name",
+        "namePlaceholder": "Your name",
+        "email": "Work email",
+        "emailPlaceholder": "you@company.com",
+        "company": "Company",
+        "companyPlaceholder": "Company name",
+        "phone": "Phone",
+        "phonePlaceholder": "+32 ...",
+        "interested": "I’m interested in",
+        "businessType": "Business type",
+        "teamSize": "Team size",
+        "notes": "What would you like to see?",
+        "notesPlaceholder": "Tell us about your stock, memos, KYC process or anything you’d like the demo to cover",
+        "topic": "Topic",
+        "message": "Your message",
+        "messagePlaceholder": "How can we help?"
+    },
+    "interests": {
+        "inv": "Inventory",
+        "kyc": "KYC"
+    },
+    "options": {
+        "businessTypes": ["Diamond dealer", "Gemstone trader", "Wholesaler", "Manufacturer", "Jewellery business", "Other"],
+        "teamSizes": ["1 user", "2–3 users", "4–5 users", "More than 5 users"],
+        "topics": ["General question", "Pricing and packages", "Inventory", "KYC", "Integrations", "Support"]
+    },
+    "privacy": "We’ll only use your details to respond to your request.",
+    "submit": {
+        "sending": "Sending…",
+        "demo": "Request a demo",
+        "query": "Send message"
+    },
+    "sent": {
+        "demoTitle": "Thanks — your demo request is in.",
+        "queryTitle": "Thanks — we’ve got your message.",
+        "demoText": "We’ll contact you to schedule your {which} demo.",
+        "queryText": "Our team will reply to your email as soon as possible.",
+        "which": {
+            "inv": "Inventory",
+            "kyc": "KYC",
+            "both": "Inventory and KYC"
+        },
+        "another": "Send another request"
+    },
+    "errors": {
+        "generic": "Something went wrong. Please try again.",
+        "invalid": "Invalid request.",
+        "nameEmail": "Name and email are required.",
+        "email": "Please enter a valid email address.",
+        "nameEmailMessage": "Name, email, and message are required.",
+        "failed": "Failed to send message. Please try again later."
+    }
+}

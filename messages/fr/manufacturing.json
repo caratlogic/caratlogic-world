@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "title": "Suivi de la fabrication de diamants et de pierres précieuses | Carat Logic",
+        "description": "Gérez chaque lot de production, de la réception du brut à la certification, en passant par la transformation et les contrôles qualité. Carat Logic aide les équipes à suivre les travaux en cours, à surveiller le rendement et à transférer les pierres finies en inventaire."
+    },
+    "doc": {
+        "key": "mfg",
+        "title": "Suivez la fabrication de diamants et de pierres précieuses, du brut au poli",
+        "intro": "Gérez chaque lot de production, de la réception du brut à la certification, en passant par la transformation et les contrôles qualité. Carat Logic aide les équipes diamants et pierres précieuses à suivre les travaux en cours, à surveiller le rendement et à transférer les pierres finies en inventaire.",
+        "sections": [
+            {
+                "id": "overview",
+                "toc": "Toute la fabrication en une vue",
+                "title": "Toute la fabrication en une seule vue",
+                "paragraphs": [
+                    "Visualisez sur un seul tableau de bord les lots actifs, les carats en cours de production, les pertes en carats enregistrées et les lots prêts à entrer en inventaire. Recherchez par numéro de brut, fournisseur ou origine, puis filtrez par étape pour trouver le travail que votre équipe doit examiner.",
+                    "Les champs personnalisés vous permettent de saisir les informations de lot qui comptent pour votre activité. Conservez ensemble les données du brut et les mises à jour de production à mesure que chaque lot avance."
+                ]
+            },
+            {
+                "id": "lots",
+                "toc": "Suivre chaque lot",
+                "title": "Suivez chaque lot, du brut au poli",
+                "paragraphs": [
+                    "Suivez tout le parcours de fabrication : réception du brut, tri, préformage ou sciage, taille, traitement, polissage, classification et contrôles qualité, certification, puis inventaire des pierres finies.",
+                    "Enregistrez les personnes, sous-traitants ou machines intervenant à chaque étape, ainsi que les délais, les coûts de transformation et les notes de production utiles. Votre équipe voit plus clairement où en est chaque lot et ce qu’il reste à faire."
+                ]
+            },
+            {
+                "id": "yield",
+                "toc": "Rendement, pertes et coûts",
+                "title": "Maîtrisez le rendement, les pertes et les coûts de production",
+                "paragraphs": [
+                    "Comparez le poids brut entrant au poids poli obtenu pour mesurer le rendement et la perte de poids d’un lot. Conservez les coûts de transformation avec le dossier de production afin que les équipes puissent examiner les coûts associés aux pierres finies et disposer d’un coût de revient de production complet lorsque la marchandise est prête à entrer en inventaire."
+                ]
+            },
+            {
+                "id": "workflows",
+                "toc": "Diamants et pierres précieuses",
+                "title": "Gérez la fabrication de diamants et de pierres précieuses",
+                "paragraphs": [
+                    "Utilisez Carat Logic pour suivre la fabrication des diamants comme celle des pierres précieuses. Saisissez les informations propres à chaque type de brut et à son parcours de transformation, tout en organisant l’avancement des lots dans un processus cohérent."
+                ]
+            },
+            {
+                "id": "finished",
+                "toc": "Des pierres finies à l’inventaire",
+                "title": "Transférez les pierres finies en inventaire",
+                "paragraphs": [
+                    "Une fois la production terminée, transférez les pierres obtenues dans l’inventaire actif de diamants ou de pierres précieuses, avec leurs données et coûts de production. Les dossiers de fabrication restent ainsi liés au stock que les équipes gèrent ensuite."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Exemple",
+            "title": "Du lot brut au stock fini",
+            "text": "Une équipe reçoit un lot de pierres précieuses brutes et enregistre son poids en carats, le nombre de pièces, l’origine et les conditions d’achat. À mesure que le lot est trié, taillé, poli et contrôlé, l’équipe met à jour son étape et ses informations de production. Une fois les pierres prêtes, elle peut examiner le rendement et la perte enregistrée, compléter si nécessaire les informations de certification et transférer les pierres finies dans l’inventaire de pierres précieuses."
+        },
+        "faq": [
+            [
+                "Qu’est-ce que le suivi de fabrication du brut au poli ?",
+                "Le suivi du brut au poli accompagne un lot de diamants ou de pierres précieuses depuis sa réception, à travers les étapes de production et les contrôles qualité, jusqu’à l’inventaire des pierres finies. Les équipes visualisent l’avancement, les données de production et le rendement dans un seul processus."
+            ],
+            [
+                "Quelles étapes de fabrication Carat Logic peut-il suivre ?",
+                "Carat Logic peut suivre la réception du brut, le tri, le préformage ou sciage, la taille, le traitement, le polissage, la classification et les contrôles qualité, la certification et l’inventaire des pierres finies."
+            ],
+            [
+                "Puis-je suivre la fabrication de diamants et de pierres précieuses ?",
+                "Oui. Carat Logic prend en charge les processus de fabrication des diamants comme des pierres précieuses, avec des champs permettant d’enregistrer les informations utiles sur les lots et la production."
+            ],
+            [
+                "Comment surveiller le rendement et les pertes en carats ?",
+                "Enregistrez le poids brut entrant et le poids poli obtenu pour un lot afin d’examiner son rendement et sa perte de poids. Carat Logic affiche également la perte totale en carats et les carats en cours de production sur le tableau de bord de fabrication."
+            ],
+            [
+                "Les pierres terminées peuvent-elles être transférées en inventaire ?",
+                "Oui. Les pierres terminées peuvent être transférées dans l’inventaire actif de diamants ou de pierres précieuses, avec leurs données de production et leur coût de revient."
+            ]
+        ]
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "meta": {
+        "title": "Zakelijke contacten, partners en gedeelde voorraad | Carat Logic",
+        "description": "Bewaar gegevens van klanten, leveranciers, makelaars en partners op één plek, splits en voeg stenen samen zonder een karaat te verliezen, en volg de stenen die u samen met partners bezit, inclusief het aandeel en de kapitaalinbreng van elke partner."
+    },
+    "doc": {
+        "key": "contacts",
+        "title": "Beheer zakelijke contacten, partners en gedeelde voorraad",
+        "intro": "Bewaar gegevens van klanten, leveranciers, makelaars en partners op één plek, splits en voeg stenen samen zonder een karaat te verliezen, en volg de stenen die u samen met partners bezit, inclusief het aandeel en de kapitaalinbreng van elke partner.",
+        "video": "splitMerge",
+        "sections": [
+            {
+                "id": "records",
+                "toc": "Bedrijfsgegevens",
+                "title": "Al uw bedrijfsgegevens op één plek",
+                "paragraphs": [
+                    "Carat Logic geeft uw team één centrale plek voor zakelijke contacten. Orden de gegevens per type contact en bewaar de bedrijfsgegevens samen met de naam en contactgegevens van uw contactpersoon. Voeg relevante bedrijfsinformatie, KYC-status en commerciële gegevens toe, zodat uw team elke relatie goed begrijpt."
+                ]
+            },
+            {
+                "id": "split",
+                "toc": "Stenen splitsen",
+                "title": "Splits elke diamant of edelsteen",
+                "paragraphs": [
+                    "Splits een steen of partij in zoveel delen als u nodig hebt, zowel voor diamanten als voor edelstenen. Geef elk deel een eigen stock-ID, karaatgewicht, kostprijs en verkoopprijs.",
+                    "Elk deel wordt getoetst aan het origineel, zodat er niets verloren gaat. Na bevestiging verschijnt elk deel als afzonderlijk voorraadrecord."
+                ],
+                "callout": "Splits bijvoorbeeld een partij van 12 ct in een deel van 5 ct voor de ene koper en een deel van 7 ct voor een andere, elk met een eigen prijs, en de karaten tellen nog steeds op tot het origineel."
+            },
+            {
+                "id": "merge",
+                "toc": "Stenen samenvoegen",
+                "title": "Voeg stenen weer samen tot één geheel",
+                "paragraphs": [
+                    "Samenvoegen werkt omgekeerd. Selecteer de stenen of partijen die u wilt combineren, kies een nieuw stock-ID en de prijs per karaat, en controleer het financiële overzicht voordat u bevestigt."
+                ]
+            },
+            {
+                "id": "history",
+                "toc": "Historiek van splitsen en samenvoegen",
+                "title": "Elke splitsing en samenvoeging vastgelegd",
+                "paragraphs": [
+                    "Elke splitsing en samenvoeging wordt vastgelegd in de historiek, met de bronsteen, de nieuwe delen en de resterende karaten, zodat het team altijd kan nagaan waar een steen vandaan komt."
+                ]
+            },
+            {
+                "id": "shared",
+                "toc": "Partnerbeheer",
+                "title": "Beheer stenen die u met partners deelt",
+                "paragraphs": [
+                    "Partnerbeheer is bedoeld voor stenen in mede-eigendom. Voeg de partners toe aan een steen en de totale kostprijs wordt automatisch overgenomen. Bepaal vervolgens het aandeel en de kapitaalinbreng van elke partner, en de verdeling wordt meteen bijgewerkt: wat uw partners inbrengen en wat van u blijft.",
+                    "Sla op en de partnerpagina van de steen toont het volledige beeld: de totale kostprijs, het aandeel van elke partner en wat elke partner heeft ingebracht."
+                ]
+            },
+            {
+                "id": "analytics",
+                "toc": "Partneranalyse",
+                "title": "Het volledige beeld met partneranalyse",
+                "paragraphs": [
+                    "Het dashboard Partneranalyse toont uw totale partnervoorraad, hoeveel kapitaal het bedrijf en de partners hebben ingebracht, en de blootstelling van elke partner. U ziet ook waar de waarde zit per soort, herkomst en concentratie."
+                ]
+            },
+            {
+                "id": "locations",
+                "toc": "Locaties van partnervoorraad",
+                "title": "Weet waar partnervoorraad ligt",
+                "paragraphs": [
+                    "Orden voorraadlocaties als kluizen, partnerkluizen of beurzen. Magazijnrecords kunnen het bedrijf, de locatie, de contactpersoon en de status tonen, zodat uw team ziet waar voorraad ligt en aan wie die gekoppeld is. Houd voorraad in mede-eigendom in beeld naast de bijbehorende partnerrelatie."
+                ]
+            },
+            {
+                "id": "exhibitions",
+                "toc": "Beurzen",
+                "title": "Bereid u voor op beurzen",
+                "paragraphs": [
+                    "Maak beursrecords aan met een naam, status, locatie, periode, categorieën en totale voorraad. Pas de kolommen in de beurslijst aan, zodat de informatie die uw team nodig heeft makkelijker te overzien is."
+                ]
+            }
+        ],
+        "faq": [
+            [
+                "Welke zakelijke contacten kan ik beheren in Carat Logic?",
+                "U kunt gegevens bijhouden van klanten, leveranciers, makelaars en partners, met bedrijfs- en contactpersoongegevens."
+            ],
+            [
+                "Kan ik een steen of partij in meerdere delen splitsen?",
+                "Ja. Splits elke diamant of edelsteen in zoveel delen als u nodig hebt, elk met een eigen stock-ID, karaatgewicht, kostprijs en verkoopprijs. De delen worden getoetst aan het origineel, zodat er geen karaten verloren gaan."
+            ],
+            [
+                "Kan ik stenen samenvoegen tot één record?",
+                "Ja. Selecteer de stenen die u wilt combineren, kies een nieuw stock-ID en de prijs per karaat, en controleer het financiële overzicht voordat u bevestigt."
+            ],
+            [
+                "Is er een historiek van splitsingen en samenvoegingen?",
+                "Ja. Elke splitsing en samenvoeging wordt vastgelegd met de bronsteen, de nieuwe delen en de resterende karaten."
+            ],
+            [
+                "Hoe gaat Carat Logic om met stenen in mede-eigendom met partners?",
+                "Voeg partners toe aan een steen en bepaal het aandeel en de kapitaalinbreng van elke partner. De partnerpagina van de steen toont de totale kostprijs en het aandeel van elke partner, en het dashboard Partneranalyse toont de blootstelling van elke partner over uw hele voorraad."
+            ]
+        ],
+        "cta": {
+            "title": "Ontdek hoe Carat Logic uw bedrijfsvoering kan ondersteunen"
+        }
+    }
+}

@@ -1,6 +1,8 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, StaggerItem } from "@/components/landing/motion";
 import { MobileCtas } from "@/components/landing/HeroMobile";
 import { VideoSlot } from "@/components/site/VideoSlot";
@@ -17,17 +19,18 @@ const Check = () => (
 
 export function WalkthroughMobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("walkthrough");
 
     return (
         <div className="pg-walk-m" style={{ position: "relative", overflowX: "clip", color: "#111114", background: "#ffffff" }}>
             {/* page header */}
             <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
                 <Reveal>
-                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Carat Logic Product Walkthrough</h1>
+                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("hero.title")}</h1>
                 </Reveal>
                 <Reveal delay={0.08}>
                     <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>
-                        A short tour of everything Carat Logic does for diamond, gemstone and jewellery businesses, one feature at a time. Read a little about each feature, then watch it in action.
+                        {t("hero.lead")}
                     </p>
                 </Reveal>
                 <div style={{ height: 120 }} />
@@ -44,13 +47,13 @@ export function WalkthroughMobile() {
             </motion.div>
 
             {/* chapter list */}
-            <nav aria-label="Walkthrough chapters" style={{ margin: "8px 20px 0" }}>
+            <nav aria-label={t("chaptersNav")} style={{ margin: "8px 20px 0" }}>
                 <Stagger stagger={0.04} style={{ display: "flex", flexDirection: "column" }}>
                     {CHAPTERS.map((c, i) => (
                         <StaggerItem key={c.id}>
                             <a href={`#m-${c.id}`} style={{ display: "flex", alignItems: "center", gap: 12, minHeight: 44, padding: "8px 4px", borderTop: "1px solid #eceeed", fontSize: 15, color: "#1d2320" }}>
                                 <span style={{ flex: "none", width: 26, height: 26, borderRadius: 999, background: "#eef6f0", color: "#245c3e", fontSize: 12, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span>
-                                {c.nav}
+                                {t(`chapters.${c.id}.nav`)}
                             </a>
                         </StaggerItem>
                     ))}
@@ -61,23 +64,23 @@ export function WalkthroughMobile() {
             {CHAPTERS.map((c) => (
                 <section key={c.id} id={`m-${c.id}`} style={{ padding: "56px 20px 0", borderTop: "1px solid #eceeed", marginTop: 56 }}>
                     <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-                        <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#245c3e" }}>{c.kicker}</span>
-                        <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>{c.title}</h2>
-                        <p style={{ margin: 0, fontSize: 16, lineHeight: 1.65, color: "#5f6663" }}>{c.text}</p>
+                        <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#245c3e" }}>{t(`chapters.${c.id}.kicker`)}</span>
+                        <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>{t(`chapters.${c.id}.title`)}</h2>
+                        <p style={{ margin: 0, fontSize: 16, lineHeight: 1.65, color: "#5f6663" }}>{t(`chapters.${c.id}.text`)}</p>
                         <div style={{ margin: "8px -20px" }}>
-                            <VideoSlot video={c.video} label={c.videoLabel} />
+                            <VideoSlot video={c.video} />
                         </div>
                         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 10 }}>
-                            {c.points.map((p) => (
+                            {(t.raw(`chapters.${c.id}.points`) as string[]).map((p) => (
                                 <li key={p} style={{ display: "flex", alignItems: "flex-start", gap: 10, fontSize: 14, lineHeight: 1.5, color: "#3a403d" }}>
                                     <Check />
                                     {p}
                                 </li>
                             ))}
                         </ul>
-                        <a href={c.link.href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 4 }}>
-                            {c.link.label} <span aria-hidden="true">→</span>
-                        </a>
+                        <Link href={c.href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 4 }}>
+                            {t(`chapters.${c.id}.link`)} <span aria-hidden="true">→</span>
+                        </Link>
                     </Reveal>
                 </section>
             ))}
@@ -85,8 +88,8 @@ export function WalkthroughMobile() {
             {/* closing CTA */}
             <section style={{ padding: "56px 20px 64px" }}>
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14, padding: "26px 20px", borderRadius: 22, background: "#111827" }}>
-                    <h2 style={{ margin: 0, fontSize: 26, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>See Carat Logic with your own stock</h2>
-                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>Book a demo and we will walk you through the features that matter most to your business.</p>
+                    <h2 style={{ margin: 0, fontSize: 26, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>{t("closing.title")}</h2>
+                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>{t("closing.text")}</p>
                 </Reveal>
             </section>
         </div>

@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Custom KYC Forms | Carat Logic",
+        "description": "Create multi-page KYC forms with the questions and document requests your process needs. Carat Logic KYC helps B2B, B2C and manufacturing teams tailor onboarding for customers, suppliers, brokers and partners."
+    },
+    "title": "Custom KYC Forms for Jewellery, Diamond and Gemstone Businesses",
+    "intro": "Create multi-page KYC forms with the questions and document requests your process needs. Carat Logic KYC helps B2B, B2C and manufacturing teams tailor onboarding for customers, suppliers, brokers and partners.",
+    "sections": [
+        {
+            "toc": "Default and custom forms",
+            "title": "Start with a default form or create your own",
+            "body": "Use the available default form as a starting point, or create a new form for a different onboarding process. Add a form name and description, then shape its content around the information your team needs to collect."
+        },
+        {
+            "toc": "Field types",
+            "title": "Add the fields your process requires",
+            "body": "Build forms using 15+ field types, including text, date, dropdown, checkbox, toggle and document-upload fields. This lets you collect business information, supporting documents and other relevant details in one form."
+        },
+        {
+            "toc": "Field settings",
+            "title": "Set how each field works",
+            "body": "Give each field a clear label, placeholder and description. Choose whether it is required, visible or editable so contacts know what to complete and your team can tailor the form to its purpose."
+        },
+        {
+            "toc": "Multi-page forms",
+            "title": "Organize questions across pages",
+            "body": "Group related questions into pages to make longer forms easier to follow. For example, a form can separate company and contact details from licence documents, financial or payment information, and supply-chain questions.",
+            "note": "A diamond wholesaler and a gemstone supplier may need different information. Separate forms let each team request details relevant to its own onboarding process."
+        },
+        {
+            "toc": "Publish and versions",
+            "title": "Save, publish and manage form versions",
+            "body": "Save changes while building a form, then publish it when it is ready to use. When assigning a form to a business contact, your team can select the published form and version that fits the onboarding request. The default form remains available alongside custom forms.",
+            "note": "Building or submitting a KYC form does not automatically approve a business. Your team reviews the submitted information and records the outcome through the KYC workflow."
+        }
+    ],
+    "faq": [
+        [
+            "What can I customize in a Carat Logic KYC form?",
+            "You can organize a form across multiple pages, choose from 15+ field types, and configure each field’s label, placeholder, description, required status, visibility and editability."
+        ],
+        [
+            "Can I create different KYC forms for different business relationships?",
+            "Yes. You can create forms for different onboarding needs and assign the appropriate published form and version to a business contact."
+        ],
+        [
+            "Can custom KYC forms collect documents?",
+            "Yes. Forms can include document-upload fields for collecting supporting files."
+        ],
+        [
+            "Can I use the default KYC form instead of creating a custom one?",
+            "Yes. The default form is available alongside forms your team creates."
+        ],
+        [
+            "Does a completed form automatically verify or approve a business?",
+            "No. The form collects information for your team to review. Your team makes and records the KYC decision."
+        ]
+    ],
+    "ctaTitle": "See how Carat Logic KYC can fit your onboarding process"
+}

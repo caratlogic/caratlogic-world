@@ -2,55 +2,16 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { EASE, Stagger, itemVariants } from "@/components/landing/motion";
+import { Link } from "@/i18n/navigation";
 import "./kyc-forms-mobile.css";
 
-/* ---------- content (verbatim from KycFormsPageMobile.dc.html) ---------- */
+/* Copy lives in messages/en/kycForms.json; section ids stay here (same order as `sections`). */
 
-const H1 = "Custom KYC Forms for Jewellery, Diamond and Gemstone Businesses";
-const INTRO =
-    "Create multi-page KYC forms with the questions and document requests your process needs. Carat Logic KYC helps B2B, B2C and manufacturing teams tailor onboarding for customers, suppliers, brokers and partners.";
-const CTA_TITLE = "See how Carat Logic KYC can fit your onboarding process";
+type Section = { title: string; body: string; note?: string };
 
-type Section = { id: string; title: string; body: string; note?: string };
-
-const SECTIONS: Section[] = [
-    {
-        id: "m-start",
-        title: "Start with a default form or create your own",
-        body: "Use the available default form as a starting point, or create a new form for a different onboarding process. Add a form name and description, then shape its content around the information your team needs to collect.",
-    },
-    {
-        id: "m-fields",
-        title: "Add the fields your process requires",
-        body: "Build forms using 15+ field types, including text, date, dropdown, checkbox, toggle and document-upload fields. This lets you collect business information, supporting documents and other relevant details in one form.",
-    },
-    {
-        id: "m-settings",
-        title: "Set how each field works",
-        body: "Give each field a clear label, placeholder and description. Choose whether it is required, visible or editable so contacts know what to complete and your team can tailor the form to its purpose.",
-    },
-    {
-        id: "m-pages",
-        title: "Organize questions across pages",
-        body: "Group related questions into pages to make longer forms easier to follow. For example, a form can separate company and contact details from licence documents, financial or payment information, and supply-chain questions.",
-        note: "A diamond wholesaler and a gemstone supplier may need different information. Separate forms let each team request details relevant to its own onboarding process.",
-    },
-    {
-        id: "m-versions",
-        title: "Save, publish and manage form versions",
-        body: "Save changes while building a form, then publish it when it is ready to use. When assigning a form to a business contact, your team can select the published form and version that fits the onboarding request. The default form remains available alongside custom forms.",
-        note: "Building or submitting a KYC form does not automatically approve a business. Your team reviews the submitted information and records the outcome through the KYC workflow.",
-    },
-];
-
-const QA: [string, string][] = [
-    ["What can I customize in a Carat Logic KYC form?", "You can organize a form across multiple pages, choose from 15+ field types, and configure each field’s label, placeholder, description, required status, visibility and editability."],
-    ["Can I create different KYC forms for different business relationships?", "Yes. You can create forms for different onboarding needs and assign the appropriate published form and version to a business contact."],
-    ["Can custom KYC forms collect documents?", "Yes. Forms can include document-upload fields for collecting supporting files."],
-    ["Can I use the default KYC form instead of creating a custom one?", "Yes. The default form is available alongside forms your team creates."],
-    ["Does a completed form automatically verify or approve a business?", "No. The form collects information for your team to review. Your team makes and records the KYC decision."],
-];
+const SECTION_IDS = ["m-start", "m-fields", "m-settings", "m-pages", "m-versions"];
 
 const ID = "m-kycforms";
 
@@ -153,6 +114,9 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 export function KycFormsMobile() {
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
+    const t = useTranslations("kycForms");
+    const tc = useTranslations("common");
+    const sections = t.raw("sections") as Section[];
 
     const heroIn = (delay: number) =>
         ({
@@ -172,10 +136,10 @@ export function KycFormsMobile() {
             {/* page header */}
             <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
                 <motion.h1 {...heroIn(0)} style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
-                    {H1}
+                    {t("title")}
                 </motion.h1>
                 <motion.p {...heroIn(0.08)} style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>
-                    {INTRO}
+                    {t("intro")}
                 </motion.p>
                 <div style={{ height: 120 }} />
             </section>
@@ -187,32 +151,32 @@ export function KycFormsMobile() {
                 transition={{ duration: 0.7, ease: EASE, delay: 0.2 }}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
-                <a
+                <Link
                     href="/contact-us"
                     className="cl-btn"
                     style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}
                 >
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#111827" />
                     </span>
-                </a>
-                <a
+                </Link>
+                <Link
                     href="/contact-us?tab=demo"
                     className="cl-btn"
                     style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}
                 >
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.bookDemo")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#245c3e" />
                     </span>
-                </a>
+                </Link>
             </motion.div>
 
             {/* content */}
             <div style={{ padding: "8px 20px 64px" }}>
-                {SECTIONS.map((s, i) => (
-                    <motion.section key={s.id} id={s.id} className="cl-m" style={sectionStyle(i === 0)} {...secIn}>
+                {sections.map((s, i) => (
+                    <motion.section key={SECTION_IDS[i]} id={SECTION_IDS[i]} className="cl-m" style={sectionStyle(i === 0)} {...secIn}>
                         <h2>{s.title}</h2>
                         <p>{s.body}</p>
                         {s.note && (
@@ -225,16 +189,16 @@ export function KycFormsMobile() {
                 ))}
 
                 <section id="m-faqs" className="cl-m" style={{ marginTop: 40, paddingTop: 40, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 18 }}>
-                    <motion.h2 {...secIn}>Frequently asked questions</motion.h2>
+                    <motion.h2 {...secIn}>{tc("doc.faqTitle")}</motion.h2>
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.06}>
-                        {QA.map(([q, a], i) => (
+                        {(t.raw("faq") as [string, string][]).map(([q, a], i) => (
                             <FaqItem key={q} q={q} a={a} id={`${ID}-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                         ))}
                     </Stagger>
                 </section>
 
                 <motion.section className="cl-m" style={{ marginTop: 40, padding: "24px 20px", borderRadius: 20, background: "#111827" }} {...secIn}>
-                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>{CTA_TITLE}</h2>
+                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>{t("ctaTitle")}</h2>
                 </motion.section>
             </div>
         </div>

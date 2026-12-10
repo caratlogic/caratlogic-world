@@ -1,0 +1,106 @@
+{
+    "meta": {
+        "title": "Contactos comerciales, socios y stock compartido | Carat Logic",
+        "description": "Reúna en un solo lugar los registros de clientes, proveedores, brókeres y socios, divida y fusione piedras sin perder ni un quilate y controle las piedras que comparte con sus socios, incluida la participación y la aportación de capital de cada uno."
+    },
+    "doc": {
+        "key": "contacts",
+        "title": "Gestione contactos comerciales, socios y stock compartido",
+        "intro": "Reúna en un solo lugar los registros de clientes, proveedores, brókeres y socios, divida y fusione piedras sin perder ni un quilate y controle las piedras que comparte con sus socios, incluida la participación y la aportación de capital de cada uno.",
+        "video": "splitMerge",
+        "sections": [
+            {
+                "id": "records",
+                "toc": "Registros comerciales",
+                "title": "Reúna sus registros comerciales",
+                "paragraphs": [
+                    "Carat Logic ofrece a su equipo un lugar centralizado para sus contactos comerciales. Organice los registros por tipo de contacto y guarde los datos de la empresa junto con el nombre y los datos de contacto de la persona con la que trabaja. Añada información comercial relevante y el estado KYC para que su equipo entienda cada relación."
+                ]
+            },
+            {
+                "id": "split",
+                "toc": "Dividir piedras",
+                "title": "Divida cualquier diamante o gema",
+                "paragraphs": [
+                    "Divida una piedra o un lote en tantas partes como necesite, tanto en diamantes como en gemas. Defina cada parte con su propio ID de stock, peso en quilates, coste y precio de venta.",
+                    "Cada parte se contrasta con el original, para que no se pierda nada. Al confirmar, cada parte aparece en el inventario como un registro de stock independiente."
+                ],
+                "callout": "Por ejemplo, divida un lote de 12 ct en una parte de 5 ct para un comprador y otra de 7 ct para otro, cada una con su propio precio, y los quilates seguirán sumando el total original."
+            },
+            {
+                "id": "merge",
+                "toc": "Fusionar piedras",
+                "title": "Vuelva a fusionar piedras en una sola",
+                "paragraphs": [
+                    "La fusión funciona a la inversa. Seleccione las piedras o lotes que desea combinar, asigne un nuevo ID de stock y el precio por quilate, y revise el resumen financiero antes de confirmar."
+                ]
+            },
+            {
+                "id": "history",
+                "toc": "Historial de divisiones y fusiones",
+                "title": "Cada división y fusión, registrada",
+                "paragraphs": [
+                    "Cada división y fusión queda registrada en el historial, con la piedra de origen, las nuevas piezas y los quilates restantes, para que el equipo siempre pueda rastrear la procedencia de una piedra."
+                ]
+            },
+            {
+                "id": "shared",
+                "toc": "Gestión de socios",
+                "title": "Gestione las piedras que comparte con sus socios",
+                "paragraphs": [
+                    "La gestión de socios está pensada para las piedras en copropiedad. Añada los socios a una piedra y su coste total se incorpora automáticamente. Después, defina la participación y la aportación de capital de cada socio y el desglose se actualiza al instante: lo que han aportado sus socios y lo que sigue siendo suyo.",
+                    "Al guardar, la página de socios de la piedra muestra la visión completa: el coste total, la participación de cada socio y lo que ha aportado cada uno."
+                ]
+            },
+            {
+                "id": "analytics",
+                "toc": "Análisis de socios",
+                "title": "Obtenga la visión completa con el análisis de socios",
+                "paragraphs": [
+                    "El panel de análisis de socios muestra su inventario total con socios, el capital aportado por la empresa y por los socios, y la exposición de cada socio. También muestra cómo se reparte el valor por variedad, origen y concentración."
+                ]
+            },
+            {
+                "id": "locations",
+                "toc": "Ubicaciones del stock de socios",
+                "title": "Sepa dónde se encuentra el stock de sus socios",
+                "paragraphs": [
+                    "Organice las ubicaciones de stock como cámaras acorazadas, cámaras de socios o exposiciones. Los registros de almacén pueden mostrar la empresa, la ubicación, la persona de contacto y el estado, para que su equipo sepa dónde está el stock y a quién está asociado. Mantenga el stock en copropiedad a la vista junto a la relación con el socio correspondiente."
+                ]
+            },
+            {
+                "id": "exhibitions",
+                "toc": "Ferias",
+                "title": "Prepárese para las ferias",
+                "paragraphs": [
+                    "Cree registros de ferias con nombre, estado, ubicación, fechas, categorías y stock total. Personalice las columnas de la lista de ferias para que su equipo revise con más facilidad la información que necesita."
+                ]
+            }
+        ],
+        "faq": [
+            [
+                "¿Qué contactos comerciales puedo gestionar en Carat Logic?",
+                "Puede organizar registros de clientes, proveedores, brókeres y socios, con los datos de la empresa y de la persona de contacto."
+            ],
+            [
+                "¿Puedo dividir una piedra o un lote en varias piezas?",
+                "Sí. Divida cualquier diamante o gema en tantas partes como necesite, cada una con su propio ID de stock, peso en quilates, coste y precio de venta. Las partes se contrastan con el original para que no se pierda ningún quilate."
+            ],
+            [
+                "¿Puedo fusionar piedras en un solo registro?",
+                "Sí. Seleccione las piedras que desea combinar, asigne un nuevo ID de stock y el precio por quilate, y revise el resumen financiero antes de confirmar."
+            ],
+            [
+                "¿Existe un historial de divisiones y fusiones?",
+                "Sí. Cada división y fusión se registra con la piedra de origen, las nuevas piezas y los quilates restantes."
+            ],
+            [
+                "¿Cómo gestiona Carat Logic las piedras en copropiedad con socios?",
+                "Añada socios a una piedra y defina la participación y la aportación de capital de cada uno. La página de socios de la piedra muestra el coste total y la participación de cada socio, y el panel de análisis de socios muestra la exposición de cada socio en todo su inventario."
+            ]
+        ],
+        "cta": {
+            "title": "Descubra cómo Carat Logic puede apoyar las operaciones de su negocio"
+        }
+    }
+}

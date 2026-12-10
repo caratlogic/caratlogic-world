@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Onboarding van zakelijke contacten | Carat Logic",
+        "description": "Houd gegevens van klanten, leveranciers, makelaars en partners overzichtelijk bij en koppel elk zakelijk contact aan het juiste KYC-formulier. Carat Logic KYC ondersteunt de onboarding voor B2B-, B2C- en productieteams."
+    },
+    "title": "Onboarding van zakelijke contacten voor juwelen-, diamant- en edelsteenbedrijven",
+    "intro": "Houd gegevens van klanten, leveranciers, makelaars en partners overzichtelijk bij en koppel elk zakelijk contact aan het juiste KYC-formulier. Carat Logic KYC ondersteunt de onboarding voor B2B-, B2C- en productieteams.",
+    "sections": [
+        {
+            "toc": "Bestaande contacten vinden",
+            "title": "Zoek het bedrijf op voordat u een nieuw record toevoegt",
+            "body": "Zoek een bestaand contact op bedrijfsnaam en, waar nuttig, op contactpersoon of e-mailadres. Staat het bedrijf er al in, ga dan verder met dat record. Is het nieuw, kies dan Zakelijk contact toevoegen. Door eerst te zoeken voorkomt uw team dubbele records."
+        },
+        {
+            "toc": "Bedrijfs- en contactgegevens",
+            "title": "Bedrijfs- en contactgegevens samen bewaren",
+            "body": "Maak een bedrijfsrecord aan met de bedrijfsnaam en de gegevens van de persoon met wie uw team werkt, waaronder naam, primair e-mailadres en gsm-nummer. Voeg waar beschikbaar adres en website toe. Ook relevante bedrijfs- of commerciële informatie, zoals btw-gegevens en valuta, kan worden vastgelegd."
+        },
+        {
+            "toc": "Type contact en KYC-status",
+            "title": "Deel de relatie in en stel de KYC-status in",
+            "body": "Kies het type contact dat bij de relatie past, zoals klant, leverancier, makelaar of partner. Stel de juiste KYC-status in en voeg waar nuttig doorverwijzingsgegevens of notities toe. Zo heeft uw team context over de relatie en de voortgang van de onboarding."
+        },
+        {
+            "toc": "KYC-formulier toewijzen",
+            "title": "Koppel het contact aan het juiste KYC-formulier",
+            "body": "Wijs na het opslaan van het zakelijke contact het relevante gepubliceerde KYC-formulier en de versie toe. Bevestig de gegevens van de ontvanger en verstuur het formulier zo nodig per e-mail. In het contactrecord beheert uw team de relatie; het KYC-formulier verzamelt de informatie voor beoordeling."
+        },
+        {
+            "toc": "Indiening en beoordeling",
+            "title": "Van indiening naar beoordeling",
+            "body": "Zodra het contact het formulier indient, kan uw team de informatie beoordelen en opvolgen als er nog iets nodig is.",
+            "note": "Een contact opslaan of een formulier versturen rondt de KYC niet af; uw team beoordeelt de indiening voordat het een besluit vastlegt."
+        }
+    ],
+    "faq": [
+        [
+            "Wat is een zakelijk contact in Carat Logic KYC?",
+            "Een zakelijk contact is een record voor een bedrijf waarmee uw team werkt, samen met de gegevens van de persoon met wie u communiceert."
+        ],
+        [
+            "Welke zakelijke relaties kan ik vastleggen?",
+            "Carat Logic KYC ondersteunt contactrecords voor klanten, leveranciers, makelaars en partners."
+        ],
+        [
+            "Welke informatie kan een record van een zakelijk contact bevatten?",
+            "Een record kan bedrijfs- en contactpersoongegevens, het type contact en de KYC-status bevatten. Afhankelijk van uw werkwijze kan het ook adres, website, btw- of valutagegevens, aanvullende contactinformatie, doorverwijzingsgegevens en notities bevatten."
+        ],
+        [
+            "Moet ik controleren of een contact al bestaat voordat ik het toevoeg?",
+            "Ja. Zoek op bedrijfsnaam en, indien nuttig, op contactpersoon of e-mailadres. Gebruik het bestaande record wanneer u het juiste bedrijf vindt."
+        ],
+        [
+            "Rondt het opslaan van een zakelijk contact de KYC af?",
+            "Nee. Bij het opslaan wordt het contactrecord aangemaakt. De KYC gaat verder wanneer het contact het toegewezen formulier indient en uw team de informatie beoordeelt."
+        ]
+    ],
+    "ctaTitle": "Ontdek hoe Carat Logic KYC de onboarding van bedrijven ondersteunt"
+}

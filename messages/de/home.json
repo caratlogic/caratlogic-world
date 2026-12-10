@@ -1,0 +1,340 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamant-ERP und Bestandssoftware für den Handel",
+        "description": "Cloudbasierte Diamant-ERP-Software für Großhändler, Schmuckhersteller und Edelsteinhändler. Verwalten Sie Bestand, Memos, Verkäufe und WhatsApp – alles auf einer Plattform."
+    },
+    "hero": {
+        "pill": "Cloudbasierte Bestandssoftware für Diamanten & Edelsteine",
+        "title": "Diamant- und Edelsteinbestand, Verkauf & KYC.",
+        "titleMuted": "Alles an einem Ort.",
+        "lead": "Verfolgen Sie jeden Stein, verwalten Sie Memos und Aufträge, behalten Sie Zahlungen im Blick und binden Sie Kunden und Lieferanten mit <dark>anpassbaren KYC-Abläufen</dark> ein.",
+        "getStartedFree": "Kostenlos starten",
+        "dashboardAlt": "Carat Logic Dashboard Geschäftsübersicht mit Bestandswert, Memo-Volumen, Forderungen und Kapitalposition",
+        "phoneAlt": "Carat Logic Geschäftsübersicht auf dem Smartphone mit Nettovermögen, Kapitalposition und Partnerengagement",
+        "chips": {
+            "totalCost": "Eigenbestand zu Kosten",
+            "stockSummary": "{stock} Bestand · {carats} ct",
+            "outOnMemo": "In Memo",
+            "memos": "{count} Memos",
+            "invoicePaid": "Rechnung bezahlt",
+            "receivablesUpdated": "Forderungen aktualisiert"
+        }
+    },
+    "logos": {
+        "title": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns"
+    },
+    "platform": {
+        "pill": "Die Carat Logic Plattform",
+        "title": "Mehr Kontrolle über jeden Stein, jeden Verkauf und jede Zahlung.",
+        "lead": "Verfügbaren Bestand finden, Transaktionen verwalten, mit Käufern in Kontakt bleiben und Ihr Geschäft im Blick behalten – alles in Carat Logic.",
+        "cards": [
+            {
+                "title": "Den richtigen Stein schneller finden",
+                "desc": "Durchsuchen Sie Ihren Diamant- und Edelsteinbestand nach Spezifikationen, Zertifizierung und Verfügbarkeit. Verfolgen Sie Bestand über Standorte hinweg und haben Sie Preise stets zur Hand."
+            },
+            {
+                "title": "Verkäufe und Memos in Bewegung halten",
+                "desc": "Erstellen Sie Angebote, wenden Sie kundenspezifische Preise an und führen Sie Memos bis zur Rechnung. Automatische Hinweise erinnern Sie an fällige Memos."
+            },
+            {
+                "title": "Bestand mit Ihren Käufern teilen",
+                "desc": "Teilen Sie Ihren Live-Bestand über WhatsApp und Ihr Kundenportal. Steuern Sie die Sichtbarkeit von Preisen und behalten Sie das Nachfassen bei Kunden im Blick."
+            },
+            {
+                "title": "Wissen, was offen ist. Sehen, was sich lohnt.",
+                "desc": "Prüfen Sie Umsatz, offene Posten und Bestandswert im Dashboard. Verfolgen Sie die Rentabilität pro Stein und exportieren Sie Berichte für Ihre nächste Geschäftsentscheidung."
+            },
+            {
+                "title": "Daten schützen. Teamzugriff steuern.",
+                "desc": "Legen Sie mit Rollen und Berechtigungen fest, wer Ihre Geschäftsdaten sehen und ändern darf. Verschlüsselter Cloud-Speicher und automatische Backups schützen Ihre Daten."
+            }
+        ]
+    },
+    "section2": {
+        "title": "Schluss mit dem Hinterherlaufen bei Bestand, Memos und Zahlungen.",
+        "lead": "Carat Logic bringt Bestand, Geschäftskontakte und Transaktionen zusammen – so wissen Sie, was verfügbar ist, was in Memo ist und was offen ist.",
+        "steps": [
+            {
+                "title": "Bestand organisieren",
+                "text": "Halten Sie Steindaten, Preise und Verfügbarkeit geordnet, damit Sie finden, was ein Käufer braucht."
+            },
+            {
+                "title": "Kunden & Lieferanten einbinden",
+                "text": "Sammeln Sie Unternehmensangaben, KYC-Formulare und Nachweise und verfolgen Sie Prüfung und Genehmigung."
+            },
+            {
+                "title": "Memos verfolgen",
+                "text": "Sehen Sie, welche Steine in Memo sind, und verfolgen Sie ihren Status."
+            },
+            {
+                "title": "Aufträge & Verkäufe verwalten",
+                "text": "Halten Sie Aufträge und Verkäufe zusammen mit Bestand und Geschäftskontakten geordnet."
+            },
+            {
+                "title": "Sehen, was offen ist",
+                "text": "Behalten Sie Zahlungen, offene Rechnungen und wichtige Kennzahlen im Dashboard im Blick."
+            }
+        ],
+        "cards": {
+            "inventory": "Bestand",
+            "available": "Verfügbar",
+            "kycReview": "KYC-Prüfung",
+            "open": "{count} offen",
+            "customer": "Kunde",
+            "supplier": "Lieferant",
+            "documents": "Dokumente",
+            "memos": "Memos",
+            "outOnMemo": "In Memo",
+            "stones": "{count} Steine · {carats} ct",
+            "out": "Draußen",
+            "dueSoon": "Bald fällig",
+            "orders": "Aufträge & Verkäufe",
+            "thisWeek": "Diese Woche",
+            "shipped": "Versandt",
+            "packed": "Verpackt",
+            "confirmed": "Bestätigt",
+            "receivables": "Forderungen",
+            "paid": "Bezahlt",
+            "outstanding": "Offen",
+            "overdue": "Überfällig"
+        },
+        "benefits": [
+            {
+                "title": "Bereit, wenn Käufer fragen",
+                "text": "Finden Sie verfügbare Steine und ihre Angaben, sobald eine Anfrage eingeht."
+            },
+            {
+                "title": "Memos unter Kontrolle",
+                "text": "Wissen, was in Memo ist und welche Transaktionen Ihre Aufmerksamkeit brauchen."
+            },
+            {
+                "title": "Offene Zahlungen im Blick",
+                "text": "Sehen Sie, was bezahlt und was noch offen ist, während Sie Ihren nächsten Schritt planen."
+            }
+        ]
+    },
+    "products": {
+        "inventory": {
+            "title": "Bestand, Memos und Verkäufe an einem Ort verwalten.",
+            "intro": "Halten Sie Diamant- und Edelsteindaten, Geschäftskontakte und Transaktionen geordnet – mit klarem Blick auf Ihren Bestand und offene Zahlungen.",
+            "features": [
+                {
+                    "title": "Wissen, was verkaufsbereit ist",
+                    "desc": "Steindaten, Preise und Bestandsstatus an einem Ort. Prüfen Sie bei einer Käuferanfrage, was verfügbar, in Memo oder verkauft ist."
+                },
+                {
+                    "title": "Memos und Aufträge geordnet halten",
+                    "desc": "Verfolgen Sie Steine in Memo, verwalten Sie Aufträge und Verkäufe und haben Sie Kunden- und Lieferantendaten stets zur Hand."
+                },
+                {
+                    "title": "Sehen, wo Ihr Geld steht",
+                    "desc": "Behalten Sie Rechnungen, Zahlungen und offene Posten im Blick. Prüfen Sie im Geschäfts-Dashboard Bestandswert, Forderungen und Verbindlichkeiten."
+                }
+            ]
+        },
+        "kyc": {
+            "title": "KYC von der ersten Anfrage bis zur Genehmigung.",
+            "intro": "Erstellen Sie Formulare, sammeln Sie Dokumente und begleiten Sie das Onboarding von Kunden und Lieferanten durch Prüfung, Genehmigung und Erneuerung.",
+            "features": [
+                {
+                    "title": "Formulare nach Ihren Anforderungen",
+                    "desc": "Erstellen Sie eigene, mehrseitige KYC-Formulare mit den Feldern und Dokumentanforderungen, die Ihr Unternehmen braucht. Verwalten Sie veröffentlichte Versionen, wenn sich Ihre Anforderungen ändern."
+                },
+                {
+                    "title": "Formulare senden, Dokumente sammeln",
+                    "desc": "Weisen Sie Geschäftskontakten Formulare zu und senden Sie E-Mail-Einladungen. Kontakte bestätigen ihren Zugang, ergänzen ihre Angaben, laden Dokumente hoch und setzen gespeicherte Formulare später fort."
+                },
+                {
+                    "title": "Prüfungen und Erneuerungen in Bewegung halten",
+                    "desc": "Begleiten Sie jede Einreichung durch Ihren Prüf- und Genehmigungsablauf. Erinnerungen helfen beim Nachfassen unvollständiger Formulare und beim Verfolgen von Erneuerungsanfragen."
+                }
+            ]
+        },
+        "screensLabel": "Bestandsansichten",
+        "slides": {
+            "overview": "Geschäftsübersicht",
+            "overviewShort": "Übersicht",
+            "overviewAlt": "Carat Logic Dashboard Geschäftsübersicht",
+            "gem": "Edelsteinbestand",
+            "gemShort": "Edelsteine",
+            "gemAlt": "Carat Logic Ansicht Edelsteinbestand mit Edelsteinen nach Form, Edelsteinart, Karat und Bestandsart",
+            "diamond": "Diamantbestand",
+            "diamondShort": "Diamanten",
+            "diamondAlt": "Carat Logic Ansicht Diamantbestand mit natürlichen Diamanten nach Form, Farbe, Bestandsart und Status"
+        },
+        "callouts": {
+            "stockValue": "Bestandswert zu Kosten",
+            "stockOnMemo": "Bestand in Memo",
+            "outstanding": "Offene Posten"
+        },
+        "kycScreen": {
+            "newForm": "+ Neues Formular",
+            "newShort": "+ Neu",
+            "renewals": "Erneuerungen",
+            "contactsCount": "{count} Geschäftskontakte",
+            "colContact": "Geschäftskontakt",
+            "colType": "Art",
+            "colForm": "Formular",
+            "colStatus": "Status",
+            "customer": "Kunde",
+            "supplier": "Lieferant",
+            "invited": "Eingeladen",
+            "reminderSent": "Erinnert",
+            "uploadDocs": "Dokumente hochladen",
+            "pageOf": "Seite {page} von {total}",
+            "businessRegistration": "Handelsregisterauszug",
+            "ownerId": "Ausweis des Inhabers",
+            "bankLetter": "Bankreferenzschreiben",
+            "pending": "Ausstehend"
+        }
+    },
+    "integrations": {
+        "title": "Ihre Marktplätze und E-Rechnungen. In beide Richtungen verbunden.",
+        "lead": "Senden Sie Daten aus Carat Logic Inventory und empfangen Sie sie zurück. Teilen Sie Bestand und Rechnungen mit Marktplätzen und E-Rechnungsnetzwerken und übernehmen Sie Updates und eingehende E-Rechnungen direkt in Ihren Ablauf.",
+        "extra": {
+            "moreMarketplaces": {
+                "label": "Weitere Marktplätze",
+                "labelShort": "Weitere",
+                "title": "Weitere Marktplätze",
+                "category": "Diamantmarktplatz",
+                "desc": "Sie handeln auf einem anderen Marktplatz? Sagen Sie uns, auf welchem – wir besprechen die Anbindung in Ihrer Demo."
+            },
+            "requestConnection": {
+                "label": "Anbindung anfragen",
+                "labelShort": "Anfragen",
+                "title": "Anbindung anfragen",
+                "category": "E-Rechnung",
+                "desc": "Sie brauchen ein anderes E-Rechnungs- oder Abrechnungssystem? Sagen Sie uns, welche Anbindungen für Ihr Unternehmen wichtig sind."
+            }
+        },
+        "nodeAria": "Integration {name}",
+        "nodeDetailsAria": "Details zur Integration {name}",
+        "popAriaRequest": "{title}: Bedarf mitteilen",
+        "popAriaDetails": "{title}: Details ansehen",
+        "ctaRequest": "Bedarf mitteilen",
+        "ctaDetails": "Details ansehen",
+        "tapHint": "Tippen Sie auf eine Anbindung, um Details zu sehen"
+    },
+    "pricing": {
+        "title": "Einfache Preise.",
+        "titleMuted": "Wählen Sie, was Ihr Unternehmen braucht.",
+        "lead": "Jedes Paket enthält ein Bestandsmodul und 1 kostenlosen API-Schlüssel. Weitere Module für €50, zusätzliche API-Schlüssel und Benutzer für je €25 pro Monat.",
+        "perMonth": "/ Monat",
+        "users": "{count, plural, =1 {1 aktiver Benutzer} other {Bis zu # aktive Benutzer}}",
+        "choosePackage": "Paket wählen",
+        "plans": [
+            {
+                "name": "Standard-Paket",
+                "short": "Standard",
+                "desc": "Für einen einzelnen Benutzer, der Diamant- oder Edelsteinbestand verwaltet.",
+                "features": [
+                    "1 Bestandsmodul Ihrer Wahl",
+                    "1 aktiver Benutzer",
+                    "2 Bilder und 1 Video pro Stein (bis 50 MB)",
+                    "1 kostenloser API-Schlüssel",
+                    "Alle 17 Plattformfunktionen",
+                    "Eigene Rollen und Berechtigungen",
+                    "Unbegrenzt Steine und Dokumente"
+                ]
+            },
+            {
+                "name": "Premium-Paket",
+                "short": "Premium",
+                "desc": "Für Teams, die mehr Benutzer für ein Bestandsmodul brauchen.",
+                "features": [
+                    "1 Bestandsmodul Ihrer Wahl",
+                    "Bis zu 3 aktive Benutzer",
+                    "5 Bilder und 2 Videos pro Stein (je bis 50 MB)",
+                    "1 kostenloser API-Schlüssel",
+                    "Alle 17 Plattformfunktionen",
+                    "Eigene Rollen und Berechtigungen",
+                    "Unbegrenzt Steine und Dokumente"
+                ]
+            },
+            {
+                "name": "Enterprise-Paket",
+                "short": "Enterprise",
+                "tag": "Meiste Benutzer & Medien",
+                "desc": "Für größere Teams, die die meisten Benutzer und Medien pro Stein brauchen.",
+                "features": [
+                    "1 Bestandsmodul Ihrer Wahl",
+                    "Bis zu 5 aktive Benutzer",
+                    "10 Bilder und 5 Videos pro Stein (je bis 100 MB)",
+                    "1 kostenloser API-Schlüssel",
+                    "Alle 17 Plattformfunktionen",
+                    "Unbegrenzt Steine und Dokumente"
+                ]
+            }
+        ],
+        "addonsTitle": "Erweiterungen für jedes Paket",
+        "addons": [
+            {
+                "name": "Zusätzliches Bestandsmodul",
+                "desc": "Jedes Paket enthält ein Bestandsmodul. Jedes weitere Modul kostet €50 pro Modul und Monat."
+            },
+            {
+                "name": "Zusätzlicher API-Schlüssel",
+                "desc": "Jedes Paket enthält 1 kostenlosen API-Schlüssel. Jeder weitere API-Schlüssel kostet €25 pro Schlüssel und Monat."
+            },
+            {
+                "name": "Zusätzlicher Benutzer",
+                "desc": "Sie brauchen mehr Benutzer, als Ihr Paket enthält? Jeder weitere aktive Benutzer kostet €25 pro Benutzer und Monat."
+            },
+            {
+                "name": "KYC-Anwendung",
+                "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €50 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen."
+            }
+        ],
+        "modulesLabel": "Verfügbare Bestandsmodule",
+        "modules": [
+            "Edelsteinbestand",
+            "Bestand natürliche Diamanten",
+            "Bestand Labordiamanten"
+        ],
+        "unlimited": {
+            "title": "Unbegrenzt Steine und Dokumente in jedem Paket.",
+            "text": "Wählen Sie Ihr Paket nach Benutzerzahl und Onboarding-Werkzeugen und ergänzen Sie dann die Bestandsmodule, API-Schlüssel und Benutzer, die Ihr Unternehmen braucht."
+        },
+        "help": {
+            "title": "Hilfe bei der Auswahl?",
+            "text": "Sagen Sie uns, womit Sie handeln, wie viele Benutzer Zugang brauchen und ob Sie KYC benötigen. In einer Produktdemo finden wir das passende Paket für Ihr Unternehmen."
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Häufig gestellte Fragen",
+        "lead": "Antworten zur Diamantbestandssoftware von Carat Logic, zu KYC für Kunden und Lieferanten, Integrationen und Preisen.",
+        "helpTitle": "Eine Frage zu Ihrem Unternehmen?",
+        "helpText": "Sehen Sie in einer Produktdemo die Abläufe, die für Ihr Team wichtig sind.",
+        "items": [
+            [
+                "Was ist Carat Logic und für wen ist es gedacht?",
+                "Carat Logic bietet Bestandsverwaltungs- und KYC-Software für Diamanten- und Edelsteinunternehmen. Händler, Großhändler und Handelsteams organisieren damit ihren Bestand, verwalten Memos und Verkäufe, behalten Zahlungen im Blick und wickeln das Onboarding von Kunden und Lieferanten ab."
+            ],
+            [
+                "Was ist der Unterschied zwischen Carat Logic Inventory und Carat Logic KYC?",
+                "Carat Logic Inventory verwaltet Steindaten, Preise, Verfügbarkeit, Memos, Aufträge und Zahlungen. Carat Logic KYC verwaltet Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen. KYC ist eine separate Erweiterung, die für jedes Paket für €50 pro Monat verfügbar ist."
+            ],
+            [
+                "Kann ich Steine in Memo und offene Zahlungen verfolgen?",
+                "Ja. Mit Carat Logic Inventory verfolgen Sie Steine in Memo, behalten ihren Status im Blick und verwalten zugehörige Aufträge und Rechnungen. Außerdem prüfen Sie Zahlungen und offene Posten, um zu sehen, welche Transaktionen Aufmerksamkeit brauchen."
+            ],
+            [
+                "Kann ich KYC-Formulare für Kunden und Lieferanten anpassen?",
+                "Ja. Erstellen Sie mehrseitige KYC-Formulare mit den Feldern und Dokumentanforderungen, die Ihr Unternehmen braucht. Weisen Sie veröffentlichte Formulare Geschäftskontakten zu, senden Sie E-Mail-Einladungen und verfolgen Sie Einreichungen durch Prüfung und Genehmigung. Kontakte können ihren Fortschritt speichern und das Formular später abschließen."
+            ],
+            [
+                "Welche Marktplatz- und E-Rechnungs-Integrationen bietet Carat Logic?",
+                "Carat Logic bietet Anbindungen an Rapaport Trade / RapNet, VDB, Nivoda und IDEX sowie Integrationen für Peppol und die indische GST-E-Rechnung. In Ihrer Demo besprechen wir die benötigten Anbindungen, was jede abdeckt und welche Einrichtung Ihr Unternehmen braucht."
+            ],
+            [
+                "Was kostet Carat Logic und welches Paket sollte ich wählen?",
+                "Jedes Paket enthält ein Bestandsmodul Ihrer Wahl (Edelsteine, natürliche Diamanten oder Labordiamanten), alle 17 Plattformfunktionen, 1 kostenlosen API-Schlüssel sowie unbegrenzt Steine und Dokumente. Standard kostet €150 pro Monat für 1 aktiven Benutzer, mit 2 Bildern und 1 Video (bis 50 MB) pro Stein. Premium kostet €200 pro Monat für bis zu 3 aktive Benutzer, mit 5 Bildern und 2 Videos (je bis 50 MB) pro Stein. Enterprise kostet €250 pro Monat für bis zu 5 aktive Benutzer, mit 10 Bildern und 5 Videos (je bis 100 MB) pro Stein. Die KYC-Anwendung ist eine Erweiterung für €50 pro Monat mit einem Tarif für jedes Paket. Weitere Bestandsmodule kosten je €50 pro Monat, zusätzliche API-Schlüssel und Benutzer je €25 pro Monat."
+            ],
+            [
+                "Kann ich Carat Logic vor der Paketwahl ansehen?",
+                "Ja. Buchen Sie eine Demo für Inventory, KYC oder beides. Sagen Sie uns, womit Sie handeln, wie viele Personen Zugang brauchen und welche Integrationen für Ihr Unternehmen wichtig sind – so konzentriert sich die Vorführung auf Ihre Anforderungen."
+            ]
+        ]
+    }
+}

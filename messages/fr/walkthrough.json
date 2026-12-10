@@ -1,0 +1,114 @@
+{
+    "meta": {
+        "title": "Visite guidée du produit | Carat Logic",
+        "description": "Un rapide tour d’horizon de tout ce que Carat Logic apporte aux entreprises du diamant, des pierres précieuses et de la bijouterie, fonctionnalité par fonctionnalité. Lisez une courte présentation, puis voyez-la en action."
+    },
+    "hero": {
+        "pill": "{count} courtes vidéos",
+        "title": "Visite guidée de Carat Logic",
+        "lead": "Un rapide tour d’horizon de tout ce que Carat Logic apporte aux entreprises du diamant, des pierres précieuses et de la bijouterie, fonctionnalité par fonctionnalité. Lisez une courte présentation, puis voyez-la en action."
+    },
+    "chaptersNav": "Chapitres de la visite guidée",
+    "chapters": {
+        "inventory": {
+            "nav": "Inventaire",
+            "kicker": "01 · Inventaire",
+            "title": "Inventaire de pierres précieuses et de diamants",
+            "text": "Gérez chaque diamant, pierre précieuse et lot dans un seul inventaire, avec ses caractéristiques, certificats, prix, images et emplacement. Recherchez et filtrez selon les critères demandés par les acheteurs, et voyez d’un coup d’œil ce qui est en stock, en mémo ou vendu.",
+            "points": [
+                "Diamants naturels et de laboratoire, pierres de couleur et lots",
+                "Certificats, prix et images pour chaque pierre",
+                "Emplacements de stock, étiquettes code-barres et inventaires physiques"
+            ],
+            "link": "Découvrir Carat Logic Inventory"
+        },
+        "memo": {
+            "nav": "Mémo",
+            "kicker": "02 · Mémo",
+            "title": "Mémo sortant, Mémo entrant et Réservation",
+            "text": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. Suivez les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, jusqu’à leur retour ou leur vente.",
+            "points": [
+                "Confiez des pierres en mémo, même une partie d’un lot",
+                "Enregistrez les retours complets ou partiels, ou convertissez un mémo en facture",
+                "Recevez la marchandise de vos fournisseurs en mémo et réservez des pierres pour vos clients"
+            ],
+            "link": "Voir le mémo sur la page Inventory"
+        },
+        "layouts": {
+            "nav": "Compositions",
+            "kicker": "03 · Compositions",
+            "title": "Compositions pour vos pièces et sélections clients",
+            "text": "Assemblez les pierres de votre inventaire en collier, bracelet ou sélection pour un client. Chaque composition affiche son image, chacune de ses pierres et sa valeur totale, et se partage en un clic.",
+            "points": [
+                "Créez des compositions directement depuis l’inventaire",
+                "Une pierre peut figurer dans plusieurs compositions",
+                "Partagez une vue publique par lien ou WhatsApp, ou imprimez un code QR"
+            ],
+            "link": "Découvrir les compositions"
+        },
+        "split": {
+            "nav": "Division, fusion et partenaires",
+            "kicker": "04 · Division, fusion et partenaires",
+            "title": "Division, fusion et stock partenaire",
+            "text": "Divisez une pierre ou un lot en parties dotées de leurs propres identifiants de stock et prix, ou fusionnez des pierres en une seule, sans perdre un carat. Pour les pierres en copropriété, enregistrez la part et l’apport en capital de chaque partenaire.",
+            "points": [
+                "Division et fusion au carat près",
+                "Un historique complet de chaque division et fusion",
+                "Parts, apports et analyses des partenaires"
+            ],
+            "link": "Découvrir Contacts professionnels et partenaires"
+        },
+        "invoicing": {
+            "nav": "Facturation",
+            "kicker": "05 · Facturation",
+            "title": "La facturation sans tableur",
+            "text": "Choisissez un client, définissez la devise, ajoutez des pierres depuis une liste, un mémo ou un scan de code-barres, et laissez Carat Logic calculer taxes, remises et totaux. Suivez ensuite chaque facture et envoyez un PDF à vos couleurs.",
+            "points": [
+                "Toutes devises et taux de change",
+                "Vendez une partie d’un lot, prix calculé automatiquement",
+                "Solde dû et statut sur chaque facture"
+            ],
+            "link": "Découvrir Facturation et transactions"
+        },
+        "transactions": {
+            "nav": "Transactions",
+            "kicker": "06 · Transactions",
+            "title": "Devis, factures pro forma, notes de crédit et de débit",
+            "text": "Les devis et factures pro forma précèdent la vente. Les notes de crédit et de débit la suivent. Chaque document reste lié à la facture à laquelle il se rapporte.",
+            "points": [
+                "Devis envoyés aux clients par e-mail",
+                "Factures pro forma converties en factures définitives",
+                "Notes de crédit pour les retours, notes de débit pour les commissions de courtage"
+            ],
+            "link": "Découvrir Facturation et transactions"
+        },
+        "customisations": {
+            "nav": "Personnalisations",
+            "kicker": "07 · Personnalisations",
+            "title": "Des paramètres adaptés à votre activité",
+            "text": "Adaptez Carat Logic à votre façon de travailler : vos données de référence pour pierres précieuses et diamants, mises en page d’étiquettes, numérotation des documents, modèles par région, colonnes d’export, modèles d’e-mails et journal d’audit.",
+            "points": [
+                "Données de référence pierres précieuses et diamants",
+                "Étiquettes code-barres, numérotation et modèles de documents",
+                "Colonnes d’export, modèles d’e-mails et journal d’audit"
+            ],
+            "link": "Découvrir les personnalisations"
+        },
+        "kyc": {
+            "nav": "KYC",
+            "kicker": "08 · KYC",
+            "title": "Carat Logic KYC",
+            "text": "Créez un formulaire KYC, envoyez-le à un client ou un fournisseur, collectez ses documents et examinez le dossier jusqu’à la vérification du contact professionnel.",
+            "points": [
+                "Formulaires KYC personnalisés",
+                "Entrée en relation et collecte de documents",
+                "Revue et suivi des statuts"
+            ],
+            "link": "Découvrir Carat Logic KYC"
+        }
+    },
+    "closing": {
+        "title": "Découvrez Carat Logic avec votre propre stock",
+        "text": "Réservez une démo : nous vous présenterons les fonctionnalités les plus utiles pour votre activité."
+    }
+}

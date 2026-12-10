@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "title": "Productieopvolging voor diamanten en edelstenen | Carat Logic",
+        "description": "Beheer elke productielot van de ontvangst van ruwe stenen via bewerking, kwaliteitscontroles en certificering. Carat Logic helpt diamant- en edelsteenteams het lopende werk op te volgen, het rendement te bewaken en afgewerkte stenen naar de voorraad over te brengen."
+    },
+    "doc": {
+        "key": "mfg",
+        "title": "Volg de productie van diamanten en edelstenen van ruw tot gepolijst",
+        "intro": "Beheer elke productielot van de ontvangst van ruwe stenen via bewerking, kwaliteitscontroles en certificering. Carat Logic helpt diamant- en edelsteenteams het lopende werk op te volgen, het rendement te bewaken en afgewerkte stenen naar de voorraad over te brengen.",
+        "sections": [
+            {
+                "id": "overview",
+                "toc": "Productie in één overzicht",
+                "title": "Uw productie in één overzicht",
+                "paragraphs": [
+                    "Zie op één dashboard de actieve lots, de karaten in productie, het geregistreerde karaatverlies en de lots die klaar zijn voor de voorraad. Zoek op ruwnummer, leverancier of herkomst en filter vervolgens op fase om het werk te vinden dat uw team moet nakijken.",
+                    "Met eigen velden legt u de lotinformatie vast die voor uw werkwijze belangrijk is. Bewaar ruwe gegevens en productie-updates samen terwijl elk lot het proces doorloopt."
+                ]
+            },
+            {
+                "id": "lots",
+                "toc": "Elk lot opvolgen",
+                "title": "Volg elk lot van ruw tot gepolijst",
+                "paragraphs": [
+                    "Volg het productietraject via ontvangst van het ruw, sorteren, voorvormen of zagen, slijpen, behandeling, polijsten, graderen en kwaliteitscontrole, certificering en afgewerkte voorraad.",
+                    "Registreer per fase de betrokken medewerkers, onderaannemers of machines, samen met de doorlooptijd, bewerkingskosten en relevante productienotities. Zo ziet uw team duidelijker waar elk lot staat en welk werk nog moet gebeuren."
+                ]
+            },
+            {
+                "id": "yield",
+                "toc": "Rendement, verlies en kosten",
+                "title": "Inzicht in rendement, verlies en productiekosten",
+                "paragraphs": [
+                    "Vergelijk de ruwe input met de gepolijste output om het rendement en het gewichtsverlies van een lot te begrijpen. Bewaar de bewerkingskosten bij het productierecord, zodat teams de kosten van afgewerkte stenen kunnen nakijken en de volledige productiekostprijs bijhouden wanneer de goederen klaar zijn voor de voorraad."
+                ]
+            },
+            {
+                "id": "workflows",
+                "toc": "Werkwijzen voor diamanten en edelstenen",
+                "title": "Beheer werkwijzen voor diamanten en edelstenen",
+                "paragraphs": [
+                    "Gebruik Carat Logic om de productie van zowel diamanten als edelstenen op te volgen. Leg de gegevens vast die relevant zijn voor elk type ruw en zijn bewerkingstraject, en houd de voortgang van lots overzichtelijk in een consistente werkwijze."
+                ]
+            },
+            {
+                "id": "finished",
+                "toc": "Afgewerkte stenen naar voorraad",
+                "title": "Breng afgewerkte stenen over naar de voorraad",
+                "paragraphs": [
+                    "Is de productie afgerond, breng de resulterende stenen dan met hun productiegegevens en kosten over naar de actieve diamant- of edelsteenvoorraad. Zo sluiten de productierecords aan op de voorraad die teams daarna beheren."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Voorbeeld",
+            "title": "Van ruwe partij tot afgewerkte voorraad",
+            "text": "Een team ontvangt een ruwe partij edelstenen en registreert het karaatgewicht, het aantal stuks, de herkomst en de aankoopgegevens. Terwijl de partij wordt gesorteerd, geslepen, gepolijst en gecontroleerd, werkt het team de fase en de productiegegevens bij. Zodra de stenen klaar zijn, controleert het team de output en het geregistreerde verlies, vult het waar nodig de certificeringsgegevens aan en brengt het de afgewerkte stenen over naar de edelsteenvoorraad."
+        },
+        "faq": [
+            [
+                "Wat is productieopvolging van ruw tot gepolijst?",
+                "Opvolging van ruw tot gepolijst volgt een lot diamanten of edelstenen vanaf de ontvangst via de productiefasen en kwaliteitscontroles tot de afgewerkte voorraad. Teams zien zo de voortgang, productiegegevens en output van een lot in één werkwijze."
+            ],
+            [
+                "Welke productiefasen kan Carat Logic opvolgen?",
+                "Carat Logic kan ontvangst van het ruw, sorteren, voorvormen of zagen, slijpen, behandeling, polijsten, graderen en kwaliteitscontrole, certificering en afgewerkte voorraad opvolgen."
+            ],
+            [
+                "Kan ik de productie van diamanten én edelstenen opvolgen?",
+                "Ja. Carat Logic ondersteunt productiewerkwijzen voor zowel diamanten als edelstenen, met velden waarin teams de relevante lot- en productiegegevens kunnen vastleggen."
+            ],
+            [
+                "Hoe bewaak ik rendement en karaatverlies?",
+                "Registreer de ruwe input en de gepolijste output van een lot om het rendement en het gewichtsverlies te bekijken. Carat Logic toont ook het totale karaatverlies en de karaten in productie op het productiedashboard."
+            ],
+            [
+                "Kunnen afgewerkte stenen naar de voorraad worden overgebracht?",
+                "Ja. Afgewerkte stenen kunnen met hun productiegegevens en volledige productiekostprijs naar de actieve diamant- of edelsteenvoorraad worden overgebracht."
+            ]
+        ]
+    }
+}

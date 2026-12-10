@@ -1,0 +1,813 @@
+{
+    "index": {
+        "meta": {
+            "title": "Integrationen: Diamantmarktplätze und E-Rechnung | Carat Logic",
+            "description": "Verbinden Sie Carat Logic Inventory mit Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF und GST-E-Rechnung. Senden Sie Bestand und Rechnungen hinaus und übernehmen Sie Updates zurück."
+        },
+        "kicker": "Integrationen",
+        "title": "Carat Logic mit Ihren Marktplätzen und der E-Rechnung verbinden",
+        "lead": "Senden Sie Daten aus Carat Logic Inventory und empfangen Sie sie zurück. Teilen Sie Bestand und Rechnungen mit Marktplätzen und E-Rechnungsnetzwerken und übernehmen Sie Updates und eingehende E-Rechnungen direkt in Ihren Ablauf.",
+        "groups": {
+            "marketplace": {
+                "kicker": "Diamantmarktplätze",
+                "title": "Bestand dort teilen, wo Käufer suchen",
+                "intro": "Senden Sie Bestand an die Marktplätze, auf denen Sie handeln, und übernehmen Sie deren Updates zurück in Ihren Carat Logic Bestand."
+            },
+            "e-invoicing": {
+                "kicker": "E-Rechnung",
+                "title": "E-Rechnungen mit Ihren Handelspartnern austauschen",
+                "intro": "Senden Sie strukturierte E-Rechnungen über nationale und grenzüberschreitende Netzwerke und empfangen Sie eingehende Rechnungen direkt in Carat Logic."
+            }
+        },
+        "cardLabel": "Integration {name}",
+        "viewIntegration": "Integration ansehen",
+        "request": {
+            "title": "Eine andere Anbindung nötig?",
+            "desc": "Sie handeln auf einem anderen Marktplatz oder nutzen ein anderes E-Rechnungs- oder Abrechnungssystem? Sagen Sie uns, welche Anbindungen für Ihr Unternehmen wichtig sind.",
+            "button": "Anbindung anfragen"
+        },
+        "ctaTitle": "Sehen Sie, wie diese Integrationen zu Ihrem Ablauf passen"
+    },
+    "rapnet": {
+        "meta": {
+            "title": "Integration Rapaport Trade (RapNet) | Carat Logic",
+            "description": "Verwalten Sie Ihren Bestand an natürlichen Diamanten in Carat Logic und verbinden Sie ihn mit Ihrem Marktplatz-Ablauf bei Rapaport Trade (ehemals RapNet). Senden Sie Bestand an den Marktplatz und übernehmen Sie Marktplatz-Updates zurück in Carat Logic."
+        },
+        "doc": {
+            "key": "int-rapaport-trade-rapnet",
+            "title": "Carat Logic mit Rapaport Trade verbinden",
+            "intro": "Verwalten Sie Ihren Bestand an natürlichen Diamanten in Carat Logic und verbinden Sie ihn mit Ihrem Marktplatz-Ablauf bei Rapaport Trade (ehemals RapNet). Senden Sie Bestand an den Marktplatz und übernehmen Sie Marktplatz-Updates zurück in Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Marktplatz-Ablauf und Bestand verbunden halten",
+                    "paragraphs": [
+                        "Laufen Bestand und Marktplatzaktivität in getrennten Abläufen, prüfen Teams Informationen oft an mehreren Stellen. Carat Logic verbindet Ihren Bestand an natürlichen Diamanten mit Rapaport Trade, sodass Ihr Team Bestand und Marktplatzaktivität in seinem Bestandsablauf verwaltet."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Bestand an Rapaport Trade senden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verbinden Sie Ihren Carat Logic Bestand mit Ihrem Marktplatz-Ablauf bei Rapaport Trade. Ihr Team verwaltet den Diamantbestand in Carat Logic und sendet Bestand von dort an den Marktplatz."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Marktplatz-Updates zurück in Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Halten Sie Marktplatzaktivität mit Ihren Bestandsdaten verknüpft. Updates von Rapaport Trade fließen zurück in Carat Logic und geben Ihrem Team einen klareren Überblick über den Bestand im gesamten Ablauf."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Rap-Preise direkt beim Bestand prüfen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Für Teams, die Rapaport Trade nutzen, bietet Carat Logic außerdem die Abfrage der Rap-Preisliste und berechnet den Back % eines Diamanten – den Ab- oder Aufschlag gegenüber Rap – sowie seinen Gesamtwert. So hat Ihr Team Preiskontext, wenn es Bestand prüft oder einen Preis für einen Käufer kalkuliert."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Diamantbestand in Carat Logic verwalten.",
+                                    "text": "Führen Sie Ihren Bestand an natürlichen Diamanten und dessen Daten in Ihrem Bestandsablauf."
+                                },
+                                {
+                                    "strong": "Marktplatz-Ablauf verbinden.",
+                                    "text": "Richten Sie die Anbindung an Rapaport Trade gemeinsam mit dem Carat Logic Team ein."
+                                },
+                                {
+                                    "strong": "Bestand senden, Updates empfangen.",
+                                    "text": "Teilen Sie Bestand mit Rapaport Trade und übernehmen Sie Marktplatz-Updates zurück in Carat Logic."
+                                },
+                                {
+                                    "strong": "Bestand und Preiskontext prüfen.",
+                                    "text": "Nutzen Sie Rap-Preisabfrage und Bewertungsangaben bei der Prüfung Ihres Bestands."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Diamantunternehmen, die Rapaport Trade nutzen",
+                    "paragraphs": [
+                        "Die Integration richtet sich an Diamantenhändler, Lieferanten und Hersteller, die ihren Bestand an natürlichen Diamanten in Carat Logic verwalten und über Rapaport Trade mit Käufern und Verkäufern am Marktplatz in Kontakt treten.",
+                        "Halten Sie Bestandsverwaltung und Marktplatzaktivität verknüpft, während Ihr Team Diamanten beschafft, bepreist und verkauft."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Sind RapNet und Rapaport Trade dasselbe?",
+                    "Ja. RapNet firmiert offiziell unter dem Namen Rapaport Trade. Die Handels- und Beschaffungsfunktionen des Marktplatzes bestehen unter der neuen Marke fort."
+                ],
+                [
+                    "Was leistet die Integration mit Carat Logic?",
+                    "Carat Logic sendet Bestand an Rapaport Trade und übernimmt Marktplatz-Updates zurück in Carat Logic."
+                ],
+                [
+                    "Kann ich Rap-Preise in Carat Logic prüfen?",
+                    "Ja. Carat Logic bietet die Abfrage der Rap-Preisliste und berechnet Back % und Gesamtwert für Ihren Diamantbestand."
+                ],
+                [
+                    "Ist diese Integration für natürliche Diamanten gedacht?",
+                    "Diese Integrationsseite betrifft Marktplatz-Abläufe für natürliche Diamanten. Rapaport Trade beschreibt seine Plattform als auf die Naturdiamantenbranche ausgerichtet."
+                ],
+                [
+                    "Wie verbinde ich mein Konto?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Bestandsablauf und die Einrichtungsvoraussetzungen für Ihr Rapaport Trade Konto zu besprechen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "vdb": {
+        "meta": {
+            "title": "VDB-Marktplatzintegration für Ihren Bestand | Carat Logic",
+            "description": "Teilen Sie Bestand mit VDB und erhalten Sie Marktplatzaktivitäten zurück in Ihren Carat Logic Bestand. Halten Sie Bestand und Marktplatz-Ablauf verbunden, während Ihr Team Bestand listet und verwaltet."
+        },
+        "doc": {
+            "key": "int-vdb",
+            "title": "Carat Logic mit VDB verbinden",
+            "intro": "Teilen Sie Bestand mit VDB und erhalten Sie Marktplatzaktivitäten zurück in Ihren Carat Logic Bestand. Halten Sie Bestand und Marktplatz-Ablauf verbunden, während Ihr Team Bestand listet und verwaltet.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Marktplatzaktivität mit Ihrem Bestand verbunden halten",
+                    "paragraphs": [
+                        "Teilt Ihr Team Bestand über VDB, ist es hilfreich, die Marktplatzaktivität mit den Bestandsdaten zu verknüpfen, die Ihr Team verwaltet. Carat Logic verbindet beide Abläufe: Bestand wird mit VDB geteilt, und Marktplatzaktivität fließt zurück in Ihren Bestand."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die VDB-Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Bestand mit VDB teilen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verbinden Sie Ihren Carat Logic Bestand mit Ihrem VDB-Marktplatz-Ablauf. Teilen Sie Bestand aus Carat Logic mit VDB als Teil des Prozesses, mit dem Ihr Team Bestand listet."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Marktplatzaktivität im Bestand empfangen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Übernehmen Sie Marktplatzaktivität zurück in Ihren Carat Logic Bestandsablauf. Ihr Team prüft Updates direkt neben den Bestandsdaten, die es verwaltet."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Bestandsabläufe zusammenhalten"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic bietet Ihrem Team einen Ort für die Verwaltung von Diamant- und Edelsteinbestand. Die Anbindung an VDB verknüpft diesen Bestandsablauf mit der Marktplatzaktivität."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert die Anbindung",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Bestand in Carat Logic verwalten.",
+                                    "text": "Führen Sie Bestandsdaten in dem System, mit dem Ihr Team den Bestand verwaltet."
+                                },
+                                {
+                                    "strong": "Bestand mit VDB teilen.",
+                                    "text": "Verbinden Sie Ihren Carat Logic Bestand mit Ihrem VDB-Marktplatz-Ablauf."
+                                },
+                                {
+                                    "strong": "Marktplatzaktivität zurück empfangen.",
+                                    "text": "Übernehmen Sie VDB-Aktivitäten in Ihren Bestandsablauf in Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Teams, die über VDB verkaufen",
+                    "paragraphs": [
+                        "Die Integration richtet sich an Diamanten- und Schmuckunternehmen, die ihren Bestand in Carat Logic verwalten und über VDB Käufer am Marktplatz erreichen. Der VDB-Marktplatz bedient Händler auf Käufer- und Verkäuferseite für Diamanten, Edelsteine und Schmuck.",
+                        "Halten Sie Ihren Marktplatz-Ablauf mit dem Bestand verbunden, mit dem Ihr Team täglich arbeitet."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was ist VDB?",
+                    "VDB ist ein Technologieanbieter für die Schmuckbranche mit einem Marktplatz für Käufer und Verkäufer im Schmuckhandel. Der Marktplatz unterstützt die Beschaffung und das Listen von Diamanten, Edelsteinen und Schmuck."
+                ],
+                [
+                    "Was leistet die VDB-Integration?",
+                    "Ihr Team teilt Bestand mit VDB und erhält Marktplatzaktivitäten zurück in seinen Carat Logic Bestandsablauf."
+                ],
+                [
+                    "Kann ich meinen Bestand in Carat Logic verwalten und VDB als Marktplatz nutzen?",
+                    "Ja. Carat Logic verwaltet Ihren Bestand, und die Integration verbindet diesen Ablauf mit der Marktplatzaktivität auf VDB."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Bestandsablauf zu besprechen und die Einrichtung der Anbindung für Ihr VDB-Konto abzustimmen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "nivoda": {
+        "meta": {
+            "title": "Nivoda-Integration für Ihren Diamantbestand | Carat Logic",
+            "description": "Listen Sie Bestand auf Nivoda und lassen Sie Marktplatz-Updates laufend in Ihren Carat Logic Bestand zurückfließen. Verbinden Sie Ihren Bestandsablauf mit der Marktplatzaktivität, die Ihr Team verwalten muss."
+        },
+        "doc": {
+            "key": "int-nivoda",
+            "title": "Carat Logic mit Nivoda verbinden",
+            "intro": "Listen Sie Bestand auf Nivoda und lassen Sie Marktplatz-Updates laufend in Ihren Carat Logic Bestand zurückfließen. Verbinden Sie Ihren Bestandsablauf mit der Marktplatzaktivität, die Ihr Team verwalten muss.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Nivoda-Listings mit Ihrem Bestand verbunden halten",
+                    "paragraphs": [
+                        "Wer Bestand in einem Bestandssystem und auf einem Marktplatz verwaltet, muss oft beides prüfen, um aktuell zu bleiben. Carat Logic verbindet Ihren Bestand mit Nivoda: Ihr Team listet Bestand auf dem Marktplatz und übernimmt Updates zurück in seinen Bestandsablauf."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die Nivoda-Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Bestand auf Nivoda listen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verbinden Sie Ihren Carat Logic Bestand mit Ihrem Nivoda-Marktplatz-Ablauf. Teilen Sie Bestand aus Carat Logic zum Listen auf Nivoda."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Updates fließen laufend zurück"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Übernehmen Sie Marktplatz-Updates zurück in Ihren Carat Logic Bestand. Ihr Team prüft diese Updates direkt neben dem Bestand, den es verwaltet."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Marktplatzaktivität und Bestandsarbeit verbinden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic hilft Ihrem Team, Diamant- und Edelsteinbestand zu verwalten. Die Anbindung an Nivoda schafft eine Verbindung zwischen Bestandsverwaltung und Marktplatzaktivität."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Bestand in Carat Logic verwalten.",
+                                    "text": "Führen Sie Bestandsdaten in dem System, mit dem Ihr Team den Bestand verwaltet."
+                                },
+                                {
+                                    "strong": "Nivoda-Ablauf verbinden.",
+                                    "text": "Richten Sie die Marktplatz-Anbindung gemeinsam mit dem Carat Logic Team ein."
+                                },
+                                {
+                                    "strong": "Bestand auf Nivoda listen.",
+                                    "text": "Teilen Sie Bestand über den verbundenen Ablauf."
+                                },
+                                {
+                                    "strong": "Updates in Carat Logic empfangen.",
+                                    "text": "Lassen Sie Marktplatz-Updates laufend in Ihren Bestand zurückfließen."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Teams, die Bestand auf Nivoda listen",
+                    "paragraphs": [
+                        "Nivoda ist ein Online-Marktplatz für Diamanten und Edelsteine, der Käufer mit Lieferanten verbindet. Carat Logic verknüpft diesen Marktplatz-Ablauf mit dem Bestand, den Ihr Team verwaltet."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was leistet die Nivoda-Integration?",
+                    "Ihr Team listet Bestand auf Nivoda, und Marktplatz-Updates fließen laufend zurück in Ihren Carat Logic Bestand."
+                ],
+                [
+                    "Was ist Nivoda?",
+                    "Nivoda ist ein Online-Marktplatz für Diamanten und Edelsteine, auf dem Käufer bei mehreren Lieferanten beschaffen können."
+                ],
+                [
+                    "Kommen Marktplatz-Updates zurück in Carat Logic?",
+                    "Ja. Die Integration ist darauf ausgelegt, Updates laufend in Ihren Carat Logic Bestand zurückfließen zu lassen."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Bestandsablauf zu besprechen und die Einrichtung Ihrer Nivoda-Anbindung abzustimmen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "idex": {
+        "meta": {
+            "title": "IDEX Online Integration für Ihren Diamantbestand | Carat Logic",
+            "description": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic. Halten Sie Ihren Bestandsablauf mit der Marktplatzaktivität verbunden, die Ihr Team verwaltet."
+        },
+        "doc": {
+            "key": "int-idex",
+            "title": "Carat Logic mit IDEX verbinden",
+            "intro": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic. Halten Sie Ihren Bestandsablauf mit der Marktplatzaktivität verbunden, die Ihr Team verwaltet.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Ihren Bestand mit dem Handel auf IDEX verbinden",
+                    "paragraphs": [
+                        "Listet Ihr Team Bestand auf IDEX, ist es hilfreich, die Handelsaktivität mit den Bestandsdaten zu verknüpfen, die Sie verwalten. Carat Logic verbindet Ihren Bestandsablauf mit IDEX: Bestand wird an die Plattform gesendet, und Handels-Updates fließen zurück in Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die IDEX-Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Bestand an IDEX senden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verbinden Sie Ihren Carat Logic Bestand mit Ihrem Handelsablauf auf IDEX. Teilen Sie Bestand aus Carat Logic zum Listen auf IDEX."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Handels-Updates in Carat Logic empfangen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Lassen Sie Handels-Updates laufend in Ihren Bestand zurückfließen. Ihr Team prüft die Marktplatzaktivität direkt neben den Bestandsdaten, die es verwaltet."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Bestand und Handelsaktivität verbunden halten"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verwalten Sie Ihren Bestand in Carat Logic und nutzen Sie IDEX, um mit Diamantkäufern und -verkäufern in Kontakt zu treten. Die Integration verknüpft beide Abläufe."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Bestand in Carat Logic verwalten.",
+                                    "text": "Führen Sie Ihre Bestandsdaten in dem System, mit dem Ihr Team den Bestand verwaltet."
+                                },
+                                {
+                                    "strong": "IDEX-Ablauf verbinden.",
+                                    "text": "Richten Sie die Anbindung gemeinsam mit dem Carat Logic Team ein."
+                                },
+                                {
+                                    "strong": "Bestand an IDEX senden.",
+                                    "text": "Teilen Sie Bestand über den verbundenen Ablauf."
+                                },
+                                {
+                                    "strong": "Handels-Updates empfangen.",
+                                    "text": "Lassen Sie Updates laufend in Ihren Carat Logic Bestand zurückfließen."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Diamantunternehmen, die über IDEX handeln",
+                    "paragraphs": [
+                        "IDEX ist eine Online-Handelsplattform für Diamanten, die sich an professionelle Diamantenhändler und Juweliere richtet. Mitglieder durchsuchen Diamant-Listings, stellen Bestand ein und kontaktieren Verkäufer.",
+                        "Carat Logic verbindet Ihren Handelsablauf auf IDEX mit dem Bestand, den Ihr Team verwaltet."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was leistet die IDEX-Integration?",
+                    "Ihr Team sendet Bestand an IDEX und erhält Handels-Updates zurück in Carat Logic."
+                ],
+                [
+                    "Was ist IDEX?",
+                    "IDEX Online ist eine Handelsplattform für Diamanten, auf der Branchenprofis Listings durchsuchen, Diamanten einstellen und mit Verkäufern in Kontakt treten."
+                ],
+                [
+                    "Kommen Handels-Updates zurück in Carat Logic?",
+                    "Ja. Die Anbindung ist darauf ausgelegt, Handels-Updates zurück in Ihren Carat Logic Bestandsablauf zu übernehmen."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Bestandsablauf zu besprechen und die Einrichtung Ihrer IDEX-Anbindung abzustimmen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "peppol": {
+        "meta": {
+            "title": "Peppol-Integration für die E-Rechnung | Carat Logic",
+            "description": "Senden Sie E-Rechnungen an Ihre europäischen Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic. Halten Sie den Rechnungsaustausch mit den Finanzabläufen Ihres Teams verbunden."
+        },
+        "doc": {
+            "key": "int-peppol-e-invoicing",
+            "title": "Peppol-E-Rechnungen in Carat Logic senden und empfangen",
+            "intro": "Senden Sie E-Rechnungen an Ihre europäischen Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic. Halten Sie den Rechnungsaustausch mit den Finanzabläufen Ihres Teams verbunden.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Ausgehende und eingehende E-Rechnungen verbinden",
+                    "paragraphs": [
+                        "Das Senden und Empfangen von Rechnungen über verschiedene Systeme hinweg kann den Ablauf eines Handelsteams um zusätzliche Schritte erweitern. Mit der Peppol-Anbindung unterstützt Carat Logic das Senden von E-Rechnungen an europäische Handelspartner und den Empfang eingehender E-Rechnungen direkt in Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die Peppol-Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "E-Rechnungen an Handelspartner senden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Senden Sie E-Rechnungen aus Carat Logic über Peppol an europäische Geschäftspartner. Der Rechnungsaustausch bleibt mit Ihrem bestehenden Ablauf verbunden."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Eingehende E-Rechnungen in Carat Logic empfangen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Empfangen Sie E-Rechnungen Ihrer Handelspartner direkt in Carat Logic – so hat Ihr Team einen klaren Ort für eingehende Rechnungen."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Rechnungsaustausch mit Ihrem Tagesgeschäft verbinden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Verwalten Sie Rechnungen als Teil Ihres Carat Logic Ablaufs für Geschäfte mit Diamanten und Edelsteinen."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "E-Rechnung in Carat Logic vorbereiten.",
+                                    "text": "Erstellen Sie die Rechnung für Ihren Handelspartner."
+                                },
+                                {
+                                    "strong": "Über Peppol senden.",
+                                    "text": "Tauschen Sie die E-Rechnung über das verbundene Netzwerk mit Ihrem Partner aus."
+                                },
+                                {
+                                    "strong": "Eingehende E-Rechnungen empfangen.",
+                                    "text": "Rechnungen, die über Peppol an Ihr Unternehmen gesendet werden, gehen direkt in Carat Logic ein."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "peppol",
+                    "toc": "Was ist Peppol?",
+                    "title": "Was ist Peppol?",
+                    "paragraphs": [
+                        "Peppol ist ein Rahmenwerk für den Austausch von Geschäftsdokumenten, einschließlich E-Rechnungen, zwischen angebundenen Organisationen. E-Rechnungen bestehen aus strukturierten Daten, die von Geschäftssystemen verarbeitet werden können – sie sind mehr als ein per E-Mail versandtes PDF."
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Diamanten- und Edelsteinunternehmen mit europäischen Partnern",
+                    "paragraphs": [
+                        "Carat Logic verbindet die Peppol-E-Rechnung mit den Finanzabläufen von Diamanten- und Edelsteinunternehmen. Senden Sie Rechnungen an Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was ist die Peppol-E-Rechnung?",
+                    "Peppol unterstützt den standardisierten Austausch von Geschäftsdokumenten, einschließlich E-Rechnungen, zwischen Organisationen mit kompatiblen Systemen."
+                ],
+                [
+                    "Kann ich über Carat Logic E-Rechnungen an europäische Handelspartner senden?",
+                    "Ja. Mit der Peppol-Integration senden Sie E-Rechnungen über Carat Logic an europäische Handelspartner."
+                ],
+                [
+                    "Können eingehende E-Rechnungen in Carat Logic empfangen werden?",
+                    "Ja. Eingehende E-Rechnungen gehen direkt in Carat Logic ein."
+                ],
+                [
+                    "Ist ein per E-Mail versandtes PDF dasselbe wie eine Peppol-E-Rechnung?",
+                    "Nein. Eine Peppol-E-Rechnung besteht aus strukturierten Daten für die elektronische Verarbeitung. Ein per E-Mail versandtes PDF bietet diesen strukturierten Austausch für sich genommen nicht."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Rechnungsablauf und die Einrichtung Ihrer Peppol-Anbindung zu besprechen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "ksef": {
+        "meta": {
+            "title": "KSeF-Integration für die E-Rechnung in Polen | Carat Logic",
+            "description": "Stellen Sie strukturierte E-Rechnungen über das polnische Nationale E-Rechnungssystem (KSeF) aus und empfangen Sie sie dort. Halten Sie den elektronischen Rechnungsaustausch mit Ihrem Rechnungsablauf in Carat Logic verbunden."
+        },
+        "doc": {
+            "key": "int-ksef",
+            "title": "Carat Logic mit KSeF verbinden",
+            "intro": "Stellen Sie strukturierte E-Rechnungen über das polnische Nationale E-Rechnungssystem (KSeF) aus und empfangen Sie sie dort. Halten Sie den elektronischen Rechnungsaustausch mit Ihrem Rechnungsablauf in Carat Logic verbunden.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Ihre Rechnungen mit dem polnischen Nationalsystem verbinden",
+                    "paragraphs": [
+                        "KSeF ist das polnische System zum Ausstellen, Versenden, Empfangen und Speichern strukturierter Rechnungen. Carat Logic verbindet Ihren Rechnungsablauf mit KSeF, sodass Ihr Team strukturierte E-Rechnungen über das System austauschen und in Carat Logic verwalten kann."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die KSeF-Integration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Strukturierte E-Rechnungen ausstellen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Senden Sie strukturierte E-Rechnungen aus Ihrem Carat Logic Ablauf über KSeF."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Eingehende E-Rechnungen empfangen"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Empfangen Sie strukturierte Rechnungen über KSeF und verwalten Sie sie in Carat Logic."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Rechnungsaustausch mit Ihrem Geschäft verbinden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Wickeln Sie den Rechnungsaustausch zusammen mit den Finanzabläufen ab, mit denen Ihr Team Diamant- und Edelsteingeschäfte verwaltet."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Rechnung in Carat Logic vorbereiten."
+                                },
+                                {
+                                    "strong": "Über die KSeF-Anbindung ausstellen."
+                                },
+                                {
+                                    "strong": "Eingehende E-Rechnungen über KSeF empfangen."
+                                },
+                                {
+                                    "strong": "Rechnungsablauf in Carat Logic verwalten."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Unternehmen, die in Polen E-Rechnungen austauschen",
+                    "paragraphs": [
+                        "Verbinden Sie Carat Logic mit dem polnischen Nationalen E-Rechnungssystem, um strukturierte E-Rechnungen als Teil Ihres Geschäftsablaufs auszustellen und zu empfangen."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was ist KSeF?",
+                    "KSeF steht für Krajowy System e-Faktur, das polnische Nationale E-Rechnungssystem. Es unterstützt das Ausstellen, Versenden, Empfangen und Speichern strukturierter Rechnungen."
+                ],
+                [
+                    "Was leistet die KSeF-Integration von Carat Logic?",
+                    "Sie verbindet Carat Logic mit KSeF, sodass Ihr Unternehmen strukturierte E-Rechnungen über das System ausstellen und empfangen kann."
+                ],
+                [
+                    "Gilt KSeF für jedes Unternehmen?",
+                    "Das hängt von den aktuellen polnischen Vorschriften und den Umständen des Unternehmens ab. Prüfen Sie die offiziellen KSeF-Informationen oder wenden Sie sich an einen qualifizierten Steuerberater."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Rechnungsablauf und die Einrichtung Ihrer KSeF-Anbindung zu besprechen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    },
+    "gst": {
+        "meta": {
+            "title": "GST-Integration für die E-Rechnung in Indien | Carat Logic",
+            "description": "Senden Sie Rechnungen zur GST-E-Rechnungsregistrierung und erhalten Sie die registrierten Angaben zurück auf Ihre Rechnung. Halten Sie den Registrierungsschritt mit Ihrem Rechnungsablauf in Carat Logic verbunden."
+        },
+        "doc": {
+            "key": "int-gst-e-invoicing",
+            "title": "GST-E-Rechnungen aus Carat Logic registrieren",
+            "intro": "Senden Sie Rechnungen zur GST-E-Rechnungsregistrierung und erhalten Sie die registrierten Angaben zurück auf Ihre Rechnung. Halten Sie den Registrierungsschritt mit Ihrem Rechnungsablauf in Carat Logic verbunden.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Überblick",
+                    "title": "Rechnungsregistrierung mit Ihrem Ablauf verbinden",
+                    "paragraphs": [
+                        "Im indischen GST-E-Rechnungssystem werden die Angaben betroffener Rechnungen an ein Invoice Registration Portal (IRP) gemeldet. Das Portal gibt Registrierungsangaben zurück, darunter eine Invoice Reference Number (IRN) und einen QR-Code.",
+                        "Carat Logic verbindet diesen Registrierungsschritt mit Ihrem Rechnungsablauf. Senden Sie eine Rechnung zur Registrierung und erhalten Sie die registrierten Angaben zurück auf die Rechnung."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Was die Integration leistet",
+                    "title": "Was die GST-E-Rechnungsintegration für Sie leistet",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Rechnungen zur Registrierung senden"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Übermitteln Sie Rechnungsangaben aus Carat Logic über den verbundenen Ablauf zur GST-E-Rechnungsregistrierung."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Registrierungsangaben zurück erhalten"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Übernehmen Sie die Registrierungsantwort zurück auf die Rechnung in Carat Logic. Dazu können IRN und QR-Code gehören, die im E-Rechnungsprozess zurückgegeben werden."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Rechnungsdaten zusammenhalten"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Halten Sie Rechnung und Registrierungsangaben in Carat Logic verknüpft, damit Ihr Team bei der Rechnungsbearbeitung darauf zurückgreifen kann."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "So funktioniert es",
+                    "title": "So funktioniert es",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Rechnung in Carat Logic vorbereiten."
+                                },
+                                {
+                                    "strong": "Angaben zur GST-E-Rechnungsregistrierung senden."
+                                },
+                                {
+                                    "strong": "Registrierungsantwort empfangen.",
+                                    "text": "Das IRP gibt die relevanten registrierten Angaben zurück, etwa IRN und QR-Code."
+                                },
+                                {
+                                    "strong": "Angaben bei der Rechnung in Carat Logic aufbewahren."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Für wen",
+                    "title": "Für Unternehmen, die in Indien die GST-E-Rechnung nutzen",
+                    "paragraphs": [
+                        "Diese Integration unterstützt den Ablauf der GST-E-Rechnungsregistrierung für Carat Logic Benutzer. Die E-Rechnungspflicht gilt nach den aktuellen GST-Vorschriften für bestimmte Steuerpflichtige und Belege – prüfen Sie daher, ob sie für Ihr Unternehmen gilt, bevor Sie den Prozess nutzen."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Was ist die GST-E-Rechnung?",
+                    "Bei der GST-E-Rechnung werden die Angaben betroffener GST-Belege an ein Invoice Registration Portal gemeldet und eine IRN bezogen. Die Rechnung wird im eigenen Abrechnungs- oder Buchhaltungssystem des Unternehmens erstellt; das Portal registriert die gemeldeten Angaben."
+                ],
+                [
+                    "Welche Angaben werden nach der Registrierung zurückgegeben?",
+                    "Für eine erfolgreich registrierte Rechnung gibt das IRP eine IRN und einen QR-Code zurück. Die Integration von Carat Logic überträgt die registrierten Angaben auf die Rechnung."
+                ],
+                [
+                    "Bestimmt die Integration, ob mein Unternehmen die E-Rechnung nutzen muss?",
+                    "Nein. Das hängt von den aktuellen GST-Vorschriften und den Umständen Ihres Unternehmens ab. Klären Sie Ihre Pflichten mit einem qualifizierten Steuerberater oder über das GST-Portal."
+                ],
+                [
+                    "Wie fange ich an?",
+                    "Buchen Sie eine Carat Logic Demo, um Ihren Rechnungsablauf und die Einrichtung der GST-E-Rechnung zu besprechen."
+                ]
+            ],
+            "cta": {
+                "title": "Carat Logic in einer Demo erleben"
+            }
+        }
+    }
+}

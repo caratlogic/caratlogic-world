@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Business Contact Onboarding | Carat Logic",
+        "description": "Keep customer, supplier, broker and partner details organized, then connect each business contact to the right KYC form. Carat Logic KYC supports onboarding for B2B, B2C and manufacturing teams."
+    },
+    "title": "Business Contact Onboarding for Jewellery, Diamond and Gem Businesses",
+    "intro": "Keep customer, supplier, broker and partner details organized, then connect each business contact to the right KYC form. Carat Logic KYC supports onboarding for B2B, B2C and manufacturing teams.",
+    "sections": [
+        {
+            "toc": "Find existing contacts",
+            "title": "Find the business before adding a new record",
+            "body": "Search for an existing contact by company name and, where useful, by contact person or email. If the business is already listed, continue with that record. If it is new, choose Add Business Contact. Checking first helps your team avoid duplicate records."
+        },
+        {
+            "toc": "Company and contact details",
+            "title": "Keep company and contact details together",
+            "body": "Create a business record with the company name and the details of the person your team works with, including their name, primary email and mobile number. Add address and website details where available. Relevant business or commercial information, such as VAT details and currency, can also be recorded."
+        },
+        {
+            "toc": "Contact type and KYC status",
+            "title": "Classify the relationship and set its KYC status",
+            "body": "Choose the contact type that fits the relationship, such as customer, supplier, broker or partner. Set the appropriate KYC status and add referral details or notes when useful. This gives your team context for the relationship and its onboarding progress."
+        },
+        {
+            "toc": "Assign a KYC form",
+            "title": "Connect the contact to the right KYC form",
+            "body": "After saving the business contact, assign the relevant published KYC form and version. Confirm the recipient details, then send the form by email when needed. The contact record gives your team a place to manage the relationship; the KYC form collects information for review."
+        },
+        {
+            "toc": "Submission and review",
+            "title": "Continue from submission to review",
+            "body": "Once the contact submits the form, your team can review the information and follow up if anything else is needed.",
+            "note": "Saving a contact or sending a form does not complete KYC; your team reviews the submission before recording an outcome."
+        }
+    ],
+    "faq": [
+        [
+            "What is a business contact in Carat Logic KYC?",
+            "A business contact is a record for a company your team works with, together with details for the person you communicate with."
+        ],
+        [
+            "Which business relationships can I record?",
+            "Carat Logic KYC supports contact records for customers, suppliers, brokers and partners."
+        ],
+        [
+            "What information can a business contact record include?",
+            "A record can include company and contact-person details, contact type and KYC status. Depending on your workflow, it can also include address, website, VAT or currency details, additional contact information, referral details and notes."
+        ],
+        [
+            "Should I check for an existing contact before adding one?",
+            "Yes. Search by company name and, if useful, by contact person or email. Use the existing record when you find the right business."
+        ],
+        [
+            "Does saving a business contact complete KYC?",
+            "No. Saving creates the contact record. KYC continues when the contact submits the assigned form and your team reviews the information."
+        ]
+    ],
+    "ctaTitle": "See how Carat Logic KYC supports business onboarding"
+}

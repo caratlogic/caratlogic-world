@@ -3,8 +3,10 @@
 import { useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
-import { AUDIENCE, BLOCKS, DIAMOND_SHOT, GEM_SHOT, INVOICE_DOCS, INVOICING_HREF, MEMO_CARDS, MEMO_INTRO, MEMO_TITLE, QA, TALLY, TALLY_ROWS, type Block, type BlockKey } from "./data";
+import { BLOCKS, DIAMOND_SHOT, GEM_SHOT, INVOICING_HREF, MEMO_ICONS, TALLY, TALLY_ROWS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TallyRowCopy, type TextCard } from "./data";
 import "./inventory-mobile.css";
 
 function Icon({ size, stroke, width, children }: { size: number; stroke: string; width: number; children: ReactNode }) {
@@ -26,29 +28,34 @@ function Arrow({ size, stroke }: { size: number; stroke: string }) {
 
 /* ---------- hero ---------- */
 
-const STONES: { name: string; meta: string; status: string; bg: string; fg: string }[] = [
-    { name: "Round · 1.02 ct", meta: "DM-1042 · G · VS1 · GIA", status: "In stock", bg: "#e3f1e7", fg: "#245c3e" },
-    { name: "Oval · 1.50 ct", meta: "DM-0977 · F · VVS2 · IGI", status: "On memo", bg: "#fdf0d8", fg: "#8a5300" },
-    { name: "Emerald · 2.01 ct", meta: "DM-1088 · H · SI1 · GIA", status: "In stock", bg: "#e3f1e7", fg: "#245c3e" },
-    { name: "Pear · 0.90 ct", meta: "DM-1103 · E · VS2 · GIA", status: "Reserved", bg: "#e6eefc", fg: "#1f4fa8" },
-    { name: "Cushion · 1.21 ct", meta: "DM-1110 · G · VS1 · HRD", status: "Sold", bg: "#f0f2f1", fg: "#3a403d" },
+/** Demo stones; name and status text are `inventory.phone.stones` (same order). */
+const STONES: { meta: string; bg: string; fg: string }[] = [
+    { meta: "DM-1042 · G · VS1 · GIA", bg: "#e3f1e7", fg: "#245c3e" },
+    { meta: "DM-0977 · F · VVS2 · IGI", bg: "#fdf0d8", fg: "#8a5300" },
+    { meta: "DM-1088 · H · SI1 · GIA", bg: "#e3f1e7", fg: "#245c3e" },
+    { meta: "DM-1103 · E · VS2 · GIA", bg: "#e6eefc", fg: "#1f4fa8" },
+    { meta: "DM-1110 · G · VS1 · HRD", bg: "#f0f2f1", fg: "#3a403d" },
 ];
 
 const tinyChip = (bg: string, fg: string): CSSProperties => ({ padding: "2px 8px", borderRadius: 999, background: bg, color: fg, fontSize: 9, fontWeight: 700, whiteSpace: "nowrap" });
 
 function Hero() {
     const reduce = useReducedMotion();
+    const t = useTranslations("inventory.hero");
+    const tp = useTranslations("inventory.phone");
+    const stones = tp.raw("stones") as { name: string; status: string }[];
+    const filters = tp.raw("filters") as string[];
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
     return (
         <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
             <motion.h1 {...rise(0)} style={{ margin: 0, fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
-                Diamond and Gem Inventory <span style={{ color: "#6b6b75" }}>Software</span>
+                {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
             </motion.h1>
             <motion.p {...rise(1)} style={{ margin: "18px 0 0", fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
-                Manage diamond and gemstone stock, memos, and orders <span style={{ color: "#111114" }}>in one place.</span>
+                {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
             </motion.p>
-            <motion.ul {...rise(2)} aria-label="Built for" style={{ listStyle: "none", margin: "22px 0 0", padding: 0, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 18px" }}>
-                {AUDIENCE.map((a) => (
+            <motion.ul {...rise(2)} aria-label={t("audienceLabel")} style={{ listStyle: "none", margin: "22px 0 0", padding: 0, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "8px 18px" }}>
+                {(t.raw("audience") as string[]).map((a) => (
                     <li key={a} style={{ display: "flex", alignItems: "center", gap: 7, fontSize: 14, fontWeight: 500, color: "#3a403d" }}>
                         <span style={{ width: 18, height: 18, borderRadius: 999, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Icon size={10} stroke="#245c3e" width={3}>
@@ -75,8 +82,8 @@ function Hero() {
                         <div style={{ padding: "8px 14px 12px", background: "#ffffff", borderBottom: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 10 }}>
                             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                                 <span style={{ display: "flex", flexDirection: "column" }}>
-                                    <span style={{ fontSize: 15, fontWeight: 700, color: "#0c0c10" }}>Diamond Inventory</span>
-                                    <span style={{ fontSize: 9.5, color: "#6b736f" }}>309 stones · 5,669.08 ct</span>
+                                    <span style={{ fontSize: 15, fontWeight: 700, color: "#0c0c10" }}>{tp("title")}</span>
+                                    <span style={{ fontSize: 9.5, color: "#6b736f" }}>{tp("summary")}</span>
                                 </span>
                                 <span style={{ width: 28, height: 28, borderRadius: 9, background: "#317a51", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16, fontWeight: 600 }}>+</span>
                             </div>
@@ -85,13 +92,13 @@ function Hero() {
                                     <circle cx="11" cy="11" r="7" />
                                     <path d="m20 20-4-4" />
                                 </svg>
-                                Search stock ID, shape, carat…
+                                {tp("search")}
                             </div>
                             <div style={{ display: "flex", gap: 5, overflow: "hidden" }}>
-                                <span style={tinyChip("#111827", "#ffffff")}>All</span>
-                                <span style={tinyChip("#f0f2f1", "#3a403d")}>Natural</span>
-                                <span style={tinyChip("#f0f2f1", "#3a403d")}>Lab-grown</span>
-                                <span style={tinyChip("#f0f2f1", "#3a403d")}>On memo</span>
+                                <span style={tinyChip("#111827", "#ffffff")}>{filters[0]}</span>
+                                <span style={tinyChip("#f0f2f1", "#3a403d")}>{filters[1]}</span>
+                                <span style={tinyChip("#f0f2f1", "#3a403d")}>{filters[2]}</span>
+                                <span style={tinyChip("#f0f2f1", "#3a403d")}>{filters[3]}</span>
                             </div>
                         </div>
                         <div style={{ flex: 1, padding: 10, display: "flex", flexDirection: "column", gap: 7 }}>
@@ -110,25 +117,25 @@ function Hero() {
                                         </Icon>
                                     </span>
                                     <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 1 }}>
-                                        <span style={{ fontSize: 11, fontWeight: 700, color: "#0c0c10" }}>{s.name}</span>
+                                        <span style={{ fontSize: 11, fontWeight: 700, color: "#0c0c10" }}>{stones[i].name}</span>
                                         <span style={{ fontSize: 9.5, color: "#6b736f" }}>{s.meta}</span>
                                     </span>
-                                    <span style={tinyChip(s.bg, s.fg)}>{s.status}</span>
+                                    <span style={tinyChip(s.bg, s.fg)}>{stones[i].status}</span>
                                 </motion.div>
                             ))}
                         </div>
                     </div>
                 </div>
                 <div className="cl-bob" aria-hidden="true" style={{ position: "absolute", left: -46, top: 170, padding: "10px 12px", borderRadius: 14, background: "rgba(255,255,255,0.96)", border: "1px solid #e6e9e8", boxShadow: "0 16px 32px rgba(16,24,20,0.16)", display: "flex", flexDirection: "column", gap: 6, width: 140, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
-                    <span style={{ fontSize: 10, color: "#5b6360" }}>Stock by type</span>
+                    <span style={{ fontSize: 10, color: "#5b6360" }}>{tp("stockByType")}</span>
                     <span style={{ display: "flex", height: 6, borderRadius: 999, overflow: "hidden" }}>
                         <span style={{ width: "52%", background: "#317a51" }} />
                         <span style={{ width: "30%", background: "#7fc391" }} />
                         <span style={{ width: "18%", background: "#c9d6cf" }} />
                     </span>
                     <span style={{ display: "flex", justifyContent: "space-between", fontSize: 9, color: "#5f6663" }}>
-                        <span>Diamonds</span>
-                        <span>Gems</span>
+                        <span>{tp("diamonds")}</span>
+                        <span>{tp("gems")}</span>
                     </span>
                 </div>
                 <div className="cl-bob2" aria-hidden="true" style={{ position: "absolute", right: -42, top: 300, padding: "9px 11px", borderRadius: 14, background: "rgba(255,255,255,0.96)", border: "1px solid #e6e9e8", boxShadow: "0 16px 32px rgba(16,24,20,0.16)", display: "flex", alignItems: "center", gap: 8, transform: "rotate(4deg)" }}>
@@ -139,8 +146,8 @@ function Hero() {
                         </Icon>
                     </span>
                     <span style={{ display: "flex", flexDirection: "column" }}>
-                        <span style={{ fontSize: 10, color: "#5b6360" }}>Memo returned</span>
-                        <span style={{ fontSize: 13, fontWeight: 700, color: "#0c0c10" }}>Back to stock</span>
+                        <span style={{ fontSize: 10, color: "#5b6360" }}>{tp("memoReturned")}</span>
+                        <span style={{ fontSize: 13, fontWeight: 700, color: "#0c0c10" }}>{tp("backToStock")}</span>
                     </span>
                 </div>
             </motion.div>
@@ -152,6 +159,7 @@ function Hero() {
 
 function ActionBar() {
     const reduce = useReducedMotion();
+    const tc = useTranslations("common.cta");
     const base: CSSProperties = { flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, color: "#ffffff", fontSize: 15, fontWeight: 600 };
     const knob: CSSProperties = { flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
     return (
@@ -162,47 +170,50 @@ function ActionBar() {
             transition={{ duration: 0.6, ease: EASE, delay: 0.6 }}
             style={{ position: "sticky", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
         >
-            <a href="/contact-us" className="cl-cta" style={{ ...base, background: "#111827", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
-                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+            <Link href="/contact-us" className="cl-cta" style={{ ...base, background: "#111827", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("getStarted")}</span>
                 <span style={knob}>
                     <Arrow size={16} stroke="#111827" />
                 </span>
-            </a>
-            <a href="/contact-us?tab=demo" className="cl-cta" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
-                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+            </Link>
+            <Link href="/contact-us?tab=demo" className="cl-cta" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("bookDemo")}</span>
                 <span style={knob}>
                     <Arrow size={16} stroke="#245c3e" />
                 </span>
-            </a>
+            </Link>
         </motion.div>
     );
 }
 
 /* ---------- control: feature cards ---------- */
 
-const CARDS: { title: string; desc: string; icon: ReactNode }[] = [
-    { title: "Find the Right Stone Faster", desc: "Search diamond and gem stock by specifications, certificate, price and availability.", icon: (<><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></>) },
-    { title: "Keep Sales and Memos Moving", desc: "Move from quotation to memo or invoice, then record returns and payments.", icon: (<><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5" /><path d="M9 13h6" /><path d="M9 17h4" /></>) },
-    { title: "Share Stock With Buyers", desc: "Share branded stone links while keeping internal costs and supplier details private.", icon: (<><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></>) },
-    { title: "Know What’s in Stock and Outstanding", desc: "Review stock value, memo exposure and outstanding receivables in one view.", icon: (<><path d="M3 3v18h18" /><path d="m7 15 4-4 3 3 6-6" /></>) },
-    { title: "Control Team Access", desc: "Set team roles and manage who can view or update inventory details.", icon: (<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><rect x="9" y="10" width="6" height="5" rx="1" /><path d="M10.5 10V8.5a1.5 1.5 0 0 1 3 0V10" /></>) },
+/** Card icons; title / desc are `inventory.overview.cards` (same order). */
+const CARDS: { icon: ReactNode }[] = [
+    { icon: (<><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></>) },
+    { icon: (<><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" /><path d="M14 3v5h5" /><path d="M9 13h6" /><path d="M9 17h4" /></>) },
+    { icon: (<><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" /><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" /></>) },
+    { icon: (<><path d="M3 3v18h18" /><path d="m7 15 4-4 3 3 6-6" /></>) },
+    { icon: (<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><rect x="9" y="10" width="6" height="5" rx="1" /><path d="M10.5 10V8.5a1.5 1.5 0 0 1 3 0V10" /></>) },
 ];
 
 const dotSm: CSSProperties = { width: 4, height: 4, borderRadius: 999, background: "#d3d8d6" };
 
 function Control() {
+    const t = useTranslations("inventory.overview");
+    const copy = t.raw("cards") as TextCard[];
     return (
         <section id="m-features" style={{ padding: "56px 20px 64px", borderTop: "1px solid #eceeed" }}>
             <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
                 <span style={{ display: "inline-flex", padding: "5px 12px", borderRadius: 999, fontSize: 11, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
-                    Carat Logic Inventory
+                    {t("kicker")}
                 </span>
-                <h2 style={{ margin: 0, fontSize: 31, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>More Control Over Every Stone, Sale and Payment</h2>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>Manage diamond and gemstone inventory, track memos, and follow sales through invoices and payments—all in one workspace.</p>
+                <h2 style={{ margin: 0, fontSize: 31, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
             </Reveal>
             <Stagger style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
-                {CARDS.map((c) => (
-                    <StaggerItem key={c.title}>
+                {CARDS.map((c, i) => (
+                    <StaggerItem key={i}>
                         <article style={{ position: "relative", display: "flex", flexDirection: "column", gap: 22, padding: 22, borderRadius: 20, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 12px 28px rgba(16,24,20,0.05)" }}>
                             <span style={{ width: 46, height: 46, borderRadius: 13, background: "#f5f6f6", border: "1px solid #e6e9e8", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <Icon size={22} stroke="#317a51" width={2}>
@@ -210,8 +221,8 @@ function Control() {
                                 </Icon>
                             </span>
                             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                                <h3 style={{ margin: 0, fontSize: 19, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{c.title}</h3>
-                                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "#5f6663" }}>{c.desc}</p>
+                                <h3 style={{ margin: 0, fontSize: 19, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{copy[i].title}</h3>
+                                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "#5f6663" }}>{copy[i].desc}</p>
                             </div>
                             <span aria-hidden="true" style={{ position: "absolute", right: 20, top: 24, display: "flex", gap: 5 }}>
                                 <span style={dotSm} />
@@ -258,12 +269,15 @@ function GrowBar({ pct }: { pct: number }) {
 }
 
 function TallyCard() {
+    const t = useTranslations("inventory.tally");
+    const stats = t.raw("stats") as string[];
+    const rows = t.raw("rows") as TallyRowCopy[];
     return (
         <div style={visCard}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}>
                 <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                    <span style={{ fontSize: 15, fontWeight: 600, color: "#0c0c10" }}>Inventory Tally</span>
-                    <span style={{ fontSize: 11, color: "#6b736f" }}>Main warehouse · in progress</span>
+                    <span style={{ fontSize: 15, fontWeight: 600, color: "#0c0c10" }}>{t("title")}</span>
+                    <span style={{ fontSize: 11, color: "#6b736f" }}>{t("subtitle")}</span>
                 </span>
                 <span style={{ flex: "none", display: "flex", alignItems: "center", gap: 5, padding: "5px 10px", borderRadius: 999, background: "#eef6f0", color: "#245c3e", fontSize: 11, fontWeight: 600 }}>
                     <Icon size={13} stroke="#245c3e" width={2}>
@@ -277,22 +291,22 @@ function TallyCard() {
                 </span>
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 8 }}>
-                {TALLY.map((t) => (
-                    <div key={t.label} style={{ padding: 10, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
-                        <span style={{ fontSize: 11, color: "#5f6663" }}>{t.label}</span>
-                        <span style={t.numStyle}>{t.value}</span>
+                {TALLY.map((s, i) => (
+                    <div key={i} style={{ padding: 10, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
+                        <span style={{ fontSize: 11, color: "#5f6663" }}>{stats[i]}</span>
+                        <span style={s.numStyle}>{s.value}</span>
                     </div>
                 ))}
             </div>
             <GrowBar pct={94} />
             <div style={{ border: "1px solid #eceeed", borderRadius: 12, overflow: "hidden", fontSize: 12 }}>
-                {TALLY_ROWS.map((r) => (
-                    <div key={r.id + r.status} style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "center", padding: "10px 12px", borderTop: "1px solid #f0f2f1" }}>
+                {TALLY_ROWS.map((r, i) => (
+                    <div key={r.id + i} style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "center", padding: "10px 12px", borderTop: "1px solid #f0f2f1" }}>
                         <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
                             <span style={{ fontWeight: 600, color: "#1d2320" }}>{r.id}</span>
-                            <span style={{ fontSize: 11, color: "#6b736f" }}>{r.loc}</span>
+                            <span style={{ fontSize: 11, color: "#6b736f" }}>{rows[i].loc}</span>
                         </span>
-                        <span style={r.style}>{r.status}</span>
+                        <span style={r.style}>{rows[i].status}</span>
                     </div>
                 ))}
             </div>
@@ -301,38 +315,43 @@ function TallyCard() {
 }
 
 function Visual({ k }: { k: BlockKey }) {
+    const t = useTranslations("inventory.visuals");
     switch (k) {
         case "diamond":
-            return <Shot src={DIAMOND_SHOT} alt="Carat Logic Diamond Inventory screen" />;
+            return <Shot src={DIAMOND_SHOT} alt={t("diamondAlt")} />;
         case "gem":
-            return <Shot src={GEM_SHOT} alt="Carat Logic Gem Inventory screen" />;
+            return <Shot src={GEM_SHOT} alt={t("gemAlt")} />;
         case "control":
             return <TallyCard />;
     }
 }
 
 function BlockM({ block }: { block: Block }) {
-    const n = block.bullets.length;
+    const t = useTranslations("inventory");
+    const tc = useTranslations("common.cta");
+    const k = block.key;
+    const copy: BlockCopy = { tag: t(`blocks.${k}.tag`), title: t(`blocks.${k}.title`), intro: t(`blocks.${k}.intro`), bullets: t.raw(`blocks.${k}.bullets`) as TextCard[] };
+    const n = copy.bullets.length;
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <Reveal as="span" style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, border: "1px solid rgba(49,122,81,0.35)", background: "#eef6f0", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>
-                {block.tag}
+                {copy.tag}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{block.title}</h2>
+                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{copy.title}</h2>
             </Reveal>
             <Reveal delay={0.1}>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{block.intro}</p>
+                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{copy.intro}</p>
             </Reveal>
             <Reveal y={32} style={{ marginTop: 6, padding: 12, borderRadius: 22, background: "#f4f5f5", border: "1px solid #e7e9e8" }}>
                 <Visual k={block.key} />
             </Reveal>
             <Stagger style={{ display: "flex", flexDirection: "column", marginTop: 6 }} stagger={0.1}>
-                {block.bullets.map((b, i) => (
-                    <StaggerItem key={b.title} style={{ display: "flex", gap: 14, padding: i === n - 1 ? "2px 0 4px 16px" : "2px 0 20px 16px", borderLeft: `2px solid ${i === 0 ? "#317a51" : "#dfe7e2"}` }}>
+                {copy.bullets.map((b, i) => (
+                    <StaggerItem key={i} style={{ display: "flex", gap: 14, padding: i === n - 1 ? "2px 0 4px 16px" : "2px 0 20px 16px", borderLeft: `2px solid ${i === 0 ? "#317a51" : "#dfe7e2"}` }}>
                         <span style={{ flex: "none", width: 38, height: 38, borderRadius: 11, background: i === 0 ? "#e3f1e7" : "#f1f5f2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Icon size={19} stroke="#2c6f4b" width={2}>
-                                {b.icon}
+                                {block.icons[i]}
                             </Icon>
                         </span>
                         <div style={{ display: "flex", flexDirection: "column", gap: 5 }}>
@@ -342,9 +361,15 @@ function BlockM({ block }: { block: Block }) {
                     </StaggerItem>
                 ))}
             </Stagger>
-            <a href={block.href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 4 }}>
-                View Details <span aria-hidden="true">→</span>
-            </a>
+            {block.href.startsWith("/") ? (
+                <Link href={block.href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 4 }}>
+                    {tc("viewDetails")} <span aria-hidden="true">→</span>
+                </Link>
+            ) : (
+                <a href={block.href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 4 }}>
+                    {tc("viewDetails")} <span aria-hidden="true">→</span>
+                </a>
+            )}
         </div>
     );
 }
@@ -352,27 +377,29 @@ function BlockM({ block }: { block: Block }) {
 /* ---------- memo management (memo video, full width) ---------- */
 
 function MemoBlockM() {
+    const t = useTranslations("inventory.memo");
+    const cards = t.raw("cards") as MemoCardCopy[];
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
             <Reveal as="span" style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, border: "1px solid rgba(49,122,81,0.35)", background: "#eef6f0", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>
-                Memo Management
+                {t("tag")}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{MEMO_TITLE}</h2>
+                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("title")}</h2>
             </Reveal>
             <Reveal delay={0.1}>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{MEMO_INTRO}</p>
+                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
             </Reveal>
             <Reveal style={{ margin: "6px -20px" }}>
-                <VideoSlot video="memo" ambient label="Carat Logic memo out, memo in and hold walkthrough video" />
+                <VideoSlot video="memo" ambient />
             </Reveal>
             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
-                {MEMO_CARDS.map((c) => (
-                    <StaggerItem key={c.tag} style={{ display: "flex", flexDirection: "column", gap: 10, padding: 18, borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8" }}>
+                {cards.map((c, i) => (
+                    <StaggerItem key={i} style={{ display: "flex", flexDirection: "column", gap: 10, padding: 18, borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8" }}>
                         <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
                             <span style={{ flex: "none", width: 36, height: 36, borderRadius: 10, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <Icon size={18} stroke="#2c6f4b" width={2}>
-                                    {c.icon}
+                                    {MEMO_ICONS[i]}
                                 </Icon>
                             </span>
                             <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.06em", textTransform: "uppercase", color: "#245c3e" }}>{c.tag}</span>
@@ -389,25 +416,26 @@ function MemoBlockM() {
 /* ---------- invoicing & transactions (links to its own page) ---------- */
 
 function InvoicingBlockM() {
+    const t = useTranslations("inventory.invoicing");
     return (
         <Reveal style={{ display: "flex", flexDirection: "column", gap: 16, padding: "26px 20px", borderRadius: 22, background: "#111827", color: "#ffffff" }}>
-            <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600 }}>Invoicing &amp; Transactions</span>
-            <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#ffffff" }}>Turn approved stones into invoices</h2>
-            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>Invoices, quotations, proforma invoices, credit notes and debit notes are connected to the same stock records.</p>
+            <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600 }}>{t("tag")}</span>
+            <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#ffffff" }}>{t("title")}</h2>
+            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>{t("text")}</p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                {INVOICE_DOCS.map((d) => (
+                {(t.raw("docs") as string[]).map((d) => (
                     <span key={d} style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 12px", borderRadius: 999, background: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.14)", fontSize: 12, fontWeight: 600, color: "#ffffff", whiteSpace: "nowrap" }}>
                         <span style={{ width: 6, height: 6, borderRadius: 999, background: "#8fe0a5" }} />
                         {d}
                     </span>
                 ))}
             </div>
-            <a href={INVOICING_HREF} className="cl-cta" style={{ minHeight: 48, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 15, fontWeight: 600 }}>
-                <span style={{ color: "#111827" }}>See invoicing &amp; transactions</span>
+            <Link href={INVOICING_HREF} className="cl-cta" style={{ minHeight: 48, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 15, fontWeight: 600 }}>
+                <span style={{ color: "#111827" }}>{t("cta")}</span>
                 <span style={{ flex: "none", width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <Arrow size={16} stroke="#ffffff" />
                 </span>
-            </a>
+            </Link>
         </Reveal>
     );
 }
@@ -455,14 +483,15 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 function Faq() {
     const [open, setOpen] = useState(0);
     const baseId = useId();
+    const t = useTranslations("inventory.faq");
     return (
         <div style={{ padding: "0 8px 24px" }}>
             <section style={{ borderRadius: 26, background: "#f6f7f7", border: "1px solid #eceeed", padding: "44px 14px 16px", display: "flex", flexDirection: "column", gap: 22 }}>
                 <Reveal>
-                    <h2 style={{ margin: 0, padding: "0 6px", fontSize: 30, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Frequently Asked Questions</h2>
+                    <h2 style={{ margin: 0, padding: "0 6px", fontSize: 30, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
                 </Reveal>
                 <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.05}>
-                    {QA.map(([q, a], i) => (
+                    {(t.raw("items") as [string, string][]).map(([q, a], i) => (
                         <FaqItem key={q} q={q} a={a} id={`m-${baseId}-inv-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                     ))}
                 </Stagger>
@@ -478,7 +507,7 @@ export function InventoryMobile() {
             <ActionBar />
             {/* product video (full width) */}
             <Reveal style={{ marginTop: 22 }}>
-                <VideoSlot video="inventory" ambient label="Carat Logic Diamond and Gem Inventory product walkthrough video" />
+                <VideoSlot video="inventory" ambient />
             </Reveal>
             <Control />
             <section style={{ padding: "16px 20px 72px", display: "flex", flexDirection: "column", gap: 72, overflowX: "clip" }}>

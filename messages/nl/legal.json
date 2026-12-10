@@ -1,0 +1,244 @@
+{
+    "kicker": "Juridisch",
+    "updated": "Laatst bijgewerkt op {date}.",
+    "contents": "Inhoud",
+    "contactTitle": "Contact",
+    "contact": "Voor vragen over {topic} kunt u ons mailen op <mail></mail>, bellen op <tel>+32 499 71 27 25</tel> of contact opnemen via onze <contact>contactpagina</contact>.",
+    "entity": "KevalAI BV, een besloten vennootschap ingeschreven in de Kruispuntbank van Ondernemingen onder het nummer 1044.720.781, met maatschappelijke zetel te Oud-Strijderslaan 85, bus 43, 1140 Evere, België",
+    "privacy": {
+        "meta": {
+            "title": "Privacybeleid | Carat Logic",
+            "description": "Hoe Carat Logic persoonsgegevens verzamelt, gebruikt en beschermt wanneer u onze website bezoekt, contact met ons opneemt of de software gebruikt, en welke rechten u daarover hebt."
+        },
+        "title": "Privacybeleid van Carat Logic",
+        "updated": "30 november 2026",
+        "lead": "Dit beleid legt uit hoe Carat Logic persoonsgegevens verzamelt en gebruikt wanneer u onze website bezoekt, contact met ons opneemt of de software van Carat Logic gebruikt, en welke rechten u hebt over die gegevens.",
+        "contactTopic": "dit beleid of uw persoonsgegevens",
+        "sections": {
+            "who-we-are": {
+                "title": "Wie wij zijn",
+                "body": [
+                    "Carat Logic is een product van {entity}. In dit beleid verwijzen “Carat Logic”, “wij” en “ons” naar KevalAI BV, de verwerkingsverantwoordelijke voor de hier beschreven persoonsgegevens. Wij verwerken deze gegevens in overeenstemming met Verordening (EU) 2016/679 (AVG) en de Belgische wet van 30 juli 2018.",
+                    "Voor vragen over uw persoonsgegevens kunt u ons mailen op <mail></mail>."
+                ]
+            },
+            "scope": {
+                "title": "Wanneer dit beleid van toepassing is",
+                "body": [
+                    "Dit beleid is van toepassing wanneer u onze website bezoekt, contact met ons opneemt of een demo plant, Carat Logic uitprobeert of erop abonneert, of de software als gebruiker gebruikt.",
+                    "Onze klanten bewaren in Carat Logic ook persoonsgegevens over hun eigen klanten, leveranciers en andere zakelijke contacten, bijvoorbeeld in records van zakelijke contacten en in KYC-formulieren en -documenten. Voor die gegevens is de klant de verwerkingsverantwoordelijke en verwerkt Carat Logic ze uitsluitend namens de klant, zoals beschreven in artikel 10 van onze <terms>algemene voorwaarden</terms>. Heeft een van onze klanten uw gegevens verzameld, lees dan diens privacyverklaring en neem contact op met die klant om uw rechten uit te oefenen."
+                ]
+            },
+            "data-we-collect": {
+                "title": "Welke gegevens wij verzamelen en waarom",
+                "body": [
+                    [
+                        "<b>Contact- en demoaanvragen.</b> Wanneer u ons contactformulier gebruikt, ontvangen wij uw naam, e-mailadres, bedrijf, telefoonnummer en de details van uw aanvraag, zoals het onderwerp, de producten waarin u geïnteresseerd bent, het type bedrijf, de grootte van uw team en uw bericht. Wij gebruiken deze gegevens om u te antwoorden, een demo of proefperiode te regelen en uw aanvraag op te volgen. Rechtsgrond: precontractuele maatregelen op uw verzoek en ons gerechtvaardigd belang bij het beantwoorden van zakelijke vragen.",
+                        "<b>Accounts en gebruikers.</b> Voor elke gebruiker van de software verwerken wij de naam, het e-mailadres, het telefoonnummer indien opgegeven, de rol en rechten, de inloggegevens en technische gegevens over het gebruik van de software. Wij gebruiken deze gegevens om toegang tot de software te verlenen, die te beveiligen en ondersteuning te bieden. Rechtsgrond: uitvoering van onze overeenkomst met de klant en ons gerechtvaardigd belang bij een veilige dienst.",
+                        "<b>Facturatie.</b> Wij verwerken de bedrijfsnaam, het facturatieadres, het btw-nummer en de contactpersoon voor facturen om het abonnement te factureren. Betaalt u met een kaart, dan wordt de betaling afgehandeld door onze betaaldienstverlener en bewaren wij uw volledige kaartgegevens niet. Rechtsgrond: uitvoering van de overeenkomst en onze boekhoudkundige en fiscale verplichtingen.",
+                        "<b>Ondersteuning en communicatie.</b> Wij bewaren de e-mails, gesprekken en berichten die u met ons uitwisselt om u te helpen, aanvragen op te volgen en de dienst te verbeteren. Rechtsgrond: uitvoering van de overeenkomst en ons gerechtvaardigd belang bij het bieden van goede ondersteuning.",
+                        "<b>Technische gegevens.</b> Wanneer u de website bezoekt of de software gebruikt, registreren onze servers automatisch technische gegevens zoals uw IP-adres, browser, toestel en de datum en het tijdstip van verzoeken. Wij gebruiken die om de pagina's te leveren, de website en de software te beveiligen en problemen op te lossen. Rechtsgrond: ons gerechtvaardigd belang bij het aanbieden van een veilige dienst.",
+                        "<b>Productnieuws.</b> Wij kunnen klanten en mensen die een demo hebben aangevraagd e-mails sturen over nieuwe functies en updates van Carat Logic. U kunt zich op elk moment afmelden via de link in elke e-mail of door ons te schrijven. Rechtsgrond: ons gerechtvaardigd belang, of uw toestemming wanneer de wet dat vereist."
+                    ],
+                    "Wij verkopen geen persoonsgegevens en gebruiken ze niet voor geautomatiseerde besluiten die rechtsgevolgen of vergelijkbare aanzienlijke gevolgen voor u hebben."
+                ]
+            },
+            "cookies": {
+                "title": "Cookies",
+                "body": [
+                    "Onze website gebruikt geen analytische, advertentie- of andere trackingcookies. De software van Carat Logic gebruikt alleen cookies en vergelijkbare technologieën die strikt noodzakelijk zijn om u aan te melden en uw sessie te beveiligen; daarvoor is uw toestemming niet vereist. Voegen wij ooit andere cookies toe, dan passen wij dit beleid aan en vragen wij uw toestemming wanneer de wet dat vereist."
+                ]
+            },
+            "sharing": {
+                "title": "Met wie wij gegevens delen",
+                "body": [
+                    "Wij delen persoonsgegevens alleen met dienstverleners die ons helpen Carat Logic te laten werken, en alleen voor zover zij die nodig hebben: onze hostingproviders Amazon Web Services en MongoDB Atlas, onze e-mailprovider, en betaal- en boekhouddienstverleners. Zij handelen volgens onze instructies en zijn gebonden door verwerkersovereenkomsten.",
+                    "Wanneer een klant Carat Logic koppelt aan een dienst van derden, zoals een diamantmarktplaats, een e-facturatienetwerk of WhatsApp, worden gegevens op verzoek van de klant naar die dienst verstuurd en vervolgens verwerkt volgens de eigen voorwaarden en het eigen privacybeleid van die dienst.",
+                    "Wij kunnen persoonsgegevens ook bekendmaken wanneer de wet dat vereist, om onze rechten te beschermen, of aan een koper of rechtsopvolger als onze onderneming wordt gereorganiseerd of verkocht."
+                ]
+            },
+            "transfers": {
+                "title": "Internationale doorgiften",
+                "body": [
+                    "De gegevens van Carat Logic worden gehost en opgeslagen in de Europese Economische Ruimte. Worden persoonsgegevens buiten de Europese Economische Ruimte geraadpleegd of verwerkt, dan zorgen wij ervoor dat de doorgifte beschermd is, bijvoorbeeld door een adequaatheidsbesluit van de Europese Commissie of door de standaardcontractbepalingen van de Europese Commissie."
+                ]
+            },
+            "retention": {
+                "title": "Hoe lang wij gegevens bewaren",
+                "body": [
+                    [
+                        "<b>Contact- en demoaanvragen:</b> zolang nodig om uw aanvraag af te handelen en op te volgen, en niet langer dan 2 jaar na ons laatste contact als u geen klant wordt.",
+                        "<b>Account- en gebruikersgegevens:</b> zolang het abonnement actief is, daarna nog 30 dagen zodat de klant een export kan aanvragen, waarna ze definitief worden verwijderd.",
+                        "<b>Facturatiegegevens:</b> gedurende de termijn die de boekhoud- en belastingwetgeving voorschrijft.",
+                        "<b>Technische logs:</b> alleen zolang nodig voor beveiliging en probleemoplossing."
+                    ],
+                    "Verwijderde gegevens kunnen nog een beperkte tijd in onze back-ups blijven staan tot die back-ups worden overschreven."
+                ]
+            },
+            "security": {
+                "title": "Hoe wij gegevens beschermen",
+                "body": [
+                    "Wij beschermen persoonsgegevens met passende technische en organisatorische maatregelen, waaronder versleuteling van gegevens tijdens overdracht en opslag, rolgebaseerde toegangscontrole, monitoring en regelmatige back-ups. Alleen mensen die toegang nodig hebben voor hun werk, hebben toegang tot persoonsgegevens, en zij zijn gebonden door geheimhouding. Brengt een inbreuk in verband met persoonsgegevens waarschijnlijk een risico voor uw rechten mee, dan informeren wij u en de bevoegde autoriteit zoals de wet vereist."
+                ]
+            },
+            "rights": {
+                "title": "Uw rechten",
+                "body": [
+                    "U hebt het recht op inzage in de persoonsgegevens die wij over u bewaren, op rectificatie of wissing ervan, op beperking van of bezwaar tegen de verwerking, en op ontvangst ervan in een overdraagbaar formaat. Wanneer wij ons op uw toestemming baseren, kunt u die op elk moment intrekken. U kunt altijd bezwaar maken tegen het ontvangen van productnieuws.",
+                    "Om uw rechten uit te oefenen, mailt u ons op <mail></mail>. Wij antwoorden binnen één maand en kunnen u eerst vragen uw identiteit te bevestigen.",
+                    "Bent u niet tevreden met ons antwoord, dan kunt u een klacht indienen bij de Belgische Gegevensbeschermingsautoriteit (Drukpersstraat 35, 1000 Brussel, <dpa>www.dataprotectionauthority.be</dpa>) of bij de gegevensbeschermingsautoriteit van het land waar u woont of werkt."
+                ]
+            },
+            "children": {
+                "title": "Kinderen",
+                "body": [
+                    "Carat Logic is een professionele dienst en is niet bedoeld voor kinderen. Wij verzamelen niet bewust persoonsgegevens van personen jonger dan 16 jaar."
+                ]
+            },
+            "changes": {
+                "title": "Wijzigingen in dit beleid",
+                "body": [
+                    "Wij kunnen dit beleid aanpassen, bijvoorbeeld wanneer wij functies toevoegen of wanneer de wet verandert. De datum bovenaan geeft aan wanneer het voor het laatst is bijgewerkt. Brengen wij belangrijke wijzigingen aan, dan informeren wij onze klanten per e-mail voordat die in werking treden."
+                ]
+            }
+        }
+    },
+    "terms": {
+        "meta": {
+            "title": "Algemene voorwaarden | Carat Logic",
+            "description": "De voorwaarden die gelden voor elk abonnement op Carat Logic: pakketten en facturatie, ondersteuning, gegevensbescherming, integraties, aansprakelijkheid en opzegging."
+        },
+        "title": "Algemene voorwaarden van Carat Logic",
+        "updated": "30 november 2026",
+        "lead": "Deze voorwaarden gelden voor elk abonnement op Carat Logic, de software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven. Door een account aan te maken of de software te gebruiken, gaat u akkoord met deze voorwaarden. Gaat u er niet mee akkoord, gebruik de dienst dan niet.",
+        "contactTopic": "deze voorwaarden",
+        "sections": {
+            "who-we-are": {
+                "title": "Wie wij zijn",
+                "body": [
+                    "Carat Logic is een product van {entity}. In deze voorwaarden verwijzen “Carat Logic”, “wij” en “ons” naar KevalAI BV.",
+                    "“Klant” of “u” is de onderneming die een abonnement neemt op Carat Logic. “Gebruikers” zijn de personen aan wie de klant toegang tot de software geeft. De dienst is uitsluitend bedoeld voor professioneel gebruik."
+                ]
+            },
+            "service": {
+                "title": "De dienst",
+                "body": [
+                    "Carat Logic is software as a service voor diamant- en edelsteenbedrijven: wij hosten de software en geven u er via het internet toegang toe. De dienst omvat Carat Logic Inventory, met modules voor natuurlijke diamanten, labgekweekte diamanten en edelstenen, en de Carat Logic KYC-applicatie voor de onboarding van klanten en leveranciers. De functies van elk pakket worden beschreven op onze website en kunnen in de loop van de tijd evolueren naarmate wij het product verbeteren.",
+                    "Wij kunnen functies toevoegen, wijzigen of stopzetten. Wij verwijderen geen functie die essentieel is voor uw gebruik van de software zonder u daarvan op de hoogte te brengen volgens artikel 16."
+                ]
+            },
+            "trial": {
+                "title": "Gratis proefperiode",
+                "body": [
+                    "Wij kunnen u gedurende een beperkte proefperiode gratis toegang geven tot Carat Logic, meestal na een demo. Met een proefperiode kunt u de software evalueren; ze wordt aangeboden in de staat waarin ze zich bevindt, zonder verbintenissen over beschikbaarheid of ondersteuning. Proeftoegang kan beperkt zijn in functies, gebruikers of duur, en wij kunnen ze op elk moment beëindigen. Neemt u na afloop van de proefperiode geen abonnement, dan kunnen de gegevens die u tijdens de proefperiode hebt ingevoerd, worden verwijderd."
+                ]
+            },
+            "account": {
+                "title": "Uw account en aanvaardbaar gebruik",
+                "body": [
+                    "U bent verantwoordelijk voor uw gebruikers, voor de rollen en rechten die u hun toekent, voor het veilig bewaren van hun inloggegevens en voor alles wat via uw account gebeurt. Breng ons onverwijld op de hoogte als u onbevoegde toegang vermoedt.",
+                    "U mag de software niet doorverkopen of in sublicentie geven, één gebruikersaccount niet door meerdere personen laten delen, niet proberen de software te kopiëren, te reverse-engineeren of de beveiliging ervan te omzeilen, de software niet voor onwettige doeleinden gebruiken en ze niet gebruiken op een manier die de dienst of andere klanten schaadt.",
+                    "U blijft verantwoordelijk voor het controleren van de informatie die u invoert en van de documenten die u vanuit de software verstuurt of deelt, zoals voorraadlijsten, prijzen, memo's, facturen, btw-bedragen en graderings- of certificaatgegevens, en voor het naleven van de wettelijke en fiscale verplichtingen van uw onderneming.",
+                    "Uw eigen computers, telefoons, tablets en netwerk moeten goed werken, up-to-date worden gehouden en vrij zijn van malware."
+                ]
+            },
+            "plans": {
+                "title": "Pakketten en prijzen",
+                "body": [
+                    "Onze pakketten en prijzen staan op onze <pricing>prijspagina</pricing>. Elk pakket bevat één voorraadmodule, een aantal actieve gebruikers, een aantal afbeeldingen en video's per steen en één API-sleutel. Extra voorraadmodules, gebruikers, API-sleutels en de KYC-applicatie zijn beschikbaar als uitbreidingen en worden gefactureerd tegen de tarieven die gelden op het moment dat u ze toevoegt. Prijzen zijn in euro en exclusief btw en andere toepasselijke belastingen.",
+                    "Uw prijs blijft zoals overeengekomen bij uw inschrijving. Wijzigen wij ooit de prijs van uw pakket of uitbreidingen, dan brengen wij u daarvan minstens 30 dagen vooraf op de hoogte, zoals beschreven in artikel 16. Gaat uw gebruik verder dan uw pakket, bijvoorbeeld meer actieve gebruikers dan inbegrepen, dan kunnen wij u vragen de betreffende uitbreidingen toe te voegen of over te stappen naar een hoger pakket."
+                ]
+            },
+            "billing": {
+                "title": "Facturatie en betaling",
+                "body": [
+                    "Abonnementen worden maandelijks vooraf gefactureerd, tenzij wij schriftelijk een andere factuurperiode overeenkomen. Tenzij automatisch per kaart betaald, zijn facturen betaalbaar binnen 30 dagen na de factuurdatum.",
+                    "Blijft een factuur onbetaald, dan sturen wij u een herinnering. Is ze twee weken na die herinnering nog steeds niet betaald, dan kunnen wij de toegang tot de software opschorten tot alle achterstallige bedragen zijn betaald. Uw gegevens blijven tijdens een opschorting veilig bewaard. Op laattijdige betalingen is de wettelijke interest voor betalingsachterstand bij handelstransacties verschuldigd."
+                ]
+            },
+            "onboarding": {
+                "title": "Onboarding, opleiding en maatwerk",
+                "body": [
+                    "Wij helpen u op weg met Carat Logic, en onze <guides>producthandleidingen</guides> zijn beschikbaar voor alle klanten. Werk dat verder gaat dan de standaardonboarding, zoals maatwerkontwikkeling, maatwerkintegraties, extra opleiding of complexe gegevensmigraties, wordt afzonderlijk geoffreerd en pas gefactureerd nadat u de offerte schriftelijk hebt goedgekeurd."
+                ]
+            },
+            "support": {
+                "title": "Ondersteuning, onderhoud en updates",
+                "body": [
+                    "Ondersteuning wordt geboden per e-mail via <mail></mail> en telefonisch tijdens onze kantooruren. Ondersteuning omvat hulp bij het gebruik van de software, technische probleemoplossing en het verhelpen van softwarefouten binnen een redelijke termijn.",
+                    "Wij onderhouden en verbeteren de software voortdurend, inclusief beveiligingsupdates en nieuwe functies, zonder extra kosten. Updates worden meestal buiten de kantooruren uitgerold om verstoringen tot een minimum te beperken. Vereist gepland onderhoud een langere onderbreking, dan brengen wij u daarvan minstens 24 uur vooraf op de hoogte."
+                ]
+            },
+            "hosting": {
+                "title": "Hosting, beschikbaarheid en beveiliging",
+                "body": [
+                    "De software en uw gegevens worden gehost in de Europese Economische Ruimte, op de infrastructuur van Amazon Web Services en MongoDB Atlas. Deze providers zijn verantwoordelijk voor de fysieke, netwerk- en serverbeveiliging van hun datacenters. Wij zijn verantwoordelijk voor de beveiliging van de software zelf, waaronder toegangscontrole, versleuteling van gegevens tijdens overdracht en opslag, monitoring en regelmatige back-ups. Gevoelige informatie, zoals bankgegevens en de inloggegevens die u voor integraties gebruikt, wordt versleuteld opgeslagen.",
+                    "Wij doen ons best om de software altijd beschikbaar te houden, maar kunnen geen ononderbroken dienstverlening garanderen. Wij zijn niet verantwoordelijk voor onderbrekingen veroorzaakt door onze hostingproviders, internetstoringen, cyberaanvallen of andere gebeurtenissen buiten onze redelijke controle. Weten wij van een probleem dat u zal treffen, dan laten wij u dat zo vroeg mogelijk weten."
+                ]
+            },
+            "data": {
+                "title": "Uw gegevens en gegevensbescherming",
+                "body": [
+                    "Alle gegevens die u in de software invoert, genereert of opslaat, zijn te allen tijde uw eigendom. Dit omvat voorraad- en steengegevens, afbeeldingen, video's en certificaten, zakelijke contacten, KYC-formulieren en -documenten, facturen en financiële gegevens. U kunt uw voorraadgegevens op elk moment uit de software exporteren, en op verzoek bezorgen wij u een export van uw andere gegevens.",
+                    "Wij gebruiken uw gegevens alleen om de dienst te leveren, de ondersteuning te bieden waarom u vraagt en de integraties te laten werken die u inschakelt, en om onze wettelijke verplichtingen na te komen. Wij verkopen ze niet, gebruiken ze niet voor eigen doeleinden en gebruiken ze niet om modellen voor artificiële intelligentie te trainen.",
+                    "U bevestigt dat u het recht hebt om de inhoud die u in Carat Logic bewaart, zoals afbeeldingen, video's en certificaten, te uploaden en via de software te delen.",
+                    "Voor de persoonsgegevens in uw account bent u de verwerkingsverantwoordelijke en treedt Carat Logic op als uw verwerker, in overeenstemming met Verordening (EU) 2016/679 (AVG) en de Belgische wet van 30 juli 2018. Wij verwerken deze gegevens alleen om u de dienst te leveren, houden ze vertrouwelijk en beschermen ze met passende technische en organisatorische maatregelen. Worden wij op de hoogte van een inbreuk in verband met persoonsgegevens die uw gegevens treft, dan informeren wij u zonder onredelijke vertraging en binnen 72 uur.",
+                    "Wanneer u Carat Logic KYC gebruikt, verzamelt u persoonsgegevens en identiteits- of bedrijfsdocumenten van uw klanten en leveranciers. U bepaalt wat u verzamelt en waarom, en u bent er verantwoordelijk voor dat u daarvoor een rechtsgrond hebt, dat u de betrokkenen informeert en dat u de gegevens niet langer bewaart dan nodig. Carat Logic biedt de tools om deze informatie te verzamelen, te beoordelen en op te volgen. Carat Logic verifieert geen identiteiten, screent niet op sanctielijsten en geeft geen juridisch of compliance-advies, en het gebruik ervan maakt uw onderneming op zich niet conform de antiwitwasregelgeving of andere regelgeving.",
+                    "Hoewel wij regelmatig back-ups maken, raden wij u aan uit extra voorzorg ook zelf exports te bewaren. Meer informatie vindt u in ons <privacy>privacybeleid</privacy>."
+                ]
+            },
+            "third-party": {
+                "title": "Integraties, API-sleutels en AI-functies",
+                "body": [
+                    "De software kan worden gekoppeld aan diensten van derden die u kiest te gebruiken, zoals diamantmarktplaatsen (bijvoorbeeld Rapaport Trade / RapNet, VDB, Nivoda en IDEX), e-facturatienetwerken (zoals Peppol, KSeF en GST-e-facturatie), uw e-mailaccounts en berichtendiensten zoals WhatsApp. U hebt bij deze diensten een eigen account nodig, en ze vallen onder hun eigen voorwaarden. Wij zijn niet verantwoordelijk voor hun beschikbaarheid, hun kosten of wijzigingen die zij doorvoeren en die een integratie beïnvloeden.",
+                    "Wanneer u via een integratie voorraad publiceert of facturen verstuurt, blijft u verantwoordelijk voor de inhoud ervan en voor het naleven van de regels inzake e-facturatie en belastingen die op uw onderneming van toepassing zijn.",
+                    "Koppelt u een e-mailaccount, dan gebruiken wij die toegang alleen om e-mails te versturen en te ontvangen via de software, vragen wij niet meer rechten dan nodig, en kunt u de koppeling op elk moment verbreken.",
+                    "API-sleutels geven toegang tot uw account. Houd ze geheim, gebruik ze alleen voor uw eigen onderneming en breng ons onverwijld op de hoogte als een sleutel mogelijk is uitgelekt, zodat wij hem kunnen intrekken. U bent verantwoordelijk voor elk gebruik van de software met uw API-sleutels.",
+                    "Sommige functies kunnen gebruikmaken van diensten voor artificiële intelligentie van externe aanbieders, bijvoorbeeld om vragen te beantwoorden, uw gegevens te doorzoeken of te analyseren, of taken te automatiseren. Wij gebruiken alleen aanbieders en instellingen die contractueel uitsluiten dat uw gegevens worden gebruikt om hun modellen te trainen of te verbeteren, en u kunt ons vragen optionele AI-functies uit te schakelen. AI-output kan fout zijn; controleer hem dus voordat u erop vertrouwt of hem naar uw klanten stuurt."
+                ]
+            },
+            "ip": {
+                "title": "Intellectuele eigendom en feedback",
+                "body": [
+                    "De software, de broncode, het ontwerp, de documentatie en alle bijbehorende intellectuele eigendom behoren toe aan Carat Logic. Uw abonnement geeft u een niet-exclusief, niet-overdraagbaar recht om de software voor uw onderneming te gebruiken zolang uw abonnement actief is. Het draagt geen eigendom van de software over.",
+                    "Nieuwe functies en maatwerkontwikkelingen blijven eigendom van Carat Logic, ook als ze op uw verzoek of op basis van uw suggesties zijn gebouwd. U gaat ermee akkoord dat wij uw feedback en ideeën mogen gebruiken om de software te verbeteren, zonder enige verplichting of vergoeding tegenover u."
+                ]
+            },
+            "confidentiality": {
+                "title": "Vertrouwelijkheid",
+                "body": [
+                    "Beide partijen houden alle niet-openbare informatie die zij van de andere partij ontvangen strikt vertrouwelijk en gebruiken die uitsluitend om deze voorwaarden uit te voeren. Deze verplichting blijft gelden na het einde van het abonnement."
+                ]
+            },
+            "liability": {
+                "title": "Beperking van aansprakelijkheid",
+                "body": [
+                    "Onze verbintenissen zijn middelenverbintenissen: wij leveren alle redelijke inspanningen om de dienst te leveren, maar garanderen geen specifiek resultaat.",
+                    "Wij zijn niet aansprakelijk voor indirecte schade of gevolgschade, zoals verlies van winst, omzet, klanten of gegevens, voor fouten die het gevolg zijn van onjuiste gegevens die door gebruikers zijn ingevoerd, of voor zakelijke beslissingen die u neemt op basis van informatie in de software, zoals prijzen, voorraadwaarden, graderingsgegevens of het resultaat van een KYC-beoordeling. Onze totale aansprakelijkheid voor elke vordering is beperkt tot de vergoedingen die u ons hebt betaald in de 12 maanden vóór de gebeurtenis die tot de vordering heeft geleid.",
+                    "Niets in deze voorwaarden beperkt de aansprakelijkheid voor fraude, opzettelijke fout of iets anders dat wettelijk niet kan worden beperkt."
+                ]
+            },
+            "cancellation": {
+                "title": "Looptijd, verlenging en opzegging",
+                "body": [
+                    "Uw abonnement wordt aan het einde van elke factuurperiode automatisch verlengd.",
+                    "U kunt op elk moment opzeggen per e-mail aan <mail></mail> of per aangetekende brief. De opzegging gaat in aan het einde van uw lopende factuurperiode, en tot dan behoudt u volledige toegang. Reeds betaalde vergoedingen worden niet terugbetaald.",
+                    "Wij kunnen een abonnement beëindigen met een schriftelijke opzegtermijn van 30 dagen. Doen wij dat zonder enige fout van uw kant, dan betalen wij de vooruitbetaalde vergoedingen voor de periode na de einddatum terug. Wij kunnen een abonnement onmiddellijk beëindigen bij een ernstige schending van deze voorwaarden, of als de toegang wegens niet-betaling langer dan 30 dagen opgeschort is gebleven.",
+                    "Na de einddatum blijven uw gegevens op verzoek nog 30 dagen beschikbaar voor export. Na die periode worden ze definitief verwijderd."
+                ]
+            },
+            "changes": {
+                "title": "Wijzigingen in deze voorwaarden",
+                "body": [
+                    "Wij kunnen deze voorwaarden aanpassen, bijvoorbeeld om rekening te houden met nieuwe functies, wettelijke vereisten of prijswijzigingen. Wij brengen u per e-mail op de hoogte minstens 30 dagen voordat een wijziging die u raakt in werking treedt. Gaat u niet akkoord met de wijziging, dan kunt u uw abonnement vóór de inwerkingtreding zonder enige boete opzeggen, en betalen wij de vooruitbetaalde vergoedingen voor de periode na de opzegging terug. Kleine wijzigingen die uw rechten niet aantasten, zoals correcties of verduidelijkingen, kunnen onmiddellijk van toepassing zijn."
+                ]
+            },
+            "law": {
+                "title": "Toepasselijk recht en geschillen",
+                "body": [
+                    "Op deze voorwaarden is het Belgische recht van toepassing. Wij proberen een meningsverschil met u altijd eerst in der minne te regelen. Lukt dat niet, dan zijn de rechtbanken van het gerechtelijk arrondissement van de maatschappelijke zetel van Carat Logic exclusief bevoegd."
+                ]
+            }
+        }
+    }
+}

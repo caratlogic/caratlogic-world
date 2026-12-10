@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "title": "Contact | Carat Logic",
+        "description": "Plan een demo om Carat Logic te zien met uw eigen werkwijze, of stuur ons een vraag over Inventory, KYC of prijzen."
+    },
+    "title": "Contact",
+    "lead": "Plan een demo om Carat Logic te zien met uw eigen werkwijze, of stuur ons een vraag over Inventory, KYC of prijzen.",
+    "bullets": ["Een rondleiding afgestemd op wat u verhandelt", "Inventory, KYC of beide", "Hulp bij het kiezen van het juiste pakket"],
+    "emailUs": "Mail ons",
+    "callUs": "Bel ons",
+    "tabsLabel": "Waarmee kunnen we u helpen?",
+    "tabs": {
+        "demo": "Plan een demo",
+        "query": "Stel een vraag"
+    },
+    "form": {
+        "demoTitle": "Plan een demo",
+        "queryTitle": "Stel ons een vraag",
+        "demoLead": "Vertel ons kort iets over uw bedrijf, dan plannen we een rondleiding.",
+        "queryLead": "Stel uw vraag over functies, prijzen of support en ons team antwoordt per e-mail."
+    },
+    "fields": {
+        "optional": "(optioneel)",
+        "name": "Volledige naam",
+        "namePlaceholder": "Uw naam",
+        "email": "Zakelijk e-mailadres",
+        "emailPlaceholder": "u@bedrijf.com",
+        "company": "Bedrijf",
+        "companyPlaceholder": "Bedrijfsnaam",
+        "phone": "Telefoon",
+        "phonePlaceholder": "+32 ...",
+        "interested": "Ik ben geïnteresseerd in",
+        "businessType": "Type bedrijf",
+        "teamSize": "Teamgrootte",
+        "notes": "Wat wilt u graag zien?",
+        "notesPlaceholder": "Vertel ons over uw voorraad, memo's, KYC-proces of alles wat u in de demo wilt bespreken",
+        "topic": "Onderwerp",
+        "message": "Uw bericht",
+        "messagePlaceholder": "Hoe kunnen we u helpen?"
+    },
+    "interests": {
+        "inv": "Inventory",
+        "kyc": "KYC"
+    },
+    "options": {
+        "businessTypes": ["Diamanthandelaar", "Edelsteenhandelaar", "Groothandel", "Fabrikant", "Juweliersbedrijf", "Anders"],
+        "teamSizes": ["1 gebruiker", "2–3 gebruikers", "4–5 gebruikers", "Meer dan 5 gebruikers"],
+        "topics": ["Algemene vraag", "Prijzen en pakketten", "Inventory", "KYC", "Integraties", "Support"]
+    },
+    "privacy": "We gebruiken uw gegevens alleen om op uw aanvraag te reageren.",
+    "submit": {
+        "sending": "Versturen…",
+        "demo": "Demo aanvragen",
+        "query": "Bericht versturen"
+    },
+    "sent": {
+        "demoTitle": "Bedankt, uw demo-aanvraag is ontvangen.",
+        "queryTitle": "Bedankt, we hebben uw bericht ontvangen.",
+        "demoText": "We nemen contact met u op om uw {which}-demo in te plannen.",
+        "queryText": "Ons team beantwoordt uw e-mail zo snel mogelijk.",
+        "which": {
+            "inv": "Inventory",
+            "kyc": "KYC",
+            "both": "Inventory- en KYC"
+        },
+        "another": "Nog een aanvraag versturen"
+    },
+    "errors": {
+        "generic": "Er is iets misgegaan. Probeer het opnieuw.",
+        "invalid": "Ongeldige aanvraag.",
+        "nameEmail": "Naam en e-mailadres zijn verplicht.",
+        "email": "Voer een geldig e-mailadres in.",
+        "nameEmailMessage": "Naam, e-mailadres en bericht zijn verplicht.",
+        "failed": "Het bericht kon niet worden verstuurd. Probeer het later opnieuw."
+    }
+}

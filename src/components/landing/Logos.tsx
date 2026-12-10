@@ -1,5 +1,6 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { Reveal } from "./motion";
 import { CLIENTS } from "@/components/site/clients";
 import { ClientChip } from "@/components/site/ClientChip";
@@ -19,12 +20,13 @@ const ROWS = [{ hidden: false }, { hidden: true }];
 const stripMask = "linear-gradient(90deg, rgba(0,0,0,0) 0%, #000000 12%, #000000 88%, rgba(0,0,0,0) 100%)";
 
 export function Logos() {
+    const t = useTranslations("home.logos");
     return (
         <section className="lp-logos" style={{ color: "#111114", background: "#ffffff", padding: "56px 0 72px", boxSizing: "border-box" }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 36 }}>
                 <Reveal y={16}>
                     <p style={{ margin: 0, padding: "0 24px", textAlign: "center", fontSize: 17, fontWeight: 500, color: "#111114" }}>
-                        Trusted by diamond and gemstone businesses worldwide
+                        {t("title")}
                     </p>
                 </Reveal>
 

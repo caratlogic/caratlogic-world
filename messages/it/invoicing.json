@@ -1,0 +1,176 @@
+{
+    "meta": {
+        "title": "Software di fatturazione e transazioni | Carat Logic",
+        "description": "Crei fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme. Carat Logic calcola i totali in tempo reale, collega ogni documento alla relativa fattura e mostra cosa è stato pagato e cosa resta da incassare."
+    },
+    "doc": {
+        "key": "invoicing",
+        "title": "Software di fatturazione e transazioni per aziende di diamanti e gemme",
+        "intro": "Crei fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme. Carat Logic calcola i totali in tempo reale, collega ogni documento alla relativa fattura e mostra cosa è stato pagato e cosa resta da incassare.",
+        "video": "invoicing",
+        "sections": [
+            {
+                "id": "invoices",
+                "toc": "Creazione fatture",
+                "title": "Crei fatture senza fogli di calcolo",
+                "paragraphs": [
+                    "Avvii una nuova fattura e scelga il cliente, oppure ne aggiunga uno nuovo dalla stessa schermata. Imposti valuta e tasso di cambio della fattura, così le vendite in valute diverse vengono fatturate al tasso concordato.",
+                    "Le fatture si trovano in un unico elenco delle transazioni insieme a preventivi, fatture proforma, note di credito e note di debito, così il team trova qualsiasi documento di vendita in un solo posto."
+                ]
+            },
+            {
+                "id": "items",
+                "toc": "Aggiunta delle pietre",
+                "title": "Aggiunga le pietre alla fattura come preferisce",
+                "paragraphs": [
+                    "Aggiunga gli articoli caricando una lista di stock, richiamando pietre già in memo o scansionando i codici a barre. Diamanti, gemme e altri prodotti possono comparire sulla stessa fattura."
+                ],
+                "callout": "Ad esempio, quando un acquirente approva le pietre ricevute in memo, richiami quegli articoli direttamente in fattura invece di reinserire ogni pietra."
+            },
+            {
+                "id": "parcels",
+                "toc": "Vendita parziale di un lotto",
+                "title": "Venda una parte di un lotto",
+                "paragraphs": [
+                    "Quando un acquirente prende solo una parte di un lotto, inserisca la porzione venduta e Carat Logic ne calcola il prezzo."
+                ]
+            },
+            {
+                "id": "totals",
+                "toc": "Totali, imposte e sconti in tempo reale",
+                "title": "Totali calcolati in tempo reale",
+                "paragraphs": [
+                    "Aggiunga imposte e sconti e il riepilogo della fattura si aggiorna man mano. Imponibile, sconto, imposte e totale vengono calcolati automaticamente: niente conti a mano e nessun errore di calcolo."
+                ]
+            },
+            {
+                "id": "review",
+                "toc": "Verifica e conferma",
+                "title": "Verifichi, poi confermi",
+                "paragraphs": [
+                    "Prima di creare la fattura, controlli tutto in un’unica pagina: cliente, articoli, totali e coordinate bancarie che compariranno in fattura. Modifichi qualsiasi sezione dalla schermata di verifica, quindi confermi."
+                ]
+            },
+            {
+                "id": "track",
+                "toc": "Monitoraggio delle fatture",
+                "title": "Tenga traccia di ogni fattura",
+                "paragraphs": [
+                    "Apra una fattura per vederne saldo da incassare e stato, cliente, righe e pagamenti registrati."
+                ]
+            },
+            {
+                "id": "pdf",
+                "toc": "PDF con il Suo marchio",
+                "title": "Invii un PDF professionale con il Suo marchio",
+                "paragraphs": [
+                    "Scarichi la fattura in PDF con ragione sociale, indirizzo, logo e dati fiscali, pronta da inviare al cliente. I clienti possono anche visualizzare e scaricare le fatture tramite un link online."
+                ]
+            },
+            {
+                "id": "transactions",
+                "toc": "Preventivi, proforma, note di credito e di debito",
+                "title": "Prima e dopo la fattura, in un unico posto",
+                "paragraphs": [
+                    "Preventivi e fatture proforma precedono la vendita. Note di credito e note di debito la seguono. Tutti si trovano nello stesso elenco delle transazioni e restano collegati alla fattura di riferimento."
+                ],
+                "video": "transactions"
+            },
+            {
+                "id": "quotations",
+                "title": "Invii preventivi prima della vendita",
+                "paragraphs": [
+                    "Crei un preventivo che indica le pietre proposte e il relativo prezzo, poi lo invii al cliente via e-mail. Quando il cliente accetta, lo converta in memo o fattura senza reinserire i dati."
+                ]
+            },
+            {
+                "id": "proforma",
+                "title": "Confermi l’accordo con una fattura proforma",
+                "paragraphs": [
+                    "Quando il cliente è d’accordo, invii una fattura proforma come documento preliminare. Aggiunga gli articoli, le Sue coordinate bancarie e un modello PDF. Quando la vendita va a buon fine, converta la proforma nella fattura definitiva."
+                ]
+            },
+            {
+                "id": "credit",
+                "title": "Accrediti le pietre restituite con le note di credito",
+                "paragraphs": [
+                    "Se un cliente restituisce una pietra, crei una nota di credito sulla fattura originale. Scelga gli articoli e la quantità da accreditare e gli importi vengono ricalcolati automaticamente. La verifichi, la crei e la condivida in PDF."
+                ]
+            },
+            {
+                "id": "debit",
+                "title": "Paghi le provvigioni dei broker con le note di debito",
+                "paragraphs": [
+                    "Quando un broker Le procura un affare, crei una nota di debito per la sua provvigione. Selezioni la fattura e il broker collegato viene inserito automaticamente; imposti la percentuale di provvigione e l’importo viene calcolato.",
+                    "Ogni provvigione resta collegata alla fattura su cui è maturata, così il team può ricostruire cosa è stato pagato a quale broker e perché."
+                ]
+            },
+            {
+                "id": "payments",
+                "toc": "Pagamenti e abbinamento",
+                "title": "Registri i pagamenti e li abbini alle fatture",
+                "paragraphs": [
+                    "Registri gli incassi dai clienti e i pagamenti ai fornitori, tramite bonifico, contanti, carte, assegni e altri metodi di pagamento. Se un unico pagamento di un cliente copre più fatture, lo ripartisca sui relativi saldi aperti.",
+                    "Generi ricevute di pagamento con il Suo marchio e mantenga l’abbinamento collegato alle fatture saldate. Il team commerciale e l’amministrazione hanno così una visione più chiara di cosa è stato pagato e cosa resta da incassare."
+                ]
+            },
+            {
+                "id": "wallets",
+                "toc": "Wallet clienti",
+                "title": "Gestisca depositi e saldi del wallet cliente",
+                "paragraphs": [
+                    "I wallet clienti raccolgono depositi, crediti e rimborsi associati all’account di un cliente. Applichi alle fatture il saldo disponibile e consulti la cronologia di addebiti e accrediti per capire come è variato il saldo."
+                ],
+                "callout": "Ad esempio, un deposito del cliente può essere registrato prima che un ordine venga finalizzato, quindi applicato alla fattura a vendita conclusa."
+            },
+            {
+                "id": "purchases",
+                "toc": "Gestione acquisti",
+                "title": "Colleghi gli acquisti all’inventario in entrata",
+                "paragraphs": [
+                    "Crei ordini di acquisto per diamanti, gemme o lotti di grezzo. Al ricevimento della merce, crei le schede di inventario direttamente dall’acquisto invece di reinserire i dati dello stock.",
+                    "Includa nel costo d’acquisto gli oneri accessori come dogana, trasporto e assicurazione. L’azienda dispone così di un costo più completo della merce acquisita."
+                ]
+            },
+            {
+                "id": "expenses",
+                "toc": "Gestione spese",
+                "title": "Attribuisca le spese a pietre e lotti",
+                "paragraphs": [
+                    "Assegni le spese dirette alla pietra o al lotto di riferimento, inclusi certificazione, ritaglio o lucidatura e costi di spedizione. Carat Logic aggiunge questi costi al costo dell’articolo, aiutando il team a valutare l’investimento e a calcolare il margine lordo alla vendita."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Esempio di flusso",
+            "title": "Dal preventivo al pagamento",
+            "text": "Un acquirente chiede una selezione di pietre e il team commerciale invia un preventivo. L’acquirente accetta e riceve una fattura proforma con le coordinate bancarie, che viene poi convertita nella fattura definitiva. Il pagamento dell’acquirente viene registrato su di essa. In seguito l’acquirente restituisce una pietra: il team emette una nota di credito sulla stessa fattura, e una nota di debito registra la provvigione dovuta al broker che ha procurato l’affare."
+        },
+        "faq": [
+            [
+                "Cosa posso creare con la fatturazione di Carat Logic?",
+                "Può creare fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme, e scaricarli in PDF con il Suo marchio."
+            ],
+            [
+                "Posso fatturare in valute diverse?",
+                "Sì. Imposti valuta e tasso di cambio quando crea una fattura."
+            ],
+            [
+                "Posso aggiungere articoli in memo a una fattura?",
+                "Sì. Le pietre già in memo possono essere richiamate direttamente in fattura, insieme ad articoli da una lista caricata o da codici a barre scansionati."
+            ],
+            [
+                "Posso vendere una parte di un lotto?",
+                "Sì. Inserisca la porzione del lotto venduta e Carat Logic ne calcola il prezzo."
+            ],
+            [
+                "Come vengono gestiti resi e provvigioni dei broker?",
+                "I resi vengono accreditati con una nota di credito sulla fattura originale. La provvigione del broker viene registrata con una nota di debito che resta collegata alla fattura su cui è maturata."
+            ],
+            [
+                "Un pagamento può essere ripartito su più fatture?",
+                "Sì. Un pagamento del cliente può essere suddiviso su più fatture aperte e registrato sui saldi che estingue."
+            ]
+        ]
+    }
+}

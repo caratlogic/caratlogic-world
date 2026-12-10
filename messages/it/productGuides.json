@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "title": "Guide al prodotto | Carat Logic",
+        "description": "Guide passo passo per configurare e usare Carat Logic Inventory e Carat Logic KYC: magazzino, memo, ordini, fatture, utenti e verifiche KYC."
+    },
+    "title": "Guide al prodotto",
+    "guides": [
+        {
+            "t": "Primi passi con Carat Logic Inventory",
+            "e": "Configuri l’azienda, gli utenti e le prime pietre in pochi passaggi.",
+            "d": "Carat Logic Inventory",
+            "r": "6 min di lettura"
+        },
+        {
+            "t": "Aggiungere e importare lo stock di diamanti",
+            "e": "Aggiunga le pietre una alla volta o importi il magazzino esistente da un foglio di calcolo.",
+            "d": "Carat Logic Inventory",
+            "r": "5 min di lettura"
+        },
+        {
+            "t": "Configurare i campi dell’inventario gemme",
+            "e": "Registri specie, origine, trattamento e certificati di ogni gemma.",
+            "d": "Carat Logic Inventory",
+            "r": "4 min di lettura"
+        },
+        {
+            "t": "Creare e chiudere i memo",
+            "e": "Emetta un memo a un cliente, lo segua e lo chiuda al rientro delle pietre.",
+            "d": "Carat Logic Inventory",
+            "r": "4 min di lettura"
+        },
+        {
+            "t": "Creare ordini e fatture",
+            "e": "Trasformi un preventivo in ordine, poi emetta la fattura e registri il pagamento.",
+            "d": "Carat Logic Inventory",
+            "r": "5 min di lettura"
+        },
+        {
+            "t": "Gestire utenti, ruoli e permessi",
+            "e": "Inviti il Suo team e stabilisca cosa ciascuno può vedere e modificare.",
+            "d": "Carat Logic Inventory",
+            "r": "3 min di lettura"
+        },
+        {
+            "t": "Creare un modulo KYC personalizzato",
+            "e": "Scelga i campi e i documenti necessari per clienti e fornitori.",
+            "d": "Carat Logic KYC",
+            "r": "5 min di lettura"
+        },
+        {
+            "t": "Invitare un contatto commerciale a completare il KYC",
+            "e": "Invii un invito KYC e segua l’invio fino alla verifica.",
+            "d": "Carat Logic KYC",
+            "r": "4 min di lettura"
+        },
+        {
+            "t": "Verificare gli invii KYC e impostarne lo stato",
+            "e": "Controlli dati e documenti, richieda ulteriori informazioni e registri l’esito.",
+            "d": "Carat Logic KYC",
+            "r": "4 min di lettura"
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+import type { Metadata } from "next";
+import { Geist, Geist_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import { notFound } from "next/navigation";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
+import { getMessages, setRequestLocale } from "next-intl/server";
+import "../globals.css";
+import { cn } from "@/lib/utils";
+import { routing, type Locale } from "@/i18n/routing";
+import { Header, HeaderSpacer } from "@/components/site/Header";
+import { SiteFooter } from "@/components/site/SiteFooter";
+
+const geistSans = Geist({
+    variable: "--font-geist-sans",
+    subsets: ["latin"],
+});
+
+const geistMono = Geist_Mono({
+    variable: "--font-geist-mono",
+    subsets: ["latin"],
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
+    variable: "--font-sans",
+    subsets: ["latin"],
+    weight: ["200", "300", "400", "500", "600", "700", "800"],
+});
+
+export function generateStaticParams() {
+    return routing.locales.map((locale) => ({ locale }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+    const { locale } = await params;
+    const { common } = await getMessages({ locale: locale as Locale });
+    return {
+        // Absolute URLs for canonical / hreflang links; set SITE_URL to the production domain.
+        metadataBase: process.env.SITE_URL ? new URL(process.env.SITE_URL) : undefined,
+        title: common.meta.title,
+        description: common.meta.description,
+    };
+}
+
+export default async function LocaleLayout({ children, params }: { children: React.ReactNode; params: Promise<{ locale: string }> }) {
+    const { locale } = await params;
+    if (!hasLocale(routing.locales, locale)) notFound();
+    setRequestLocale(locale);
+    const { common } = await getMessages();
+
+    return (
+        <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
+            <body className={`${geistSans.variable} ${geistMono.variable} ${plusJakartaSans.variable} antialiased`}>
+                {/* The header and footer only need the shared strings; each page adds its own namespace (see PageMessages). */}
+                <NextIntlClientProvider messages={{ common }}>
+                    <Header />
+                    <HeaderSpacer />
+                    {children}
+                    <SiteFooter />
+                </NextIntlClientProvider>
+            </body>
+        </html>
+    );
+}

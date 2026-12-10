@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Guías del producto | Carat Logic",
+        "description": "Guías paso a paso para configurar y usar Carat Logic Inventory y Carat Logic KYC: stock, memos, pedidos, facturas, usuarios y revisiones KYC."
+    },
+    "title": "Guías del producto",
+    "guides": [
+        { "t": "Primeros pasos con Carat Logic Inventory", "e": "Configure su empresa, sus usuarios y sus primeras piedras en pocos pasos.", "d": "Carat Logic Inventory", "r": "6 min de lectura" },
+        { "t": "Añadir e importar stock de diamantes", "e": "Añada piedras una a una o importe su stock actual desde una hoja de cálculo.", "d": "Carat Logic Inventory", "r": "5 min de lectura" },
+        { "t": "Configurar los campos del inventario de gemas", "e": "Registre la especie, el origen, el tratamiento y los certificados de cada gema.", "d": "Carat Logic Inventory", "r": "4 min de lectura" },
+        { "t": "Crear y devolver memos", "e": "Emita un memo a un cliente, haga su seguimiento y ciérrelo cuando vuelvan las piedras.", "d": "Carat Logic Inventory", "r": "4 min de lectura" },
+        { "t": "Crear pedidos y facturas", "e": "Convierta un presupuesto en pedido y, después, emita la factura y registre el pago.", "d": "Carat Logic Inventory", "r": "5 min de lectura" },
+        { "t": "Gestionar usuarios, roles y permisos", "e": "Invite a su equipo y controle lo que cada persona puede ver y modificar.", "d": "Carat Logic Inventory", "r": "3 min de lectura" },
+        { "t": "Crear un formulario KYC personalizado", "e": "Elija los campos y documentos que necesita de clientes y proveedores.", "d": "Carat Logic KYC", "r": "5 min de lectura" },
+        { "t": "Invitar a un contacto comercial a completar el KYC", "e": "Envíe una invitación KYC y siga la solicitud hasta su revisión.", "d": "Carat Logic KYC", "r": "4 min de lectura" },
+        { "t": "Revisar solicitudes KYC y asignar su estado", "e": "Compruebe los datos y documentos, solicite más información y registre el resultado.", "d": "Carat Logic KYC", "r": "4 min de lectura" }
+    ]
+}

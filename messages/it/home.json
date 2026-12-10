@@ -1,0 +1,340 @@
+{
+    "meta": {
+        "title": "CaratLogic | ERP e software di inventario per il commercio di diamanti",
+        "description": "Software ERP in cloud per grossisti di diamanti, produttori di gioielli e commercianti di gemme. Gestisca inventario, memo, vendite e WhatsApp in un’unica piattaforma."
+    },
+    "hero": {
+        "pill": "Software di inventario in cloud per diamanti e gemme",
+        "title": "Inventario di diamanti e gemme, vendite e KYC.",
+        "titleMuted": "Tutto in un unico posto.",
+        "lead": "Tenga traccia di ogni pietra, gestisca memo e ordini, monitori i pagamenti ed esegua l’onboarding di clienti e fornitori con <dark>flussi KYC personalizzabili.</dark>",
+        "getStartedFree": "Inizia gratis",
+        "dashboardAlt": "Dashboard Business Overview di Carat Logic con valore dello stock, esposizione in memo, crediti e posizione patrimoniale",
+        "phoneAlt": "Business Overview di Carat Logic su mobile, con patrimonio netto, posizione patrimoniale ed esposizione dei partner",
+        "chips": {
+            "totalCost": "Totale di proprietà al costo",
+            "stockSummary": "{stock} in stock · {carats} ct",
+            "outOnMemo": "In memo",
+            "memos": "{count} memo",
+            "invoicePaid": "Fattura pagata",
+            "receivablesUpdated": "Crediti aggiornati"
+        }
+    },
+    "logos": {
+        "title": "Scelto da aziende di diamanti e gemme in tutto il mondo"
+    },
+    "platform": {
+        "pill": "La piattaforma Carat Logic",
+        "title": "Più controllo su ogni pietra, vendita e pagamento.",
+        "lead": "Trovi lo stock disponibile, gestisca le transazioni, resti in contatto con gli acquirenti e monitori la Sua attività, tutto in Carat Logic.",
+        "cards": [
+            {
+                "title": "Trovi prima la pietra giusta",
+                "desc": "Cerchi nell’inventario di diamanti e gemme per specifiche, certificazione e disponibilità. Segua lo stock tra le diverse sedi e tenga i prezzi sempre a portata di mano."
+            },
+            {
+                "title": "Vendite e memo sempre in movimento",
+                "desc": "Crei preventivi, applichi prezzi specifici per cliente e gestisca i memo fino alla fatturazione. Tenga sotto controllo le scadenze dei memo con avvisi automatici."
+            },
+            {
+                "title": "Condivida lo stock con i Suoi acquirenti",
+                "desc": "Condivida l’inventario aggiornato tramite WhatsApp e il Suo portale clienti. Controlli la visibilità dei prezzi e tenga traccia dei follow-up con i clienti."
+            },
+            {
+                "title": "Sappia cosa Le è dovuto. Veda cosa rende.",
+                "desc": "Consulti fatturato, saldi aperti e valore dell’inventario dalla dashboard. Monitori la redditività di ogni pietra ed esporti report a supporto delle Sue prossime decisioni."
+            },
+            {
+                "title": "Protegga i Suoi dati. Controlli gli accessi del team.",
+                "desc": "Stabilisca chi può vedere e aggiornare i dati aziendali con ruoli e permessi. Mantenga i dati protetti con archiviazione cloud crittografata e backup automatici."
+            }
+        ]
+    },
+    "section2": {
+        "title": "Basta rincorrere aggiornamenti di stock, memo e pagamenti.",
+        "lead": "Carat Logic riunisce inventario, contatti commerciali e transazioni, così sa cosa è disponibile, cosa è in memo e cosa Le è dovuto.",
+        "steps": [
+            {
+                "title": "Organizzi l’inventario",
+                "text": "Tenga in ordine dati, prezzi e disponibilità delle pietre per trovare ciò che serve all’acquirente."
+            },
+            {
+                "title": "Onboarding di clienti e fornitori",
+                "text": "Raccolga dati aziendali, moduli KYC e documenti a supporto, poi segua verifica e approvazione."
+            },
+            {
+                "title": "Segua i memo",
+                "text": "Veda quali pietre sono in memo e ne segua lo stato."
+            },
+            {
+                "title": "Gestisca ordini e vendite",
+                "text": "Tenga ordini e vendite organizzati insieme allo stock e ai contatti commerciali."
+            },
+            {
+                "title": "Veda cosa Le è dovuto",
+                "text": "Monitori pagamenti, fatture aperte e principali indicatori aziendali dalla dashboard."
+            }
+        ],
+        "cards": {
+            "inventory": "Inventario",
+            "available": "Disponibili",
+            "kycReview": "Verifica KYC",
+            "open": "{count} aperte",
+            "customer": "Cliente",
+            "supplier": "Fornitore",
+            "documents": "Documenti",
+            "memos": "Memo",
+            "outOnMemo": "In memo",
+            "stones": "{count} pietre · {carats} ct",
+            "out": "Fuori",
+            "dueSoon": "In scadenza",
+            "orders": "Ordini e vendite",
+            "thisWeek": "Questa settimana",
+            "shipped": "Spedito",
+            "packed": "Imballato",
+            "confirmed": "Confermato",
+            "receivables": "Crediti",
+            "paid": "Pagato",
+            "outstanding": "Da incassare",
+            "overdue": "Scaduto"
+        },
+        "benefits": [
+            {
+                "title": "Pronto quando l’acquirente chiede",
+                "text": "Trovi le pietre disponibili e i relativi dati appena arriva una richiesta."
+            },
+            {
+                "title": "Memo sempre sotto controllo",
+                "text": "Sappia cosa è in memo e quali transazioni richiedono la Sua attenzione."
+            },
+            {
+                "title": "Pagamenti in sospeso sempre visibili",
+                "text": "Veda cosa è stato pagato e cosa è ancora dovuto mentre pianifica la prossima mossa."
+            }
+        ]
+    },
+    "products": {
+        "inventory": {
+            "title": "Gestisca stock, memo e vendite in un unico posto.",
+            "intro": "Tenga organizzati schede di diamanti e gemme, contatti commerciali e transazioni, con una visione chiara dello stock e dei pagamenti in sospeso.",
+            "features": [
+                {
+                    "title": "Sappia cosa è disponibile per la vendita",
+                    "desc": "Tenga insieme dati delle pietre, prezzi e stato dello stock. Verifichi cosa è disponibile, in memo o venduto quando arriva una richiesta."
+                },
+                {
+                    "title": "Memo e ordini sempre in ordine",
+                    "desc": "Segua le pietre inviate in memo, gestisca ordini e vendite e tenga a portata di mano le schede di clienti e fornitori."
+                },
+                {
+                    "title": "Sappia a che punto sono le Sue finanze",
+                    "desc": "Monitori fatture, pagamenti e saldi aperti. Usi la dashboard aziendale per controllare valore dello stock, crediti e debiti."
+                }
+            ]
+        },
+        "kyc": {
+            "title": "Gestisca il KYC dalla prima richiesta all’approvazione.",
+            "intro": "Crei moduli, raccolga documenti e segua l’onboarding di clienti e fornitori attraverso verifica, approvazione e rinnovo.",
+            "features": [
+                {
+                    "title": "Moduli costruiti sui Suoi requisiti",
+                    "desc": "Crei moduli KYC personalizzati su più pagine, con i campi e le richieste di documenti di cui la Sua azienda ha bisogno. Gestisca le versioni pubblicate man mano che i requisiti cambiano."
+                },
+                {
+                    "title": "Invii moduli e raccolga documenti",
+                    "desc": "Assegni moduli ai contatti commerciali e invii inviti via e-mail. I contatti possono verificare l’accesso, completare i propri dati, caricare documenti e tornare in seguito per terminare quanto salvato."
+                },
+                {
+                    "title": "Verifiche e rinnovi sempre in movimento",
+                    "desc": "Segua ogni invio lungo il Suo flusso di verifica e approvazione. Usi i promemoria per sollecitare i moduli incompleti e tenga traccia delle richieste di rinnovo."
+                }
+            ]
+        },
+        "screensLabel": "Schermate dell’inventario",
+        "slides": {
+            "overview": "Panoramica aziendale",
+            "overviewShort": "Panoramica",
+            "overviewAlt": "Dashboard Business Overview di Carat Logic",
+            "gem": "Inventario gemme",
+            "gemShort": "Gemme",
+            "gemAlt": "Schermata dell’inventario gemme di Carat Logic con elenco delle gemme per forma, tipo, carati e tipo di stock",
+            "diamond": "Inventario diamanti",
+            "diamondShort": "Diamanti",
+            "diamondAlt": "Schermata dell’inventario diamanti di Carat Logic con elenco dei diamanti naturali per forma, colore, tipo di stock e stato"
+        },
+        "callouts": {
+            "stockValue": "Valore dello stock al costo",
+            "stockOnMemo": "Stock in memo",
+            "outstanding": "Saldi aperti"
+        },
+        "kycScreen": {
+            "newForm": "+ Nuovo modulo",
+            "newShort": "+ Nuovo",
+            "renewals": "Rinnovi",
+            "contactsCount": "{count} contatti commerciali",
+            "colContact": "Contatto commerciale",
+            "colType": "Tipo",
+            "colForm": "Modulo",
+            "colStatus": "Stato",
+            "customer": "Cliente",
+            "supplier": "Fornitore",
+            "invited": "Invitato",
+            "reminderSent": "Promemoria inviato",
+            "uploadDocs": "Carica documenti",
+            "pageOf": "Pagina {page} di {total}",
+            "businessRegistration": "Iscrizione al registro delle imprese",
+            "ownerId": "Documento d’identità del titolare",
+            "bankLetter": "Lettera di referenza bancaria",
+            "pending": "In attesa"
+        }
+    },
+    "integrations": {
+        "title": "Marketplace e fatturazione elettronica. Collegati in entrambe le direzioni.",
+        "lead": "Invii dati da Carat Logic Inventory e li riceva di ritorno. Condivida stock e fatture con marketplace e reti di fatturazione elettronica, e riporti aggiornamenti e fatture elettroniche in entrata direttamente nel Suo flusso di lavoro.",
+        "extra": {
+            "moreMarketplaces": {
+                "label": "Altri marketplace",
+                "labelShort": "Altri",
+                "title": "Altri marketplace",
+                "category": "Marketplace di diamanti",
+                "desc": "Opera su un altro marketplace? Ci dica quale e ne parleremo durante la demo."
+            },
+            "requestConnection": {
+                "label": "Richiedi un collegamento",
+                "labelShort": "Richiedi",
+                "title": "Richieda un collegamento",
+                "category": "Fatturazione elettronica",
+                "desc": "Le serve un altro sistema di fatturazione elettronica o di fatturazione? Ci dica quali collegamenti sono importanti per la Sua attività."
+            }
+        },
+        "nodeAria": "Integrazione {name}",
+        "nodeDetailsAria": "Dettagli dell’integrazione {name}",
+        "popAriaRequest": "{title}: ci dica di cosa ha bisogno",
+        "popAriaDetails": "{title}: vedi dettagli",
+        "ctaRequest": "Ci dica di cosa ha bisogno",
+        "ctaDetails": "Vedi dettagli",
+        "tapHint": "Tocchi un collegamento per vedere i dettagli"
+    },
+    "pricing": {
+        "title": "Prezzi semplici.",
+        "titleMuted": "Scelga ciò di cui la Sua attività ha bisogno.",
+        "lead": "Ogni pacchetto include un modulo di inventario e 1 chiave API gratuita. Aggiunga altri moduli a €50, oppure chiavi API e utenti aggiuntivi a €25 ciascuno al mese.",
+        "perMonth": "/ mese",
+        "users": "{count, plural, =1 {1 utente attivo} other {Fino a # utenti attivi}}",
+        "choosePackage": "Scegli un pacchetto",
+        "plans": [
+            {
+                "name": "Pacchetto Standard",
+                "short": "Standard",
+                "desc": "Per un singolo utente che gestisce un inventario di diamanti o gemme.",
+                "features": [
+                    "1 modulo di inventario a scelta",
+                    "1 utente attivo",
+                    "2 immagini e 1 video per pietra (fino a 50 MB)",
+                    "1 chiave API gratuita",
+                    "Tutte le 17 funzionalità della piattaforma",
+                    "Ruoli e permessi personalizzati",
+                    "Pietre e documenti illimitati"
+                ]
+            },
+            {
+                "name": "Pacchetto Premium",
+                "short": "Premium",
+                "desc": "Per team che hanno bisogno di più utenti su un modulo di inventario.",
+                "features": [
+                    "1 modulo di inventario a scelta",
+                    "Fino a 3 utenti attivi",
+                    "5 immagini e 2 video per pietra (fino a 50 MB ciascuno)",
+                    "1 chiave API gratuita",
+                    "Tutte le 17 funzionalità della piattaforma",
+                    "Ruoli e permessi personalizzati",
+                    "Pietre e documenti illimitati"
+                ]
+            },
+            {
+                "name": "Pacchetto Enterprise",
+                "short": "Enterprise",
+                "tag": "Più utenti e media",
+                "desc": "Per team più grandi che hanno bisogno del massimo di utenti e media per pietra.",
+                "features": [
+                    "1 modulo di inventario a scelta",
+                    "Fino a 5 utenti attivi",
+                    "10 immagini e 5 video per pietra (fino a 100 MB ciascuno)",
+                    "1 chiave API gratuita",
+                    "Tutte le 17 funzionalità della piattaforma",
+                    "Pietre e documenti illimitati"
+                ]
+            }
+        ],
+        "addonsTitle": "Componenti aggiuntivi per ogni pacchetto",
+        "addons": [
+            {
+                "name": "Modulo di inventario aggiuntivo",
+                "desc": "Ogni pacchetto include un modulo di inventario. Aggiunga uno qualsiasi degli altri moduli a €50 per modulo, al mese."
+            },
+            {
+                "name": "Chiave API aggiuntiva",
+                "desc": "Ogni pacchetto include 1 chiave API gratuita. Ogni chiave API aggiuntiva costa €25 per chiave, al mese."
+            },
+            {
+                "name": "Utente aggiuntivo",
+                "desc": "Le servono più utenti di quelli inclusi nel pacchetto? Ogni utente attivo aggiuntivo costa €25 per utente, al mese."
+            },
+            {
+                "name": "Applicazione KYC",
+                "desc": "Il KYC di clienti e fornitori è un componente aggiuntivo separato con un unico piano per ogni pacchetto: €50 al mese per moduli di onboarding, raccolta documenti, verifiche, approvazioni e rinnovi."
+            }
+        ],
+        "modulesLabel": "Moduli di inventario disponibili",
+        "modules": [
+            "Inventario gemme",
+            "Inventario diamanti naturali",
+            "Inventario diamanti sintetici"
+        ],
+        "unlimited": {
+            "title": "Pietre e documenti illimitati in ogni pacchetto.",
+            "text": "Scelga il pacchetto in base al numero di utenti e agli strumenti di onboarding, poi aggiunga i moduli di inventario, le chiavi API e gli utenti di cui la Sua attività ha bisogno."
+        },
+        "help": {
+            "title": "Serve aiuto nella scelta?",
+            "text": "Ci dica cosa commercia, quanti utenti devono accedere e se Le serve il KYC. Scopra il pacchetto giusto per la Sua attività in una demo del prodotto."
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Domande frequenti",
+        "lead": "Trovi le risposte sul software di inventario diamanti di Carat Logic, sul KYC di clienti e fornitori, sulle integrazioni e sui prezzi.",
+        "helpTitle": "Ha una domanda sulla Sua attività?",
+        "helpText": "Veda i flussi di lavoro più importanti per il Suo team in una demo del prodotto.",
+        "items": [
+            [
+                "Che cos’è Carat Logic e a chi si rivolge?",
+                "Carat Logic offre software di gestione dell’inventario e KYC per aziende di diamanti e gemme. Aiuta commercianti, grossisti e team commerciali a organizzare lo stock, gestire memo e vendite, monitorare i pagamenti e gestire l’onboarding di clienti e fornitori."
+            ],
+            [
+                "Qual è la differenza tra Carat Logic Inventory e Carat Logic KYC?",
+                "Carat Logic Inventory gestisce schede delle pietre, prezzi, disponibilità, memo, ordini e pagamenti. Carat Logic KYC gestisce moduli di onboarding, raccolta documenti, verifiche, approvazioni e rinnovi. Il KYC è un componente aggiuntivo separato, disponibile su qualsiasi pacchetto a €50 al mese."
+            ],
+            [
+                "Posso tenere traccia delle pietre in memo e dei pagamenti in sospeso?",
+                "Sì. Carat Logic Inventory Le permette di seguire le pietre inviate in memo, monitorarne lo stato e gestire ordini e fatture correlati. Può anche controllare pagamenti e saldi aperti per vedere quali transazioni richiedono attenzione."
+            ],
+            [
+                "Posso personalizzare i moduli KYC per clienti e fornitori?",
+                "Sì. Crei moduli KYC su più pagine con i campi e le richieste di documenti di cui la Sua azienda ha bisogno. Assegni i moduli pubblicati ai contatti commerciali, invii inviti via e-mail e segua gli invii fino a verifica e approvazione. I contatti possono salvare i progressi e tornare in seguito per completare il modulo."
+            ],
+            [
+                "Quali integrazioni con marketplace e fatturazione elettronica offre Carat Logic?",
+                "Carat Logic offre collegamenti con Rapaport Trade / RapNet, VDB, Nivoda e IDEX, oltre a integrazioni per la fatturazione elettronica Peppol e GST indiana. Durante la demo possiamo discutere i collegamenti di cui ha bisogno, cosa gestisce ciascuno e la configurazione necessaria per la Sua attività."
+            ],
+            [
+                "Quanto costa Carat Logic e quale pacchetto devo scegliere?",
+                "Ogni pacchetto include un modulo di inventario a scelta (gemme, diamanti naturali o diamanti sintetici), tutte le 17 funzionalità della piattaforma, 1 chiave API gratuita e pietre e documenti illimitati. Standard costa €150 al mese per 1 utente attivo, con 2 immagini e 1 video (fino a 50 MB) per pietra. Premium costa €200 al mese per un massimo di 3 utenti attivi, con 5 immagini e 2 video (fino a 50 MB ciascuno) per pietra. Enterprise costa €250 al mese per un massimo di 5 utenti attivi, con 10 immagini e 5 video (fino a 100 MB ciascuno) per pietra. L’applicazione KYC è un componente aggiuntivo da €50 al mese con un unico piano per ogni pacchetto. I moduli di inventario aggiuntivi costano €50 al mese ciascuno, mentre chiavi API e utenti aggiuntivi costano €25 al mese ciascuno."
+            ],
+            [
+                "Posso vedere Carat Logic prima di scegliere un pacchetto?",
+                "Sì. Prenoti una demo per esplorare Inventory, KYC o entrambi. Ci dica cosa commercia, quante persone devono accedere e quali integrazioni sono importanti per la Sua attività, così la presentazione si concentrerà sulle Sue esigenze."
+            ]
+        ]
+    }
+}

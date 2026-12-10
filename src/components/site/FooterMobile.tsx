@@ -2,9 +2,11 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion";
 import { FOOTER_COLUMNS } from "./footerLinks";
+import { useLinkText } from "./Header";
 import "./footer-mobile.css";
 
 function ArrowUpRight({ stroke }: { stroke: string }) {
@@ -17,6 +19,8 @@ function ArrowUpRight({ stroke }: { stroke: string }) {
 }
 
 export function FooterMobile() {
+    const tc = useTranslations("common");
+    const lt = useLinkText();
     const [open, setOpen] = useState(0);
     const reduce = useReducedMotion();
     const t = reduce ? { duration: 0 } : { duration: 0.3, ease: EASE };
@@ -26,18 +30,18 @@ export function FooterMobile() {
             <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 {/* brand */}
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-                    <Link href="/" aria-label="Carat Logic home" style={{ alignSelf: "flex-start" }}>
+                    <Link href="/" aria-label={tc("brand.home")} style={{ alignSelf: "flex-start" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="Carat Logic" style={{ height: 48, width: "auto", display: "block" }} />
                     </Link>
-                    <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "rgba(255,255,255,0.72)" }}>Inventory management and KYC software for diamond and gemstone businesses.</p>
+                    <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "rgba(255,255,255,0.72)" }}>{tc("footer.tagline")}</p>
                 </Reveal>
 
                 {/* contact */}
                 <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>Have questions? Let’s talk.</span>
-                        <span style={{ fontSize: 14, color: "rgba(255,255,255,0.6)" }}>We usually reply within one business day.</span>
+                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>{tc("footer.questions")}</span>
+                        <span style={{ fontSize: 14, color: "rgba(255,255,255,0.6)" }}>{tc("footer.replyTime")}</span>
                     </Reveal>
                     <Stagger style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }} stagger={0.08}>
                         <motion.a variants={itemVariants} href="mailto:hello@caratlogic.com" style={{ display: "flex", flexDirection: "column", gap: 16, padding: 16, borderRadius: 18, background: "#ffffff", color: "#111827" }}>
@@ -51,7 +55,7 @@ export function FooterMobile() {
                                 <ArrowUpRight stroke="#111827" />
                             </span>
                             <span style={{ display: "flex", flexDirection: "column", gap: 2, minWidth: 0 }}>
-                                <span style={{ fontSize: 16, fontWeight: 600, color: "#0c0c10" }}>Email us</span>
+                                <span style={{ fontSize: 16, fontWeight: 600, color: "#0c0c10" }}>{tc("footer.emailUs")}</span>
                                 <span style={{ fontSize: 12, color: "#5f6663", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>hello@caratlogic.com</span>
                             </span>
                         </motion.a>
@@ -65,7 +69,7 @@ export function FooterMobile() {
                                 <ArrowUpRight stroke="#ffffff" />
                             </span>
                             <span style={{ display: "flex", flexDirection: "column", gap: 2, minWidth: 0 }}>
-                                <span style={{ fontSize: 16, fontWeight: 600, color: "#ffffff" }}>Call us</span>
+                                <span style={{ fontSize: 16, fontWeight: 600, color: "#ffffff" }}>{tc("footer.callUs")}</span>
                                 <span style={{ fontSize: 12, color: "rgba(255,255,255,0.6)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>+32 499 71 27 25</span>
                             </span>
                         </motion.a>
@@ -78,7 +82,7 @@ export function FooterMobile() {
                         const on = i === open;
                         const id = `m-foot-${i}`;
                         return (
-                            <motion.nav key={col.title} aria-label={col.title} variants={itemVariants} style={{ borderBottom: "1px solid rgba(255,255,255,0.14)" }}>
+                            <motion.nav key={col.title} aria-label={tc(`footer.cols.${col.title}`)} variants={itemVariants} style={{ borderBottom: "1px solid rgba(255,255,255,0.14)" }}>
                                 <button
                                     type="button"
                                     className="cl-acc"
@@ -88,7 +92,7 @@ export function FooterMobile() {
                                     onClick={() => setOpen(on ? -1 : i)}
                                     style={{ width: "100%", minHeight: 56, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 2px", border: "none", background: "transparent", cursor: "pointer", fontFamily: "inherit", textAlign: "left" }}
                                 >
-                                    <span style={{ fontSize: 13, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#ffffff" }}>{col.title}</span>
+                                    <span style={{ fontSize: 13, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: "#ffffff" }}>{tc(`footer.cols.${col.title}`)}</span>
                                     <motion.svg
                                         width="18"
                                         height="18"
@@ -122,9 +126,9 @@ export function FooterMobile() {
                                         >
                                             <ul style={{ listStyle: "none", margin: 0, padding: "0 2px 16px", display: "flex", flexDirection: "column" }}>
                                                 {col.links.map((l) => (
-                                                    <li key={l.label}>
+                                                    <li key={l.href}>
                                                         <Link href={l.href} style={{ display: "flex", alignItems: "center", minHeight: 40, fontSize: 15, color: "rgba(255,255,255,0.8)" }}>
-                                                            {l.label}
+                                                            {lt.label(l)}
                                                         </Link>
                                                     </li>
                                                 ))}
@@ -139,7 +143,7 @@ export function FooterMobile() {
 
                 {/* bottom */}
                 <Reveal y={12} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                    <span style={{ fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>© 2026 Carat Logic</span>
+                    <span style={{ fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>{tc("footer.copyright")}</span>
                 </Reveal>
             </div>
         </footer>

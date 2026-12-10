@@ -1,0 +1,176 @@
+{
+    "meta": {
+        "title": "Software voor facturatie en transacties | Carat Logic",
+        "description": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor de verkoop van diamanten en edelstenen. Carat Logic berekent de totalen terwijl u werkt, houdt elk document gekoppeld aan de factuur en toont wat betaald is en wat nog openstaat."
+    },
+    "doc": {
+        "key": "invoicing",
+        "title": "Software voor facturatie en transacties voor diamant- en edelsteenbedrijven",
+        "intro": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor de verkoop van diamanten en edelstenen. Carat Logic berekent de totalen terwijl u werkt, houdt elk document gekoppeld aan de factuur en toont wat betaald is en wat nog openstaat.",
+        "video": "invoicing",
+        "sections": [
+            {
+                "id": "invoices",
+                "toc": "Facturen maken",
+                "title": "Facturen maken zonder spreadsheets",
+                "paragraphs": [
+                    "Start een nieuwe factuur en kies de klant, of voeg vanuit hetzelfde scherm een nieuwe klant toe. Stel de factuurvaluta en wisselkoers in, zodat verkopen in andere valuta worden gefactureerd tegen de koers die u hebt afgesproken.",
+                    "Facturen staan in één transactielijst samen met offertes, pro-formafacturen, creditnota's en debetnota's, zodat het team elk verkoopdocument op één plek terugvindt."
+                ]
+            },
+            {
+                "id": "items",
+                "toc": "Stenen toevoegen op uw manier",
+                "title": "Voeg stenen op uw manier toe aan de factuur",
+                "paragraphs": [
+                    "Voeg items toe door een voorraadlijst te uploaden, stenen op te halen die al in memo zijn of barcodes van stenen te scannen. Diamanten, edelstenen en andere producten kunnen op dezelfde factuur."
+                ],
+                "callout": "Keurt een koper bijvoorbeeld stenen goed die hij in memo had, haal die memo-items dan rechtstreeks in de factuur in plaats van elke steen opnieuw in te voeren."
+            },
+            {
+                "id": "parcels",
+                "toc": "Een deel van een partij verkopen",
+                "title": "Verkoop een deel van een partij",
+                "paragraphs": [
+                    "Neemt een koper slechts een deel van een partij, geef dan het verkochte deel in en Carat Logic berekent de prijs voor u."
+                ]
+            },
+            {
+                "id": "totals",
+                "toc": "Live totalen, btw en kortingen",
+                "title": "Totalen live berekend",
+                "paragraphs": [
+                    "Voeg btw en kortingen toe en het factuuroverzicht wordt meteen bijgewerkt. Subtotaal, korting, btw en totaal worden voor u berekend: geen handmatig rekenwerk en geen rekenfouten."
+                ]
+            },
+            {
+                "id": "review",
+                "toc": "Nakijken en bevestigen",
+                "title": "Eerst nakijken, dan bevestigen",
+                "paragraphs": [
+                    "Bekijk alles op één pagina voordat de factuur wordt aangemaakt: de klant, de items, de totalen en de bankgegevens die op de factuur komen. Pas elk onderdeel aan vanuit het controlescherm en bevestig daarna."
+                ]
+            },
+            {
+                "id": "track",
+                "toc": "Elke factuur opvolgen",
+                "title": "Volg elke factuur op",
+                "paragraphs": [
+                    "Open een factuur om het openstaande saldo en de status te zien, de klant, de factuurregels en de geregistreerde betalingen."
+                ]
+            },
+            {
+                "id": "pdf",
+                "toc": "PDF's in uw huisstijl",
+                "title": "Verstuur een professionele PDF in uw huisstijl",
+                "paragraphs": [
+                    "Download de factuur als PDF met uw bedrijfsnaam, adres, logo en btw-gegevens, klaar om naar de klant te sturen. Klanten kunnen facturen ook bekijken en downloaden via een onlinelink."
+                ]
+            },
+            {
+                "id": "transactions",
+                "toc": "Offertes, pro-forma, credit- en debetnota's",
+                "title": "Vóór en na de factuur, op één plek",
+                "paragraphs": [
+                    "Offertes en pro-formafacturen gaan aan de verkoop vooraf. Creditnota's en debetnota's volgen erna. Ze staan allemaal in dezelfde transactielijst en blijven gekoppeld aan de factuur waartoe ze behoren."
+                ],
+                "video": "transactions"
+            },
+            {
+                "id": "quotations",
+                "title": "Verstuur offertes vóór de verkoop",
+                "paragraphs": [
+                    "Maak een offerte met de stenen die u voorstelt en wat ze kosten, en stuur die per e-mail naar de klant. Gaat de klant akkoord, zet de offerte dan om in een memo of factuur zonder de gegevens opnieuw in te voeren."
+                ]
+            },
+            {
+                "id": "proforma",
+                "title": "Bevestig de deal met een pro-formafactuur",
+                "paragraphs": [
+                    "Zodra de klant akkoord gaat, stuurt u een pro-formafactuur als voorlopige rekening. Voeg de items, uw bankgegevens en een PDF-sjabloon toe. Gaat de verkoop door, zet de pro-formafactuur dan om in de definitieve factuur."
+                ]
+            },
+            {
+                "id": "credit",
+                "title": "Crediteer teruggestuurde stenen met creditnota's",
+                "paragraphs": [
+                    "Stuurt een klant een steen terug, maak dan een creditnota op de oorspronkelijke factuur. Kies de items en het aantal dat wordt gecrediteerd, en de bedragen worden voor u herberekend. Kijk de nota na, maak hem aan en deel hem als PDF."
+                ]
+            },
+            {
+                "id": "debit",
+                "title": "Betaal makelaarscommissie met debetnota's",
+                "paragraphs": [
+                    "Brengt een makelaar u een deal aan, maak dan een debetnota voor zijn commissie. Selecteer de factuur en de daaraan gekoppelde makelaar wordt automatisch overgenomen; stel het commissiepercentage in en het bedrag wordt berekend.",
+                    "Elke commissie blijft gekoppeld aan de factuur waarop ze is verdiend, zodat het team kan nagaan wat aan welke makelaar is betaald, en waarom."
+                ]
+            },
+            {
+                "id": "payments",
+                "toc": "Betalingen en toewijzing",
+                "title": "Registreer betalingen en wijs ze toe aan facturen",
+                "paragraphs": [
+                    "Registreer inkomende betalingen van klanten en uitgaande betalingen aan leveranciers, waaronder overschrijvingen, contant geld, kaarten, cheques en andere betaalmethoden. Dekt één betaling van een klant meerdere facturen, verdeel ze dan over de relevante openstaande saldi.",
+                    "Maak betalingsbewijzen in uw huisstijl en houd de toewijzing gekoppeld aan de facturen die ermee worden voldaan. Zo hebben verkoop- en boekhoudteams beter zicht op wat betaald is en wat nog openstaat."
+                ]
+            },
+            {
+                "id": "wallets",
+                "toc": "Klantportefeuilles",
+                "title": "Beheer voorschotten en portefeuillesaldi van klanten",
+                "paragraphs": [
+                    "Klantportefeuilles bewaren voorschotten, tegoeden en terugbetalingen bij een klantaccount. Verreken beschikbare portefeuillesaldi met facturen en bekijk de debet- en credithistoriek om na te gaan hoe het saldo is veranderd."
+                ],
+                "callout": "Een voorschot van een klant kan bijvoorbeeld worden geregistreerd voordat een order definitief is, en daarna met de factuur worden verrekend wanneer de verkoop is afgerond."
+            },
+            {
+                "id": "purchases",
+                "toc": "Aankoopbeheer",
+                "title": "Koppel aankopen aan inkomende voorraad",
+                "paragraphs": [
+                    "Maak aankooporders voor diamanten, edelstenen of ruwe partijen. Wanneer de goederen binnenkomen, maakt u de voorraadrecords aan vanuit de aankoop in plaats van de voorraadgegevens opnieuw in te voeren.",
+                    "Neem bijkomende kosten zoals douane, vracht en verzekering op in de aankoopprijs. Zo heeft het bedrijf een vollediger beeld van de kostprijs van de aangekochte goederen."
+                ]
+            },
+            {
+                "id": "expenses",
+                "toc": "Kostenbeheer",
+                "title": "Wijs kosten toe aan stenen en partijen",
+                "paragraphs": [
+                    "Wijs directe kosten toe aan de betreffende steen of partij, waaronder certificering, herslijpen of polijsten, en verzendkosten. Carat Logic telt deze kosten op bij de kostprijs van het item, zodat het team de investering kan beoordelen en de brutowinst kan berekenen wanneer het item wordt verkocht."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Voorbeeldwerkwijze",
+            "title": "Van offerte tot betaling",
+            "text": "Een koper vraagt een selectie stenen, dus het verkoopteam stuurt een offerte. De koper gaat akkoord en ontvangt een pro-formafactuur met de bankgegevens, die vervolgens wordt omgezet in de definitieve factuur. De betaling van de koper wordt daarop geregistreerd. Later stuurt de koper één steen terug, dus het team maakt een creditnota op dezelfde factuur, en een debetnota legt de commissie vast die verschuldigd is aan de makelaar die de deal heeft aangebracht."
+        },
+        "faq": [
+            [
+                "Wat kan ik maken met de facturatie van Carat Logic?",
+                "U kunt facturen, offertes, pro-formafacturen, creditnota's en debetnota's maken voor de verkoop van diamanten en edelstenen, en elk document downloaden als PDF in uw huisstijl."
+            ],
+            [
+                "Kan ik in verschillende valuta factureren?",
+                "Ja. Stel de valuta en wisselkoers in wanneer u een factuur maakt."
+            ],
+            [
+                "Kan ik memo-items aan een factuur toevoegen?",
+                "Ja. Stenen die al in memo zijn, kunnen rechtstreeks in een factuur worden opgehaald, naast items uit een geüploade lijst of gescande barcodes."
+            ],
+            [
+                "Kan ik een deel van een partij verkopen?",
+                "Ja. Geef het verkochte deel van de partij in en Carat Logic berekent de prijs."
+            ],
+            [
+                "Hoe worden retouren en makelaarscommissies verwerkt?",
+                "Retouren worden gecrediteerd met een creditnota op de oorspronkelijke factuur. Makelaarscommissie wordt vastgelegd met een debetnota die gekoppeld blijft aan de factuur waarop de commissie is verdiend."
+            ],
+            [
+                "Kan één betaling over meerdere facturen worden verdeeld?",
+                "Ja. Een betaling van een klant kan over meerdere openstaande facturen worden verdeeld en geregistreerd op de saldi die ermee worden voldaan."
+            ]
+        ]
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "meta": {
+        "title": "Software voor KYC-beheer | Carat Logic",
+        "description": "Beheer formulieren, documenten en beoordelingen voor B2B-, B2C- en productieteams in de juwelen-, diamant- en edelsteensector."
+    },
+    "hero": {
+        "title": "Software voor",
+        "titleMuted": "KYC-beheer",
+        "lead": "Beheer formulieren, documenten en beoordelingen voor B2B-, B2C- en productieteams <dark>in de juwelen-, diamant- en edelsteensector.</dark>",
+        "audienceLabel": "Gemaakt voor",
+        "audience": ["B2B", "B2C", "Fabrikanten"]
+    },
+    "phone": {
+        "title": "KYC-indieningen",
+        "subtitle": "Klanten en leveranciers",
+        "assign": "+ Toewijzen",
+        "filters": ["Alle", "In beoordeling", "Goedgekeurd", "Verlengingen"],
+        "rowTypes": ["Klant · B2B", "Leverancier · B2B", "Klant · B2C", "Leverancier · Fabrikant"],
+        "upload": "Documenten uploaden",
+        "businessRegistration": "Handelsregister",
+        "bankReference": "Bankreferentie",
+        "pending": "In afwachting",
+        "submission": "Indiening"
+    },
+    "overview": {
+        "kicker": "Carat Logic KYC",
+        "title": "Houd elke KYC-aanvraag in beweging",
+        "lead": "Beheer KYC voor B2B-, B2C- en productiewerkwijzen in juwelen-, diamant- en edelsteenbedrijven.",
+        "cards": [
+            { "title": "Formulieren afgestemd op uw proces", "desc": "Maak formulieren met meerdere pagina's en meer dan 15 veldtypes, en kies welke gegevens verplicht zijn." },
+            { "title": "Nodig de juiste contacten uit", "desc": "Wijs gepubliceerde formulieren toe aan klanten, leveranciers, makelaars of partners en verstuur een uitnodiging per e-mail." },
+            { "title": "Verzamel documenten en volg vervaldata op", "desc": "Bewaar ingediende bestanden bij elk KYC-record en zie wanneer documenten verlengd moeten worden." },
+            { "title": "Beoordeel indieningen stap voor stap", "desc": "Controleer antwoorden veld per veld, vraag ontbrekende informatie op en volg de beoordelingsstatus." },
+            { "title": "Houd de onboarding vlot", "desc": "Met herinneringen en automatisch opslaan per pagina vullen contacten formulieren vlotter in en kan uw team beter opvolgen." }
+        ]
+    },
+    "blocks": {
+        "forms": {
+            "tag": "KYC-formulieren",
+            "title": "Verzamel de gegevens die uw bedrijf nodig heeft",
+            "intro": "Zet een duidelijk KYC-proces op voor klanten, leveranciers, makelaars en partners van juwelen-, diamant- en edelsteenbedrijven.",
+            "features": [
+                { "title": "Formulieren afgestemd op uw proces", "desc": "Kies welke informatie u van elk contact nodig hebt." },
+                { "title": "Nodig contacten uit om formulieren in te vullen", "desc": "Deel een link waarmee klanten en partners hun gegevens kunnen indienen." },
+                { "title": "Voortgang wordt onderweg opgeslagen", "desc": "Contacten kunnen terugkeren naar hun formulier zonder opnieuw te beginnen." }
+            ]
+        },
+        "review": {
+            "tag": "KYC-beoordelingen",
+            "title": "Houd elke KYC-beoordeling in beweging",
+            "intro": "Zie waar elke indiening staat en geef uw team een duidelijke manier om gegevens te beoordelen en op te volgen.",
+            "features": [
+                { "title": "Volg elke beoordelingsfase", "desc": "Weet welke KYC-aanvragen aandacht nodig hebben." },
+                { "title": "Beoordeel gegevens in samenhang", "desc": "Bekijk ingediende informatie en bewijsstukken in hun context." },
+                { "title": "Vraag ontbrekende informatie op", "desc": "Volg op wanneer een indiening verduidelijking nodig heeft." }
+            ]
+        },
+        "records": {
+            "tag": "KYC-records",
+            "title": "Houd documenten en records actueel",
+            "intro": "Bewaar contactgegevens en bewijsstukken samen, met vervaldata die u makkelijker in het oog houdt.",
+            "features": [
+                { "title": "Documenten bij elk record", "desc": "Vind bewijsstukken naast de bijbehorende contactgegevens." },
+                { "title": "Bewaak vervaldata van documenten", "desc": "Zie welke documenten mogelijk verlengd moeten worden." },
+                { "title": "Overzichtelijke contactrecords", "desc": "Bewaar KYC-informatie van klanten, leveranciers, makelaars en partners op één plek." }
+            ]
+        }
+    },
+    "status": {
+        "published": "Gepubliceerd",
+        "checked": "✓ Gecontroleerd",
+        "needsInfo": "Info nodig",
+        "valid": "Geldig",
+        "expiringSoon": "Verloopt binnenkort",
+        "expiring": "Verloopt",
+        "renew": "Verlengen"
+    },
+    "formsMock": {
+        "invitationSent": "Uitnodiging verstuurd",
+        "progressSaved": "Voortgang opgeslagen",
+        "progressValue": "Pagina 2 van 3",
+        "title": "KYC-formulier leverancier",
+        "sub": "Formulierbouwer · 3 pagina's",
+        "steps": ["Bedrijf", "Documenten", "Verklaring"],
+        "pageHead": "Pagina 2 · Documenten",
+        "required": "Verplicht",
+        "fields": [
+            { "name": "Bedrijfsnaam", "type": "Korte tekst" },
+            { "name": "Registratienummer", "type": "Korte tekst" },
+            { "name": "Land van oprichting", "type": "Keuzelijst" },
+            { "name": "Bedrijfsvergunning", "type": "Bestandsupload" },
+            { "name": "Bankreferentiebrief", "type": "Bestandsupload" }
+        ],
+        "addField": "+ Veld toevoegen"
+    },
+    "reviewMock": {
+        "requestSent": "Verzoek verstuurd",
+        "requestValue": "Bankreferentiebrief",
+        "sub": "Leverancier · KYC v3",
+        "stages": ["Ingediend", "In beoordeling", "Goedgekeurd"],
+        "head": "Beoordeling per veld",
+        "fields": ["Bedrijfsnaam", "Registratiebewijs", "Identiteitsbewijs eigenaar", "Bankreferentiebrief"],
+        "notProvided": "Niet aangeleverd",
+        "requestMissing": "Ontbrekende informatie opvragen",
+        "requestMissingShort": "Info opvragen",
+        "approve": "Goedkeuren"
+    },
+    "recordsMock": {
+        "reminderSent": "Herinnering verstuurd",
+        "reminderValue": "Verlenging handelsvergunning",
+        "sub": "Leverancier · KYC goedgekeurd",
+        "stats": [
+            { "k": "Type contact", "v": "Leverancier" },
+            { "k": "Documenten", "v": "4 in dossier" },
+            { "k": "Volgende vervaldatum", "v": "21 dagen" }
+        ],
+        "head": "Bewijsstukken",
+        "docs": [
+            { "name": "Handelsregister", "note": "Geldig tot mrt 2028" },
+            { "name": "Identiteitsbewijs eigenaar", "note": "Verloopt over 21 dagen" },
+            { "name": "Handelsvergunning", "note": "2 weken geleden verlopen" },
+            { "name": "Bankreferentiebrief", "note": "Geldig tot jan 2027" }
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Veelgestelde vragen over Carat Logic KYC",
+        "items": [
+            ["Wat doet de KYC-software van Carat Logic?", "Carat Logic KYC helpt juwelen-, diamant- en edelsteenbedrijven KYC-informatie en -documenten te verzamelen, indieningen te beoordelen en contactrecords overzichtelijk te houden."],
+            ["Ondersteunt Carat Logic KYC B2B-, B2C- en productiewerkwijzen?", "Ja. Teams kunnen KYC-aanvragen beheren voor klanten, leveranciers, makelaars en partners in B2B-, B2C- en productiewerkwijzen."],
+            ["Kan ik KYC-formulieren aanpassen aan mijn bedrijf?", "Ja. Maak formulieren rond de informatie die uw bedrijf van verschillende contacten moet verzamelen."],
+            ["Kunnen contacten documenten uploaden bij hun KYC-formulier?", "Ja. Contacten kunnen bewijsstukken indienen bij hun formulier, en uw team kan die beoordelen naast de ingediende informatie."],
+            ["Kan ik vervaldata van documenten opvolgen?", "Ja. Volg vervaldata van documenten op om te zien welke records mogelijk bijgewerkt moeten worden."],
+            ["Kan mijn team na de beoordeling van een indiening meer informatie opvragen?", "Ja. Ontbreken er gegevens of is verduidelijking nodig, dan kan uw team als onderdeel van de beoordeling aanvullende informatie opvragen."]
+        ]
+    }
+}

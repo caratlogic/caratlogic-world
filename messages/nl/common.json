@@ -1,0 +1,195 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamant-ERP en voorraadsoftware voor de handel",
+        "description": "Cloudgebaseerde diamant-ERP voor groothandels, juweliersateliers en edelsteenhandelaars. Beheer voorraad, memo's, verkoop en WhatsApp in één platform."
+    },
+    "brand": {
+        "home": "Carat Logic startpagina"
+    },
+    "cta": {
+        "getStarted": "Aan de slag",
+        "getStartedTitle": "Aan de slag",
+        "bookDemo": "Plan een demo",
+        "bookDemoTitle": "Plan een demo",
+        "viewDetails": "Details bekijken",
+        "exploreFeatures": "Functies ontdekken"
+    },
+    "nav": {
+        "main": "Hoofdmenu",
+        "menu": "Menu",
+        "openMenu": "Menu openen",
+        "closeMenu": "Menu sluiten",
+        "products": "Producten",
+        "features": "Functies",
+        "resources": "Kennisbank",
+        "pricing": "Prijzen",
+        "contact": "Contact"
+    },
+    "links": {
+        "inventory": "Carat Logic Inventory",
+        "kyc": "Carat Logic KYC",
+        "pricing": "Prijzen",
+        "demo": "Plan een demo",
+        "contact": "Contact",
+        "blogs": "Blogs",
+        "guides": "Producthandleidingen",
+        "walkthrough": "Productrondleiding",
+        "faq": "Veelgestelde vragen",
+        "integrations": "Integraties",
+        "allIntegrations": "Alle integraties",
+        "terms": "Algemene voorwaarden",
+        "privacy": "Privacybeleid",
+        "diamond": "Diamantvoorraad",
+        "gem": "Edelsteenvoorraad",
+        "layouts": "Layouts",
+        "finance": "Facturatie en transacties",
+        "manufacturing": "Productie",
+        "contacts": "Zakelijke contacten en partners",
+        "customisations": "Aanpassingen",
+        "kycForms": "Eigen KYC-formulieren",
+        "kycOnboarding": "Onboarding van zakelijke contacten",
+        "kycDocuments": "Documenten verzamelen",
+        "kycReview": "Beoordeling en statusopvolging",
+        "inventoryGuides": "Handleidingen voorraad",
+        "kycCompliance": "KYC en compliance",
+        "industryInsights": "Inzichten uit de sector",
+        "productUpdates": "Productupdates"
+    },
+    "linkDesc": {
+        "inventory": "Voorraad, memo's, orders en betalingen",
+        "kyc": "Formulieren, documenten, beoordeling en verlenging"
+    },
+    "menu": {
+        "products": {
+            "kicker": "Onze producten",
+            "colProducts": "Producten",
+            "colArticles": "Artikelen",
+            "colMore": "Meer",
+            "compare": "Pakketten vergelijken",
+            "cardInventory": "Inventory",
+            "cardKyc": "KYC",
+            "diamondAlt": "Scherm diamantvoorraad"
+        },
+        "kycScreen": {
+            "label": "Scherm KYC-indieningen",
+            "title": "KYC-indieningen",
+            "assign": "+ Toewijzen",
+            "all": "Alle"
+        },
+        "features": {
+            "inventoryKicker": "Voorraadfuncties",
+            "integrationsKicker": "Marktplaatsen en e-facturatie",
+            "kycKicker": "KYC-functies",
+            "exploreAll": "Alle functies ontdekken",
+            "viewAllIntegrations": "Alle integraties bekijken",
+            "banner": "Elk pakket bevat alle platformfuncties. Voeg KYC toe aan elk pakket voor €50 per maand.",
+            "compare": "Pakketten vergelijken →"
+        },
+        "resources": {
+            "learn": "Leer het platform kennen",
+            "walkthroughDesc": "Bekijk Inventory en KYC stap voor stap in actie.",
+            "faqDesc": "Snelle antwoorden over functies, KYC en prijzen.",
+            "integrationsDesc": "Koppelingen met marktplaatsen en e-facturatie.",
+            "blogsKicker": "Blogs en artikelen",
+            "viewAllArticles": "Alle artikelen bekijken",
+            "minRead": "{minutes} min lezen",
+            "featured": "Uitgelicht",
+            "featuredAlt": "Carat Logic-dashboard met bedrijfsoverzicht",
+            "featuredBadge": "Inventory · KYC",
+            "featuredTitle": "Ontdek hoe Carat Logic bij uw bedrijf past",
+            "featuredText": "Een korte productrondleiding langs voorraad, memo's, betalingen en KYC.",
+            "watch": "Rondleiding bekijken"
+        },
+        "mobile": {
+            "talkToUs": "Neem contact op",
+            "language": "Taal",
+            "chooseLanguage": "Kies een taal"
+        }
+    },
+    "kycStatus": {
+        "approved": "Goedgekeurd",
+        "inReview": "In beoordeling",
+        "docsPending": "Documenten ontbreken",
+        "renewalDue": "Te verlengen",
+        "formSent": "Formulier verstuurd"
+    },
+    "strip": {
+        "region": "Aankondiging",
+        "appointment": "Maak een afspraak",
+        "announcement": "Beheer uw diamantvoorraad realtime over meerdere locaties – ",
+        "discover": "Meer ontdekken",
+        "changeLanguage": "Taal wijzigen, huidige taal {language}"
+    },
+    "footer": {
+        "tagline": "Software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven.",
+        "questions": "Vragen? Laten we praten.",
+        "replyTime": "We antwoorden meestal binnen één werkdag.",
+        "emailUs": "Mail ons",
+        "callUs": "Bel ons",
+        "copyright": "© 2026 Carat Logic",
+        "cols": {
+            "products": "Producten",
+            "inventoryFeatures": "Voorraadfuncties",
+            "kycFeatures": "KYC-functies",
+            "resources": "Kennisbank",
+            "company": "Bedrijf"
+        }
+    },
+    "notFound": {
+        "meta": {
+            "title": "Pagina niet gevonden | Carat Logic"
+        },
+        "pill": "Fout 404",
+        "title": "Deze pagina zit niet in onze voorraad.",
+        "titleMuted": "We helpen u graag weer op weg.",
+        "lead": "De pagina die u zoekt is mogelijk verplaatst, of de link is verouderd. Ga terug naar de startpagina of ontdek hieronder de rest van Carat Logic.",
+        "home": "Terug naar start",
+        "contact": "Contact opnemen",
+        "popular": "Populaire pagina's"
+    },
+    "videos": {
+        "inventory": "Video-rondleiding edelsteen- en diamantvoorraad",
+        "memo": "Video-rondleiding Memo uit, Memo in en Reservering",
+        "layouts": "Video-rondleiding layouts",
+        "splitMerge": "Video-rondleiding splitsen, samenvoegen en partnervoorraad",
+        "invoicing": "Video-rondleiding facturatie",
+        "transactions": "Video-rondleiding offertes, pro-formafacturen, creditnota's en debetnota's",
+        "customisations": "Video-rondleiding instellingen en aanpassingen",
+        "kyc": "Video-rondleiding Carat Logic KYC"
+    },
+    "integrations": {
+        "rapnet": {
+            "category": "Diamantmarktplaats",
+            "desc": "Stuur voorraad naar Rapaport Trade / RapNet en haal updates van de marktplaats terug in Carat Logic."
+        },
+        "vdb": {
+            "category": "Diamantmarktplaats",
+            "desc": "Deel voorraad met VDB en ontvang activiteit van de marktplaats terug in uw voorraad."
+        },
+        "nivoda": {
+            "category": "Diamantmarktplaats",
+            "desc": "Plaats voorraad op Nivoda en ontvang updates automatisch terug in uw Carat Logic-voorraad."
+        },
+        "idex": {
+            "category": "Diamantmarktplaats",
+            "desc": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic."
+        },
+        "peppol": {
+            "category": "E-facturatie · Europa",
+            "desc": "Verstuur e-facturen naar Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in Carat Logic."
+        },
+        "ksef": {
+            "category": "E-facturatie · Polen",
+            "desc": "Verstuur e-facturen via het Poolse nationale e-facturatiesysteem (KSeF) en ontvang inkomende facturen van uw Poolse handelspartners."
+        },
+        "gst-e-invoicing": {
+            "category": "E-facturatie · India",
+            "desc": "Verstuur facturen voor GST-registratie als e-factuur en ontvang de geregistreerde gegevens terug op uw factuur."
+        }
+    },
+    "doc": {
+        "onThisPage": "Op deze pagina",
+        "example": "Voorbeeld",
+        "faqTitle": "Veelgestelde vragen"
+    }
+}

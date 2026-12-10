@@ -1,0 +1,154 @@
+{
+    "meta": {
+        "title": "Voorraadsoftware voor diamanten en edelstenen | Carat Logic",
+        "description": "Beheer uw voorraad diamanten en edelstenen, memo's en orders op één plek."
+    },
+    "hero": {
+        "title": "Voorraadsoftware voor",
+        "titleMuted": "diamanten en edelstenen",
+        "lead": "Beheer uw voorraad diamanten en edelstenen, memo's en orders <dark>op één plek.</dark>",
+        "audienceLabel": "Gemaakt voor",
+        "audience": ["Diamanthandelaars", "Edelsteengroothandels", "Fabrikanten"]
+    },
+    "phone": {
+        "title": "Diamantvoorraad",
+        "summary": "309 stenen · 5,669.08 ct",
+        "search": "Zoek op stock-ID, vorm, karaat…",
+        "filters": ["Alle", "Natuurlijk", "Labgekweekt", "In memo"],
+        "stones": [
+            { "name": "Rond · 1.02 ct", "status": "In voorraad" },
+            { "name": "Ovaal · 1.50 ct", "status": "In memo" },
+            { "name": "Emerald · 2.01 ct", "status": "In voorraad" },
+            { "name": "Peer · 0.90 ct", "status": "Gereserveerd" },
+            { "name": "Cushion · 1.21 ct", "status": "Verkocht" }
+        ],
+        "stockByType": "Voorraad per type",
+        "diamonds": "Diamanten",
+        "gems": "Edelstenen",
+        "memoReturned": "Memo teruggekomen",
+        "backToStock": "Terug in voorraad"
+    },
+    "overview": {
+        "kicker": "Carat Logic Inventory",
+        "title": "Meer grip op elke steen, verkoop en betaling",
+        "lead": "Beheer uw voorraad diamanten en edelstenen, volg memo's op en volg verkopen tot en met facturen en betalingen, allemaal in één werkomgeving.",
+        "cards": [
+            { "title": "Vind sneller de juiste steen", "desc": "Doorzoek uw voorraad diamanten en edelstenen op specificaties, certificaat, prijs en beschikbaarheid." },
+            { "title": "Houd verkoop en memo's in beweging", "desc": "Ga van offerte naar memo of factuur en registreer daarna retouren en betalingen." },
+            { "title": "Deel voorraad met kopers", "desc": "Deel stenen via links in uw huisstijl, terwijl interne kostprijzen en leveranciersgegevens privé blijven." },
+            { "title": "Weet wat er in voorraad is en wat openstaat", "desc": "Bekijk voorraadwaarde, uitstaande memo's en openstaande vorderingen in één overzicht." },
+            { "title": "Beheer de toegang van uw team", "desc": "Stel rollen in en bepaal wie voorraadgegevens kan bekijken of bijwerken." }
+        ]
+    },
+    "blocks": {
+        "diamond": {
+            "tag": "Diamantvoorraad",
+            "title": "Vind en beheer uw diamantvoorraad met vertrouwen",
+            "intro": "Bewaar gegevens, certificaten, prijzen en beschikbaarheid van natuurlijke en labgekweekte diamanten samen, zodat uw team sneller de juiste steen vindt.",
+            "bullets": [
+                { "title": "Zoeken op steenkenmerken", "desc": "Leg de belangrijkste specificaties van diamanten vast en gebruik ze om geschikte voorraad te vinden." },
+                { "title": "Certificaten bij elke steen", "desc": "Bewaar rapportgegevens en productmedia bij het diamantrecord." },
+                { "title": "Voorraad in bulk toevoegen", "desc": "Gebruik CSV-tools om diamantrecords in uw voorraad te importeren." }
+            ]
+        },
+        "gem": {
+            "tag": "Edelsteenvoorraad",
+            "title": "Organiseer edelstenen, partijen en sets",
+            "intro": "Beheer gekleurde edelstenen met records die passen bij hun soort, herkomst, behandeling en afmetingen.",
+            "bullets": [
+                { "title": "Leg edelsteenkenmerken vast", "desc": "Bewaar belangrijke kenmerken, prijzen en beschikbaarheid van edelstenen samen." },
+                { "title": "Voeg rapporten en media toe", "desc": "Voeg certificaatgegevens, foto's en video's toe aan edelsteenrecords." },
+                { "title": "Stel bij elkaar passende layouts samen", "desc": "Groepeer stenen in sets of parures en bekijk hun gecombineerde gegevens." }
+            ]
+        },
+        "control": {
+            "tag": "Voorraadbeheer",
+            "title": "Weet waar uw voorraad ligt",
+            "intro": "Volg voorraad over magazijnen en vestigingen heen en houd fysieke tellingen in lijn met de voorraadrecords.",
+            "bullets": [
+                { "title": "Volg voorraadlocaties", "desc": "Zie waar items zich binnen uw bedrijf bevinden." },
+                { "title": "Controleer de fysieke voorraad", "desc": "Gebruik barcode- of RFID-scanners om de fysieke voorraad met het systeem te vergelijken." },
+                { "title": "Volg productievoorraad", "desc": "Breng afgewerkte stenen uit de productie van ruw tot gepolijst over naar de actieve voorraad." }
+            ]
+        }
+    },
+    "visuals": {
+        "diamondAlt": "Scherm Diamantvoorraad in Carat Logic",
+        "gemAlt": "Scherm Edelsteenvoorraad in Carat Logic",
+        "certificate": "Certificaat",
+        "certificateValue": "Gekoppeld aan steen",
+        "csvImport": "CSV-import",
+        "csvImportValue": "Diamantrecords toegevoegd",
+        "matchedLayout": "Passende layout",
+        "matchedLayoutValue": "Paar oorbellen",
+        "reportMedia": "Rapport en media",
+        "reportMediaValue": "Foto's · video",
+        "production": "Productie afgerond",
+        "productionValue": "Naar voorraad verplaatst"
+    },
+    "tally": {
+        "title": "Voorraadtelling",
+        "subtitle": "Hoofdmagazijn · bezig",
+        "scanner": "Barcode / RFID",
+        "stats": ["Gescand", "Nog te vinden", "Afwijkingen"],
+        "progress": "Scanvoortgang",
+        "rows": [
+            { "loc": "Hoofdmagazijn", "status": "Klopt" },
+            { "loc": "Bijkantoor", "status": "Openstaand" },
+            { "loc": "Hoofdmagazijn", "status": "Afwijking" },
+            { "loc": "In overdracht", "status": "Overdracht" }
+        ],
+        "actions": ["⇄ Overdragen", "Partijen samenvoegen", "Partij splitsen"]
+    },
+    "memo": {
+        "tag": "Memobeheer",
+        "title": "Uit in memo, in op zicht, gereserveerd",
+        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. Carat Logic volgt stenen die u in memo aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
+        "cards": [
+            {
+                "tag": "Memo uit",
+                "title": "Geef stenen in memo mee",
+                "desc": "Kies de klant, stel de retourdatum en een eventuele korting in en voeg stenen toe, ook een deel van een partij met een prijs per karaat. U ziet welke stenen al in memo zijn, en elk item blijft gemarkeerd als niet teruggekomen tot het terug is."
+            },
+            {
+                "tag": "Memoretour",
+                "title": "Neem een memo geheel of gedeeltelijk terug",
+                "desc": "Neem een volledige memo terug in voorraad, of geef op hoeveel karaat en stuks terugkomen, en de memo houdt bij wat nog uitstaat. Elke retour wordt vastgelegd, en goedgekeurde stenen zet u met één klik rechtstreeks om in een factuur."
+            },
+            {
+                "tag": "Memo in",
+                "title": "Ontvang stenen op zicht",
+                "desc": "Registreer stenen die een leverancier u op zicht stuurt, met de uiterste retourdatum, betalingsvoorwaarden en eventuele meegestuurde bestanden. De memopagina bewaart het totaal, de vervaldatum en uw uploads samen, en goederen gaan op dezelfde manier terug naar de leverancier."
+            },
+            {
+                "tag": "Reservering",
+                "title": "Reserveer stenen voor een klant",
+                "desc": "Met Reservering houdt u edelstenen en diamanten apart voor een klant zonder ze te verplaatsen. Stel in hoe lang de reservering loopt; de gereserveerde stenen kunnen meteen worden omgezet in een verkoop zodra de klant beslist."
+            }
+        ]
+    },
+    "invoicing": {
+        "tag": "Facturatie en transacties",
+        "title": "Zet goedgekeurde stenen om in facturen",
+        "text": "Facturen, offertes, pro-formafacturen, creditnota's en debetnota's zijn gekoppeld aan dezelfde voorraadrecords.",
+        "textMore": "Bekijk hoe facturatie werkt, van het toevoegen van memo-items tot het opvolgen van betalingen.",
+        "cta": "Bekijk facturatie en transacties",
+        "docs": ["Factuur", "Offerte", "Pro-formafactuur", "Creditnota", "Debetnota", "Betalingsrecord"]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Veelgestelde vragen",
+        "lead": "Antwoorden over Carat Logic Inventory, de voorraad die het beheert en hoe het in uw werkwijze past.",
+        "items": [
+            ["Wat is Carat Logic Inventory?", "Carat Logic Inventory is software voor voorraad en bedrijfsvoering voor diamant- en edelsteenbedrijven. Het verbindt steenrecords met voorraadbeheer, memo's, orders, facturen en fysieke voorraadcontroles."],
+            ["Welke soorten voorraad kan Carat Logic beheren?", "Natuurlijke en labgekweekte diamanten, gekleurde edelstenen, losse stenen, partijen, paren, bij elkaar passende sets en layouts."],
+            ["Kan ik diamanten en edelstenen in memo opvolgen?", "Ja. Volg items in Memo uit die naar klanten zijn gestuurd en items in Memo in die van leveranciers zijn ontvangen, inclusief vervaldata, retouren en stenen die voor verkoop zijn goedgekeurd."],
+            ["Kan mijn team voorraad over meerdere locaties beheren?", "Ja. Carat Logic ondersteunt voorraadopvolging over magazijnen en vestigingen heen, met locatiegegevens en registratie van voorraadoverdrachten."],
+            ["Kan ik de fysieke voorraad controleren met barcode- of RFID-scanners?", "Ja. Met Voorraadtelling scant uw team de voorraad en vergelijkt het de fysieke telling met het systeem, zodat u ziet welke items kloppen, nog openstaan of afwijken."],
+            ["Kan Carat Logic de productie van ruw tot gepolijst opvolgen?", "Ja. De productiemodule volgt lots ruwe diamanten en edelstenen door de productiefasen. Afgewerkte stenen kunnen daarna aan de actieve voorraad worden toegevoegd."],
+            ["Kan ik offertes, facturen en betalingen beheren?", "Ja. Maak offertes en zet geaccepteerde selecties om in een memo of factuur. Carat Logic ondersteunt ook pro-formafacturen, creditnota's, betalingsrecords en het toewijzen van betalingen aan facturen."],
+            ["Kan ik steengegevens met kopers delen zonder interne kostprijzen te tonen?", "Ja. Maak productlinks in uw huisstijl met geselecteerde steengegevens, certificaten en media. Links kunnen met een wachtwoord worden beveiligd, en klantweergaven kunnen interne kostprijzen en leveranciersgegevens weglaten."],
+            ["Is Carat Logic Inventory hetzelfde als Carat Logic KYC?", "Nee. Carat Logic Inventory beheert voorraad en handelsprocessen. Carat Logic KYC is een apart product voor de onboarding van klanten en leveranciers."]
+        ]
+    }
+}

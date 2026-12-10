@@ -3,27 +3,18 @@
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useId, useState, type CSSProperties, type ReactNode } from "react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
+import { STATUS_COLORS, useStatusLabel, type KycStatus } from "./status";
 import "./kyc.css";
 
 /* ---------- shared bits ---------- */
 
-const CHIP: Record<string, [string, string]> = {
-    Approved: ["#e3f1e7", "#245c3e"],
-    "In review": ["#e6eefc", "#1f4fa8"],
-    "Docs pending": ["#fdf0d8", "#8a5300"],
-    "Renewal due": ["#fde7e7", "#a12c2c"],
-    "Form sent": ["#f0f2f1", "#3a403d"],
-    Published: ["#e3f1e7", "#245c3e"],
-    "✓ Checked": ["#e3f1e7", "#245c3e"],
-    "Needs info": ["#fdf0d8", "#8a5300"],
-    Valid: ["#e3f1e7", "#245c3e"],
-    "Expiring soon": ["#fdf0d8", "#8a5300"],
-};
-
 /** Status pill. `big` = the table variant (4px 10px / 12px), otherwise 3px 9px / 11px. */
-function Chip({ label, big = false }: { label: string; big?: boolean }) {
-    const [bg, fg] = CHIP[label] ?? CHIP["Form sent"];
+function Chip({ s, big = false }: { s: KycStatus; big?: boolean }) {
+    const label = useStatusLabel()(s);
+    const [bg, fg] = STATUS_COLORS[s];
     return <span style={{ display: "inline-block", padding: big ? "4px 10px" : "3px 9px", borderRadius: 999, background: bg, color: fg, fontSize: big ? 12 : 11, fontWeight: 600, whiteSpace: "nowrap" }}>{label}</span>;
 }
 
@@ -137,39 +128,40 @@ const P = {
 
 /* ---------- hero ---------- */
 
-const AUDIENCE = ["B2B", "B2C", "Manufacturers"];
 const ctaBtn: CSSProperties = { display: "flex", alignItems: "center", gap: 16, padding: "10px 10px 10px 30px", borderRadius: 999, color: "#ffffff", fontSize: 19, fontWeight: 600 };
 const ctaKnob: CSSProperties = { width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
 
 function Hero() {
     const reduce = useReducedMotion();
+    const t = useTranslations("kyc.hero");
+    const tc = useTranslations("common.cta");
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
 
     return (
         <section style={{ position: "relative", padding: "104px 24px 96px", overflowX: "clip" }}>
             <div style={{ position: "relative", maxWidth: 1200, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 24 }}>
                 <motion.h1 {...rise(0)} style={{ margin: 0, fontSize: 80, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
-                    KYC Management <span style={{ color: "#6b6b75" }}>Software</span>
+                    {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
                 </motion.h1>
                 <motion.p {...rise(1)} style={{ margin: 0, maxWidth: 820, fontSize: 22, lineHeight: 1.5, letterSpacing: "-0.01em", color: "#6b6b75" }}>
-                    Manage forms, documents and reviews for B2B, B2C and manufacturing teams <span style={{ color: "#111114" }}>across the jewellery, diamond and gemstone industries.</span>
+                    {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                 </motion.p>
                 <motion.div {...rise(2)} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 12 }}>
-                    <a href="/contact-us?tab=demo" className="cl-btn" style={{ ...ctaBtn, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
-                        <span style={{ color: "#ffffff" }}>Book a Demo</span>
+                    <Link href="/contact-us?tab=demo" className="cl-btn" style={{ ...ctaBtn, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
+                        <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
                         <span style={ctaKnob}>
                             <Arrow size={18} stroke="#245c3e" width={2.2} />
                         </span>
-                    </a>
+                    </Link>
                     <a href="#features" className="cl-btn" style={{ ...ctaBtn, background: "#111827", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
-                        <span style={{ color: "#ffffff" }}>Explore Features</span>
+                        <span style={{ color: "#ffffff" }}>{tc("exploreFeatures")}</span>
                         <span style={ctaKnob}>
                             <Arrow size={18} stroke="#111827" width={2.2} />
                         </span>
                     </a>
                 </motion.div>
-                <motion.ul {...rise(3)} aria-label="Built for" style={{ listStyle: "none", margin: "14px 0 0", padding: 0, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px 28px" }}>
-                    {AUDIENCE.map((a) => (
+                <motion.ul {...rise(3)} aria-label={t("audienceLabel")} style={{ listStyle: "none", margin: "14px 0 0", padding: 0, display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px 28px" }}>
+                    {(t.raw("audience") as string[]).map((a) => (
                         <li key={a} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 15, fontWeight: 500, color: "#3a403d" }}>
                             <span style={{ width: 20, height: 20, borderRadius: 999, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <Svg size={11} stroke="#245c3e" width={3}>
@@ -189,7 +181,7 @@ function Hero() {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <VideoSlot video="kyc" ambient label="Carat Logic KYC product walkthrough video" />
+                <VideoSlot video="kyc" ambient />
             </motion.div>
         </section>
     );
@@ -197,34 +189,37 @@ function Hero() {
 
 /* ---------- overview cards ---------- */
 
-const CARDS: { cls: string; icon: ReactNode; title: string; desc: string }[] = [
-    { cls: "cl-top", icon: P.form, title: "Build Forms Around Your Process", desc: "Create multi-page forms with 15+ field types and choose which details are required." },
-    { cls: "cl-top", icon: P.send, title: "Invite the Right Contacts", desc: "Assign published forms to customers, suppliers, brokers or partners and send an email invitation." },
-    { cls: "cl-top", icon: P.docClock, title: "Collect Documents and Track Expiry", desc: "Keep submitted files with each KYC record and see when documents need renewal." },
-    { cls: "cl-wide", icon: P.check, title: "Review Submissions Step by Step", desc: "Check responses field by field, request missing information and monitor review status." },
-    { cls: "cl-wide", icon: P.refresh, title: "Keep Onboarding Moving", desc: "Use reminders and page-by-page auto-save to help contacts complete forms and your team follow up." },
+/** Card layout and icons; title / desc are `kyc.overview.cards` (same order). */
+const CARDS: { cls: string; icon: ReactNode }[] = [
+    { cls: "cl-top", icon: P.form },
+    { cls: "cl-top", icon: P.send },
+    { cls: "cl-top", icon: P.docClock },
+    { cls: "cl-wide", icon: P.check },
+    { cls: "cl-wide", icon: P.refresh },
 ];
 
 const dot = (bg: string): CSSProperties => ({ width: 4, height: 4, borderRadius: 999, background: bg });
 
 function Overview() {
+    const t = useTranslations("kyc.overview");
+    const copy = t.raw("cards") as TextCard[];
     return (
         <section id="features" style={{ padding: "112px 24px 120px", background: "#ffffff" }}>
             <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexDirection: "column", gap: 48 }}>
                 <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
                     <Reveal as="span" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "6px 14px", borderRadius: 999, fontSize: 13, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
-                        Carat Logic KYC
+                        {t("kicker")}
                     </Reveal>
                     <Reveal delay={0.05}>
-                        <h2 style={{ margin: 0, fontSize: 60, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>Keep Every KYC Request Moving</h2>
+                        <h2 style={{ margin: 0, fontSize: 60, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>{t("title")}</h2>
                     </Reveal>
                     <Reveal delay={0.1} style={{ maxWidth: 760 }}>
-                        <p style={{ margin: 0, fontSize: 19, lineHeight: 1.55, color: "#5f6663" }}>Manage KYC for B2B, B2C and manufacturing workflows across jewellery, diamond and gemstone businesses.</p>
+                        <p style={{ margin: 0, fontSize: 19, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
                     </Reveal>
                 </div>
                 <Stagger className="cl-feat">
-                    {CARDS.map((c) => (
-                        <StaggerItem key={c.title} className={c.cls} style={{ display: "flex" }}>
+                    {CARDS.map((c, i) => (
+                        <StaggerItem key={i} className={c.cls} style={{ display: "flex" }}>
                             <article className="cl-card" style={{ flex: 1, position: "relative", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 40, minHeight: 240, padding: 28, borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 14px 32px rgba(16,24,20,0.06)", boxSizing: "border-box" }}>
                                 <span style={{ width: 54, height: 54, borderRadius: 14, background: "#f5f6f6", border: "1px solid #e6e9e8", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Svg size={24} stroke="#317a51" width={2}>
@@ -232,8 +227,8 @@ function Overview() {
                                     </Svg>
                                 </span>
                                 <div style={{ display: "flex", flexDirection: "column", gap: 10, maxWidth: 520 }}>
-                                    <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{c.title}</h3>
-                                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{c.desc}</p>
+                                    <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{copy[i].title}</h3>
+                                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{copy[i].desc}</p>
                                 </div>
                                 <span aria-hidden="true" style={{ position: "absolute", right: 22, bottom: 22, display: "flex", gap: 6 }}>
                                     <span style={dot("#d3d8d6")} />
@@ -251,7 +246,9 @@ function Overview() {
 
 /* ---------- feature rows ---------- */
 
+type TextCard = { title: string; desc: string };
 type Feature = { icon: ReactNode; title: string; desc: string };
+type BlockKey = "forms" | "review" | "records";
 
 function FeatureList({ items }: { items: Feature[] }) {
     return (
@@ -260,7 +257,7 @@ function FeatureList({ items }: { items: Feature[] }) {
                 const first = i === 0;
                 const last = i === items.length - 1;
                 return (
-                    <StaggerItem key={f.title} style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : "4px 0 26px 22px", borderLeft: `2px solid ${first ? "#317a51" : "#dfe7e2"}` }}>
+                    <StaggerItem key={i} style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : "4px 0 26px 22px", borderLeft: `2px solid ${first ? "#317a51" : "#dfe7e2"}` }}>
                         <span style={{ flex: "none", width: 44, height: 44, borderRadius: 12, background: first ? "#e3f1e7" : "#f1f5f2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Svg size={22} stroke="#2c6f4b" width={2}>
                                 {f.icon}
@@ -277,22 +274,25 @@ function FeatureList({ items }: { items: Feature[] }) {
     );
 }
 
-function TextColumn({ tag, title, intro, features, href }: { tag: string; title: string; intro: string; features: Feature[]; href: string }) {
+function TextColumn({ k, icons, href }: { k: BlockKey; icons: ReactNode[]; href: string }) {
+    const t = useTranslations("kyc.blocks");
+    const tc = useTranslations("common.cta");
+    const features: Feature[] = (t.raw(`${k}.features`) as TextCard[]).map((f, i) => ({ ...f, icon: icons[i] }));
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
             <Reveal as="span" style={{ alignSelf: "flex-start", padding: "6px 14px", borderRadius: 999, border: "1px solid rgba(49,122,81,0.35)", background: "#eef6f0", fontSize: 13, fontWeight: 600, color: "#245c3e" }}>
-                {tag}
+                {t(`${k}.tag`)}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{title}</h2>
+                <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t(`${k}.title`)}</h2>
             </Reveal>
             <Reveal delay={0.1}>
-                <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{intro}</p>
+                <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t(`${k}.intro`)}</p>
             </Reveal>
             <FeatureList items={features} />
-            <a href={href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 8 }}>
-                View Details <span aria-hidden="true">→</span>
-            </a>
+            <Link href={href} className="cl-tl" style={{ alignSelf: "flex-start", marginTop: 8 }}>
+                {tc("viewDetails")} <span aria-hidden="true">→</span>
+            </Link>
         </div>
     );
 }
@@ -341,14 +341,14 @@ function Visual({ children, callouts }: { children: ReactNode; callouts: ReactNo
     );
 }
 
-function CardHead({ title, sub, chip }: { title: string; sub: string; chip: string }) {
+function CardHead({ title, sub, chip }: { title: string; sub: string; chip: KycStatus }) {
     return (
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
             <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
                 <span style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>{title}</span>
                 <span style={{ fontSize: 12, color: "#6b736f" }}>{sub}</span>
             </span>
-            <Chip label={chip} />
+            <Chip s={chip} />
         </div>
     );
 }
@@ -362,169 +362,155 @@ function Toggle({ on }: { on: boolean }) {
 }
 
 /* block 1 */
-const FORMS_FEATURES: Feature[] = [
-    { icon: P.form, title: "Build forms around your process", desc: "Choose the information you need from each contact." },
-    { icon: P.send, title: "Invite contacts to complete forms", desc: "Share a link so customers and partners can submit their details." },
-    { icon: P.save, title: "Save progress as they go", desc: "Let contacts return to their form without starting again." },
+const FORMS_ICONS: ReactNode[] = [P.form, P.send, P.save];
+const STEPS: [string, "done" | "current" | "todo"][] = [
+    ["✓", "done"],
+    ["2", "current"],
+    ["3", "todo"],
 ];
-const STEPS: [string, string, "done" | "current" | "todo"][] = [
-    ["✓", "Company", "done"],
-    ["2", "Documents", "current"],
-    ["3", "Declaration", "todo"],
-];
-const FIELDS: [string, string, boolean][] = [
-    ["Company name", "Short text", true],
-    ["Registration number", "Short text", true],
-    ["Country of incorporation", "Dropdown", true],
-    ["Business licence", "File upload", true],
-    ["Bank reference letter", "File upload", false],
-];
+/** Required toggles; field name / type are `kyc.formsMock.fields` (same order). */
+const FIELDS: boolean[] = [true, true, true, true, false];
 
 function FormsVisual() {
+    const t = useTranslations("kyc.formsMock");
+    const steps = t.raw("steps") as string[];
+    const fields = t.raw("fields") as { name: string; type: string }[];
     return (
         <Visual
             callouts={
                 <>
-                    <Callout pos={{ right: -24, top: 70 }} bg="#111827" icon={P.send} label="Invitation sent" value="Orion Jewellers" />
-                    <Callout pos={{ left: -28, bottom: 40 }} bg="#317a51" icon={P.save} label="Progress saved" value="Page 2 of 3" />
+                    <Callout pos={{ right: -24, top: 70 }} bg="#111827" icon={P.send} label={t("invitationSent")} value="Orion Jewellers" />
+                    <Callout pos={{ left: -28, bottom: 40 }} bg="#317a51" icon={P.save} label={t("progressSaved")} value={t("progressValue")} />
                 </>
             }
         >
-            <CardHead title="Supplier KYC form" sub="Form builder · 3 pages" chip="Published" />
+            <CardHead title={t("title")} sub={t("sub")} chip="published" />
             <div style={{ display: "flex", gap: 8 }}>
-                {STEPS.map(([n, label, st]) => (
-                    <span key={label} style={{ flex: 1, display: "flex", alignItems: "center", gap: 8, padding: "9px 10px", borderRadius: 10, background: st === "current" ? "#eef6f0" : "#f6f7f7", color: st === "current" ? "#245c3e" : "#5f6663", fontSize: 12, fontWeight: 600 }}>
+                {STEPS.map(([n, st], i) => (
+                    <span key={i} style={{ flex: 1, display: "flex", alignItems: "center", gap: 8, padding: "9px 10px", borderRadius: 10, background: st === "current" ? "#eef6f0" : "#f6f7f7", color: st === "current" ? "#245c3e" : "#5f6663", fontSize: 12, fontWeight: 600 }}>
                         <span style={{ width: 20, height: 20, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, ...(st === "todo" ? { background: "#fff", border: "1px solid #d6dfda", color: "#8a908d" } : { background: "#317a51", color: "#fff" }) }}>{n}</span>
-                        {label}
+                        {steps[i]}
                     </span>
                 ))}
             </div>
             <div style={vTable}>
-                <div style={vTableHead}>Page 2 · Documents</div>
-                {FIELDS.map(([name, type, on]) => (
-                    <div key={name} style={vRow}>
+                <div style={vTableHead}>{t("pageHead")}</div>
+                {FIELDS.map((on, i) => (
+                    <div key={i} style={vRow}>
                         <span style={{ color: "#b7beba", fontSize: 14 }}>⋮⋮</span>
                         <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{name}</span>
-                            <span style={{ fontSize: 11, color: "#7a827e" }}>{type}</span>
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{fields[i].name}</span>
+                            <span style={{ fontSize: 11, color: "#7a827e" }}>{fields[i].type}</span>
                         </span>
                         <span style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "#5f6663" }}>
-                            Required
+                            {t("required")}
                             <Toggle on={on} />
                         </span>
                     </div>
                 ))}
             </div>
-            <span style={{ alignSelf: "flex-start", padding: "8px 12px", borderRadius: 10, border: "1px dashed #c9d6cf", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>+ Add field</span>
+            <span style={{ alignSelf: "flex-start", padding: "8px 12px", borderRadius: 10, border: "1px dashed #c9d6cf", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>{t("addField")}</span>
         </Visual>
     );
 }
 
 /* block 2 */
-const REVIEW_FEATURES: Feature[] = [
-    { icon: P.stages, title: "Track each review stage", desc: "Know which KYC requests need attention." },
-    { icon: P.eye, title: "Review details together", desc: "See submitted information and supporting documents in context." },
-    { icon: P.chatAlert, title: "Request missing information", desc: "Follow up when a submission needs clarification." },
-];
-const REVIEW_FIELDS: [string, string, string, string][] = [
-    ["Company name", "Gemline LLP", "#1d2320", "✓ Checked"],
-    ["Registration certificate", "registration.pdf", "#1f4fa8", "✓ Checked"],
-    ["Owner ID proof", "owner-id.jpg", "#1f4fa8", "✓ Checked"],
-    ["Bank reference letter", "Not provided", "#1d2320", "Needs info"],
+const REVIEW_ICONS: ReactNode[] = [P.stages, P.eye, P.chatAlert];
+/** Demo values (null = "not provided"); field labels are `kyc.reviewMock.fields` (same order). */
+const REVIEW_FIELDS: [string | null, string, KycStatus][] = [
+    ["Gemline LLP", "#1d2320", "checked"],
+    ["registration.pdf", "#1f4fa8", "checked"],
+    ["owner-id.jpg", "#1f4fa8", "checked"],
+    [null, "#1d2320", "needsInfo"],
 ];
 const stepDot: CSSProperties = { width: 22, height: 22, borderRadius: 999, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 700 };
 
 function ReviewVisual() {
+    const t = useTranslations("kyc.reviewMock");
+    const stages = t.raw("stages") as string[];
+    const labels = t.raw("fields") as string[];
     return (
-        <Visual callouts={<Callout pos={{ left: -28, top: 90 }} bg="#111827" icon={P.chatAlert} label="Request sent" value="Bank reference letter" />}>
-            <CardHead title="Gemline LLP" sub="Supplier · KYC v3" chip="In review" />
+        <Visual callouts={<Callout pos={{ left: -28, top: 90 }} bg="#111827" icon={P.chatAlert} label={t("requestSent")} value={t("requestValue")} />}>
+            <CardHead title="Gemline LLP" sub={t("sub")} chip="inReview" />
             <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                 <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ ...stepDot, background: "#317a51", color: "#fff" }}>✓</span>
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>Submitted</span>
+                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>{stages[0]}</span>
                 </span>
                 <span aria-hidden="true" style={{ flex: 1, height: 2, background: "#dfe5e1" }} />
                 <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ ...stepDot, background: "#fff", border: "3px solid #317a51" }} />
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>In review</span>
+                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>{stages[1]}</span>
                 </span>
                 <span aria-hidden="true" style={{ flex: 1, height: 2, background: "#dfe5e1" }} />
                 <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ ...stepDot, background: "#fff", border: "2px solid #d6dfda" }} />
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#8a908d" }}>Approved</span>
+                    <span style={{ fontSize: 12, fontWeight: 600, color: "#8a908d" }}>{stages[2]}</span>
                 </span>
             </div>
             <div style={vTable}>
-                <div style={vTableHead}>Field review</div>
-                {REVIEW_FIELDS.map(([label, value, color, chip]) => (
-                    <div key={label} style={{ ...vRow, justifyContent: "space-between" }}>
+                <div style={vTableHead}>{t("head")}</div>
+                {REVIEW_FIELDS.map(([value, color, chip], i) => (
+                    <div key={i} style={{ ...vRow, justifyContent: "space-between" }}>
                         <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 12, color: "#6b736f" }}>{label}</span>
-                            <span style={{ fontSize: 13, fontWeight: 600, color }}>{value}</span>
+                            <span style={{ fontSize: 12, color: "#6b736f" }}>{labels[i]}</span>
+                            <span style={{ fontSize: 13, fontWeight: 600, color }}>{value ?? t("notProvided")}</span>
                         </span>
-                        <Chip label={chip} />
+                        <Chip s={chip} />
                     </div>
                 ))}
             </div>
             <div style={{ display: "flex", gap: 8, justifyContent: "flex-end" }}>
-                <span style={{ padding: "8px 12px", borderRadius: 10, border: "1px solid #e3e6e5", fontSize: 12, fontWeight: 600, color: "#3a403d" }}>Request missing information</span>
-                <span style={{ padding: "8px 12px", borderRadius: 10, background: "#2f7a50", fontSize: 12, fontWeight: 600, color: "#ffffff" }}>Approve</span>
+                <span style={{ padding: "8px 12px", borderRadius: 10, border: "1px solid #e3e6e5", fontSize: 12, fontWeight: 600, color: "#3a403d" }}>{t("requestMissing")}</span>
+                <span style={{ padding: "8px 12px", borderRadius: 10, background: "#2f7a50", fontSize: 12, fontWeight: 600, color: "#ffffff" }}>{t("approve")}</span>
             </div>
         </Visual>
     );
 }
 
 /* block 3 */
-const RECORD_FEATURES: Feature[] = [
-    { icon: P.doc, title: "Keep documents with each record", desc: "Find supporting files alongside the relevant contact details." },
-    { icon: P.clock, title: "Monitor document expiry", desc: "See which documents may need renewing." },
-    { icon: P.users, title: "Maintain organised contact records", desc: "Keep KYC information for customers, suppliers, brokers and partners in one place." },
-];
-const STATS: [string, string, string][] = [
-    ["Contact type", "Supplier", "#0c0c10"],
-    ["Documents", "4 on file", "#0c0c10"],
-    ["Next expiry", "21 days", "#8a5300"],
-];
-const DOCS: [string, string, string][] = [
-    ["Business registration", "Valid until Mar 2028", "Valid"],
-    ["Owner ID proof", "Expires in 21 days", "Expiring soon"],
-    ["Trade licence", "Expired 2 weeks ago", "Renewal due"],
-    ["Bank reference letter", "Valid until Jan 2027", "Valid"],
-];
+const RECORD_ICONS: ReactNode[] = [P.doc, P.clock, P.users];
+/** Value colours; stat label / value are `kyc.recordsMock.stats` (same order). */
+const STATS: string[] = ["#0c0c10", "#0c0c10", "#8a5300"];
+/** Document statuses; name / note are `kyc.recordsMock.docs` (same order). */
+const DOCS: KycStatus[] = ["valid", "expiringSoon", "renewalDue", "valid"];
 
 function RecordsVisual() {
+    const t = useTranslations("kyc.recordsMock");
+    const stats = t.raw("stats") as { k: string; v: string }[];
+    const docs = t.raw("docs") as { name: string; note: string }[];
     return (
-        <Visual callouts={<Callout pos={{ right: -24, bottom: 40 }} bg="#317a51" icon={P.clock} label="Reminder sent" value="Trade licence renewal" />}>
+        <Visual callouts={<Callout pos={{ right: -24, bottom: 40 }} bg="#317a51" icon={P.clock} label={t("reminderSent")} value={t("reminderValue")} />}>
             <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
                 <span style={{ width: 46, height: 46, borderRadius: 999, background: "#e3f1e7", color: "#245c3e", fontWeight: 700, fontSize: 18, display: "flex", alignItems: "center", justifyContent: "center" }}>N</span>
                 <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 2 }}>
                     <span style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>Navkar Gems</span>
-                    <span style={{ fontSize: 12, color: "#6b736f" }}>Supplier · KYC approved</span>
+                    <span style={{ fontSize: 12, color: "#6b736f" }}>{t("sub")}</span>
                 </span>
-                <Chip label="Renewal due" />
+                <Chip s="renewalDue" />
             </div>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 10 }}>
-                {STATS.map(([k, v, c]) => (
-                    <span key={k} style={{ padding: 12, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
-                        <span style={{ fontSize: 11, color: "#5f6663" }}>{k}</span>
-                        <span style={{ fontSize: 14, fontWeight: 600, color: c }}>{v}</span>
+                {STATS.map((c, i) => (
+                    <span key={i} style={{ padding: 12, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
+                        <span style={{ fontSize: 11, color: "#5f6663" }}>{stats[i].k}</span>
+                        <span style={{ fontSize: 14, fontWeight: 600, color: c }}>{stats[i].v}</span>
                     </span>
                 ))}
             </div>
             <div style={vTable}>
-                <div style={vTableHead}>Supporting documents</div>
-                {DOCS.map(([name, note, chip]) => (
-                    <div key={name} style={vRow}>
+                <div style={vTableHead}>{t("head")}</div>
+                {DOCS.map((chip, i) => (
+                    <div key={i} style={vRow}>
                         <span style={{ flex: "none", width: 30, height: 30, borderRadius: 8, background: "#eef6f0", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Svg size={15} stroke="#317a51" width={2.2}>
                                 {P.doc}
                             </Svg>
                         </span>
                         <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{name}</span>
-                            <span style={{ fontSize: 11, color: "#7a827e" }}>{note}</span>
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{docs[i].name}</span>
+                            <span style={{ fontSize: 11, color: "#7a827e" }}>{docs[i].note}</span>
                         </span>
-                        <Chip label={chip} />
+                        <Chip s={chip} />
                     </div>
                 ))}
             </div>
@@ -537,33 +523,15 @@ function FeatureRows() {
         <section style={{ padding: "40px 24px 120px", background: "#ffffff" }}>
             <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 140 }}>
                 <div className="cl-prod">
-                    <TextColumn
-                        tag="KYC Forms"
-                        title="Collect the Details Your Business Needs"
-                        intro="Create a clear KYC process for customers, suppliers, brokers and partners across jewellery, diamond and gemstone businesses."
-                        features={FORMS_FEATURES}
-                        href="/features/kyc-forms"
-                    />
+                    <TextColumn k="forms" icons={FORMS_ICONS} href="/features/kyc-forms" />
                     <FormsVisual />
                 </div>
                 <div className="cl-prod rev">
-                    <TextColumn
-                        tag="KYC Reviews"
-                        title="Keep Every KYC Review Moving"
-                        intro="See where each submission stands and give your team a clear way to review details and follow up."
-                        features={REVIEW_FEATURES}
-                        href="/features/kyc-review"
-                    />
+                    <TextColumn k="review" icons={REVIEW_ICONS} href="/features/kyc-review" />
                     <ReviewVisual />
                 </div>
                 <div className="cl-prod">
-                    <TextColumn
-                        tag="KYC Records"
-                        title="Keep Documents and Records Up to Date"
-                        intro="Keep contact details and supporting documents together, with expiry dates easier to monitor."
-                        features={RECORD_FEATURES}
-                        href="/features/kyc-documents"
-                    />
+                    <TextColumn k="records" icons={RECORD_ICONS} href="/features/kyc-documents" />
                     <RecordsVisual />
                 </div>
             </div>
@@ -572,15 +540,6 @@ function FeatureRows() {
 }
 
 /* ---------- FAQ ---------- */
-
-export const KYC_QA: [string, string][] = [
-    ["What does Carat Logic KYC software do?", "Carat Logic KYC helps jewellery, diamond and gemstone businesses collect KYC information and documents, review submissions, and keep contact records organised."],
-    ["Can Carat Logic KYC support B2B, B2C and manufacturing workflows?", "Yes. Teams can manage KYC requests for customers, suppliers, brokers and partners across B2B, B2C and manufacturing workflows."],
-    ["Can I customise KYC forms for my business?", "Yes. Create forms around the information your business needs to collect from different contacts."],
-    ["Can contacts upload documents with their KYC forms?", "Yes. Contacts can submit supporting documents with their forms, and your team can review them alongside the submitted information."],
-    ["Can I track document expiry dates?", "Yes. Track document expiry dates to see which records may need updating."],
-    ["Can my team request more information after reviewing a submission?", "Yes. If details are missing or need clarification, your team can request additional information as part of the review process."],
-];
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
     const reduce = useReducedMotion();
@@ -623,28 +582,30 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 function Faq() {
     const [open, setOpen] = useState(0);
     const baseId = useId();
+    const t = useTranslations("kyc.faq");
+    const tc = useTranslations("common.cta");
     return (
         <div style={{ padding: "80px 12px 56px" }}>
             <section style={{ maxWidth: 1180, margin: "0 auto", borderRadius: 32, background: "#f6f7f7", border: "1px solid #eceeed", padding: "88px 40px", boxSizing: "border-box" }}>
                 <div className="cl-faq">
                     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                         <Reveal as="span" style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>
-                            FAQ
+                            {t("kicker")}
                         </Reveal>
                         <Reveal delay={0.05}>
-                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>FAQs About Carat Logic KYC</h2>
+                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
                         </Reveal>
                         <Reveal delay={0.1} style={{ alignSelf: "flex-start", marginTop: 8 }}>
-                            <a href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
-                                <span style={{ color: "#ffffff" }}>Book a Demo</span>
+                            <Link href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                                <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
                                 <span style={{ width: 34, height: 34, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Arrow size={14} stroke="#ffffff" width={2.4} />
                                 </span>
-                            </a>
+                            </Link>
                         </Reveal>
                     </div>
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.06}>
-                        {KYC_QA.map(([q, a], i) => (
+                        {(t.raw("items") as [string, string][]).map(([q, a], i) => (
                             <FaqItem key={q} q={q} a={a} id={`${baseId}-kyc-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                         ))}
                     </Stagger>

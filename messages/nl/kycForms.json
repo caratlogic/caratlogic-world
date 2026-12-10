@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Eigen KYC-formulieren | Carat Logic",
+        "description": "Maak KYC-formulieren met meerdere pagina's, met de vragen en documentaanvragen die uw proces vereist. Met Carat Logic KYC stemmen B2B-, B2C- en productieteams de onboarding af op klanten, leveranciers, makelaars en partners."
+    },
+    "title": "Eigen KYC-formulieren voor juwelen-, diamant- en edelsteenbedrijven",
+    "intro": "Maak KYC-formulieren met meerdere pagina's, met de vragen en documentaanvragen die uw proces vereist. Met Carat Logic KYC stemmen B2B-, B2C- en productieteams de onboarding af op klanten, leveranciers, makelaars en partners.",
+    "sections": [
+        {
+            "toc": "Standaard- en eigen formulieren",
+            "title": "Begin met een standaardformulier of maak uw eigen",
+            "body": "Gebruik het beschikbare standaardformulier als vertrekpunt, of maak een nieuw formulier voor een ander onboardingproces. Geef het formulier een naam en beschrijving en stem de inhoud af op de informatie die uw team moet verzamelen."
+        },
+        {
+            "toc": "Veldtypes",
+            "title": "Voeg de velden toe die uw proces vereist",
+            "body": "Bouw formulieren met meer dan 15 veldtypes, waaronder tekst, datum, keuzelijst, selectievakje, schakelaar en documentupload. Zo verzamelt u bedrijfsinformatie, bewijsstukken en andere relevante gegevens in één formulier."
+        },
+        {
+            "toc": "Veldinstellingen",
+            "title": "Bepaal hoe elk veld werkt",
+            "body": "Geef elk veld een duidelijk label, een voorbeeldtekst en een beschrijving. Kies of het verplicht, zichtbaar of bewerkbaar is, zodat contacten weten wat ze moeten invullen en uw team het formulier op het doel kan afstemmen."
+        },
+        {
+            "toc": "Formulieren met meerdere pagina's",
+            "title": "Verdeel vragen over meerdere pagina's",
+            "body": "Groepeer samenhangende vragen per pagina, zodat langere formulieren makkelijker te volgen zijn. Een formulier kan bijvoorbeeld bedrijfs- en contactgegevens scheiden van vergunningen, financiële of betalingsgegevens en vragen over de toeleveringsketen.",
+            "note": "Een diamantgroothandel en een edelsteenleverancier hebben mogelijk andere informatie nodig. Met aparte formulieren vraagt elk team de gegevens op die relevant zijn voor zijn eigen onboardingproces."
+        },
+        {
+            "toc": "Publiceren en versies",
+            "title": "Formulierversies opslaan, publiceren en beheren",
+            "body": "Sla wijzigingen op terwijl u een formulier opbouwt en publiceer het zodra het klaar is voor gebruik. Wanneer uw team een formulier aan een zakelijk contact toewijst, kiest het het gepubliceerde formulier en de versie die bij de onboardingaanvraag passen. Het standaardformulier blijft beschikbaar naast uw eigen formulieren.",
+            "note": "Het opstellen of indienen van een KYC-formulier keurt een bedrijf niet automatisch goed. Uw team beoordeelt de ingediende informatie en legt het besluit vast via de KYC-werkwijze."
+        }
+    ],
+    "faq": [
+        [
+            "Wat kan ik aanpassen in een KYC-formulier van Carat Logic?",
+            "U kunt een formulier over meerdere pagina's verdelen, kiezen uit meer dan 15 veldtypes en per veld het label, de voorbeeldtekst, de beschrijving en of het verplicht, zichtbaar en bewerkbaar is instellen."
+        ],
+        [
+            "Kan ik verschillende KYC-formulieren maken voor verschillende zakelijke relaties?",
+            "Ja. U kunt formulieren maken voor verschillende onboardingbehoeften en het juiste gepubliceerde formulier en de juiste versie aan een zakelijk contact toewijzen."
+        ],
+        [
+            "Kunnen eigen KYC-formulieren documenten verzamelen?",
+            "Ja. Formulieren kunnen uploadvelden bevatten om bewijsstukken te verzamelen."
+        ],
+        [
+            "Kan ik het standaard-KYC-formulier gebruiken in plaats van een eigen formulier?",
+            "Ja. Het standaardformulier is beschikbaar naast de formulieren die uw team zelf maakt."
+        ],
+        [
+            "Wordt een bedrijf automatisch geverifieerd of goedgekeurd met een ingevuld formulier?",
+            "Nee. Het formulier verzamelt informatie die uw team beoordeelt. Uw team neemt het KYC-besluit en legt het vast."
+        ]
+    ],
+    "ctaTitle": "Ontdek hoe Carat Logic KYC bij uw onboardingproces past"
+}

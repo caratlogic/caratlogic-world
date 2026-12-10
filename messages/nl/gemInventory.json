@@ -1,0 +1,131 @@
+{
+    "meta": {
+        "title": "Software voor edelsteenvoorraadbeheer | Carat Logic",
+        "description": "Beheer losse edelstenen, partijen, bij elkaar passende paren en sets in één voorraadsysteem. Houd gemmologische gegevens, certificaten, prijzen, afbeeldingen, voorraadlocaties en klantpresentaties gekoppeld aan elke steen."
+    },
+    "hero": {
+        "title": "Software voor edelsteenvoorraadbeheer",
+        "lead": "Beheer losse edelstenen, partijen, bij elkaar passende paren en sets in één voorraadsysteem. Houd gemmologische gegevens, certificaten, prijzen, afbeeldingen, voorraadlocaties en klantpresentaties gekoppeld aan elke steen."
+    },
+    "toc": {
+        "label": "Op deze pagina",
+        "items": [
+            "Edelsteenrecords en kenmerken",
+            "Edelsteenvoorraad personaliseren",
+            "Losse stenen, partijen, paren en sets",
+            "Certificaten, afbeeldingen en delen met klanten",
+            "Prijzen en kostprijs",
+            "Voorraadlocaties en fysieke controles",
+            "Partijen samenvoegen en splitsen",
+            "Edelsteenlayouts",
+            "Productie van ruw tot gepolijst",
+            "Aankoop- en verkoopprocessen",
+            "Veelgestelde vragen"
+        ]
+    },
+    "sections": [
+        {
+            "title": "Leg gemmologische gegevens vast voor elke edelsteen",
+            "body": [
+                "Maak voorraadrecords aan voor robijnen, saffieren, smaragden, spinellen, alexandrieten, toermalijnen en andere gekleurde edelstenen. Leg gegevens vast zoals variëteit of soort, herkomst, behandeling, kleurintensiteit, zuiverheid, slijpstijl, afmetingen en karaatgewicht.",
+                "Registreer de lengte, breedte en diepte van een edelsteen samen met het gewicht en de graderingsgegevens. Zo heeft het team meer informatie bij het vergelijken van stenen, het beantwoorden van een koper of het samenstellen van een passende selectie."
+            ]
+        },
+        {
+            "title": "Personaliseer de edelsteenvoorraad naar uw bedrijf",
+            "body": [
+                "Pas de kolommen aan waarmee u edelsteengegevens vastlegt en bekijkt, zodat uw team zich kan richten op de informatie die het per steen nodig heeft. Edelsteeninstellingen zoals variëteiten, kleuren, vormen, herkomsten, zuiverheidsgraden, behandelingen en laboratoria kunnen worden afgestemd op uw catalogeringsnormen.",
+                "U kiest welke gegevens op barcode- en QR-labels verschijnen en selecteert de kolommen voor geëxporteerde voorraadlijsten. Met rolgebaseerde rechten schermt u gevoelige informatie zoals kostprijzen of leveranciersgegevens af."
+            ],
+            "note": "Een verkoopteam kan zich bijvoorbeeld richten op variëteit, herkomst, behandeling, afmetingen, certificaat en beschikbaarheid, terwijl kostprijsinformatie alleen zichtbaar blijft voor bevoegde gebruikers."
+        },
+        {
+            "title": "Beheer losse stenen, partijen, paren en sets",
+            "body": [
+                "Carat Logic ondersteunt verschillende soorten edelsteenvoorraad, waaronder losse stenen, partijen, paren en sets. Orden elk item of elke groep volgens de manier waarop uw bedrijf het aankoopt, bewerkt en verkoopt.",
+                "Moet een partij worden verdeeld, splits ze dan in afzonderlijke stenen of kleinere partijen en wijs het juiste deel van de kostprijs toe. Worden vergelijkbare restpartijen samengevoegd, dan blijven hun records en kostprijsafstemming gekoppeld aan de bronvoorraad."
+            ]
+        },
+        {
+            "title": "Bewaar certificaten, afbeeldingen en klantlinks samen",
+            "body": [
+                "Bewaar certificaatgegevens bij de betreffende edelsteen, inclusief het rapportnummer en de uitgiftedatum. Carat Logic ondersteunt rapporten van GRS, GIA, Gübelin, SSEF, Lotus en AGL, met downloadbare verificatielinks vanuit het record.",
+                "Voeg foto's in hoge resolutie, 360-gradenvideo's en plotdiagrammen toe, zodat uw team stenen kan beoordelen en presenteren. Bent u klaar om een selectie te delen, maak dan een klantlink in uw huisstijl. Links kunnen open of met een wachtwoord beveiligd zijn en tonen steengegevens, video's en certificaten zonder interne kostprijs- of leveranciersinformatie prijs te geven."
+            ]
+        },
+        {
+            "title": "Volg prijzen en kostprijs van edelstenen",
+            "body": [
+                "Registreer de kostprijs per karaat en de totale kostprijs samen met groothandels- en verkoopprijzen. Streefmarges geven het team een referentie bij het prijzen van voorraad voor verschillende soorten kopers."
+            ],
+            "note": "Wanneer een nieuwe edelsteen binnenkomt, kan het team bijvoorbeeld de aankoopprijs registreren en de resulterende kostprijs gebruiken bij het bepalen van een groothandelsprijs of het opstellen van een aanbod voor de detailhandel."
+        },
+        {
+            "title": "Weet waar uw edelstenen zijn en stem de voorraad af",
+            "body": [
+                "Wijs edelstenen toe aan magazijnen of vestigingen en leg vervolgens een specifiekere locatie vast, zoals een kluis, doos of plank. Documenteer overdrachten tussen locaties, zodat het team verzending en ontvangst kan bevestigen.",
+                "Voor fysieke voorraadcontroles bakent u de telling af per magazijn, kluis, voorraadtype of eigendom en scant u de labels van de stenen met barcode of RFID. De telling toont welke records kloppen, welke nog openstaan en waar een afwijking is gevonden. Bij partijen kan een afwijking ook een verschil zijn tussen het getelde karaatgewicht en het geregistreerde gewicht. De sessiehistoriek bewaart een overzicht van elke voorraadcontrole."
+            ]
+        },
+        {
+            "title": "Stel bij elkaar passende edelsteenlayouts samen",
+            "body": [
+                "Groepeer edelstenen in layouts met een naam voor passende paren, halssnoeren, armbanden of verlopende parures. Carat Logic berekent voor de layout het gecombineerde karaatgewicht, de gemiddelde steengrootte, de totale kostprijs en de verkoopprijs van het geheel.",
+                "Stenen in een layout worden als gereserveerd gemarkeerd, zodat ze niet per vergissing afzonderlijk worden verkocht. Met een detailblad en een publieke presentatielink deelt u de afgewerkte selectie met een klant."
+            ]
+        },
+        {
+            "title": "Volg ruwe edelstenen door de productie",
+            "body": [
+                "Voor edelsteenfabrikanten verbindt Carat Logic de voorraad met een productieproces van ruw tot gepolijst. Volg ruwe lots door fasen zoals ontvangst, sorteren, voorvormen, slijpen, behandeling, polijsten, graderen, certificering en eindrendement.",
+                "Registreer gewicht en bewerkingskosten terwijl een lot de productie doorloopt. Carat Logic berekent het gepolijste rendement en het gewichtsverlies, en afgewerkte stenen kunnen met hun productiekosten naar de actieve edelsteenvoorraad. Teams kunnen ook vastleggen welke vakman, onderaannemer of machine verantwoordelijk was voor een fase, samen met de bewerkingstijd en -kosten."
+            ],
+            "note": "Een ruw lot saffieren kan bijvoorbeeld bij ontvangst worden geregistreerd, door het slijpen en de behandeling worden gevolgd en na het polijsten worden beoordeeld. De afgewerkte stenen kunnen met hun resulterende gewicht en productiekosten aan de voorraad worden toegevoegd."
+        },
+        {
+            "title": "Verbind edelsteenvoorraad met aankoop en verkoop",
+            "body": [
+                "Maak aankooporders voor edelstenen of ruwe partijen. Wanneer goederen binnenkomen, kunnen voorraadrecords vanuit de aankoop worden aangemaakt, met douane, vracht en verzekering inbegrepen in de totale kostprijs. Bijkomende kosten, zoals certificering, herslijpen, polijsten of verzending, kunnen aan een steen of partij worden toegewezen om de kostprijs actueel te houden.",
+                "Wil een koper edelstenen bekijken, maak dan een memo voor de geselecteerde stenen. Volg retouren op, ook gedeeltelijke, en zet goedgekeurde memo-items om in een factuur zonder hun gegevens opnieuw in te voeren. Goederen die u van leveranciers in memo ontvangt, kunt u ook opvolgen met retourtermijnen en de keuze om ze terug te sturen of om te zetten in een aankoop.",
+                "Voor beurzen wijst u geselecteerde edelstenen toe aan een evenement en volgt u ze apart van de gewone magazijnvoorraad. Registreer de verkopen op de beurs en breng niet-verkochte stenen daarna terug naar hun vaste locatie. Verkochte, teruggestuurde of uit omloop genomen edelstenen kunnen naar het archief, waar historische gegevens zoals verkoopprijzen, kopieën van certificaten en klanttransacties toegankelijk blijven."
+            ]
+        }
+    ],
+    "example": {
+        "badge": "Voorbeeld",
+        "title": "Stel een passende selectie saffieren samen",
+        "body": [
+            "Een koper vraagt een paar saffieren met een bepaalde herkomst, behandeling, kleur en grootte. Het team doorzoekt de edelsteenvoorraad, vergelijkt de beschikbare stenen en bekijkt hun afmetingen, certificaten, foto's en video's.",
+            "De gekozen stenen worden gegroepeerd in een layout met een naam, waar het team het gecombineerde gewicht en de prijs van het geheel kan nakijken. Daarna kan het een link in de eigen huisstijl met de koper delen, terwijl interne kostprijs- en leveranciersinformatie privé blijft."
+        ]
+    },
+    "faq": {
+        "title": "Veelgestelde vragen",
+        "items": [
+            [
+                "Wat doet software voor edelsteenvoorraadbeheer?",
+                "Ze helpt edelsteenbedrijven gemmologische gegevens vast te leggen, certificaten en media te beheren, prijzen en voorraadlocaties op te volgen, en stenen te ordenen in partijen, paren, sets en layouts."
+            ],
+            [
+                "Kan Carat Logic verschillende edelsteenvariëteiten beheren?",
+                "Ja. Carat Logic kan variëteiten beheren zoals robijnen, saffieren, smaragden, spinellen, alexandrieten en toermalijnen, met velden voor onder meer herkomst, behandeling, kleur, zuiverheid en afmetingen."
+            ],
+            [
+                "Kan ik partijen, paren en sets edelstenen beheren?",
+                "Ja. Carat Logic ondersteunt losse stenen, partijen, paren en sets. Teams kunnen ook partijen splitsen of samenvoegen en stenen groeperen in layouts."
+            ],
+            [
+                "Welke edelsteencertificaten kan ik bewaren?",
+                "Carat Logic ondersteunt certificaatgegevens van GRS, GIA, Gübelin, SSEF, Lotus en AGL, inclusief rapportnummers, uitgiftedata en downloadbare verificatielinks."
+            ],
+            [
+                "Kan ik edelsteengegevens met een koper delen?",
+                "Ja. Maak klantlinks in uw huisstijl om steengegevens, afbeeldingen, 360-gradenvideo's en certificaten te tonen. Links kunnen open of met een wachtwoord beveiligd zijn en geven geen interne kostprijs- of leveranciersinformatie prijs."
+            ],
+            [
+                "Kan Carat Logic de productie van edelstenen opvolgen?",
+                "Ja. Fabrikanten kunnen ruwe lots edelstenen door de productiefasen volgen, gewicht en bewerkingskosten registreren en afgewerkte stenen naar de actieve voorraad overbrengen."
+            ]
+        ]
+    }
+}

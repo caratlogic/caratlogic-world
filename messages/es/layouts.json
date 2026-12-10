@@ -1,0 +1,99 @@
+{
+    "meta": {
+        "title": "Gestión de composiciones (layouts) para colecciones de joyería, diamantes y gemas | Carat Logic",
+        "description": "Agrupe piedras de su inventario en un collar, una pulsera, unos pendientes o una selección para un cliente. Carat Logic muestra cada composición con su imagen, sus piedras y su valor total, y le permite compartirla con quien quiera en un clic."
+    },
+    "doc": {
+        "key": "layouts",
+        "title": "Gestión de composiciones (layouts) para colecciones de joyería, diamantes y gemas",
+        "intro": "Agrupe piedras de su inventario en un collar, una pulsera, unos pendientes o una selección para un cliente. Carat Logic muestra cada composición con su imagen, sus piedras y su valor total, y le permite compartirla con quien quiera en un clic.",
+        "video": "layouts",
+        "sections": [
+            {
+                "id": "collections",
+                "toc": "Sus colecciones de un vistazo",
+                "title": "Vea todas sus colecciones de un vistazo",
+                "paragraphs": [
+                    "Cada composición aparece como una tarjeta con su imagen, nombre y datos clave, como el número de piedras, el peso total en quilates y el valor. Cambie a la vista de lista con un clic cuando quiera revisar muchas composiciones rápidamente."
+                ]
+            },
+            {
+                "id": "build",
+                "toc": "Crear una composición",
+                "title": "Cree una composición a partir de su inventario",
+                "paragraphs": [
+                    "Asigne un nombre a la composición, descríbala y añada una imagen de la pieza. Después, añada diamantes y gemas directamente desde su inventario, sin volver a introducir los datos de ninguna piedra.",
+                    "El resumen de la composición suma las piedras, el peso en quilates y el valor a medida que la crea, para que sepa cuánto vale la pieza antes de mostrársela a nadie."
+                ]
+            },
+            {
+                "id": "reuse",
+                "toc": "Una piedra, varias composiciones",
+                "title": "Una piedra, varias composiciones",
+                "paragraphs": [
+                    "Las composiciones nunca bloquean su inventario. La misma piedra puede formar parte de un collar, una pulsera y unos pendientes al mismo tiempo, para que pueda mostrar a un cliente varias ideas creadas con las piedras que ya tiene."
+                ],
+                "callout": "Por ejemplo, una esmeralda en stock puede aparecer en la composición de un collar, de una pulsera y de unos pendientes, y sigue en stock todo el tiempo."
+            },
+            {
+                "id": "details",
+                "toc": "La pieza y cada una de sus piedras",
+                "title": "Vea la pieza y cada una de sus piedras",
+                "paragraphs": [
+                    "Abra una composición para ver la pieza, con sus especificaciones y su valor total. Debajo se enumeran todas las piedras que la forman, cada una con sus propios datos, para que el equipo pueda responder en el momento a las preguntas del cliente."
+                ]
+            },
+            {
+                "id": "qr",
+                "toc": "Códigos QR imprimibles",
+                "title": "Imprima un código QR para cada composición",
+                "paragraphs": [
+                    "Desplácese hacia abajo en cualquier composición para encontrar su código QR imprimible. Al escanearlo se abre la composición."
+                ]
+            },
+            {
+                "id": "share",
+                "toc": "Compartir en un clic",
+                "title": "Comparta una composición en un clic",
+                "paragraphs": [
+                    "Comparta una composición mediante un enlace, por WhatsApp o con otras aplicaciones de su dispositivo, directamente desde la pantalla de la composición."
+                ]
+            },
+            {
+                "id": "public",
+                "toc": "Una vista pública para clientes",
+                "title": "Una vista pública para quien usted elija",
+                "paragraphs": [
+                    "Las personas con las que comparte una composición ven una vista pública limpia con la imagen de la pieza y todas sus piedras. No necesitan una cuenta de Carat Logic para verla."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Ejemplo de flujo de trabajo",
+            "title": "Del inventario a la presentación al cliente",
+            "text": "Un cliente quiere ver ideas de joyas con esmeraldas. El equipo crea la composición de un collar y la de una pulsera con esmeraldas que ya tiene en stock, usando algunas de las mismas piedras en ambas. Cada composición muestra su peso total en quilates y su valor. El equipo comparte ambas composiciones con el cliente por WhatsApp, y el cliente abre la vista pública para ver cada pieza y todas sus piedras."
+        },
+        "faq": [
+            [
+                "¿Qué es una composición (layout) en Carat Logic?",
+                "Una composición es un grupo de piedras de su inventario organizadas como una pieza o una selección, por ejemplo un collar, una pulsera, unos pendientes o un conjunto elegido para un cliente."
+            ],
+            [
+                "¿Añadir una piedra a una composición la bloquea en el inventario?",
+                "No. Las composiciones nunca bloquean su inventario, por lo que la misma piedra puede utilizarse en varias composiciones a la vez."
+            ],
+            [
+                "¿Qué muestra una composición?",
+                "Cada composición muestra su imagen, sus especificaciones y su valor total, y enumera todas sus piedras con sus datos."
+            ],
+            [
+                "¿Cómo puedo compartir una composición con un cliente?",
+                "Compártala mediante un enlace, por WhatsApp o con otras aplicaciones de su dispositivo. El cliente ve una vista pública con la imagen y todas las piedras de la composición."
+            ],
+            [
+                "¿Puedo imprimir una composición?",
+                "Cada composición tiene un código QR imprimible que la abre al escanearlo."
+            ]
+        ]
+    }
+}

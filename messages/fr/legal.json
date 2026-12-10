@@ -1,0 +1,244 @@
+{
+    "kicker": "Mentions légales",
+    "updated": "Dernière mise à jour le {date}.",
+    "contents": "Sommaire",
+    "contactTitle": "Nous contacter",
+    "contact": "Pour toute question concernant {topic}, écrivez-nous à <mail></mail>, appelez-nous au <tel>+32 499 71 27 25</tel> ou passez par notre <contact>page de contact</contact>.",
+    "entity": "KevalAI BV, société à responsabilité limitée de droit belge (besloten vennootschap) inscrite à la Banque-Carrefour des Entreprises sous le numéro 1044.720.781, dont le siège social est établi Avenue des Anciens Combattants 85, boîte 43, 1140 Evere, Belgique",
+    "privacy": {
+        "meta": {
+            "title": "Politique de confidentialité | Carat Logic",
+            "description": "Comment Carat Logic collecte, utilise et protège les données personnelles lorsque vous visitez notre site, nous contactez ou utilisez le logiciel, et quels sont vos droits sur ces données."
+        },
+        "title": "Politique de confidentialité de Carat Logic",
+        "updated": "30 novembre 2026",
+        "lead": "La présente politique explique comment Carat Logic collecte et utilise des données personnelles lorsque vous visitez notre site web, nous contactez ou utilisez le logiciel Carat Logic, et quels droits vous avez sur ces données.",
+        "contactTopic": "la présente politique ou vos données personnelles",
+        "sections": {
+            "who-we-are": {
+                "title": "Qui sommes-nous",
+                "body": [
+                    "Carat Logic est un produit de {entity}. Dans la présente politique, « Carat Logic », « nous » et « notre » désignent KevalAI BV, responsable du traitement des données personnelles décrites ici. Nous les traitons conformément au règlement (UE) 2016/679 (RGPD) et à la loi belge du 30 juillet 2018.",
+                    "Pour toute question concernant vos données personnelles, écrivez-nous à <mail></mail>."
+                ]
+            },
+            "scope": {
+                "title": "Champ d’application",
+                "body": [
+                    "La présente politique s’applique lorsque vous visitez notre site web, nous contactez ou réservez une démo, essayez Carat Logic ou y souscrivez, ou utilisez le logiciel en tant qu’utilisateur.",
+                    "Nos clients stockent également dans Carat Logic des données personnelles concernant leurs propres clients, fournisseurs et autres contacts professionnels, par exemple dans les fiches de contacts professionnels et dans les formulaires et documents KYC. Pour ces données, le client est le responsable du traitement et Carat Logic les traite uniquement pour le compte du client, comme décrit à l’article 10 de nos <terms>Conditions générales</terms>. Si l’un de nos clients a collecté vos données, veuillez consulter sa politique de confidentialité et le contacter pour exercer vos droits."
+                ]
+            },
+            "data-we-collect": {
+                "title": "Les données que nous collectons et pourquoi",
+                "body": [
+                    [
+                        "<b>Demandes de contact et de démo.</b> Lorsque vous utilisez notre formulaire de contact, nous recevons votre nom, votre adresse e-mail, votre société, votre numéro de téléphone et les détails de votre demande, tels que le sujet, les produits qui vous intéressent, votre type d’activité, la taille de votre équipe et votre message. Nous les utilisons pour vous répondre, organiser une démo ou un essai et assurer le suivi de votre demande. Base juridique : mesures précontractuelles prises à votre demande et notre intérêt légitime à répondre aux demandes commerciales.",
+                        "<b>Comptes et utilisateurs.</b> Pour chaque utilisateur du logiciel, nous traitons son nom, son adresse e-mail, son numéro de téléphone s’il est fourni, son rôle et ses autorisations, ses identifiants de connexion et les traces techniques de son utilisation du logiciel. Nous les utilisons pour donner accès au logiciel, en assurer la sécurité et fournir une assistance. Base juridique : exécution de notre contrat avec le client et notre intérêt légitime à assurer la sécurité du service.",
+                        "<b>Facturation.</b> Nous traitons le nom de la société, l’adresse de facturation, le numéro de TVA et la personne de contact pour les factures afin de facturer l’abonnement. Si vous payez par carte, le paiement est traité par notre prestataire de services de paiement et nous ne conservons pas les données complètes de votre carte. Base juridique : exécution du contrat et nos obligations comptables et fiscales.",
+                        "<b>Assistance et communication.</b> Nous conservons les e-mails, appels et messages que vous échangez avec nous afin de vous aider, de suivre les demandes et d’améliorer le service. Base juridique : exécution du contrat et notre intérêt légitime à fournir une assistance de qualité.",
+                        "<b>Données techniques.</b> Lorsque vous visitez le site web ou utilisez le logiciel, nos serveurs enregistrent automatiquement des données techniques telles que votre adresse IP, votre navigateur, votre appareil ainsi que la date et l’heure des requêtes. Nous les utilisons pour afficher les pages, assurer la sécurité du site web et du logiciel et corriger les problèmes. Base juridique : notre intérêt légitime à exploiter un service sécurisé.",
+                        "<b>Actualités produit.</b> Nous pouvons envoyer aux clients et aux personnes ayant demandé une démo des e-mails sur les nouvelles fonctionnalités et mises à jour de Carat Logic. Vous pouvez vous désabonner à tout moment via le lien figurant dans chaque e-mail ou en nous écrivant. Base juridique : notre intérêt légitime ou, lorsque la loi l’exige, votre consentement."
+                    ],
+                    "Nous ne vendons pas de données personnelles et nous ne les utilisons pas pour prendre des décisions automatisées produisant des effets juridiques ou des effets significatifs similaires à votre égard."
+                ]
+            },
+            "cookies": {
+                "title": "Cookies",
+                "body": [
+                    "Notre site web n’utilise pas de cookies d’analyse, de publicité ou d’autres cookies de suivi. Le logiciel Carat Logic utilise uniquement des cookies et technologies similaires strictement nécessaires pour vous connecter et sécuriser votre session, lesquels ne requièrent pas votre consentement. Si nous ajoutons un jour d’autres cookies, nous mettrons à jour la présente politique et demanderons votre consentement lorsque la loi l’exige."
+                ]
+            },
+            "sharing": {
+                "title": "Avec qui nous les partageons",
+                "body": [
+                    "Nous partageons des données personnelles uniquement avec les prestataires de services qui nous aident à exploiter Carat Logic, et uniquement dans la mesure où ils en ont besoin : nos hébergeurs Amazon Web Services et MongoDB Atlas, notre fournisseur de messagerie électronique et nos prestataires de services de paiement et de comptabilité. Ils agissent sur nos instructions et sont liés par des accords de traitement des données.",
+                    "Lorsqu’un client connecte Carat Logic à un service tiers, tel qu’une place de marché de diamants, un réseau de facturation électronique ou WhatsApp, les données sont envoyées à ce service à la demande du client et sont ensuite traitées selon les conditions et la politique de confidentialité propres à ce service.",
+                    "Nous pouvons également communiquer des données personnelles lorsque la loi l’exige, pour protéger nos droits, ou à un acquéreur ou successeur en cas de réorganisation ou de cession de notre activité."
+                ]
+            },
+            "transfers": {
+                "title": "Transferts internationaux",
+                "body": [
+                    "Les données de Carat Logic sont hébergées et stockées dans l’Espace économique européen. Si des données personnelles sont consultées ou traitées en dehors de l’Espace économique européen, nous veillons à ce que le transfert soit encadré, par exemple par une décision d’adéquation de la Commission européenne ou par les clauses contractuelles types de la Commission européenne."
+                ]
+            },
+            "retention": {
+                "title": "Durée de conservation",
+                "body": [
+                    [
+                        "<b>Demandes de contact et de démo :</b> aussi longtemps que nécessaire pour traiter votre demande et en assurer le suivi, et au maximum 2 ans après notre dernier contact si vous ne devenez pas client.",
+                        "<b>Données de compte et d’utilisateur :</b> pendant toute la durée de l’abonnement, puis 30 jours afin que le client puisse demander un export, après quoi elles sont définitivement supprimées.",
+                        "<b>Données de facturation :</b> pendant la durée imposée par la législation comptable et fiscale.",
+                        "<b>Journaux techniques :</b> uniquement le temps nécessaire à la sécurité et au dépannage."
+                    ],
+                    "Les données supprimées peuvent subsister dans nos sauvegardes pendant une durée limitée, jusqu’à ce que ces sauvegardes soient écrasées."
+                ]
+            },
+            "security": {
+                "title": "Comment nous les protégeons",
+                "body": [
+                    "Nous protégeons les données personnelles par des mesures techniques et organisationnelles appropriées, notamment le chiffrement des données en transit et au repos, des contrôles d’accès fondés sur les rôles, une surveillance et des sauvegardes régulières. Seules les personnes qui en ont besoin pour leur travail peuvent accéder aux données personnelles, et elles sont tenues à la confidentialité. Si une violation de données personnelles est susceptible d’engendrer un risque pour vos droits, nous vous en informerons, ainsi que l’autorité compétente, comme la loi l’exige."
+                ]
+            },
+            "rights": {
+                "title": "Vos droits",
+                "body": [
+                    "Vous avez le droit d’accéder aux données personnelles que nous détenons à votre sujet, de les faire rectifier ou effacer, d’en limiter le traitement ou de vous y opposer, et de les recevoir dans un format portable. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à tout moment. Vous pouvez toujours vous opposer à la réception d’actualités produit.",
+                    "Pour exercer vos droits, écrivez-nous à <mail></mail>. Nous vous répondrons dans un délai d’un mois et pourrons d’abord vous demander de confirmer votre identité.",
+                    "Si notre réponse ne vous satisfait pas, vous pouvez introduire une réclamation auprès de l’Autorité de protection des données belge (Rue de la Presse 35, 1000 Bruxelles, <dpa>www.dataprotectionauthority.be</dpa>) ou auprès de l’autorité de protection des données du pays où vous résidez ou travaillez."
+                ]
+            },
+            "children": {
+                "title": "Enfants",
+                "body": [
+                    "Carat Logic est un service professionnel qui n’est pas destiné aux enfants. Nous ne collectons pas sciemment de données personnelles concernant des personnes de moins de 16 ans."
+                ]
+            },
+            "changes": {
+                "title": "Modifications de la présente politique",
+                "body": [
+                    "Nous pouvons mettre à jour la présente politique, par exemple lorsque nous ajoutons des fonctionnalités ou lorsque la loi évolue. La date figurant en haut de page indique la dernière mise à jour. En cas de modifications importantes, nous en informerons nos clients par e-mail avant leur entrée en vigueur."
+                ]
+            }
+        }
+    },
+    "terms": {
+        "meta": {
+            "title": "Conditions générales | Carat Logic",
+            "description": "Les conditions applicables à tout abonnement Carat Logic : formules et facturation, assistance, protection des données, intégrations, responsabilité et résiliation."
+        },
+        "title": "Conditions générales de Carat Logic",
+        "updated": "30 novembre 2026",
+        "lead": "Les présentes conditions s’appliquent à tout abonnement à Carat Logic, le logiciel de gestion d’inventaire et de KYC pour les entreprises du diamant et des pierres précieuses. En créant un compte ou en utilisant le logiciel, vous acceptez les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le service.",
+        "contactTopic": "les présentes conditions",
+        "sections": {
+            "who-we-are": {
+                "title": "Qui sommes-nous",
+                "body": [
+                    "Carat Logic est un produit de {entity}. Dans les présentes conditions, « Carat Logic », « nous » et « notre » désignent KevalAI BV.",
+                    "Le « client » ou « vous » désigne l’entreprise qui souscrit un abonnement à Carat Logic. Les « utilisateurs » sont les personnes auxquelles le client donne accès au logiciel. Le service est destiné exclusivement à un usage professionnel."
+                ]
+            },
+            "service": {
+                "title": "Le service",
+                "body": [
+                    "Carat Logic est un logiciel en tant que service (SaaS) destiné aux entreprises du diamant et des pierres précieuses : nous hébergeons le logiciel et vous y donnons accès via Internet. Il comprend Carat Logic Inventory, avec des modules pour les diamants naturels, les diamants de laboratoire et les pierres précieuses, ainsi que l’application Carat Logic KYC pour l’entrée en relation avec les clients et fournisseurs. Les fonctionnalités de chaque formule sont décrites sur notre site web et peuvent évoluer au fil des améliorations du produit.",
+                    "Nous pouvons ajouter, modifier ou retirer des fonctionnalités. Nous ne retirerons pas une fonctionnalité essentielle à votre utilisation du logiciel sans vous en informer conformément à l’article 16."
+                ]
+            },
+            "trial": {
+                "title": "Essai gratuit",
+                "body": [
+                    "Nous pouvons vous donner un accès gratuit à Carat Logic pendant une période d’essai limitée, généralement après une démo. L’essai vous permet d’évaluer le logiciel et est fourni en l’état, sans engagement de disponibilité ni d’assistance. L’accès d’essai peut être limité en fonctionnalités, en utilisateurs ou en durée, et nous pouvons y mettre fin à tout moment. Si vous ne souscrivez pas d’abonnement à la fin de l’essai, les données saisies pendant l’essai peuvent être supprimées."
+                ]
+            },
+            "account": {
+                "title": "Votre compte et utilisation acceptable",
+                "body": [
+                    "Vous êtes responsable de vos utilisateurs, des rôles et autorisations que vous leur attribuez, de la sécurité de leurs identifiants de connexion et de tout ce qui est fait au moyen de votre compte. Prévenez-nous sans délai si vous soupçonnez un accès non autorisé.",
+                    "Vous ne pouvez pas revendre le logiciel ni en concéder de sous-licence, partager un même compte utilisateur entre plusieurs personnes, tenter de copier le logiciel, d’en faire de l’ingénierie inverse ou d’en contourner la sécurité, l’utiliser à des fins illicites, ni l’utiliser d’une manière qui nuit au service ou à d’autres clients.",
+                    "Vous restez responsable de la vérification des informations que vous saisissez et des documents que vous envoyez ou partagez depuis le logiciel, tels que listes de stock, prix, mémos, factures, montants de taxes et données de classification ou de certificat, ainsi que du respect des obligations légales et fiscales de votre entreprise.",
+                    "Vos ordinateurs, téléphones, tablettes et réseau doivent être en bon état de fonctionnement, maintenus à jour et exempts de logiciels malveillants."
+                ]
+            },
+            "plans": {
+                "title": "Formules et prix",
+                "body": [
+                    "Nos formules et nos prix sont indiqués sur notre <pricing>page tarifs</pricing>. Chaque formule comprend un module d’inventaire, un nombre d’utilisateurs actifs, un nombre d’images et de vidéos par pierre et une clé API. Les modules d’inventaire, utilisateurs et clés API supplémentaires ainsi que l’application KYC sont disponibles en option et facturés aux tarifs en vigueur au moment de leur ajout. Les prix sont exprimés en euros, hors TVA et autres taxes applicables.",
+                    "Votre prix reste celui convenu lors de votre souscription. Si nous modifions un jour le prix de votre formule ou de vos options, nous vous en informerons au moins 30 jours à l’avance, comme décrit à l’article 16. Si votre utilisation dépasse votre formule, par exemple si vous avez plus d’utilisateurs actifs que prévu, nous pouvons vous demander d’ajouter les options correspondantes ou de passer à une formule supérieure."
+                ]
+            },
+            "billing": {
+                "title": "Facturation et paiement",
+                "body": [
+                    "Les abonnements sont facturés mensuellement et d’avance, sauf accord écrit sur une autre période de facturation. Sauf paiement automatique par carte, les factures sont payables dans les 30 jours suivant leur date d’émission.",
+                    "Si une facture reste impayée, nous vous enverrons un rappel. Si elle demeure impayée deux semaines après ce rappel, nous pouvons suspendre l’accès au logiciel jusqu’au paiement de toutes les sommes échues. Vos données restent en sécurité pendant la suspension. Les retards de paiement donnent lieu à des intérêts au taux légal applicable aux retards de paiement dans les transactions commerciales."
+                ]
+            },
+            "onboarding": {
+                "title": "Mise en route, formation et développements sur mesure",
+                "body": [
+                    "Nous vous aidons à prendre en main Carat Logic, et nos <guides>guides produit</guides> sont à la disposition de tous les clients. Les prestations allant au-delà de la mise en route standard, telles que développements sur mesure, intégrations personnalisées, formations supplémentaires ou migrations de données complexes, font l’objet d’un devis distinct et ne sont facturées qu’après votre acceptation écrite du devis."
+                ]
+            },
+            "support": {
+                "title": "Assistance, maintenance et mises à jour",
+                "body": [
+                    "L’assistance est fournie par e-mail à <mail></mail> et par téléphone pendant nos heures ouvrables. Elle couvre l’aide à l’utilisation du logiciel, le dépannage technique et la correction des défauts du logiciel dans un délai raisonnable.",
+                    "Nous assurons en continu la maintenance et l’amélioration du logiciel, y compris les mises à jour de sécurité et les nouvelles fonctionnalités, sans frais supplémentaires. Les mises à jour sont généralement déployées en dehors des heures ouvrables afin de limiter les perturbations. Si une maintenance planifiée nécessite une interruption plus longue, nous vous en informerons au moins 24 heures à l’avance."
+                ]
+            },
+            "hosting": {
+                "title": "Hébergement, disponibilité et sécurité",
+                "body": [
+                    "Le logiciel et vos données sont hébergés dans l’Espace économique européen, sur les infrastructures d’Amazon Web Services et de MongoDB Atlas. Ces prestataires sont responsables de la sécurité physique, réseau et serveur de leurs centres de données. Nous sommes responsables de la sécurité du logiciel lui-même, notamment des contrôles d’accès, du chiffrement des données en transit et au repos, de la surveillance et des sauvegardes régulières. Les informations sensibles, telles que les coordonnées bancaires et les identifiants que vous utilisez pour les intégrations, sont stockées sous forme chiffrée.",
+                    "Nous mettons tout en œuvre pour que le logiciel soit disponible en permanence, mais ne pouvons garantir un service ininterrompu. Nous ne sommes pas responsables des interruptions causées par nos hébergeurs, des pannes d’Internet, des cyberattaques ou d’autres événements échappant à notre contrôle raisonnable. Lorsque nous avons connaissance d’un problème qui vous affectera, nous vous en informerons le plus tôt possible."
+                ]
+            },
+            "data": {
+                "title": "Vos données et la protection des données",
+                "body": [
+                    "Toutes les données que vous saisissez, générez ou stockez dans le logiciel vous appartiennent en permanence. Cela inclut les données de stock et de pierres, les images, vidéos et certificats, les contacts professionnels, les formulaires et documents KYC, les factures et les données financières. Vous pouvez exporter vos données d’inventaire depuis le logiciel à tout moment, et nous vous fournirons un export de vos autres données sur demande.",
+                    "Nous utilisons vos données uniquement pour fournir le service, l’assistance que vous demandez et les intégrations que vous activez, ainsi que pour respecter nos obligations légales. Nous ne les vendons pas, ne les utilisons pas à nos propres fins et ne les utilisons pas pour entraîner des modèles d’intelligence artificielle.",
+                    "Vous confirmez disposer du droit de téléverser les contenus que vous stockez dans Carat Logic, tels que les images, vidéos et certificats, et de les partager au moyen du logiciel.",
+                    "Pour les données personnelles figurant dans votre compte, vous êtes le responsable du traitement et Carat Logic agit en tant que sous-traitant, conformément au règlement (UE) 2016/679 (RGPD) et à la loi belge du 30 juillet 2018. Nous traitons ces données uniquement pour vous fournir le service, en préservons la confidentialité et les protégeons par des mesures techniques et organisationnelles appropriées. Si nous avons connaissance d’une violation de données personnelles affectant vos données, nous vous en informerons dans les meilleurs délais et au plus tard dans les 72 heures.",
+                    "Lorsque vous utilisez Carat Logic KYC, vous collectez des données personnelles et des documents d’identité ou de société auprès de vos clients et fournisseurs. Vous décidez de ce que vous collectez et pourquoi, et il vous incombe de disposer d’une base juridique, d’informer les personnes concernées et de ne conserver les données que le temps nécessaire. Carat Logic fournit les outils permettant de collecter, d’examiner et de suivre ces informations. Il ne vérifie pas les identités, n’effectue pas de filtrage au regard des listes de sanctions et ne fournit pas de conseil juridique ou de conformité ; son utilisation ne rend pas, à elle seule, votre entreprise conforme à la réglementation en matière de lutte contre le blanchiment de capitaux ou à toute autre réglementation.",
+                    "Bien que nous effectuions des sauvegardes régulières, nous vous recommandons de conserver vos propres exports par précaution supplémentaire. Pour plus d’informations, consultez notre <privacy>Politique de confidentialité</privacy>."
+                ]
+            },
+            "third-party": {
+                "title": "Intégrations, clés API et fonctionnalités d’IA",
+                "body": [
+                    "Le logiciel peut se connecter aux services tiers que vous choisissez d’utiliser, tels que des places de marché de diamants (par exemple Rapaport Trade / RapNet, VDB, Nivoda et IDEX), des réseaux de facturation électronique (comme Peppol, KSeF et la facturation électronique GST), vos comptes de messagerie électronique et des services de messagerie comme WhatsApp. Vous devez disposer de votre propre compte auprès de ces services, qui sont régis par leurs propres conditions. Nous ne sommes pas responsables de leur disponibilité, de leurs frais ni des modifications qu’ils apportent et qui affectent une intégration.",
+                    "Lorsque vous publiez du stock ou envoyez des factures au moyen d’une intégration, vous restez responsable de leur contenu ainsi que du respect des règles de facturation électronique et des règles fiscales applicables à votre entreprise.",
+                    "Si vous connectez un compte de messagerie électronique, nous utilisons cet accès uniquement pour envoyer et recevoir des e-mails au moyen du logiciel, ne demandons pas plus d’autorisations que nécessaire, et vous pouvez le déconnecter à tout moment.",
+                    "Les clés API donnent accès à votre compte. Gardez-les secrètes, utilisez-les uniquement pour votre propre activité et prévenez-nous sans délai si l’une d’elles a pu être exposée afin que nous puissions la révoquer. Vous êtes responsable de toute utilisation du logiciel effectuée avec vos clés API.",
+                    "Certaines fonctionnalités peuvent faire appel à des services d’intelligence artificielle de prestataires tiers, par exemple pour répondre à des questions, rechercher ou analyser vos données ou automatiser des tâches. Nous utilisons uniquement des prestataires et des paramètres qui excluent contractuellement l’utilisation de vos données pour entraîner ou améliorer leurs modèles, et vous pouvez nous demander de désactiver les fonctionnalités d’IA facultatives. Les résultats de l’IA peuvent être erronés : vérifiez-les avant de vous y fier ou de les transmettre à vos clients."
+                ]
+            },
+            "ip": {
+                "title": "Propriété intellectuelle et suggestions",
+                "body": [
+                    "Le logiciel, le code source, la conception, la documentation et tous les droits de propriété intellectuelle y afférents appartiennent à Carat Logic. Votre abonnement vous confère un droit non exclusif et non cessible d’utiliser le logiciel pour votre activité aussi longtemps que votre abonnement est actif. Il ne vous transfère aucun droit de propriété sur le logiciel.",
+                    "Les nouvelles fonctionnalités et les développements sur mesure restent la propriété de Carat Logic, y compris ceux réalisés à votre demande ou sur la base de vos suggestions. Vous acceptez que nous utilisions vos commentaires et idées pour améliorer le logiciel, sans aucune obligation ni compensation à votre égard."
+                ]
+            },
+            "confidentiality": {
+                "title": "Confidentialité",
+                "body": [
+                    "Chaque partie garde strictement confidentielle toute information non publique reçue de l’autre partie et ne l’utilise que pour l’exécution des présentes conditions. Cette obligation subsiste après la fin de l’abonnement."
+                ]
+            },
+            "liability": {
+                "title": "Limitation de responsabilité",
+                "body": [
+                    "Nos engagements sont des obligations de moyens : nous mettons tout en œuvre raisonnablement pour fournir le service, mais ne garantissons pas un résultat déterminé.",
+                    "Nous ne sommes pas responsables des dommages indirects ou consécutifs, tels que la perte de bénéfices, de chiffre d’affaires, de clientèle ou de données, des erreurs résultant de données incorrectes saisies par les utilisateurs, ni des décisions commerciales que vous prenez sur la base des informations figurant dans le logiciel, telles que les prix, les valeurs de stock, les données de classification ou le résultat d’une revue KYC. Notre responsabilité totale pour toute réclamation est limitée aux montants que vous nous avez payés au cours des 12 mois précédant le fait générateur de la réclamation.",
+                    "Aucune disposition des présentes conditions ne limite la responsabilité en cas de fraude, de faute intentionnelle ou de tout autre cas dans lequel la loi interdit une telle limitation."
+                ]
+            },
+            "cancellation": {
+                "title": "Durée, renouvellement et résiliation",
+                "body": [
+                    "Votre abonnement est renouvelé automatiquement à la fin de chaque période de facturation.",
+                    "Vous pouvez résilier à tout moment par e-mail à <mail></mail> ou par lettre recommandée. La résiliation prend effet à la fin de votre période de facturation en cours, et vous conservez un accès complet jusqu’à cette date. Les montants déjà payés ne sont pas remboursés.",
+                    "Nous pouvons mettre fin à un abonnement moyennant un préavis écrit de 30 jours. Si nous le faisons sans faute de votre part, nous rembourserons les montants payés d’avance pour la période postérieure à la date de fin. Nous pouvons mettre fin à un abonnement avec effet immédiat en cas de manquement grave aux présentes conditions, ou si l’accès est resté suspendu pour défaut de paiement pendant plus de 30 jours.",
+                    "Après la date de fin, vos données restent disponibles à l’export sur demande pendant 30 jours. Passé ce délai, elles sont définitivement supprimées."
+                ]
+            },
+            "changes": {
+                "title": "Modifications des présentes conditions",
+                "body": [
+                    "Nous pouvons mettre à jour les présentes conditions, par exemple pour tenir compte de nouvelles fonctionnalités, d’exigences légales ou de modifications de prix. Nous vous informerons par e-mail au moins 30 jours avant l’entrée en vigueur d’une modification qui vous concerne. Si vous n’acceptez pas la modification, vous pouvez résilier votre abonnement avant son entrée en vigueur, sans pénalité, et nous vous rembourserons les montants payés d’avance pour la période postérieure à la résiliation. Les modifications mineures qui n’affectent pas vos droits, telles que des corrections ou des clarifications, peuvent s’appliquer immédiatement."
+                ]
+            },
+            "law": {
+                "title": "Droit applicable et litiges",
+                "body": [
+                    "Les présentes conditions sont régies par le droit belge. Nous chercherons toujours d’abord à résoudre un différend avec vous à l’amiable. À défaut, les tribunaux de l’arrondissement judiciaire du siège social de Carat Logic sont seuls compétents."
+                ]
+            }
+        }
+    }
+}

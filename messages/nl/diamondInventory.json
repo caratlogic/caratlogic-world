@@ -1,0 +1,128 @@
+{
+    "meta": {
+        "title": "Software voor diamantvoorraadbeheer | Carat Logic",
+        "description": "Beheer natuurlijke en labgekweekte diamanten, partijen, paren en ruwe lots in één voorraadsysteem. Carat Logic verbindt diamantspecificaties, eigen kolommen, certificaten, prijzen, voorraadlocaties, productie en verkoopprocessen."
+    },
+    "hero": {
+        "title": "Software voor diamantvoorraadbeheer voor handelaars en fabrikanten",
+        "lead": "Beheer natuurlijke en labgekweekte diamanten, partijen, paren en ruwe lots in één voorraadsysteem. Carat Logic verbindt diamantspecificaties, eigen kolommen, certificaten, prijzen, voorraadlocaties, productie en verkoopprocessen."
+    },
+    "toc": {
+        "label": "Op deze pagina",
+        "items": [
+            "Diamantrecords en rapporten",
+            "Uw voorraad personaliseren",
+            "Voorraad importeren en doorzoeken",
+            "RapNet-prijzen",
+            "Voorraadlocaties en controles",
+            "Partijen, paren en layouts",
+            "Productie van ruwe diamanten",
+            "Aankoop- en verkoopprocessen",
+            "Veelgestelde vragen"
+        ]
+    },
+    "sections": [
+        {
+            "title": "Bewaar de specificaties en het rapport van elke diamant samen",
+            "body": [
+                "Maak voor elke diamant een record aan met de gegevens die uw team gebruikt om stenen te herkennen en te vergelijken. Carat Logic ondersteunt natuurlijke en labgekweekte diamanten, waaronder CVD en HPHT, en legt gegevens vast zoals karaatgewicht, kleur, zuiverheid, slijpkwaliteit en vorm.",
+                "Voor gedetailleerdere graderingsgegevens voegt u polijsting, symmetrie, fluorescentie, tafel- en dieptepercentage, verhouding, culet en rondist toe. Het voorraaddashboard kan de voorraad uitsplitsen naar karaat, vorm, kleur, zuiverheid, herkomst en status.",
+                "Bewaar GIA-, IGI- en HRD-rapportgegevens bij de betreffende diamant. Uw team kan de specificaties en rapportgegevens van een steen samen raadplegen bij het nakijken van de voorraad of het beantwoorden van een koper."
+            ]
+        },
+        {
+            "title": "Personaliseer de kolommen van uw diamantvoorraad",
+            "body": [
+                "Pas de kolommen aan waarmee u diamantgegevens vastlegt en bekijkt, zodat uw team zich kan richten op de informatie die het per steen nodig heeft. Diamantinstellingen zoals vormen, kleuren, zuiverheidsgraden en laboratoria kunnen ook worden afgestemd op de catalogeringsnormen van uw bedrijf.",
+                "De personalisatie geldt ook voor barcode- en QR-labels, waarbij u kiest welke gegevens worden afgedrukt, en voor voorraadexports, waarbij u de kolommen selecteert. Met rolgebaseerde rechten beperkt u de toegang tot gevoelige informatie zoals kostprijzen of leveranciersgegevens."
+            ],
+            "note": "Een verkoopteam kan zich bijvoorbeeld richten op karaat, vorm, gradering, rapport en beschikbaarheid, terwijl kostprijsinformatie alleen zichtbaar blijft voor bevoegde gebruikers."
+        },
+        {
+            "title": "Diamantvoorraad importeren en doorzoeken",
+            "body": [
+                "Breng bestaande voorraadlijsten via CSV-import in Carat Logic. Met kolomtoewijzing koppelt u spreadsheetgegevens aan de juiste voorraadvelden, zodat u een grote voorraadlijst kunt toevoegen zonder elk record handmatig in te voeren.",
+                "Zodra de diamanten in het systeem staan, zoekt en filtert u op de specificaties waar kopers naar vragen, zoals karaat, vorm, kleur, zuiverheid, slijpkwaliteit en beschikbaarheid. Vraagt een koper naar een ronde diamant tussen 1.20 en 1.50 karaat in kleur G–H en zuiverheid VS1–VS2, dan beperkt het verkoopteam de voorraadlijst tot passende opties en controleert het hun status."
+            ]
+        },
+        {
+            "title": "Bekijk RapNet-prijzen en voorraadwaarde",
+            "body": [
+                "Voor teams die RapNet gebruiken, biedt Carat Logic opzoeking in de Rap-prijslijst en berekent het de “Back %” van de diamant (de korting of premie ten opzichte van Rap) samen met de totale waardering. Handelaars gebruiken deze prijscontext bij het beoordelen van de voorraadwaarde of het bepalen van een prijs voor een koper."
+            ]
+        },
+        {
+            "title": "Volg locaties en stem de fysieke voorraad af",
+            "body": [
+                "Wijs diamanten toe aan een magazijn of vestiging en leg vervolgens een specifiekere locatie vast, zoals een kluis, doos of plank. Wanneer voorraad tussen locaties verhuist, documenteert u de overdracht en bevestigt u verzending en ontvangst.",
+                "Voor een fysieke voorraadcontrole bakent u de telling af per magazijn, kluis, voorraadtype of eigendom en scant u de labels van de stenen met barcode of RFID. De telling toont welke geregistreerde stenen kloppen, welke nog openstaan en waar een afwijking is gevonden. Bij partijen kan een afwijking ook een verschil zijn tussen het getelde karaatgewicht en het gewicht in het systeem. De sessiehistoriek bewaart een overzicht van elke voorraadcontrole.",
+                "Carat Logic kan barcode- of QR-labels voor diamantvoorraad aanmaken. Kies welke gegevens op een label komen, zoals het voorraad-ID, karaatgewicht, kleur en zuiverheid, rapportnummer of vorm."
+            ]
+        },
+        {
+            "title": "Beheer partijen, bij elkaar passende paren en layouts",
+            "body": [
+                "Moet een partij worden verdeeld, splits ze dan in afzonderlijke stenen of kleinere partijen en wijs het juiste deel van de kostprijs toe. Carat Logic kent nieuwe voorraad-ID's toe en bewaart een record dat de nieuwe items aan hun bronpartij koppelt. Worden vergelijkbare restpartijen samengevoegd, dan blijven hun historiek en kostprijsafstemming traceerbaar.",
+                "Voor bij elkaar passende paren of grotere diamantlayouts groepeert u geselecteerde stenen onder een layout met een naam. Carat Logic berekent gegevens zoals het gecombineerde karaatgewicht, de gemiddelde steengrootte, de totale kostprijs en de verkoopprijs van het geheel. De stenen worden binnen de layout als gereserveerd gemarkeerd, zodat ze niet per vergissing afzonderlijk worden aangeboden. Met een detailblad en een presentatielink toont u de set aan een klant."
+            ]
+        },
+        {
+            "title": "Volg ruwe diamanten door de productie",
+            "body": [
+                "Voor fabrikanten verbindt Carat Logic de diamantvoorraad met een productieproces van ruw tot gepolijst. Volg ruwe lots via ontvangst, sorteren, voorvormen of zagen, slijpen, behandeling, polijsten, graderen en kwaliteitscontrole, certificering en eindrendement.",
+                "Registreer het gewicht terwijl een lot de productie doorloopt. Carat Logic berekent het gepolijste rendement en het gewichtsverlies, en afgewerkte diamanten kunnen met hun productiekosten naar de actieve voorraad. Teams kunnen ook vastleggen welke vakman, onderaannemer of machine een fase heeft uitgevoerd, samen met de bewerkingstijd en -kosten."
+            ],
+            "note": "Een slijperij kan bijvoorbeeld een ruw lot registreren bij ontvangst, het volgen door het slijpen en polijsten, en daarna het afgewerkte gewicht vergelijken met het oorspronkelijke ruwe gewicht. De gepolijste diamanten kunnen vervolgens met hun productiekosten aan de actieve voorraad worden toegevoegd."
+        },
+        {
+            "title": "Verbind voorraad met aankoop en verkoop",
+            "body": [
+                "Maak aankooporders voor diamanten of ruwe partijen. Wanneer goederen binnenkomen, kunnen voorraadrecords vanuit de aankoop worden aangemaakt, met douane, vracht en verzekering inbegrepen in de totale kostprijs. Bijkomende kosten, zoals certificering, polijsten of verzending, kunnen aan een diamant of partij worden toegewezen om de kostprijs actueel te houden.",
+                "Wil een koper stenen bekijken, maak dan een memo voor de geselecteerde diamanten. Volg retouren op, ook gedeeltelijke, en zet goedgekeurde memo-items om in een factuur zonder hun gegevens opnieuw in te voeren. Goederen die u van leveranciers in memo ontvangt, kunt u ook opvolgen met retourtermijnen en de keuze om ze terug te sturen of om te zetten in een aankoop.",
+                "Voor beurzen wijst u geselecteerde voorraad toe aan een evenement en volgt u die apart van de gewone magazijnvoorraad. Registreer de verkopen op de beurs en breng niet-verkochte diamanten daarna terug naar hun vaste locatie.",
+                "Verkochte, teruggestuurde of uit omloop genomen diamanten kunnen naar het archief. Historische gegevens zoals verkoopprijzen, kopieën van rapporten en klanttransacties blijven toegankelijk. Bij het exporteren van voorraadlijsten kiest u welke kolommen worden opgenomen, zodat bestanden voor kopers interne kostprijsgegevens kunnen weglaten."
+            ]
+        }
+    ],
+    "example": {
+        "badge": "Voorbeeld",
+        "title": "Van nieuwe voorraad tot de order van een koper",
+        "body": [
+            "Een handelaar importeert een spreadsheet met diamantvoorraad en wijst de kolommen toe in Carat Logic. Het team doorzoekt de voorraad op basis van de specificaties van een koper, controleert de gradering en rapportgegevens van passende stenen en gebruikt vervolgens RapNet-prijsinformatie om een offerte op te stellen.",
+            "Wil de koper een selectie bekijken, dan geeft de handelaar die diamanten in memo mee. Keurt de koper de stenen goed, dan kan de memo worden omgezet in een factuur. De voorraadstatus en de transactiehistoriek blijven gekoppeld aan de diamantrecords."
+        ]
+    },
+    "faq": {
+        "title": "Veelgestelde vragen",
+        "items": [
+            [
+                "Wat doet software voor diamantvoorraadbeheer?",
+                "Ze helpt diamantbedrijven steenspecificaties vast te leggen en te doorzoeken, rapporten en prijzen te beheren, voorraadlocaties en status op te volgen, en de voorraad te verbinden met processen zoals controles, memo's en verkoop."
+            ],
+            [
+                "Kan Carat Logic natuurlijke en labgekweekte diamanten beheren?",
+                "Ja. Carat Logic ondersteunt natuurlijke en labgekweekte diamanten, waaronder CVD- en HPHT-stenen."
+            ],
+            [
+                "Kan ik de kolommen van de diamantvoorraad aanpassen?",
+                "Ja. Teams kunnen de kolommen aanpassen waarmee diamantgegevens worden vastgelegd en bekeken, velden kiezen voor barcode- en QR-labels en kolommen selecteren voor geëxporteerde voorraadlijsten."
+            ],
+            [
+                "Kan ik diamantvoorraad importeren vanuit een spreadsheet?",
+                "Ja. Met de CSV-importtools wijzen teams spreadsheetkolommen toe aan velden van de diamantvoorraad wanneer ze voorraad in Carat Logic inladen."
+            ],
+            [
+                "Kan Carat Logic ruwe diamanten en productie opvolgen?",
+                "Ja. Fabrikanten kunnen ruwe lots door de productiefasen volgen, gewicht en bewerkingskosten registreren en afgewerkte gepolijste diamanten naar de actieve voorraad overbrengen."
+            ],
+            [
+                "Kan Carat Logic diamantpartijen en bij elkaar passende sets beheren?",
+                "Ja. Teams kunnen partijen splitsen of samenvoegen met traceerbare records en diamanten groeperen in passende paren of grotere layouts, terwijl het gecombineerde gewicht en de waarde van het geheel worden bijgehouden."
+            ],
+            [
+                "Ondersteunt Carat Logic RapNet-prijzen?",
+                "Carat Logic biedt opzoeking in de Rap-prijslijst en berekent de korting of premie ten opzichte van Rap, samen met de totale waardering."
+            ]
+        ]
+    }
+}

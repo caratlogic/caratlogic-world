@@ -2,62 +2,20 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { EASE, Stagger, itemVariants } from "@/components/landing/motion";
+import { Link } from "@/i18n/navigation";
+import { MotionLink } from "@/i18n/MotionLink";
 import "./kyc-onboarding.css";
 
-/* ---------- content (verbatim from KycOnboardingPage.dc.html) ---------- */
+/* Copy lives in messages/en/kycOnboarding.json; section ids stay here (same order as `sections`). */
 
-const H1 = "Business Contact Onboarding for Jewellery, Diamond and Gem Businesses";
-const INTRO =
-    "Keep customer, supplier, broker and partner details organized, then connect each business contact to the right KYC form. Carat Logic KYC supports onboarding for B2B, B2C and manufacturing teams.";
-const CTA_TITLE = "See how Carat Logic KYC supports business onboarding";
+type Section = { toc: string; title: string; body: string; note?: string };
 
-type Section = { id: string; toc: string; title: string; body: string; note?: string };
-
-const SECTIONS: Section[] = [
-    {
-        id: "find",
-        toc: "Find existing contacts",
-        title: "Find the business before adding a new record",
-        body: "Search for an existing contact by company name and, where useful, by contact person or email. If the business is already listed, continue with that record. If it is new, choose Add Business Contact. Checking first helps your team avoid duplicate records.",
-    },
-    {
-        id: "details",
-        toc: "Company and contact details",
-        title: "Keep company and contact details together",
-        body: "Create a business record with the company name and the details of the person your team works with, including their name, primary email and mobile number. Add address and website details where available. Relevant business or commercial information, such as VAT details and currency, can also be recorded.",
-    },
-    {
-        id: "classify",
-        toc: "Contact type and KYC status",
-        title: "Classify the relationship and set its KYC status",
-        body: "Choose the contact type that fits the relationship, such as customer, supplier, broker or partner. Set the appropriate KYC status and add referral details or notes when useful. This gives your team context for the relationship and its onboarding progress.",
-    },
-    {
-        id: "assign",
-        toc: "Assign a KYC form",
-        title: "Connect the contact to the right KYC form",
-        body: "After saving the business contact, assign the relevant published KYC form and version. Confirm the recipient details, then send the form by email when needed. The contact record gives your team a place to manage the relationship; the KYC form collects information for review.",
-    },
-    {
-        id: "review",
-        toc: "Submission and review",
-        title: "Continue from submission to review",
-        body: "Once the contact submits the form, your team can review the information and follow up if anything else is needed.",
-        note: "Saving a contact or sending a form does not complete KYC; your team reviews the submission before recording an outcome.",
-    },
-];
-
-const QA: [string, string][] = [
-    ["What is a business contact in Carat Logic KYC?", "A business contact is a record for a company your team works with, together with details for the person you communicate with."],
-    ["Which business relationships can I record?", "Carat Logic KYC supports contact records for customers, suppliers, brokers and partners."],
-    ["What information can a business contact record include?", "A record can include company and contact-person details, contact type and KYC status. Depending on your workflow, it can also include address, website, VAT or currency details, additional contact information, referral details and notes."],
-    ["Should I check for an existing contact before adding one?", "Yes. Search by company name and, if useful, by contact person or email. Use the existing record when you find the right business."],
-    ["Does saving a business contact complete KYC?", "No. Saving creates the contact record. KYC continues when the contact submits the assigned form and your team reviews the information."],
-];
+const SECTION_IDS = ["find", "details", "classify", "assign", "review"];
 
 const ID = "kyconb";
-const TOC = [...SECTIONS.map((s) => ({ id: s.id, label: s.toc })), { id: "faqs", label: "FAQs" }];
+const TOC_IDS = [...SECTION_IDS, "faqs"];
 
 /* ---------- pieces ---------- */
 
@@ -183,14 +141,16 @@ function useActiveSection(ids: string[], offset = 160) {
     return active;
 }
 
-const TOC_IDS = TOC.map((t) => t.id);
-
 /* ---------- page ---------- */
 
 export function KycOnboardingDesktop() {
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
     const active = useActiveSection(TOC_IDS);
+    const t = useTranslations("kycOnboarding");
+    const tc = useTranslations("common");
+    const sections = t.raw("sections") as Section[];
+    const toc = [...sections.map((s, i) => ({ id: SECTION_IDS[i], label: s.toc })), { id: "faqs", label: tc("links.faq") }];
 
     const heroIn = (delay: number) =>
         ({
@@ -212,22 +172,22 @@ export function KycOnboardingDesktop() {
                 <div style={{ maxWidth: 920, margin: "0 auto", textAlign: "center" }}>
                     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
                         <motion.h1 {...heroIn(0)} style={{ margin: 0, fontSize: 56, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
-                            {H1}
+                            {t("title")}
                         </motion.h1>
                         <motion.p {...heroIn(0.08)} style={{ margin: 0, fontSize: 19, lineHeight: 1.6, color: "#5f6663" }}>
-                            {INTRO}
+                            {t("intro")}
                         </motion.p>
-                        <motion.a
+                        <MotionLink
                             {...heroIn(0.16)}
                             href="/contact-us?tab=demo"
                             className="cl-btn"
                             style={{ alignSelf: "center", marginTop: 8, display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}
                         >
-                            <span style={{ color: "#ffffff" }}>Book a demo</span>
+                            <span style={{ color: "#ffffff" }}>{tc("cta.bookDemo")}</span>
                             <span style={{ width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <Arrow size={17} stroke="#245c3e" width={2.2} />
                             </span>
-                        </motion.a>
+                        </MotionLink>
                     </div>
                 </div>
             </section>
@@ -237,9 +197,9 @@ export function KycOnboardingDesktop() {
                 <div className="cl-dbody" style={{ maxWidth: 1200, margin: "0 auto" }}>
                     {/* sticky top offset by the fixed site header (design: 24px below the viewport top) */}
                     <motion.aside className="cl-tocwrap" style={{ position: "sticky", top: 120 }} {...heroIn(0.24)}>
-                        <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>On this page</span>
-                        <nav className="cl-toc" aria-label="On this page" style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                            {TOC.map((t) => {
+                        <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>{tc("doc.onThisPage")}</span>
+                        <nav className="cl-toc" aria-label={tc("doc.onThisPage")} style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                            {toc.map((t) => {
                                 const on = t.id === active;
                                 return (
                                     <a key={t.id} href={`#${t.id}`} className={on ? "on" : undefined} aria-current={on ? "location" : undefined}>
@@ -252,8 +212,8 @@ export function KycOnboardingDesktop() {
                     </motion.aside>
 
                     <div style={{ display: "flex", flexDirection: "column", maxWidth: 820 }}>
-                        {SECTIONS.map((s, i) => (
-                            <motion.section key={s.id} id={s.id} className="cl-sec" style={sectionStyle(i === 0)} {...secIn}>
+                        {sections.map((s, i) => (
+                            <motion.section key={SECTION_IDS[i]} id={SECTION_IDS[i]} className="cl-sec" style={sectionStyle(i === 0)} {...secIn}>
                                 <h2>{s.title}</h2>
                                 <p>{s.body}</p>
                                 {s.note && (
@@ -266,9 +226,9 @@ export function KycOnboardingDesktop() {
                         ))}
 
                         <section id="faqs" className="cl-sec" style={{ marginTop: 56, paddingTop: 56, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 22 }}>
-                            <motion.h2 {...secIn}>Frequently asked questions</motion.h2>
+                            <motion.h2 {...secIn}>{tc("doc.faqTitle")}</motion.h2>
                             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.06}>
-                                {QA.map(([q, a], i) => (
+                                {(t.raw("faq") as [string, string][]).map(([q, a], i) => (
                                     <FaqItem key={q} q={q} a={a} id={`${ID}-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                                 ))}
                             </Stagger>
@@ -279,17 +239,17 @@ export function KycOnboardingDesktop() {
                             style={{ marginTop: 56, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 28, padding: 32, borderRadius: 22, background: "#111827" }}
                             {...secIn}
                         >
-                            <h2 style={{ color: "#ffffff", fontSize: 26, maxWidth: 460 }}>{CTA_TITLE}</h2>
-                            <a
+                            <h2 style={{ color: "#ffffff", fontSize: 26, maxWidth: 460 }}>{t("ctaTitle")}</h2>
+                            <Link
                                 href="/contact-us?tab=demo"
                                 className="cl-btn"
                                 style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}
                             >
-                                <span style={{ color: "#111827" }}>Book a demo</span>
+                                <span style={{ color: "#111827" }}>{tc("cta.bookDemo")}</span>
                                 <span style={{ width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Arrow size={16} stroke="#ffffff" width={2.4} />
                                 </span>
-                            </a>
+                            </Link>
                         </motion.section>
                     </div>
                 </div>

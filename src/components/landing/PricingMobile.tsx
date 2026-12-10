@@ -2,6 +2,8 @@
 
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { useRef, useState, type CSSProperties } from "react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
 import "./pricing-mobile.css";
 
@@ -18,43 +20,26 @@ type PlanInput = {
     tag?: string;
 };
 
-const PLANS: PlanInput[] = [
-    {
-        name: "Standard Package",
-        short: "Standard",
-        price: "€150",
-        users: 1,
-        desc: "For a single user managing diamond or gemstone inventory.",
-        features: ["1 inventory module of your choice", "1 active user", "2 images and 1 video per stone (up to 50 MB)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
-    },
-    {
-        name: "Premium Package",
-        short: "Premium",
-        price: "€200",
-        users: 3,
-        desc: "For teams that need more users on one inventory module.",
-        features: ["1 inventory module of your choice", "Up to 3 active users", "5 images and 2 videos per stone (up to 50 MB each)", "1 free API key", "All 17 platform features", "Custom roles and permissions", "Unlimited stones and documents"],
-    },
-    {
-        name: "Enterprise Package",
-        short: "Enterprise",
-        price: "€250",
-        users: 5,
-        featured: true,
-        tag: "Most users and media",
-        desc: "For larger teams that need the most users and media per stone.",
-        features: ["1 inventory module of your choice", "Up to 5 active users", "10 images and 5 videos per stone (up to 100 MB each)", "1 free API key", "All 17 platform features", "Unlimited stones and documents"],
-    },
+/* Prices and user counts (the client's current pricing); names, descriptions and features are home.pricing.plans (same order). */
+const PLAN_DATA: { price: string; users: number; featured?: boolean }[] = [
+    { price: "€150", users: 1 },
+    { price: "€200", users: 3 },
+    { price: "€250", users: 5, featured: true },
 ];
 
-const MODULES = ["Gem Inventory", "Natural Diamond Inventory", "Lab Grown Diamond Inventory"];
+/* Add-on prices; names and descriptions are home.pricing.addons (same order). Only the first lists the inventory modules. */
+const ADDON_DATA: { price: string; modules?: boolean }[] = [{ price: "+€50", modules: true }, { price: "+€25" }, { price: "+€25" }, { price: "+€50" }];
 
-const ADDONS = [
-    { name: "Extra inventory module", price: "+€50", desc: "Every package includes one inventory module. Add any of the other modules for €50 per module, per month.", tags: MODULES },
-    { name: "Extra API key", price: "+€25", desc: "Every package includes 1 free API key. Each additional API key is €25 per key, per month.", tags: [] },
-    { name: "Extra user", price: "+€25", desc: "Need more people than your package includes? Each additional active user is €25 per user, per month.", tags: [] },
-    { name: "KYC application", price: "+€50", desc: "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals.", tags: [] },
-];
+function usePricing() {
+    const t = useTranslations("home.pricing");
+    const plans = t.raw("plans") as Omit<PlanInput, "price" | "users" | "featured">[];
+    const addons = t.raw("addons") as { name: string; desc: string }[];
+    const modules = t.raw("modules") as string[];
+    return {
+        PLANS: PLAN_DATA.map((p, i): PlanInput => ({ ...plans[i], ...p })),
+        ADDONS: ADDON_DATA.map((a, i) => ({ ...addons[i], price: a.price, tags: a.modules ? modules : [] })),
+    };
+}
 
 function dotStyle(i: number, users: number): CSSProperties {
     const on = i <= users;
@@ -102,7 +87,9 @@ function PlanCard({ plan }: { plan: PlanInput }) {
     const reduce = useReducedMotion();
     const featured = !!plan.featured;
     const pct = ((plan.users - 1) / (MAXU - 1)) * 100;
-    const usersLabel = plan.users === 1 ? "1 active user" : `Up to ${plan.users} active users`;
+    const t = useTranslations("home.pricing");
+    const tc = useTranslations("common.cta");
+    const usersLabel = t("users", { count: plan.users });
     const dots = Array.from({ length: MAXU }, (_, k) => k + 1);
     const trackRef = useRef<HTMLDivElement>(null);
     const trackInView = useInView(trackRef, { once: true, amount: 0.6 });
@@ -116,7 +103,7 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                 <h3 style={{ margin: 0, fontSize: 17, fontWeight: 500, color: "#4f5753" }}>{plan.name}</h3>
                 <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
                     <span style={{ fontSize: 44, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10", lineHeight: 1.05 }}>{plan.price}</span>
-                    <span style={{ fontSize: 16, color: "#5f6663" }}>/ month</span>
+                    <span style={{ fontSize: 16, color: "#5f6663" }}>{t("perMonth")}</span>
                 </div>
                 <p style={{ margin: "4px 0 0", fontSize: 15, lineHeight: 1.5, color: "#5f6663" }}>{plan.desc}</p>
             </div>
@@ -157,20 +144,23 @@ function PlanCard({ plan }: { plan: PlanInput }) {
                 ))}
             </ul>
 
-            <a className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
-                <span style={{ color: "#ffffff" }}>Book a Demo</span>
+            <Link className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
+                <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
                 <span style={{ width: 42, height: 42, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={featured ? "#245c3e" : "#111827"} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />
                         <path d="m13 6 6 6-6 6" />
                     </svg>
                 </span>
-            </a>
+            </Link>
         </article>
     );
 }
 
 export function PricingMobile() {
+    const t = useTranslations("home.pricing");
+    const tn = useTranslations("common.nav");
+    const { PLANS, ADDONS } = usePricing();
     const [sel, setSel] = useState(2);
     const reduce = useReducedMotion();
     const plan = PLANS[sel];
@@ -181,20 +171,20 @@ export function PricingMobile() {
                 {/* heading */}
                 <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
                     <span style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "6px 14px", borderRadius: 999, fontSize: 13, fontWeight: 600, color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
-                        Pricing
+                        {tn("pricing")}
                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
                     </span>
                     <h2 style={{ margin: 0, fontSize: 34, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
-                        Simple Pricing. <span style={{ color: "#6b6b75" }}>Choose What Your Business Needs.</span>
+                        {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
                     </h2>
-                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.</p>
+                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
                 </Reveal>
 
                 {/* package switcher */}
                 <Reveal delay={0.08} y={16}>
-                    <div role="tablist" aria-label="Choose a package" style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 4, padding: 5, borderRadius: 999, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 6px 16px rgba(16,24,20,0.05)" }}>
+                    <div role="tablist" aria-label={t("choosePackage")} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 4, padding: 5, borderRadius: 999, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 6px 16px rgba(16,24,20,0.05)" }}>
                         {PLANS.map((p, i) => {
                             const on = i === sel;
                             return (
@@ -241,7 +231,7 @@ export function PricingMobile() {
                 {/* add-ons */}
                 <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Reveal y={14}>
-                        <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10", textAlign: "center" }}>Add-ons for any package</h3>
+                        <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10", textAlign: "center" }}>{t("addonsTitle")}</h3>
                     </Reveal>
                     <Stagger className="cl-bottom" stagger={0.1}>
                         {ADDONS.map((a) => (
@@ -250,15 +240,15 @@ export function PricingMobile() {
                                     <h4 style={{ margin: 0, fontSize: 17, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{a.name}</h4>
                                     <span style={{ flex: "none", fontSize: 22, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>
                                         {a.price}
-                                        <span style={{ fontSize: 13, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> / month</span>
+                                        <span style={{ fontSize: 13, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> {t("perMonth")}</span>
                                     </span>
                                 </div>
                                 <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "#5f6663" }}>{a.desc}</p>
                                 {a.tags.length > 0 && (
-                                    <ul aria-label="Available inventory modules" style={{ listStyle: "none", margin: "4px 0 0", padding: 0, display: "flex", flexWrap: "wrap", gap: 6 }}>
-                                        {a.tags.map((t) => (
-                                            <li key={t} style={{ padding: "5px 10px", borderRadius: 999, background: "#edf5f0", fontSize: 13, fontWeight: 500, color: "#245c3e" }}>
-                                                {t}
+                                    <ul aria-label={t("modulesLabel")} style={{ listStyle: "none", margin: "4px 0 0", padding: 0, display: "flex", flexWrap: "wrap", gap: 6 }}>
+                                        {a.tags.map((m) => (
+                                            <li key={m} style={{ padding: "5px 10px", borderRadius: 999, background: "#edf5f0", fontSize: 13, fontWeight: 500, color: "#245c3e" }}>
+                                                {m}
                                             </li>
                                         ))}
                                     </ul>
@@ -277,15 +267,15 @@ export function PricingMobile() {
                             </svg>
                         </span>
                         <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                            <h3 style={{ margin: 0, fontSize: 20, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>Unlimited Stones and Documents Across Every Package.</h3>
-                            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>Choose your package based on user capacity and onboarding tools, then add the inventory modules, API keys and users your business needs.</p>
+                            <h3 style={{ margin: 0, fontSize: 20, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{t("unlimited.title")}</h3>
+                            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{t("unlimited.text")}</p>
                         </div>
                     </motion.div>
                     <motion.div variants={itemVariants} style={{ display: "flex", flexDirection: "column", gap: 18, justifyContent: "space-between", padding: "24px 22px", borderRadius: 22, background: "#111827", color: "#ffffff", boxSizing: "border-box" }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                            <h3 style={{ margin: 0, fontSize: 20, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>Need Help Choosing?</h3>
+                            <h3 style={{ margin: 0, fontSize: 20, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>{t("help.title")}</h3>
                             <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>
-                                Tell us what you trade, how many users need access and whether you need KYC. Explore the right package for your business in a product demo.
+                                {t("help.text")}
                             </p>
                         </div>
                     </motion.div>

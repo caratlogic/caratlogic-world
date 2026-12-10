@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog | Carat Logic",
+        "description": "Articles sur la gestion de l’inventaire de diamants et de pierres précieuses, les mémos, le KYC, la facturation et la gestion d’une équipe de négoce avec Carat Logic."
+    },
+    "title": "Blog",
+    "search": "Rechercher un article",
+    "empty": "Aucun article ne correspond à « {query} ».",
+    "readTime": "{minutes} min de lecture",
+    "article": {
+        "breadcrumb": "Fil d’Ariane",
+        "onThisPage": "Sur cette page",
+        "demoTitle": "Découvrez comment Carat Logic KYC organise l’entrée en relation avec vos clients et fournisseurs",
+        "more": "Autres articles",
+        "allBlogs": "Tous les articles"
+    }
+}

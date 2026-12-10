@@ -1,46 +1,17 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { Link } from "@/i18n/navigation";
 import "./kyc-review-mobile.css";
 
-type Sec = { id: string; h2: string; body: ReactNode };
+/* Copy lives in messages/en/kycReview.json; section ids stay here (same order as `sections`). */
 
-const SECTIONS: Sec[] = [
-    {
-        id: "m-status",
-        h2: "See the status of each submission",
-        body: <p>Track KYC progress through statuses such as In Progress, Submitted, Under Review, Approved, Rejected and Expired. Your team can see which submissions need attention and which have reached a decision.</p>,
-    },
-    {
-        id: "m-review",
-        h2: "Review information and documents",
-        body: <p>When a contact submits a KYC form, your team can review the submitted information and supporting documents. Record the review outcome and any follow-up notes with the submission so the next action is clear.</p>,
-    },
-    {
-        id: "m-missing",
-        h2: "Request missing information",
-        body: <p>If a submission is incomplete or needs clarification, ask the contact for the specific information or document required. This gives them a clear next step and helps your team continue the review when the response arrives.</p>,
-    },
-    {
-        id: "m-emails",
-        h2: "Keep email updates consistent",
-        body: <p>Use KYC email templates for key steps, including invitations, submission updates, requests for additional information and decisions. The templates can be edited and previewed so messages reflect your communication style.</p>,
-    },
-    {
-        id: "m-decision",
-        h2: "Keep the decision with your team",
-        body: <p>Carat Logic KYC organizes submissions, status updates and follow-up. Your team reviews the information and records the outcome; submitting a form does not automatically approve a business.</p>,
-    },
-];
+type Section = { title: string; body: string; example?: { label: string; text: string } };
 
-const QA: [string, string][] = [
-    ["Which KYC statuses can my team track?", "Statuses include In Progress, Submitted, Under Review, Approved, Rejected and Expired."],
-    ["Can we request more information after reviewing a submission?", "Yes. Your team can ask the contact for specific missing information or documents and continue the review after they respond."],
-    ["Can contacts receive email updates about their KYC submission?", "Carat Logic KYC includes email templates for invitations, submission updates, requests for additional information and decisions. The message content can be edited and previewed."],
-    ["Does Carat Logic KYC automatically approve a submission?", "No. Your team reviews submitted information and records the KYC outcome."],
-];
+const SECTION_IDS = ["m-status", "m-review", "m-missing", "m-emails", "m-decision"];
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
     const reduce = useReducedMotion();
@@ -120,6 +91,9 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 export function KycReviewMobile() {
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
+    const t = useTranslations("kycReview");
+    const tc = useTranslations("common");
+    const sections = t.raw("sections") as Section[];
 
     const secIn = {
         initial: reduce ? false : { opacity: 0, y: 20 },
@@ -133,10 +107,10 @@ export function KycReviewMobile() {
             {/* page header */}
             <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
                 <Reveal y={18}>
-                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Review KYC Submissions and Track Their Status</h1>
+                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h1>
                 </Reveal>
                 <Reveal y={18} delay={0.08}>
-                    <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>See where each KYC submission stands, review the information and documents provided, and follow up when something is missing. Carat Logic KYC helps jewellery, diamond and gemstone businesses manage onboarding for customers, suppliers, brokers and partners.</p>
+                    <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
                 </Reveal>
                 <div style={{ height: 120 }} />
             </section>
@@ -148,32 +122,32 @@ export function KycReviewMobile() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: EASE, delay: 0.25 }}
             >
-                <a href="/contact-us" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+                <Link href="/contact-us" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111827" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="m13 6 6 6-6 6" />
                         </svg>
                     </span>
-                </a>
-                <a href="/contact-us?tab=demo" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+                </Link>
+                <Link href="/contact-us?tab=demo" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.bookDemo")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="m13 6 6 6-6 6" />
                         </svg>
                     </span>
-                </a>
+                </Link>
             </motion.div>
 
             {/* content */}
             <div style={{ padding: "8px 20px 64px" }}>
-                {SECTIONS.map((s, i) => (
+                {sections.map((s, i) => (
                     <motion.section
-                        key={s.id}
-                        id={s.id}
+                        key={SECTION_IDS[i]}
+                        id={SECTION_IDS[i]}
                         className="cl-m"
                         style={
                             i === 0
@@ -182,14 +156,14 @@ export function KycReviewMobile() {
                         }
                         {...secIn}
                     >
-                        <h2>{s.h2}</h2>
-                        {s.body}
+                        <h2>{s.title}</h2>
+                        <p>{s.body}</p>
                     </motion.section>
                 ))}
                 <motion.section id="m-faqs" className="cl-m" style={{ marginTop: 40, paddingTop: 40, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 18 }} {...secIn}>
-                    <h2>Frequently asked questions</h2>
+                    <h2>{tc("doc.faqTitle")}</h2>
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.06}>
-                        {QA.map(([q, a], i) => (
+                        {(t.raw("faq") as [string, string][]).map(([q, a], i) => (
                             <FaqItem key={q} q={q} a={a} id={`m-kycrev-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                         ))}
                     </Stagger>
@@ -202,7 +176,7 @@ export function KycReviewMobile() {
                     viewport={REVEAL_VIEWPORT}
                     transition={{ duration: 0.6, ease: EASE }}
                 >
-                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>See how Carat Logic KYC supports review and follow-up</h2>
+                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>{t("ctaTitle")}</h2>
                 </motion.section>
             </div>
         </div>

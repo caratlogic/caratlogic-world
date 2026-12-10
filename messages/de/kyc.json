@@ -1,0 +1,137 @@
+{
+    "meta": {
+        "title": "Software für KYC-Management | Carat Logic",
+        "description": "Verwalten Sie Formulare, Dokumente und Prüfungen für B2B-, B2C- und Fertigungsteams in der Schmuck-, Diamanten- und Edelsteinbranche."
+    },
+    "hero": {
+        "title": "KYC-Management",
+        "titleMuted": "Software",
+        "lead": "Verwalten Sie Formulare, Dokumente und Prüfungen für B2B-, B2C- und Fertigungsteams <dark>in der Schmuck-, Diamanten- und Edelsteinbranche.</dark>",
+        "audienceLabel": "Entwickelt für",
+        "audience": ["B2B", "B2C", "Hersteller"]
+    },
+    "phone": {
+        "title": "KYC-Einreichungen",
+        "subtitle": "Kunden und Lieferanten",
+        "assign": "+ Zuweisen",
+        "filters": ["Alle", "In Prüfung", "Genehmigt", "Erneuerungen"],
+        "rowTypes": ["Kunde · B2B", "Lieferant · B2B", "Kunde · B2C", "Lieferant · Hersteller"],
+        "upload": "Dokumente hochladen",
+        "businessRegistration": "Handelsregisterauszug",
+        "bankReference": "Bankreferenz",
+        "pending": "Ausstehend",
+        "submission": "Einreichung"
+    },
+    "overview": {
+        "kicker": "Carat Logic KYC",
+        "title": "Jede KYC-Anfrage in Bewegung halten",
+        "lead": "Verwalten Sie KYC für B2B-, B2C- und Fertigungsabläufe in Schmuck-, Diamanten- und Edelsteinunternehmen.",
+        "cards": [
+            { "title": "Formulare passend zu Ihrem Prozess", "desc": "Erstellen Sie mehrseitige Formulare mit über 15 Feldtypen und legen Sie Pflichtangaben fest." },
+            { "title": "Die richtigen Kontakte einladen", "desc": "Weisen Sie veröffentlichte Formulare Kunden, Lieferanten, Maklern oder Partnern zu und senden Sie eine E-Mail-Einladung." },
+            { "title": "Dokumente sammeln, Ablauf verfolgen", "desc": "Bewahren Sie eingereichte Dateien bei jedem KYC-Datensatz auf und sehen Sie, wann Dokumente erneuert werden müssen." },
+            { "title": "Einreichungen Schritt für Schritt prüfen", "desc": "Prüfen Sie Antworten Feld für Feld, fordern Sie fehlende Angaben an und verfolgen Sie den Prüfstatus." },
+            { "title": "Onboarding in Bewegung halten", "desc": "Erinnerungen und seitenweises automatisches Speichern helfen Kontakten beim Ausfüllen und Ihrem Team beim Nachfassen." }
+        ]
+    },
+    "blocks": {
+        "forms": {
+            "tag": "KYC-Formulare",
+            "title": "Die Angaben erfassen, die Ihr Unternehmen braucht",
+            "intro": "Schaffen Sie einen klaren KYC-Prozess für Kunden, Lieferanten, Makler und Partner in Schmuck-, Diamanten- und Edelsteinunternehmen.",
+            "features": [
+                { "title": "Formulare passend zu Ihrem Prozess", "desc": "Wählen Sie die Angaben, die Sie von jedem Kontakt benötigen." },
+                { "title": "Kontakte zum Ausfüllen einladen", "desc": "Teilen Sie einen Link, über den Kunden und Partner ihre Angaben einreichen." },
+                { "title": "Fortschritt automatisch speichern", "desc": "Kontakte können zu ihrem Formular zurückkehren, ohne neu zu beginnen." }
+            ]
+        },
+        "review": {
+            "tag": "KYC-Prüfungen",
+            "title": "Jede KYC-Prüfung in Bewegung halten",
+            "intro": "Sehen Sie, wo jede Einreichung steht, und geben Sie Ihrem Team einen klaren Weg, Angaben zu prüfen und nachzufassen.",
+            "features": [
+                { "title": "Jede Prüfphase verfolgen", "desc": "Wissen, welche KYC-Anfragen Aufmerksamkeit brauchen." },
+                { "title": "Angaben im Zusammenhang prüfen", "desc": "Eingereichte Informationen und Nachweise im Kontext sehen." },
+                { "title": "Fehlende Angaben anfordern", "desc": "Nachfassen, wenn eine Einreichung Klärung braucht." }
+            ]
+        },
+        "records": {
+            "tag": "KYC-Datensätze",
+            "title": "Dokumente und Datensätze aktuell halten",
+            "intro": "Kontaktdaten und Nachweise an einem Ort – mit Ablaufdaten, die sich leichter überwachen lassen.",
+            "features": [
+                { "title": "Dokumente bei jedem Datensatz", "desc": "Nachweise direkt bei den zugehörigen Kontaktdaten finden." },
+                { "title": "Ablauf von Dokumenten überwachen", "desc": "Sehen, welche Dokumente erneuert werden müssen." },
+                { "title": "Geordnete Kontaktdatensätze", "desc": "KYC-Angaben zu Kunden, Lieferanten, Maklern und Partnern an einem Ort." }
+            ]
+        }
+    },
+    "status": {
+        "published": "Veröffentlicht",
+        "checked": "✓ Geprüft",
+        "needsInfo": "Infos fehlen",
+        "valid": "Gültig",
+        "expiringSoon": "Läuft bald ab",
+        "expiring": "Läuft ab",
+        "renew": "Erneuern"
+    },
+    "formsMock": {
+        "invitationSent": "Einladung gesendet",
+        "progressSaved": "Fortschritt gespeichert",
+        "progressValue": "Seite 2 von 3",
+        "title": "KYC-Formular Lieferant",
+        "sub": "Formular-Editor · 3 Seiten",
+        "steps": ["Firma", "Dokumente", "Erklärung"],
+        "pageHead": "Seite 2 · Dokumente",
+        "required": "Pflichtfeld",
+        "fields": [
+            { "name": "Firmenname", "type": "Kurztext" },
+            { "name": "Registernummer", "type": "Kurztext" },
+            { "name": "Land der Gründung", "type": "Dropdown" },
+            { "name": "Gewerbeerlaubnis", "type": "Datei-Upload" },
+            { "name": "Bankreferenzschreiben", "type": "Datei-Upload" }
+        ],
+        "addField": "+ Feld hinzufügen"
+    },
+    "reviewMock": {
+        "requestSent": "Anfrage gesendet",
+        "requestValue": "Bankreferenzschreiben",
+        "sub": "Lieferant · KYC v3",
+        "stages": ["Eingereicht", "In Prüfung", "Genehmigt"],
+        "head": "Feldprüfung",
+        "fields": ["Firmenname", "Registrierungsnachweis", "Ausweis des Inhabers", "Bankreferenzschreiben"],
+        "notProvided": "Nicht angegeben",
+        "requestMissing": "Fehlende Angaben anfordern",
+        "requestMissingShort": "Infos anfordern",
+        "approve": "Genehmigen"
+    },
+    "recordsMock": {
+        "reminderSent": "Erinnerung gesendet",
+        "reminderValue": "Erneuerung Gewerbeerlaubnis",
+        "sub": "Lieferant · KYC genehmigt",
+        "stats": [
+            { "k": "Kontaktart", "v": "Lieferant" },
+            { "k": "Dokumente", "v": "4 vorhanden" },
+            { "k": "Nächster Ablauf", "v": "21 Tage" }
+        ],
+        "head": "Nachweise",
+        "docs": [
+            { "name": "Handelsregisterauszug", "note": "Gültig bis März 2028" },
+            { "name": "Ausweis des Inhabers", "note": "Läuft in 21 Tagen ab" },
+            { "name": "Gewerbeerlaubnis", "note": "Seit 2 Wochen abgelaufen" },
+            { "name": "Bankreferenzschreiben", "note": "Gültig bis Jan. 2027" }
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "FAQ zu Carat Logic KYC",
+        "items": [
+            ["Was leistet die KYC-Software von Carat Logic?", "Carat Logic KYC hilft Schmuck-, Diamanten- und Edelsteinunternehmen, KYC-Angaben und Dokumente zu sammeln, Einreichungen zu prüfen und Kontaktdatensätze geordnet zu halten."],
+            ["Unterstützt Carat Logic KYC B2B-, B2C- und Fertigungsabläufe?", "Ja. Teams verwalten KYC-Anfragen für Kunden, Lieferanten, Makler und Partner in B2B-, B2C- und Fertigungsabläufen."],
+            ["Kann ich KYC-Formulare an mein Unternehmen anpassen?", "Ja. Erstellen Sie Formulare rund um die Angaben, die Ihr Unternehmen von verschiedenen Kontakten benötigt."],
+            ["Können Kontakte Dokumente mit ihren KYC-Formularen hochladen?", "Ja. Kontakte reichen Nachweise mit ihren Formularen ein, und Ihr Team prüft sie zusammen mit den übermittelten Angaben."],
+            ["Kann ich Ablaufdaten von Dokumenten verfolgen?", "Ja. Verfolgen Sie Ablaufdaten, um zu sehen, welche Datensätze aktualisiert werden müssen."],
+            ["Kann mein Team nach der Prüfung weitere Angaben anfordern?", "Ja. Fehlen Angaben oder bedürfen sie der Klärung, kann Ihr Team im Rahmen der Prüfung zusätzliche Informationen anfordern."]
+        ]
+    }
+}

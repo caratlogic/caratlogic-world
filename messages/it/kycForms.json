@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Moduli KYC personalizzati | Carat Logic",
+        "description": "Crei moduli KYC su più pagine con le domande e le richieste di documenti di cui il Suo processo ha bisogno. Carat Logic KYC aiuta i team B2B, B2C e di produzione ad adattare l’onboarding di clienti, fornitori, broker e partner."
+    },
+    "title": "Moduli KYC personalizzati per aziende di gioielleria, diamanti e gemme",
+    "intro": "Crei moduli KYC su più pagine con le domande e le richieste di documenti di cui il Suo processo ha bisogno. Carat Logic KYC aiuta i team B2B, B2C e di produzione ad adattare l’onboarding di clienti, fornitori, broker e partner.",
+    "sections": [
+        {
+            "toc": "Modulo predefinito e personalizzato",
+            "title": "Parta dal modulo predefinito o crei il Suo",
+            "body": "Usi il modulo predefinito disponibile come punto di partenza, oppure crei un nuovo modulo per un diverso processo di onboarding. Aggiunga un nome e una descrizione, quindi definisca i contenuti in base alle informazioni che il team deve raccogliere."
+        },
+        {
+            "toc": "Tipi di campo",
+            "title": "Aggiunga i campi richiesti dal Suo processo",
+            "body": "Costruisca i moduli con oltre 15 tipi di campo, tra cui testo, data, menu a tendina, casella di controllo, interruttore e caricamento documenti. Può così raccogliere informazioni aziendali, documenti a supporto e altri dati rilevanti in un unico modulo."
+        },
+        {
+            "toc": "Impostazioni dei campi",
+            "title": "Definisca il comportamento di ogni campo",
+            "body": "Assegni a ogni campo un’etichetta chiara, un testo segnaposto e una descrizione. Scelga se è obbligatorio, visibile o modificabile, così i contatti sanno cosa compilare e il team può adattare il modulo al suo scopo."
+        },
+        {
+            "toc": "Moduli su più pagine",
+            "title": "Organizzi le domande su più pagine",
+            "body": "Raggruppi le domande correlate in pagine per rendere più semplici i moduli lunghi. Ad esempio, un modulo può separare i dati aziendali e di contatto dai documenti di licenza, dalle informazioni finanziarie o di pagamento e dalle domande sulla filiera.",
+            "note": "Un grossista di diamanti e un fornitore di gemme possono aver bisogno di informazioni diverse. Moduli distinti permettono a ogni team di richiedere i dati pertinenti al proprio processo di onboarding."
+        },
+        {
+            "toc": "Pubblicazione e versioni",
+            "title": "Salvi, pubblichi e gestisca le versioni dei moduli",
+            "body": "Salvi le modifiche mentre costruisce un modulo, quindi lo pubblichi quando è pronto. Quando assegna un modulo a un contatto commerciale, il team può selezionare il modulo pubblicato e la versione adatti alla richiesta di onboarding. Il modulo predefinito resta disponibile accanto a quelli personalizzati.",
+            "note": "Creare o inviare un modulo KYC non approva automaticamente un’azienda. Il team esamina le informazioni inviate e registra l’esito tramite il flusso KYC."
+        }
+    ],
+    "faq": [
+        [
+            "Cosa posso personalizzare in un modulo Carat Logic KYC?",
+            "Può organizzare un modulo su più pagine, scegliere tra oltre 15 tipi di campo e configurare per ogni campo etichetta, segnaposto, descrizione, obbligatorietà, visibilità e modificabilità."
+        ],
+        [
+            "Posso creare moduli KYC diversi per rapporti commerciali diversi?",
+            "Sì. Può creare moduli per diverse esigenze di onboarding e assegnare a un contatto commerciale il modulo pubblicato e la versione appropriati."
+        ],
+        [
+            "I moduli KYC personalizzati possono raccogliere documenti?",
+            "Sì. I moduli possono includere campi di caricamento documenti per raccogliere i file a supporto."
+        ],
+        [
+            "Posso usare il modulo KYC predefinito invece di crearne uno personalizzato?",
+            "Sì. Il modulo predefinito è disponibile accanto ai moduli creati dal team."
+        ],
+        [
+            "Un modulo compilato verifica o approva automaticamente un’azienda?",
+            "No. Il modulo raccoglie informazioni che il team deve esaminare. La decisione KYC viene presa e registrata dal Suo team."
+        ]
+    ],
+    "ctaTitle": "Scopra come Carat Logic KYC può adattarsi al Suo processo di onboarding"
+}

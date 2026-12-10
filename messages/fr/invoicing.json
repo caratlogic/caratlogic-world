@@ -1,0 +1,176 @@
+{
+    "meta": {
+        "title": "Logiciel de facturation et de transactions | Carat Logic",
+        "description": "Créez factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses. Carat Logic calcule les totaux au fil de la saisie, lie chaque document à sa facture et indique ce qui a été payé et ce qui reste dû."
+    },
+    "doc": {
+        "key": "invoicing",
+        "title": "Logiciel de facturation et de transactions pour le diamant et les pierres précieuses",
+        "intro": "Créez factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses. Carat Logic calcule les totaux au fil de la saisie, lie chaque document à sa facture et indique ce qui a été payé et ce qui reste dû.",
+        "video": "invoicing",
+        "sections": [
+            {
+                "id": "invoices",
+                "toc": "Créer des factures",
+                "title": "Facturez sans tableur",
+                "paragraphs": [
+                    "Créez une facture et choisissez le client, ou ajoutez un nouveau client depuis le même écran. Définissez la devise et le taux de change de la facture, pour que les ventes en devises soient facturées au taux convenu.",
+                    "Les factures figurent dans une liste unique de transactions avec les devis, factures pro forma, notes de crédit et notes de débit : l’équipe retrouve tout document de vente au même endroit."
+                ]
+            },
+            {
+                "id": "items",
+                "toc": "Ajouter des pierres à votre façon",
+                "title": "Ajoutez des pierres à la facture à votre façon",
+                "paragraphs": [
+                    "Ajoutez des articles en important une liste de stock, en reprenant des pierres déjà en mémo ou en scannant leurs codes-barres. Diamants, pierres précieuses et autres produits peuvent figurer sur la même facture."
+                ],
+                "callout": "Par exemple, lorsqu’un acheteur accepte des pierres reçues en mémo, reprenez ces articles directement dans la facture au lieu de ressaisir chaque pierre."
+            },
+            {
+                "id": "parcels",
+                "toc": "Vendre une partie d’un lot",
+                "title": "Vendez une partie d’un lot",
+                "paragraphs": [
+                    "Lorsqu’un acheteur ne prend qu’une partie d’un lot, saisissez la portion vendue : Carat Logic calcule le prix pour vous."
+                ]
+            },
+            {
+                "id": "totals",
+                "toc": "Totaux, taxes et remises en direct",
+                "title": "Des totaux calculés en direct",
+                "paragraphs": [
+                    "Ajoutez taxes et remises : le récapitulatif de la facture se met à jour au fur et à mesure. Sous-total, remise, taxe et total sont calculés pour vous, sans calcul manuel ni erreur."
+                ]
+            },
+            {
+                "id": "review",
+                "toc": "Vérifier et confirmer",
+                "title": "Vérifiez, puis confirmez",
+                "paragraphs": [
+                    "Avant de créer la facture, vérifiez tout sur une seule page : le client, les articles, les totaux et les coordonnées bancaires qui figureront sur la facture. Modifiez n’importe quelle section depuis l’écran de vérification, puis confirmez."
+                ]
+            },
+            {
+                "id": "track",
+                "toc": "Suivre chaque facture",
+                "title": "Suivez chaque facture",
+                "paragraphs": [
+                    "Ouvrez une facture pour voir son solde dû et son statut, le client, les lignes et les paiements enregistrés."
+                ]
+            },
+            {
+                "id": "pdf",
+                "toc": "PDF à vos couleurs",
+                "title": "Envoyez un PDF professionnel à vos couleurs",
+                "paragraphs": [
+                    "Téléchargez la facture en PDF avec le nom, l’adresse, le logo et les données fiscales de votre entreprise, prête à être envoyée au client. Vos clients peuvent aussi consulter et télécharger leurs factures via un lien en ligne."
+                ]
+            },
+            {
+                "id": "transactions",
+                "toc": "Devis, pro forma, notes de crédit et de débit",
+                "title": "Avant et après la facture, au même endroit",
+                "paragraphs": [
+                    "Les devis et factures pro forma précèdent la vente. Les notes de crédit et de débit la suivent. Tous ces documents figurent dans la même liste de transactions et restent liés à la facture à laquelle ils se rapportent."
+                ],
+                "video": "transactions"
+            },
+            {
+                "id": "quotations",
+                "title": "Envoyez des devis avant la vente",
+                "paragraphs": [
+                    "Créez un devis présentant les pierres proposées et leur prix, puis envoyez-le au client par e-mail. Lorsque le client l’accepte, convertissez-le en mémo ou en facture sans ressaisir les informations."
+                ]
+            },
+            {
+                "id": "proforma",
+                "title": "Confirmez l’affaire avec une facture pro forma",
+                "paragraphs": [
+                    "Une fois l’accord du client obtenu, envoyez une facture pro forma à titre de facture préalable. Ajoutez les articles, vos coordonnées bancaires et un modèle PDF. Lorsque la vente se concrétise, convertissez la pro forma en facture définitive."
+                ]
+            },
+            {
+                "id": "credit",
+                "title": "Créditez les pierres retournées avec des notes de crédit",
+                "paragraphs": [
+                    "Si un client retourne une pierre, créez une note de crédit sur la facture d’origine. Choisissez les articles et la quantité à créditer : les montants sont recalculés pour vous. Vérifiez-la, créez-la et partagez-la en PDF."
+                ]
+            },
+            {
+                "id": "debit",
+                "title": "Réglez les commissions de courtage avec des notes de débit",
+                "paragraphs": [
+                    "Lorsqu’un courtier vous apporte une affaire, créez une note de débit pour sa commission. Sélectionnez la facture et le courtier associé est repris automatiquement ; définissez le taux de commission et le montant est calculé.",
+                    "Chaque commission reste liée à la facture sur laquelle elle a été gagnée : l’équipe peut retracer ce qui a été versé à quel courtier, et pourquoi."
+                ]
+            },
+            {
+                "id": "payments",
+                "toc": "Paiements et imputation",
+                "title": "Enregistrez les paiements et imputez-les aux factures",
+                "paragraphs": [
+                    "Enregistrez les paiements entrants des clients et les paiements sortants aux fournisseurs : virements, espèces, cartes, chèques et autres moyens de paiement. Si un paiement client couvre plusieurs factures, répartissez-le entre les soldes impayés concernés.",
+                    "Générez des reçus de paiement à vos couleurs et gardez l’imputation liée aux factures qu’elle solde. Les équipes commerciales et comptables voient plus clairement ce qui a été payé et ce qui reste dû."
+                ]
+            },
+            {
+                "id": "wallets",
+                "toc": "Portefeuilles clients",
+                "title": "Gérez les acomptes et soldes des portefeuilles clients",
+                "paragraphs": [
+                    "Les portefeuilles clients regroupent les acomptes, avoirs et remboursements liés à un compte client. Appliquez le solde disponible aux factures et consultez l’historique des débits et crédits pour comprendre l’évolution du solde."
+                ],
+                "callout": "Par exemple, un acompte client peut être enregistré avant la finalisation d’une commande, puis imputé à la facture une fois la vente conclue."
+            },
+            {
+                "id": "purchases",
+                "toc": "Gestion des achats",
+                "title": "Reliez vos achats au stock entrant",
+                "paragraphs": [
+                    "Créez des bons de commande pour des diamants, des pierres précieuses ou des lots bruts. À la réception de la marchandise, créez les fiches d’inventaire à partir de l’achat au lieu de ressaisir les données du stock.",
+                    "Intégrez au coût d’achat les frais d’approche comme la douane, le fret et l’assurance. L’entreprise dispose ainsi d’un coût de revient plus complet pour les marchandises acquises."
+                ]
+            },
+            {
+                "id": "expenses",
+                "toc": "Gestion des frais",
+                "title": "Affectez les frais aux pierres et aux lots",
+                "paragraphs": [
+                    "Affectez les frais directs à la pierre ou au lot concerné, notamment la certification, la retaille ou le polissage et l’expédition. Carat Logic ajoute ces coûts au coût de revient de l’article, ce qui aide l’équipe à suivre son investissement et à calculer la marge brute lors de la vente."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Exemple de processus",
+            "title": "Du devis au paiement",
+            "text": "Un acheteur demande une sélection de pierres : l’équipe commerciale lui envoie un devis. L’acheteur donne son accord et reçoit une facture pro forma avec les coordonnées bancaires, ensuite convertie en facture définitive. Son paiement est enregistré sur cette facture. Plus tard, l’acheteur retourne une pierre : l’équipe émet une note de crédit sur la même facture, et une note de débit enregistre la commission due au courtier qui a apporté l’affaire."
+        },
+        "faq": [
+            [
+                "Que puis-je créer avec la facturation Carat Logic ?",
+                "Vous pouvez créer factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses, et télécharger chacun de ces documents en PDF à vos couleurs."
+            ],
+            [
+                "Puis-je facturer en différentes devises ?",
+                "Oui. Définissez la devise et le taux de change lors de la création de la facture."
+            ],
+            [
+                "Puis-je ajouter des articles en mémo à une facture ?",
+                "Oui. Les pierres déjà en mémo peuvent être reprises directement dans une facture, avec des articles issus d’une liste importée ou de codes-barres scannés."
+            ],
+            [
+                "Puis-je vendre une partie d’un lot ?",
+                "Oui. Saisissez la portion du lot vendue et Carat Logic calcule le prix."
+            ],
+            [
+                "Comment sont gérés les retours et les commissions de courtage ?",
+                "Les retours sont crédités par une note de crédit sur la facture d’origine. La commission de courtage est enregistrée par une note de débit qui reste liée à la facture sur laquelle elle a été gagnée."
+            ],
+            [
+                "Un paiement peut-il être réparti sur plusieurs factures ?",
+                "Oui. Un paiement client peut être réparti entre plusieurs factures impayées et enregistré sur les soldes qu’il règle."
+            ]
+        ]
+    }
+}

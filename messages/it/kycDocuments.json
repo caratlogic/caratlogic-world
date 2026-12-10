@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "title": "Raccolta documenti KYC | Carat Logic",
+        "description": "Richieda documenti aziendali nell’ambito dell’onboarding KYC, tenga traccia di quanto inviato e dia seguito quando le informazioni sono incomplete o i documenti stanno per scadere. Carat Logic KYC supporta le aziende di gioielleria, diamanti e gemme che lavorano con clienti, fornitori, broker e partner."
+    },
+    "title": "Raccolga i documenti KYC e ne segua l’iter",
+    "intro": "Richieda documenti aziendali nell’ambito dell’onboarding KYC, tenga traccia di quanto inviato e dia seguito quando le informazioni sono incomplete o i documenti stanno per scadere. Carat Logic KYC supporta le aziende di gioielleria, diamanti e gemme che lavorano con clienti, fornitori, broker e partner.",
+    "sections": [
+        {
+            "toc": "Richiesta documenti",
+            "title": "Richieda i documenti necessari per ogni onboarding",
+            "body": "Aggiunga ai moduli KYC campi per il caricamento di documenti e scelga se ciascun documento è obbligatorio o facoltativo. Può anche specificare i formati di file accettati. A seconda del Suo processo, le richieste possono includere visure camerali, licenze commerciali o prove di residenza."
+        },
+        {
+            "toc": "Documenti e invii",
+            "title": "Documenti conservati con l’invio del modulo",
+            "body": "I contatti possono caricare i documenti insieme alle risposte KYC. Conservare i file con l’invio aiuta il team a esaminarli nel contesto delle informazioni fornite nel modulo."
+        },
+        {
+            "toc": "Dati e scadenze dei documenti",
+            "title": "Tenga traccia di dati e scadenze dei documenti",
+            "body": "Registri le date di scadenza dei documenti che ne prevedono una, come licenze o certificati. Il team può così vedere quali documenti potrebbero richiedere un seguito nell’ambito di un processo KYC continuativo."
+        },
+        {
+            "toc": "Solleciti e promemoria",
+            "title": "Dia seguito a documenti incompleti o in scadenza",
+            "body": "Carat Logic KYC supporta promemoria per moduli incompleti e documenti in scadenza. Se mancano informazioni o un documento specifico, il team può richiedere i dati aggiuntivi necessari per proseguire la verifica."
+        },
+        {
+            "toc": "Verifica prima dell’esito",
+            "title": "Verifichi i documenti prima di registrare un esito",
+            "body": "Esamini informazioni e documenti inviati nell’ambito del processo KYC. Il team può controllare che gli elementi richiesti siano presenti e leggibili, quindi chiedere una sostituzione o ulteriori informazioni se necessario. Il caricamento di un documento o un promemoria non costituiscono di per sé una verifica del documento: la responsabilità dell’esame resta del Suo team.",
+            "example": {
+                "label": "Esempio:",
+                "text": "Durante l’onboarding di un fornitore, il team potrebbe richiedere una licenza commerciale e registrarne la data di scadenza. Se il modulo è incompleto o la licenza sta per scadere, un promemoria può sollecitare un seguito. Il team esamina ogni documento aggiornato prima di registrare l’esito KYC."
+            }
+        }
+    ],
+    "faq": [
+        [
+            "Quali documenti possono caricare i contatti tramite Carat Logic KYC?",
+            "Può aggiungere ai moduli KYC campi per il caricamento di documenti. Ad esempio visure camerali, licenze commerciali e prove di residenza, a seconda del Suo processo."
+        ],
+        [
+            "Posso rendere un documento obbligatorio o facoltativo?",
+            "Sì. Può configurare i campi documento del modulo come obbligatori o facoltativi."
+        ],
+        [
+            "Carat Logic KYC può tenere traccia delle scadenze dei documenti?",
+            "Sì. È possibile registrare le date di scadenza dei documenti inviati, aiutando il team a capire quando potrebbe essere necessario un seguito."
+        ],
+        [
+            "Carat Logic KYC ricorda al team i moduli incompleti o i documenti in scadenza?",
+            "Carat Logic KYC supporta promemoria per moduli incompleti e documenti in scadenza."
+        ],
+        [
+            "Caricare un documento equivale a verificarlo automaticamente?",
+            "No. Il caricamento raccoglie il documento per l’esame. Il Suo team lo esamina e decide se servono ulteriori informazioni o una sostituzione."
+        ]
+    ],
+    "ctaTitle": "Scopra come Carat Logic KYC supporta la raccolta e la verifica dei documenti"
+}

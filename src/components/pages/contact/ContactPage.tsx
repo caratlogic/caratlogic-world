@@ -3,24 +3,35 @@
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState, type CSSProperties, type FormEvent } from "react";
+import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, StaggerItem } from "@/components/landing/motion";
 import "./contact.css";
 
 type Mode = "demo" | "query";
 type Interest = "inv" | "kyc";
 
-const TABS: [Mode, string][] = [
-    ["demo", "Book a demo"],
-    ["query", "Send a query"],
+const TABS: Mode[] = ["demo", "query"];
+/** [key, value sent to /api/contact]; the visible label is contact.interests.<key>. */
+const INTERESTS: [Interest, string][] = [
+    ["inv", "Inventory"],
+    ["kyc", "KYC"],
 ];
-const INTERESTS: [Interest, string, string][] = [
-    ["inv", "Inventory", "Inventory"],
-    ["kyc", "KYC", "KYC"],
-];
+/*
+ * Select options: the English value is what /api/contact receives (kept stable for the team's emails);
+ * the visible label is the translated entry at the same index in contact.options.*.
+ */
 const BUSINESS_TYPES = ["Diamond dealer", "Gemstone trader", "Wholesaler", "Manufacturer", "Jewellery business", "Other"];
 const TEAM_SIZES = ["1 user", "2–3 users", "4–5 users", "More than 5 users"];
 const TOPICS = ["General question", "Pricing and packages", "Inventory", "KYC", "Integrations", "Support"];
-const BULLETS = ["A walkthrough focused on what you trade", "Inventory, KYC or both", "Help choosing the right package"];
+
+/** English error texts returned by /api/contact → their translated message key (contact.errors.*). */
+const API_ERRORS: Record<string, "invalid" | "nameEmail" | "email" | "nameEmailMessage" | "failed"> = {
+    "Invalid request.": "invalid",
+    "Name and email are required.": "nameEmail",
+    "Please enter a valid email address.": "email",
+    "Name, email, and message are required.": "nameEmailMessage",
+    "Failed to send message. Please try again later.": "failed",
+};
 
 const modeFromParam = (tab: string | null): Mode => (tab === "query" ? "query" : "demo");
 
@@ -48,6 +59,11 @@ const linkIcon: CSSProperties = { flex: "none", width: 46, height: 46, borderRad
 
 export function ContactPage() {
     const reduce = useReducedMotion();
+    const tr = useTranslations("contact");
+    const bullets = tr.raw("bullets") as string[];
+    const businessTypeLabels = tr.raw("options.businessTypes") as string[];
+    const teamSizeLabels = tr.raw("options.teamSizes") as string[];
+    const topicLabels = tr.raw("options.topics") as string[];
     const router = useRouter();
     const pathname = usePathname();
     const searchParams = useSearchParams();
@@ -92,7 +108,7 @@ export function ContactPage() {
         router.replace(`${pathname}?${params.toString()}`, { scroll: false });
     };
 
-    const which = ints.inv && ints.kyc ? "Inventory and KYC" : ints.kyc ? "KYC" : "Inventory";
+    const which = tr(ints.inv && ints.kyc ? "sent.which.both" : ints.kyc ? "sent.which.kyc" : "sent.which.inv");
 
     const submit = async (e: FormEvent<HTMLFormElement>) => {
         e.preventDefault();
@@ -106,7 +122,7 @@ export function ContactPage() {
                   ...base,
                   type: "demo",
                   inquiryType: "Demo request",
-                  interests: INTERESTS.filter(([k]) => ints[k]).map(([, , label]) => label),
+                  interests: INTERESTS.filter(([k]) => ints[k]).map(([, value]) => value),
                   businessType: form.businessType,
                   teamSize: form.teamSize,
                   message: form.notes.trim(),
@@ -126,11 +142,16 @@ export function ContactPage() {
                 body: JSON.stringify(payload),
             });
             const data: { error?: string } = await res.json().catch(() => ({}));
-            if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+            if (!res.ok) {
+                const known = data.error ? API_ERRORS[data.error] : undefined;
+                setError(known ? tr(`errors.${known}`) : tr("errors.generic"));
+                setStatus("idle");
+                return;
+            }
             setSentMode(mode);
             setStatus("sent");
-        } catch (err) {
-            setError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
+        } catch {
+            setError(tr("errors.generic"));
             setStatus("idle");
         }
     };
@@ -181,14 +202,14 @@ export function ContactPage() {
                     {/* left */}
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 22, paddingTop: 8 }}>
                         <StaggerItem>
-                            <h1 className="pgc-h1">Contact Us</h1>
+                            <h1 className="pgc-h1">{tr("title")}</h1>
                         </StaggerItem>
                         <StaggerItem>
-                            <p className="pgc-lead">Book a demo to see Carat Logic with your workflows, or send us a question about Inventory, KYC or pricing.</p>
+                            <p className="pgc-lead">{tr("lead")}</p>
                         </StaggerItem>
                         <StaggerItem>
                             <ul style={{ listStyle: "none", margin: "6px 0 0", padding: 0, display: "flex", flexDirection: "column", gap: 12 }}>
-                                {BULLETS.map((b) => (
+                                {bullets.map((b) => (
                                     <li key={b} style={{ display: "flex", alignItems: "center", gap: 10, fontSize: 15, color: "#2b302e" }}>
                                         <span style={{ flex: "none", width: 22, height: 22, borderRadius: 999, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                             <CheckIcon />
@@ -207,7 +228,7 @@ export function ContactPage() {
                                     </svg>
                                 </span>
                                 <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 2 }}>
-                                    <span style={{ fontSize: 13, color: "#6b736f" }}>Email us</span>
+                                    <span style={{ fontSize: 13, color: "#6b736f" }}>{tr("emailUs")}</span>
                                     <span className="pgc-link-value" style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>hello@caratlogic.com</span>
                                 </span>
                                 <ArrowUpRight />
@@ -219,7 +240,7 @@ export function ContactPage() {
                                     </svg>
                                 </span>
                                 <span style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 2 }}>
-                                    <span style={{ fontSize: 13, color: "#6b736f" }}>Call us</span>
+                                    <span style={{ fontSize: 13, color: "#6b736f" }}>{tr("callUs")}</span>
                                     <span className="pgc-link-value" style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>+32 499 71 27 25</span>
                                 </span>
                                 <ArrowUpRight />
@@ -234,8 +255,8 @@ export function ContactPage() {
                                 {status !== "sent" ? (
                                     <motion.div key="form" initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={t}>
                                         {/* tabs */}
-                                        <div role="tablist" aria-label="What can we help with?" style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0,1fr))", gap: 4, padding: 5, borderRadius: 999, background: "#f3f5f4", border: "1px solid #e6e9e8" }}>
-                                            {TABS.map(([key, label]) => {
+                                        <div role="tablist" aria-label={tr("tabsLabel")} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0,1fr))", gap: 4, padding: 5, borderRadius: 999, background: "#f3f5f4", border: "1px solid #e6e9e8" }}>
+                                            {TABS.map((key) => {
                                                 const on = key === mode;
                                                 return (
                                                     <button
@@ -257,7 +278,7 @@ export function ContactPage() {
                                                                 style={{ position: "absolute", inset: 0, borderRadius: 999, background: "#111827", boxShadow: "0 6px 14px rgba(17,24,39,0.18)" }}
                                                             />
                                                         )}
-                                                        <span style={{ position: "relative" }}>{label}</span>
+                                                        <span style={{ position: "relative" }}>{tr(`tabs.${key}`)}</span>
                                                     </button>
                                                 );
                                             })}
@@ -272,31 +293,31 @@ export function ContactPage() {
                                         >
                                             <AnimatePresence mode="wait" initial={false}>
                                                 <motion.div key={mode} {...swap} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                                                    <h2 className="pgc-form-title">{isDemo ? "Book a demo" : "Send us a query"}</h2>
+                                                    <h2 className="pgc-form-title">{isDemo ? tr("form.demoTitle") : tr("form.queryTitle")}</h2>
                                                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: "#5f6663" }}>
-                                                        {isDemo ? "Tell us a little about your business and we’ll arrange a walkthrough." : "Ask about features, pricing or support and our team will reply by email."}
+                                                        {isDemo ? tr("form.demoLead") : tr("form.queryLead")}
                                                     </p>
                                                 </motion.div>
                                             </AnimatePresence>
 
                                             <div className="cl-fg">
                                                 <div className="cl-field">
-                                                    <label htmlFor="cf-name">Full name</label>
-                                                    <input id="cf-name" className="cl-in" type="text" required autoComplete="name" placeholder="Your name" value={form.name} onChange={set("name")} />
+                                                    <label htmlFor="cf-name">{tr("fields.name")}</label>
+                                                    <input id="cf-name" className="cl-in" type="text" required autoComplete="name" placeholder={tr("fields.namePlaceholder")} value={form.name} onChange={set("name")} />
                                                 </div>
                                                 <div className="cl-field">
-                                                    <label htmlFor="cf-email">Work email</label>
-                                                    <input id="cf-email" className="cl-in" type="email" required autoComplete="email" placeholder="you@company.com" value={form.email} onChange={set("email")} />
+                                                    <label htmlFor="cf-email">{tr("fields.email")}</label>
+                                                    <input id="cf-email" className="cl-in" type="email" required autoComplete="email" placeholder={tr("fields.emailPlaceholder")} value={form.email} onChange={set("email")} />
                                                 </div>
                                                 <div className="cl-field">
-                                                    <label htmlFor="cf-company">Company</label>
-                                                    <input id="cf-company" className="cl-in" type="text" autoComplete="organization" placeholder="Company name" value={form.company} onChange={set("company")} />
+                                                    <label htmlFor="cf-company">{tr("fields.company")}</label>
+                                                    <input id="cf-company" className="cl-in" type="text" autoComplete="organization" placeholder={tr("fields.companyPlaceholder")} value={form.company} onChange={set("company")} />
                                                 </div>
                                                 <div className="cl-field">
                                                     <label htmlFor="cf-phone">
-                                                        Phone <span style={muted}>(optional)</span>
+                                                        {tr("fields.phone")} <span style={muted}>{tr("fields.optional")}</span>
                                                     </label>
-                                                    <input id="cf-phone" className="cl-in" type="tel" autoComplete="tel" placeholder="+32 ..." value={form.phone} onChange={set("phone")} />
+                                                    <input id="cf-phone" className="cl-in" type="tel" autoComplete="tel" placeholder={tr("fields.phonePlaceholder")} value={form.phone} onChange={set("phone")} />
                                                 </div>
                                             </div>
 
@@ -305,9 +326,9 @@ export function ContactPage() {
                                                     <motion.div key="demo-fields" {...fieldsSwap}>
                                                         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                                                             <fieldset style={{ border: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 10 }}>
-                                                                <legend style={{ padding: 0, margin: "0 0 10px", fontSize: 14, fontWeight: 600, color: "#1d2320" }}>I’m interested in</legend>
+                                                                <legend style={{ padding: 0, margin: "0 0 10px", fontSize: 14, fontWeight: 600, color: "#1d2320" }}>{tr("fields.interested")}</legend>
                                                                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                                                                    {INTERESTS.map(([key, label]) => {
+                                                                    {INTERESTS.map(([key]) => {
                                                                         const on = ints[key];
                                                                         return (
                                                                             <button
@@ -350,7 +371,7 @@ export function ContactPage() {
                                                                                 >
                                                                                     ✓
                                                                                 </span>
-                                                                                {label}
+                                                                                {tr(`interests.${key}`)}
                                                                             </button>
                                                                         );
                                                                     })}
@@ -358,30 +379,34 @@ export function ContactPage() {
                                                             </fieldset>
                                                             <div className="cl-fg">
                                                                 <div className="cl-field">
-                                                                    <label htmlFor="cf-type">Business type</label>
+                                                                    <label htmlFor="cf-type">{tr("fields.businessType")}</label>
                                                                     <select id="cf-type" className="cl-in" value={form.businessType} onChange={set("businessType")}>
-                                                                        {BUSINESS_TYPES.map((o) => (
-                                                                            <option key={o}>{o}</option>
+                                                                        {BUSINESS_TYPES.map((o, i) => (
+                                                                            <option key={o} value={o}>
+                                                                                {businessTypeLabels[i] ?? o}
+                                                                            </option>
                                                                         ))}
                                                                     </select>
                                                                 </div>
                                                                 <div className="cl-field">
-                                                                    <label htmlFor="cf-users">Team size</label>
+                                                                    <label htmlFor="cf-users">{tr("fields.teamSize")}</label>
                                                                     <select id="cf-users" className="cl-in" value={form.teamSize} onChange={set("teamSize")}>
-                                                                        {TEAM_SIZES.map((o) => (
-                                                                            <option key={o}>{o}</option>
+                                                                        {TEAM_SIZES.map((o, i) => (
+                                                                            <option key={o} value={o}>
+                                                                                {teamSizeLabels[i] ?? o}
+                                                                            </option>
                                                                         ))}
                                                                     </select>
                                                                 </div>
                                                             </div>
                                                             <div className="cl-field">
                                                                 <label htmlFor="cf-notes">
-                                                                    What would you like to see? <span style={muted}>(optional)</span>
+                                                                    {tr("fields.notes")} <span style={muted}>{tr("fields.optional")}</span>
                                                                 </label>
                                                                 <textarea
                                                                     id="cf-notes"
                                                                     className="cl-in"
-                                                                    placeholder="Tell us about your stock, memos, KYC process or anything you’d like the demo to cover"
+                                                                    placeholder={tr("fields.notesPlaceholder")}
                                                                     value={form.notes}
                                                                     onChange={set("notes")}
                                                                 ></textarea>
@@ -392,16 +417,18 @@ export function ContactPage() {
                                                     <motion.div key="query-fields" {...fieldsSwap}>
                                                         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                                                             <div className="cl-field">
-                                                                <label htmlFor="cf-topic">Topic</label>
+                                                                <label htmlFor="cf-topic">{tr("fields.topic")}</label>
                                                                 <select id="cf-topic" className="cl-in" value={form.topic} onChange={set("topic")}>
-                                                                    {TOPICS.map((o) => (
-                                                                        <option key={o}>{o}</option>
+                                                                    {TOPICS.map((o, i) => (
+                                                                        <option key={o} value={o}>
+                                                                            {topicLabels[i] ?? o}
+                                                                        </option>
                                                                     ))}
                                                                 </select>
                                                             </div>
                                                             <div className="cl-field">
-                                                                <label htmlFor="cf-msg">Your message</label>
-                                                                <textarea id="cf-msg" className="cl-in" required placeholder="How can we help?" style={{ minHeight: 160 }} value={form.message} onChange={set("message")}></textarea>
+                                                                <label htmlFor="cf-msg">{tr("fields.message")}</label>
+                                                                <textarea id="cf-msg" className="cl-in" required placeholder={tr("fields.messagePlaceholder")} style={{ minHeight: 160 }} value={form.message} onChange={set("message")}></textarea>
                                                             </div>
                                                         </div>
                                                     </motion.div>
@@ -425,9 +452,9 @@ export function ContactPage() {
                                             </AnimatePresence>
 
                                             <div className="pgc-actions" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16, marginTop: 4 }}>
-                                                <span style={{ fontSize: 12.5, lineHeight: 1.5, color: "#6b736f", maxWidth: 320 }}>We’ll only use your details to respond to your request.</span>
+                                                <span style={{ fontSize: 12.5, lineHeight: 1.5, color: "#6b736f", maxWidth: 320 }}>{tr("privacy")}</span>
                                                 <button type="submit" className="cl-btn" disabled={sending} aria-busy={sending} style={submitStyle}>
-                                                    <span>{sending ? "Sending…" : isDemo ? "Request a demo" : "Send message"}</span>
+                                                    <span>{sending ? tr("submit.sending") : isDemo ? tr("submit.demo") : tr("submit.query")}</span>
                                                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                                         <motion.svg
                                                             width="16"
@@ -470,10 +497,10 @@ export function ContactPage() {
                                             <CheckIcon size={32} width={2.6} />
                                         </motion.span>
                                         <h2 style={{ margin: "8px 0 0", fontSize: 28, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>
-                                            {sentMode === "demo" ? "Thanks — your demo request is in." : "Thanks — we’ve got your message."}
+                                            {sentMode === "demo" ? tr("sent.demoTitle") : tr("sent.queryTitle")}
                                         </h2>
                                         <p style={{ margin: 0, maxWidth: 380, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>
-                                            {sentMode === "demo" ? `We’ll contact you to schedule your ${which} demo.` : "Our team will reply to your email as soon as possible."}
+                                            {sentMode === "demo" ? tr("sent.demoText", { which }) : tr("sent.queryText")}
                                         </p>
                                         <button
                                             type="button"
@@ -481,7 +508,7 @@ export function ContactPage() {
                                             onClick={reset}
                                             style={{ marginTop: 8, minHeight: 46, padding: "10px 20px", borderRadius: 999, border: "1px solid #dfe5e1", background: "#ffffff", font: "inherit", fontSize: 15, fontWeight: 600, color: "#111827", cursor: "pointer" }}
                                         >
-                                            Send another request
+                                            {tr("sent.another")}
                                         </button>
                                     </motion.div>
                                 )}

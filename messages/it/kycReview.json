@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "title": "Verifica KYC e monitoraggio dello stato | Carat Logic",
+        "description": "Veda a che punto è ogni invio KYC, esamini le informazioni e i documenti forniti e dia seguito quando manca qualcosa. Carat Logic KYC aiuta le aziende di gioielleria, diamanti e gemme a gestire l’onboarding di clienti, fornitori, broker e partner."
+    },
+    "title": "Verifichi gli invii KYC e ne monitori lo stato",
+    "intro": "Veda a che punto è ogni invio KYC, esamini le informazioni e i documenti forniti e dia seguito quando manca qualcosa. Carat Logic KYC aiuta le aziende di gioielleria, diamanti e gemme a gestire l’onboarding di clienti, fornitori, broker e partner.",
+    "sections": [
+        {
+            "toc": "Stato degli invii",
+            "title": "Veda lo stato di ogni invio",
+            "body": "Segua l’avanzamento KYC attraverso stati come In corso, Inviato, In verifica, Approvato, Respinto e Scaduto. Il team vede quali invii richiedono attenzione e quali hanno già ricevuto una decisione."
+        },
+        {
+            "toc": "Verifica di informazioni e documenti",
+            "title": "Esamini informazioni e documenti",
+            "body": "Quando un contatto invia un modulo KYC, il team può esaminare le informazioni inviate e i documenti a supporto. Registri l’esito della verifica ed eventuali note di seguito insieme all’invio, così il passo successivo è chiaro."
+        },
+        {
+            "toc": "Richiesta di informazioni mancanti",
+            "title": "Richieda le informazioni mancanti",
+            "body": "Se un invio è incompleto o richiede chiarimenti, chieda al contatto l’informazione o il documento specifico necessario. Il contatto ha così un passo successivo chiaro e il team può riprendere la verifica all’arrivo della risposta."
+        },
+        {
+            "toc": "Aggiornamenti via e-mail",
+            "title": "Aggiornamenti via e-mail coerenti",
+            "body": "Usi i modelli e-mail KYC per le fasi principali, tra cui inviti, aggiornamenti sull’invio, richieste di informazioni aggiuntive e decisioni. I modelli possono essere modificati e visualizzati in anteprima, così i messaggi riflettono il Suo stile di comunicazione."
+        },
+        {
+            "toc": "Decide il Suo team",
+            "title": "La decisione resta al Suo team",
+            "body": "Carat Logic KYC organizza invii, aggiornamenti di stato e solleciti. Il team esamina le informazioni e registra l’esito; l’invio di un modulo non approva automaticamente un’azienda."
+        }
+    ],
+    "faq": [
+        [
+            "Quali stati KYC può monitorare il mio team?",
+            "Gli stati includono In corso, Inviato, In verifica, Approvato, Respinto e Scaduto."
+        ],
+        [
+            "Possiamo richiedere altre informazioni dopo aver esaminato un invio?",
+            "Sì. Il team può chiedere al contatto specifiche informazioni o documenti mancanti e riprendere la verifica dopo la risposta."
+        ],
+        [
+            "I contatti possono ricevere aggiornamenti via e-mail sul proprio invio KYC?",
+            "Carat Logic KYC include modelli e-mail per inviti, aggiornamenti sull’invio, richieste di informazioni aggiuntive e decisioni. Il contenuto dei messaggi può essere modificato e visualizzato in anteprima."
+        ],
+        [
+            "Carat Logic KYC approva automaticamente un invio?",
+            "No. Il Suo team esamina le informazioni inviate e registra l’esito KYC."
+        ]
+    ],
+    "ctaTitle": "Scopra come Carat Logic KYC supporta la verifica e i solleciti"
+}

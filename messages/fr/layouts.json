@@ -1,0 +1,99 @@
+{
+    "meta": {
+        "title": "Gestion des compositions pour bijoux, diamants et pierres précieuses | Carat Logic",
+        "description": "Assemblez les pierres de votre inventaire en collier, bracelet, paire de boucles d’oreilles ou sélection pour un client. Carat Logic affiche chaque composition avec son image, ses pierres et sa valeur totale, et vous permet de la partager en un clic."
+    },
+    "doc": {
+        "key": "layouts",
+        "title": "Gestion des compositions pour bijoux, diamants et pierres précieuses",
+        "intro": "Assemblez les pierres de votre inventaire en collier, bracelet, paire de boucles d’oreilles ou sélection pour un client. Carat Logic affiche chaque composition (layout) avec son image, ses pierres et sa valeur totale, et vous permet de la partager avec qui vous voulez en un clic.",
+        "video": "layouts",
+        "sections": [
+            {
+                "id": "collections",
+                "toc": "Vos collections en un coup d’œil",
+                "title": "Toutes vos collections en un coup d’œil",
+                "paragraphs": [
+                    "Chaque composition apparaît sous forme de fiche avec son image, son nom et ses informations clés : nombre de pierres, poids total en carats et valeur. Passez en vue liste en un clic pour parcourir rapidement de nombreuses compositions."
+                ]
+            },
+            {
+                "id": "build",
+                "toc": "Créer une composition",
+                "title": "Créez une composition à partir de votre inventaire",
+                "paragraphs": [
+                    "Nommez la composition, décrivez-la et ajoutez une image de la pièce. Ajoutez ensuite des diamants et des pierres précieuses directement depuis votre inventaire, sans ressaisir les caractéristiques des pierres.",
+                    "Le récapitulatif additionne les pierres, le poids en carats et la valeur au fil de la création : vous connaissez la valeur de la pièce avant de la montrer à qui que ce soit."
+                ]
+            },
+            {
+                "id": "reuse",
+                "toc": "Une pierre, plusieurs compositions",
+                "title": "Une pierre, plusieurs compositions",
+                "paragraphs": [
+                    "Les compositions ne bloquent jamais votre inventaire. Une même pierre peut figurer simultanément dans une composition de collier, de bracelet et de boucles d’oreilles : vous pouvez ainsi proposer à un client plusieurs idées construites à partir des pierres dont vous disposez déjà."
+                ],
+                "callout": "Par exemple, une émeraude en stock peut apparaître dans une composition de collier, de bracelet et de boucles d’oreilles, tout en restant en stock."
+            },
+            {
+                "id": "details",
+                "toc": "La pièce et chacune de ses pierres",
+                "title": "Visualisez la pièce et chacune de ses pierres",
+                "paragraphs": [
+                    "Ouvrez une composition pour voir la pièce elle-même, avec ses caractéristiques et sa valeur totale. En dessous, chaque pierre est listée avec ses propres détails, pour que l’équipe puisse répondre immédiatement aux questions du client."
+                ]
+            },
+            {
+                "id": "qr",
+                "toc": "Codes QR imprimables",
+                "title": "Imprimez un code QR pour chaque composition",
+                "paragraphs": [
+                    "Faites défiler une composition pour trouver son code QR imprimable. Il suffit de le scanner pour ouvrir la composition."
+                ]
+            },
+            {
+                "id": "share",
+                "toc": "Partage en un clic",
+                "title": "Partagez une composition en un clic",
+                "paragraphs": [
+                    "Partagez une composition par lien, sur WhatsApp ou via d’autres applications de votre appareil, directement depuis l’écran de la composition."
+                ]
+            },
+            {
+                "id": "public",
+                "toc": "Une vue publique pour vos clients",
+                "title": "Une vue publique pour vos destinataires",
+                "paragraphs": [
+                    "Les personnes avec qui vous partagez une composition accèdent à une vue publique épurée, avec l’image de la pièce et chacune des pierres qui la composent. Aucun compte Carat Logic n’est nécessaire pour la consulter."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Exemple de processus",
+            "title": "De l’inventaire à la présentation client",
+            "text": "Un client souhaite découvrir des idées de bijoux en émeraude. L’équipe crée une composition de collier et une composition de bracelet à partir d’émeraudes déjà en stock, en utilisant certaines pierres dans les deux. Chaque composition affiche son poids total en carats et sa valeur. L’équipe partage les deux compositions avec le client sur WhatsApp, et celui-ci ouvre la vue publique pour découvrir chaque pièce et chacune de ses pierres."
+        },
+        "faq": [
+            [
+                "Qu’est-ce qu’une composition dans Carat Logic ?",
+                "Une composition (layout) est un ensemble de pierres de votre inventaire, assemblées sous forme de pièce ou de sélection : un collier, un bracelet, une paire de boucles d’oreilles ou un assortiment choisi pour un client."
+            ],
+            [
+                "Ajouter une pierre à une composition la bloque-t-il dans l’inventaire ?",
+                "Non. Les compositions ne bloquent jamais votre inventaire : une même pierre peut être utilisée dans plusieurs compositions à la fois."
+            ],
+            [
+                "Qu’affiche une composition ?",
+                "Chaque composition affiche son image, ses caractéristiques et sa valeur totale, et liste chacune de ses pierres avec leurs détails."
+            ],
+            [
+                "Comment partager une composition avec un client ?",
+                "Partagez-la par lien, sur WhatsApp ou via d’autres applications de votre appareil. Le client accède à une vue publique avec l’image et toutes les pierres de la composition."
+            ],
+            [
+                "Puis-je imprimer une composition ?",
+                "Chaque composition dispose d’un code QR imprimable qui ouvre la composition lorsqu’il est scanné."
+            ]
+        ]
+    }
+}

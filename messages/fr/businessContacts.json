@@ -1,0 +1,106 @@
+{
+    "meta": {
+        "title": "Contacts professionnels, partenaires et stock partagé | Carat Logic",
+        "description": "Centralisez les fiches de vos clients, fournisseurs, courtiers et partenaires, divisez et fusionnez des pierres sans perdre un carat, et suivez les pierres détenues en copropriété avec vos partenaires, y compris la part et l’apport en capital de chacun."
+    },
+    "doc": {
+        "key": "contacts",
+        "title": "Gérez vos contacts professionnels, partenaires et stock partagé",
+        "intro": "Centralisez les fiches de vos clients, fournisseurs, courtiers et partenaires, divisez et fusionnez des pierres sans perdre un carat, et suivez les pierres détenues en copropriété avec vos partenaires, y compris la part et l’apport en capital de chacun.",
+        "video": "splitMerge",
+        "sections": [
+            {
+                "id": "records",
+                "toc": "Fiches professionnelles",
+                "title": "Centralisez vos fiches professionnelles",
+                "paragraphs": [
+                    "Carat Logic offre à votre équipe un espace central pour vos contacts professionnels. Organisez les fiches par type de contact et conservez les informations de la société avec le nom et les coordonnées de votre interlocuteur. Ajoutez les données commerciales utiles et le statut KYC pour que votre équipe comprenne chaque relation."
+                ]
+            },
+            {
+                "id": "split",
+                "toc": "Diviser des pierres",
+                "title": "Divisez n’importe quel diamant ou pierre précieuse",
+                "paragraphs": [
+                    "Divisez une pierre ou un lot en autant de parties que nécessaire, pour les diamants comme pour les pierres précieuses. Attribuez à chaque partie son propre identifiant de stock, son poids en carats, son coût et son prix de vente.",
+                    "Chaque partie est contrôlée par rapport à l’original : rien ne se perd. À la validation, chaque partie apparaît dans l’inventaire comme une fiche de stock distincte."
+                ],
+                "callout": "Par exemple, divisez un lot de 12 ct en une partie de 5 ct pour un acheteur et une partie de 7 ct pour un autre, chacune avec son propre prix : le total des carats correspond toujours à l’original."
+            },
+            {
+                "id": "merge",
+                "toc": "Fusionner des pierres",
+                "title": "Fusionnez des pierres en une seule",
+                "paragraphs": [
+                    "La fusion fonctionne en sens inverse. Sélectionnez les pierres ou lots à regrouper, attribuez un nouvel identifiant de stock et le prix par carat, puis vérifiez le récapitulatif financier avant de valider."
+                ]
+            },
+            {
+                "id": "history",
+                "toc": "Historique des divisions et fusions",
+                "title": "Chaque division et fusion est enregistrée",
+                "paragraphs": [
+                    "Chaque division et fusion est consignée dans l’historique, avec la pierre d’origine, les nouvelles pièces et les carats restants : l’équipe peut toujours retracer la provenance d’une pierre."
+                ]
+            },
+            {
+                "id": "shared",
+                "toc": "Gestion des partenaires",
+                "title": "Gérez les pierres partagées avec vos partenaires",
+                "paragraphs": [
+                    "La gestion des partenaires (Partner Management) concerne les pierres que vous détenez en copropriété. Ajoutez les partenaires à une pierre et son coût total est repris automatiquement. Définissez ensuite la part et l’apport en capital de chaque partenaire : la répartition se met à jour en direct, entre ce que vos partenaires apportent et ce qui vous revient.",
+                    "Enregistrez, et la page partenaires de la pierre affiche une vue complète : le coût total, la part de chaque partenaire et son apport."
+                ]
+            },
+            {
+                "id": "analytics",
+                "toc": "Analyses partenaires",
+                "title": "Une vue d’ensemble grâce aux analyses partenaires",
+                "paragraphs": [
+                    "Le tableau de bord d’analyses partenaires (Partner Analytics) présente votre inventaire partenaire total, le capital apporté par la société et par les partenaires, ainsi que l’exposition de chaque partenaire. Il montre aussi la répartition de la valeur par variété, origine et concentration."
+                ]
+            },
+            {
+                "id": "locations",
+                "toc": "Emplacements du stock partenaire",
+                "title": "Sachez où se trouve le stock partenaire",
+                "paragraphs": [
+                    "Organisez vos emplacements de stock en coffres, coffres partenaires ou salons. Les fiches d’entrepôt peuvent indiquer la société, l’emplacement, la personne de contact et le statut, afin que votre équipe sache où se trouve le stock et à qui il est rattaché. Gardez le stock en copropriété en vue, à côté de la relation partenaire concernée."
+                ]
+            },
+            {
+                "id": "exhibitions",
+                "toc": "Salons",
+                "title": "Préparez vos salons professionnels",
+                "paragraphs": [
+                    "Créez des fiches de salon avec un nom, un statut, un lieu, des dates, des catégories et le stock total. Personnalisez les colonnes de la liste des salons pour faciliter la consultation des informations dont votre équipe a besoin."
+                ]
+            }
+        ],
+        "faq": [
+            [
+                "Quels contacts professionnels puis-je gérer dans Carat Logic ?",
+                "Vous pouvez organiser les fiches de vos clients, fournisseurs, courtiers et partenaires, avec les informations de la société et de la personne de contact."
+            ],
+            [
+                "Puis-je diviser une pierre ou un lot en plusieurs pièces ?",
+                "Oui. Divisez n’importe quel diamant ou pierre précieuse en autant de parties que nécessaire, chacune avec son propre identifiant de stock, poids en carats, coût et prix de vente. Les parties sont contrôlées par rapport à l’original afin qu’aucun carat ne se perde."
+            ],
+            [
+                "Puis-je fusionner des pierres en une seule fiche ?",
+                "Oui. Sélectionnez les pierres à regrouper, attribuez un nouvel identifiant de stock et le prix par carat, et vérifiez le récapitulatif financier avant de valider."
+            ],
+            [
+                "Existe-t-il un historique des divisions et fusions ?",
+                "Oui. Chaque division et fusion est consignée avec la pierre d’origine, les nouvelles pièces et les carats restants."
+            ],
+            [
+                "Comment Carat Logic gère-t-il les pierres détenues en copropriété avec des partenaires ?",
+                "Ajoutez des partenaires à une pierre et définissez la part et l’apport en capital de chacun. La page partenaires de la pierre affiche le coût total et la part de chaque partenaire, et le tableau de bord d’analyses partenaires montre l’exposition de chaque partenaire sur l’ensemble de votre inventaire."
+            ]
+        ],
+        "cta": {
+            "title": "Découvrez comment Carat Logic peut soutenir vos opérations"
+        }
+    }
+}
