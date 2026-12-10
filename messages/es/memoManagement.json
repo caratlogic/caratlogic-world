@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Gestión de memos para empresas de diamantes y gemas | Carat Logic",
+        "description": "Controle las piedras enviadas a clientes en consignación, las recibidas de proveedores a prueba y las reservadas para un cliente, desde que se mueven hasta que vuelven o se convierten en una venta."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Gestión de memos",
+        "intro": "No todas las piedras que salen de su caja fuerte se venden. Carat Logic controla las piedras enviadas a clientes en consignación, las recibidas de proveedores a prueba y las reservadas para un cliente, desde que se mueven hasta que vuelven o se convierten en una venta.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Memo de salida",
+                "title": "Envíe piedras en consignación",
+                "paragraphs": [
+                    "Elija el cliente, fije la fecha de devolución y cualquier descuento, y añada las piedras que envía. Puede añadir una piedra entera o solo parte de un lote, con precio por quilate.",
+                    "Antes de enviar nada, ve qué piedras ya están fuera en memo. Cada artículo queda marcado como no devuelto hasta que vuelve."
+                ],
+                "callout": "Por ejemplo, envíe un solo diamante y 12 quilates de un lote de zafiros en el mismo memo. El lote sigue en su inventario con los quilates restantes."
+            },
+            {
+                "id": "returns",
+                "toc": "Devoluciones de memo",
+                "title": "Devuelva un memo total o parcialmente",
+                "paragraphs": [
+                    "Reincorpore un memo completo al inventario en un solo paso, o introduzca los quilates y piezas que vuelven y deje que el memo controle lo que sigue fuera.",
+                    "Cada devolución queda registrada, así que siempre puede ver qué salió, qué volvió y cuándo."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "De memo a factura",
+                "title": "Convierta las piedras aprobadas en una factura",
+                "paragraphs": [
+                    "Cuando un cliente decide quedarse con piedras, convierta los artículos aprobados directamente en una factura con un clic. Las piedras, los precios y el cliente se trasladan, así que nada se escribe dos veces."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Memo de entrada",
+                "title": "Reciba piedras de proveedores a prueba",
+                "paragraphs": [
+                    "Registre las piedras que un proveedor le envía a prueba, con la fecha límite de devolución, las condiciones de pago y los archivos que envíe. La página del memo reúne el total, el vencimiento y sus archivos.",
+                    "La mercancía que no se queda vuelve al proveedor de la misma forma, así su propio stock y el stock a prueba nunca se mezclan."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Reserva",
+                "title": "Reserve piedras para un cliente",
+                "paragraphs": [
+                    "La reserva aparta gemas y diamantes para un cliente sin moverlos. Fije cuánto dura la reserva; las piedras reservadas están listas para convertirse en una venta cuando el cliente decida."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Resumen de memos",
+                "title": "Vea de un vistazo lo que está fuera en memo",
+                "paragraphs": [
+                    "El panel de negocio muestra su stock en memo y la antigüedad de los memos junto al valor del inventario y las cuentas por cobrar pendientes, para que vea cuánto stock está fuera y desde hace cuánto."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Numeración y exportaciones",
+                "title": "Números de memo y exportaciones en su formato",
+                "paragraphs": [
+                    "Defina su propio formato de numeración de memos, con marcadores para el año, el mes y el número correlativo. Al exportar un memo a Excel, la hoja contiene solo las columnas que eligió, así los datos internos como los precios de coste se quedan en Carat Logic."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Ejemplo",
+            "title": "Del memo de salida a la factura",
+            "text": "Un comerciante envía en consignación seis diamantes y parte de un lote de zafiros a un joyero, con devolución en dos semanas. El joyero se queda con dos diamantes y devuelve el resto. El comerciante registra la devolución parcial, convierte los dos diamantes aprobados en una factura con un clic y el memo ya no muestra nada pendiente."
+        },
+        "faq": [
+            [
+                "¿Qué es la gestión de memos en Carat Logic?",
+                "Controla las piedras que se mueven sin venderse: Memo de salida para las piedras enviadas a clientes en consignación, Memo de entrada para las recibidas de proveedores a prueba, y Reserva para las piedras apartadas para un cliente."
+            ],
+            [
+                "¿Puedo enviar parte de un lote en memo?",
+                "Sí. Añada solo parte de un lote a un memo, con precio por quilate. El resto del lote sigue en su inventario."
+            ],
+            [
+                "¿Puede un cliente devolver solo algunas piedras?",
+                "Sí. Introduzca los quilates y piezas que vuelven, y el memo controla lo que sigue fuera. Cada devolución queda registrada."
+            ],
+            [
+                "¿Puedo convertir un memo en una factura?",
+                "Sí. Las piedras aprobadas de un memo se pueden convertir directamente en una factura con un clic."
+            ],
+            [
+                "¿Cómo controlo las piedras que recibí de un proveedor a prueba?",
+                "Regístrelas como Memo de entrada, con la fecha límite de devolución, las condiciones de pago y los archivos del proveedor. Las piedras que devuelve vuelven al proveedor de la misma forma."
+            ]
+        ]
+    }
+}

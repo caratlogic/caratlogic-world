@@ -13,6 +13,7 @@ export const NAMESPACES = [
     "businessContacts",
     "manufacturing",
     "layouts",
+    "memoManagement",
     "customisations",
     "kycForms",
     "kycOnboarding",

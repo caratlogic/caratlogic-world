@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Memo-Verwaltung für Diamant- und Edelsteinhändler | Carat Logic",
+        "description": "Verfolgen Sie Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment, in dem sie bewegt werden, bis sie zurückkommen oder verkauft sind."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Memo-Verwaltung",
+        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. Carat Logic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment, in dem sie bewegt werden, bis sie zurückkommen oder verkauft sind.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Memo aus",
+                "title": "Steine in Kommission geben",
+                "paragraphs": [
+                    "Wählen Sie den Kunden, legen Sie das Rückgabedatum und einen eventuellen Rabatt fest und fügen Sie die Steine hinzu, die Sie versenden. Sie können einen ganzen Stein oder nur einen Teil einer Partie hinzufügen, mit Preis pro Karat.",
+                    "Bevor Sie etwas versenden, sehen Sie, welche Steine bereits in Kommission sind. Jede Position bleibt als nicht zurückgegeben markiert, bis sie zurückkommt."
+                ],
+                "callout": "Geben Sie zum Beispiel einen einzelnen Diamanten und 12 Karat aus einer Saphirpartie auf demselben Memo in Kommission. Die Partie bleibt mit den restlichen Karat in Ihrem Bestand."
+            },
+            {
+                "id": "returns",
+                "toc": "Memo-Rückgaben",
+                "title": "Memo ganz oder teilweise zurücknehmen",
+                "paragraphs": [
+                    "Buchen Sie ein ganzes Memo in einem Schritt zurück in den Bestand, oder geben Sie die zurückkommenden Karat und Stückzahlen ein und lassen Sie das Memo verfolgen, was noch draußen ist.",
+                    "Jede Rückgabe wird protokolliert, sodass Sie jederzeit sehen, was hinausging, was zurückkam und wann."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "Vom Memo zur Rechnung",
+                "title": "Angenommene Steine in eine Rechnung umwandeln",
+                "paragraphs": [
+                    "Wenn ein Kunde Steine behalten möchte, wandeln Sie die angenommenen Positionen mit einem Klick direkt in eine Rechnung um. Steine, Preise und Kunde werden übernommen – nichts wird doppelt eingegeben."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Memo ein",
+                "title": "Steine von Lieferanten zur Ansicht erhalten",
+                "paragraphs": [
+                    "Erfassen Sie Steine, die Ihnen ein Lieferant zur Ansicht sendet, mit Rückgabefrist, Zahlungsbedingungen und allen mitgeschickten Dateien. Die Memo-Seite hält Gesamtwert, Fälligkeitsdatum und Ihre Uploads zusammen.",
+                    "Ware, die Sie nicht behalten, geht auf demselben Weg an den Lieferanten zurück, sodass Ihr eigener Bestand und Ware zur Ansicht nie vermischt werden."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Reservierung",
+                "title": "Steine für einen Kunden reservieren",
+                "paragraphs": [
+                    "Mit der Reservierung halten Sie Edelsteine und Diamanten für einen Kunden zurück, ohne sie zu bewegen. Legen Sie fest, wie lange die Reservierung gilt; die reservierten Steine lassen sich in einen Verkauf umwandeln, sobald der Kunde sich entscheidet."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Memo-Übersicht",
+                "title": "Auf einen Blick sehen, was in Kommission ist",
+                "paragraphs": [
+                    "Das Business-Dashboard zeigt Ihren Bestand in Kommission und das Memo-Alter neben Bestandswert und offenen Forderungen, sodass Sie sehen, wie viel Ware draußen ist und wie lange schon."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Nummerierung und Exporte",
+                "title": "Memo-Nummern und Exporte in Ihrem Format",
+                "paragraphs": [
+                    "Legen Sie Ihr eigenes Nummernformat für Memos fest, mit Platzhaltern für Jahr, Monat und laufende Nummer. Wenn Sie ein Memo nach Excel exportieren, enthält die Tabelle nur die gewählten Spalten, sodass interne Angaben wie Einkaufspreise in Carat Logic bleiben."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Beispiel",
+            "title": "Vom Memo aus zur Rechnung",
+            "text": "Ein Händler gibt einem Juwelier sechs Diamanten und einen Teil einer Saphirpartie in Kommission, mit einer Rückgabefrist von zwei Wochen. Der Juwelier behält zwei Diamanten und gibt den Rest zurück. Der Händler erfasst die Teilrückgabe, wandelt die zwei angenommenen Diamanten mit einem Klick in eine Rechnung um, und das Memo zeigt nichts mehr als offen an."
+        },
+        "faq": [
+            [
+                "Was ist die Memo-Verwaltung in Carat Logic?",
+                "Sie verfolgt Steine, die bewegt werden, ohne verkauft zu sein: Memo aus für Steine, die Sie Kunden in Kommission geben, Memo ein für Steine, die Sie von Lieferanten zur Ansicht erhalten, und Reservierung für Steine, die Sie für einen Kunden zurückhalten."
+            ],
+            [
+                "Kann ich einen Teil einer Partie in Kommission geben?",
+                "Ja. Fügen Sie nur einen Teil einer Partie zu einem Memo hinzu, mit Preis pro Karat. Der Rest der Partie bleibt in Ihrem Bestand."
+            ],
+            [
+                "Kann ein Kunde nur einen Teil der Steine zurückgeben?",
+                "Ja. Geben Sie die zurückkommenden Karat und Stückzahlen ein, und das Memo verfolgt, was noch draußen ist. Jede Rückgabe wird protokolliert."
+            ],
+            [
+                "Kann ich ein Memo in eine Rechnung umwandeln?",
+                "Ja. Angenommene Steine auf einem Memo lassen sich mit einem Klick direkt in eine Rechnung umwandeln."
+            ],
+            [
+                "Wie verfolge ich Steine, die ich von einem Lieferanten zur Ansicht erhalten habe?",
+                "Erfassen Sie sie als Memo ein, mit Rückgabefrist, Zahlungsbedingungen und den Dateien des Lieferanten. Steine, die Sie zurückgeben, gehen auf demselben Weg an den Lieferanten zurück."
+            ]
+        ]
+    }
+}

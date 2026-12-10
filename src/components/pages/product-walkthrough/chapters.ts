@@ -14,7 +14,7 @@ export type Chapter = {
 
 export const CHAPTERS: Chapter[] = [
     { id: "inventory", video: "inventory", href: "/inventory" },
-    { id: "memo", video: "memo", href: "/inventory" },
+    { id: "memo", video: "memo", href: "/features/memo-management" },
     { id: "layouts", video: "layouts", href: "/features/layouts" },
     { id: "split", video: "splitMerge", href: "/features/business-contacts" },
     { id: "invoicing", video: "invoicing", href: "/features/invoicing-transactions" },

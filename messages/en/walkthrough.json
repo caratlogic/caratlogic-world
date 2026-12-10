@@ -32,7 +32,7 @@
                 "Record full or partial returns, or convert a memo to an invoice",
                 "Receive supplier goods on approval and hold stones for clients"
             ],
-            "link": "See memo on the Inventory page"
+            "link": "Explore Memo Management"
         },
         "layouts": {
             "nav": "Layouts",

@@ -31,6 +31,7 @@ export const ROUTES = {
     gem: "/features/gem-inventory",
     finance: "/features/invoicing-transactions",
     layouts: "/features/layouts",
+    memo: "/features/memo-management",
     customisations: "/features/customisations",
     walkthrough: "/product-walkthrough",
     manufacturing: "/features/manufacturing",
@@ -221,6 +222,7 @@ function ProductsPanel() {
 export const INVENTORY_FEATURE_LINKS: LinkItem[] = [
     L("diamond", ROUTES.diamond),
     L("gem", ROUTES.gem),
+    L("memo", ROUTES.memo),
     L("layouts", ROUTES.layouts),
     L("finance", ROUTES.finance),
     L("manufacturing", ROUTES.manufacturing),

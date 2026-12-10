@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Gestione memo per aziende di diamanti e gemme | Carat Logic",
+        "description": "Segua le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si spostano fino al rientro o alla vendita."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Gestione memo",
+        "intro": "Non ogni pietra che esce dalla cassaforte è venduta. Carat Logic segue le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si spostano fino al rientro o alla vendita.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Memo in uscita",
+                "title": "Affidi pietre in conto visione",
+                "paragraphs": [
+                    "Scelga il cliente, imposti la data di rientro e un eventuale sconto, e aggiunga le pietre che invia. Può aggiungere una pietra intera o solo una parte di un lotto, con prezzo per carato.",
+                    "Prima di inviare qualsiasi cosa, vede quali pietre sono già fuori in memo. Ogni articolo resta segnato come non rientrato finché non torna."
+                ],
+                "callout": "Ad esempio, invii un singolo diamante e 12 carati di un lotto di zaffiri sullo stesso memo. Il lotto resta in inventario con i carati rimanenti."
+            },
+            {
+                "id": "returns",
+                "toc": "Rientri memo",
+                "title": "Rientro totale o parziale di un memo",
+                "paragraphs": [
+                    "Riporti in inventario un intero memo in un solo passaggio, oppure inserisca i carati e i pezzi che rientrano e lasci che il memo tenga traccia di ciò che è ancora fuori.",
+                    "Ogni rientro viene registrato, così vede sempre cosa è uscito, cosa è rientrato e quando."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "Da memo a fattura",
+                "title": "Trasformi le pietre approvate in una fattura",
+                "paragraphs": [
+                    "Quando un cliente decide di tenere delle pietre, converta gli articoli approvati direttamente in fattura con un clic. Pietre, prezzi e cliente vengono ripresi, quindi nulla va digitato due volte."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Memo in entrata",
+                "title": "Riceva pietre dai fornitori in conto visione",
+                "paragraphs": [
+                    "Registri le pietre che un fornitore le invia in visione, con la data di rientro, i termini di pagamento e gli eventuali file allegati. La pagina del memo riunisce il totale, la scadenza e i suoi caricamenti.",
+                    "La merce che non tiene torna al fornitore allo stesso modo, così il suo magazzino e la merce in visione non si mescolano mai."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Riserva",
+                "title": "Riservi pietre per un cliente",
+                "paragraphs": [
+                    "La riserva mette da parte gemme e diamanti per un cliente senza spostarli. Imposti la durata della riserva: le pietre riservate sono pronte per essere convertite in vendita quando il cliente decide."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Panoramica memo",
+                "title": "Veda a colpo d’occhio cosa è fuori in memo",
+                "paragraphs": [
+                    "La dashboard aziendale mostra la merce in memo e l’anzianità dei memo accanto al valore dell’inventario e ai crediti aperti, così vede quanta merce è fuori e da quanto tempo."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Numerazione ed esportazioni",
+                "title": "Numeri dei memo ed esportazioni nel suo formato",
+                "paragraphs": [
+                    "Imposti il suo formato di numerazione dei memo, con segnaposto per anno, mese e numero progressivo. Quando esporta un memo in Excel, il foglio contiene solo le colonne scelte, così i dati interni come i prezzi di costo restano in Carat Logic."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Esempio",
+            "title": "Dal memo in uscita alla fattura",
+            "text": "Un commerciante affida in conto visione sei diamanti e parte di un lotto di zaffiri a un gioielliere, con rientro previsto entro due settimane. Il gioielliere tiene due diamanti e restituisce il resto. Il commerciante registra il rientro parziale, converte i due diamanti approvati in fattura con un clic e il memo non mostra più nulla in sospeso."
+        },
+        "faq": [
+            [
+                "Cos’è la gestione memo in Carat Logic?",
+                "Segue le pietre che si spostano senza essere vendute: Memo in uscita per le pietre affidate ai clienti in conto visione, Memo in entrata per quelle ricevute dai fornitori in visione, e Riserva per le pietre messe da parte per un cliente."
+            ],
+            [
+                "Posso affidare in memo solo una parte di un lotto?",
+                "Sì. Aggiunga a un memo solo una parte di un lotto, con prezzo per carato. Il resto del lotto rimane in inventario."
+            ],
+            [
+                "Un cliente può restituire solo alcune pietre?",
+                "Sì. Inserisca i carati e i pezzi che rientrano e il memo tiene traccia di ciò che è ancora fuori. Ogni rientro viene registrato."
+            ],
+            [
+                "Posso trasformare un memo in fattura?",
+                "Sì. Le pietre approvate di un memo possono essere convertite direttamente in fattura con un clic."
+            ],
+            [
+                "Come seguo le pietre ricevute da un fornitore in conto visione?",
+                "Le registri come Memo in entrata, con la data di rientro, i termini di pagamento e i file inviati dal fornitore. Le pietre che restituisce tornano al fornitore allo stesso modo."
+            ]
+        ]
+    }
+}

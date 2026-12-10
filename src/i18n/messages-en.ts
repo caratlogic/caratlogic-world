@@ -9,6 +9,7 @@ import invoicing from "../../messages/en/invoicing.json";
 import businessContacts from "../../messages/en/businessContacts.json";
 import manufacturing from "../../messages/en/manufacturing.json";
 import layouts from "../../messages/en/layouts.json";
+import memoManagement from "../../messages/en/memoManagement.json";
 import customisations from "../../messages/en/customisations.json";
 import kycForms from "../../messages/en/kycForms.json";
 import kycOnboarding from "../../messages/en/kycOnboarding.json";
@@ -22,6 +23,6 @@ import blogs from "../../messages/en/blogs.json";
 import walkthrough from "../../messages/en/walkthrough.json";
 import legal from "../../messages/en/legal.json";
 
-export const enMessages = { common, home, inventory, kyc, diamondInventory, gemInventory, invoicing, businessContacts, manufacturing, layouts, customisations, kycForms, kycOnboarding, kycDocuments, kycReview, integrations, pricing, contact, productGuides, blogs, walkthrough, legal };
+export const enMessages = { common, home, inventory, kyc, diamondInventory, gemInventory, invoicing, businessContacts, manufacturing, layouts, memoManagement, customisations, kycForms, kycOnboarding, kycDocuments, kycReview, integrations, pricing, contact, productGuides, blogs, walkthrough, legal };
 
 export type Messages = typeof enMessages;
