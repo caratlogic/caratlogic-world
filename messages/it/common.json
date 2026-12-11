@@ -158,6 +158,10 @@
         "customisations": "Video dimostrativo di impostazioni e personalizzazioni",
         "kyc": "Video dimostrativo di Carat Logic KYC"
     },
+    "video": {
+        "mute": "Disattiva l’audio del video",
+        "unmute": "Attiva l’audio del video"
+    },
     "integrations": {
         "rapnet": {
             "category": "Marketplace di diamanti",

@@ -158,6 +158,10 @@
         "customisations": "Settings and customisations walkthrough video",
         "kyc": "Carat Logic KYC walkthrough video"
     },
+    "video": {
+        "mute": "Mute video",
+        "unmute": "Unmute video"
+    },
     "integrations": {
         "rapnet": {
             "category": "Diamond Marketplace",

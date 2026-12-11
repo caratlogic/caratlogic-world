@@ -458,7 +458,7 @@ export function KycMobile() {
             <ActionBar />
             {/* product video (full width) */}
             <Reveal style={{ marginTop: 22 }}>
-                <VideoSlot video="kyc" ambient />
+                <VideoSlot video="kyc" />
             </Reveal>
             <Overview />
             <Blocks />

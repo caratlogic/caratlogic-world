@@ -158,6 +158,10 @@
         "customisations": "Video-rondleiding instellingen en aanpassingen",
         "kyc": "Video-rondleiding Carat Logic KYC"
     },
+    "video": {
+        "mute": "Video dempen",
+        "unmute": "Geluid van video aanzetten"
+    },
     "integrations": {
         "rapnet": {
             "category": "Diamantmarktplaats",

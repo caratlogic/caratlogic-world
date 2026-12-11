@@ -158,6 +158,10 @@
         "customisations": "Video-Tour: Einstellungen und Anpassungen",
         "kyc": "Video-Tour: Carat Logic KYC"
     },
+    "video": {
+        "mute": "Video stummschalten",
+        "unmute": "Ton des Videos einschalten"
+    },
     "integrations": {
         "rapnet": {
             "category": "Diamantmarktplatz",

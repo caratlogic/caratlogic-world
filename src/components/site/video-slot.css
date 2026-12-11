@@ -1,0 +1,57 @@
+/* Sound on/off button over VideoSlot videos (bottom-right, like the brand video in the design). */
+.cl-video-sound {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 999px;
+    background: rgba(12, 15, 14, 0.6);
+    color: #ffffff;
+    cursor: pointer;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    transition:
+        background-color 160ms ease,
+        transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.cl-video-sound:active {
+    transform: scale(0.94);
+}
+
+.cl-video-sound:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .cl-video-sound:hover {
+        background: rgba(12, 15, 14, 0.82);
+    }
+}
+
+@media (min-width: 768px) {
+    .cl-video-sound {
+        right: 24px;
+        bottom: 24px;
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cl-video-sound {
+        transition: background-color 160ms ease;
+    }
+
+    .cl-video-sound:active {
+        transform: none;
+    }
+}

@@ -311,7 +311,7 @@ function MemoBlockM() {
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
             </Reveal>
             <Reveal style={{ margin: "6px -20px" }}>
-                <VideoSlot video="memo" ambient />
+                <VideoSlot video="memo" />
             </Reveal>
             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
                 {cards.map((c, i) => (
@@ -427,7 +427,7 @@ export function InventoryMobile() {
             <ActionBar />
             {/* product video (full width) */}
             <Reveal style={{ marginTop: 22 }}>
-                <VideoSlot video="inventory" ambient />
+                <VideoSlot video="inventory" />
             </Reveal>
             <Control />
             <section style={{ padding: "16px 20px 72px", display: "flex", flexDirection: "column", gap: 72, overflowX: "clip" }}>
