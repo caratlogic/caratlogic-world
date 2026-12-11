@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Alta de contactos comerciales | Carat Logic",
+        "description": "Mantenga organizados los datos de clientes, proveedores, brókeres y socios y vincule cada contacto comercial al formulario KYC adecuado. Carat Logic KYC facilita el alta para equipos B2B, B2C y de fabricación."
+    },
+    "title": "Alta de contactos comerciales para empresas de joyería, diamantes y gemas",
+    "intro": "Mantenga organizados los datos de clientes, proveedores, brókeres y socios y vincule cada contacto comercial al formulario KYC adecuado. Carat Logic KYC facilita el alta para equipos B2B, B2C y de fabricación.",
+    "sections": [
+        {
+            "toc": "Buscar contactos existentes",
+            "title": "Busque la empresa antes de crear un nuevo registro",
+            "body": "Busque un contacto existente por nombre de empresa y, si resulta útil, por persona de contacto o correo electrónico. Si la empresa ya figura en el sistema, continúe con ese registro. Si es nueva, elija Añadir contacto comercial. Comprobarlo primero ayuda a su equipo a evitar registros duplicados."
+        },
+        {
+            "toc": "Datos de empresa y contacto",
+            "title": "Mantenga juntos los datos de la empresa y del contacto",
+            "body": "Cree un registro con el nombre de la empresa y los datos de la persona con la que trabaja su equipo, incluidos su nombre, correo electrónico principal y número de móvil. Añada la dirección y el sitio web si están disponibles. También puede registrar información empresarial o comercial relevante, como los datos de IVA y la divisa."
+        },
+        {
+            "toc": "Tipo de contacto y estado KYC",
+            "title": "Clasifique la relación y asigne su estado KYC",
+            "body": "Elija el tipo de contacto que corresponda a la relación, como cliente, proveedor, bróker o socio. Asigne el estado KYC adecuado y añada datos de referencia o notas cuando sea útil. Así su equipo tiene contexto sobre la relación y el avance del alta."
+        },
+        {
+            "toc": "Asignar un formulario KYC",
+            "title": "Vincule el contacto al formulario KYC adecuado",
+            "body": "Después de guardar el contacto comercial, asígnele el formulario KYC publicado y la versión que correspondan. Confirme los datos del destinatario y envíe el formulario por correo electrónico cuando sea necesario. El registro del contacto le permite a su equipo gestionar la relación; el formulario KYC recopila la información para su revisión."
+        },
+        {
+            "toc": "Solicitud y revisión",
+            "title": "De la solicitud a la revisión",
+            "body": "Cuando el contacto envía el formulario, su equipo puede revisar la información y hacer un seguimiento si se necesita algo más.",
+            "note": "Guardar un contacto o enviar un formulario no completa el KYC; su equipo revisa la solicitud antes de registrar un resultado."
+        }
+    ],
+    "faq": [
+        [
+            "¿Qué es un contacto comercial en Carat Logic KYC?",
+            "Un contacto comercial es el registro de una empresa con la que trabaja su equipo, junto con los datos de la persona con la que se comunica."
+        ],
+        [
+            "¿Qué relaciones comerciales puedo registrar?",
+            "Carat Logic KYC admite registros de contacto para clientes, proveedores, brókeres y socios."
+        ],
+        [
+            "¿Qué información puede incluir el registro de un contacto comercial?",
+            "Un registro puede incluir los datos de la empresa y de la persona de contacto, el tipo de contacto y el estado KYC. Según su flujo de trabajo, también puede incluir la dirección, el sitio web, los datos de IVA o de divisa, información de contacto adicional, datos de referencia y notas."
+        ],
+        [
+            "¿Debo comprobar si ya existe un contacto antes de añadirlo?",
+            "Sí. Busque por nombre de empresa y, si resulta útil, por persona de contacto o correo electrónico. Utilice el registro existente cuando encuentre la empresa correcta."
+        ],
+        [
+            "¿Guardar un contacto comercial completa el KYC?",
+            "No. Al guardarlo se crea el registro del contacto. El KYC continúa cuando el contacto envía el formulario asignado y su equipo revisa la información."
+        ]
+    ],
+    "ctaTitle": "Descubra cómo Carat Logic KYC facilita el alta de contactos comerciales"
+}

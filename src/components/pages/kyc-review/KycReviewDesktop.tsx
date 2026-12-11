@@ -1,53 +1,19 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { Link } from "@/i18n/navigation";
 import "./kyc-review.css";
 
-type Sec = { id: string; toc: string; h2: string; body: ReactNode };
+/* Copy lives in messages/en/kycReview.json; section ids stay here (same order as `sections`). */
 
-const SECTIONS: Sec[] = [
-    {
-        id: "status",
-        toc: "Submission status",
-        h2: "See the status of each submission",
-        body: <p>Track KYC progress through statuses such as In Progress, Submitted, Under Review, Approved, Rejected and Expired. Your team can see which submissions need attention and which have reached a decision.</p>,
-    },
-    {
-        id: "review",
-        toc: "Review information and documents",
-        h2: "Review information and documents",
-        body: <p>When a contact submits a KYC form, your team can review the submitted information and supporting documents. Record the review outcome and any follow-up notes with the submission so the next action is clear.</p>,
-    },
-    {
-        id: "missing",
-        toc: "Request missing information",
-        h2: "Request missing information",
-        body: <p>If a submission is incomplete or needs clarification, ask the contact for the specific information or document required. This gives them a clear next step and helps your team continue the review when the response arrives.</p>,
-    },
-    {
-        id: "emails",
-        toc: "Email updates",
-        h2: "Keep email updates consistent",
-        body: <p>Use KYC email templates for key steps, including invitations, submission updates, requests for additional information and decisions. The templates can be edited and previewed so messages reflect your communication style.</p>,
-    },
-    {
-        id: "decision",
-        toc: "Your team decides",
-        h2: "Keep the decision with your team",
-        body: <p>Carat Logic KYC organizes submissions, status updates and follow-up. Your team reviews the information and records the outcome; submitting a form does not automatically approve a business.</p>,
-    },
-];
+type Section = { toc: string; title: string; body: string; example?: { label: string; text: string } };
 
-const TOC = [...SECTIONS.map((s) => ({ id: s.id, label: s.toc })), { id: "faqs", label: "FAQs" }];
+const SECTION_IDS = ["status", "review", "missing", "emails", "decision"];
 
-const QA: [string, string][] = [
-    ["Which KYC statuses can my team track?", "Statuses include In Progress, Submitted, Under Review, Approved, Rejected and Expired."],
-    ["Can we request more information after reviewing a submission?", "Yes. Your team can ask the contact for specific missing information or documents and continue the review after they respond."],
-    ["Can contacts receive email updates about their KYC submission?", "Carat Logic KYC includes email templates for invitations, submission updates, requests for additional information and decisions. The message content can be edited and previewed."],
-    ["Does Carat Logic KYC automatically approve a submission?", "No. Your team reviews submitted information and records the KYC outcome."],
-];
+const TOC_IDS = [...SECTION_IDS, "faqs"];
 
 /** Offset (px) below the fixed site header at which a section counts as "current". */
 const SPY_OFFSET = 160;
@@ -81,8 +47,6 @@ function useActiveSection(ids: string[]) {
     }, [ids]);
     return active;
 }
-
-const TOC_IDS = TOC.map((t) => t.id);
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
     const reduce = useReducedMotion();
@@ -162,7 +126,11 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 export function KycReviewDesktop() {
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
+    const t = useTranslations("kycReview");
+    const tc = useTranslations("common");
+    const sections = t.raw("sections") as Section[];
     const active = useActiveSection(TOC_IDS);
+    const toc = [...sections.map((s, i) => ({ id: SECTION_IDS[i], label: s.toc })), { id: "faqs", label: tc("links.faq") }];
 
     const secIn = {
         initial: reduce ? false : { opacity: 0, y: 24 },
@@ -178,21 +146,21 @@ export function KycReviewDesktop() {
                 <div style={{ maxWidth: 920, margin: "0 auto", textAlign: "center" }}>
                     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
                         <Reveal>
-                            <h1 style={{ margin: 0, fontSize: 56, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Review KYC Submissions and Track Their Status</h1>
+                            <h1 style={{ margin: 0, fontSize: 56, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h1>
                         </Reveal>
                         <Reveal delay={0.08}>
-                            <p style={{ margin: 0, fontSize: 19, lineHeight: 1.6, color: "#5f6663" }}>See where each KYC submission stands, review the information and documents provided, and follow up when something is missing. Carat Logic KYC helps jewellery, diamond and gemstone businesses manage onboarding for customers, suppliers, brokers and partners.</p>
+                            <p style={{ margin: 0, fontSize: 19, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
                         </Reveal>
                         <Reveal delay={0.16} style={{ alignSelf: "center", marginTop: 8 }}>
-                            <a href="/contact?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
-                                <span style={{ color: "#ffffff" }}>Book a demo</span>
+                            <Link href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
+                                <span style={{ color: "#ffffff" }}>{tc("cta.bookDemo")}</span>
                                 <span style={{ width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M5 12h14" />
                                         <path d="m13 6 6 6-6 6" />
                                     </svg>
                                 </span>
-                            </a>
+                            </Link>
                         </Reveal>
                     </div>
                 </div>
@@ -207,9 +175,9 @@ export function KycReviewDesktop() {
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.7, ease: EASE, delay: 0.2 }}
                         >
-                            <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>On this page</span>
-                            <nav className="cl-toc" aria-label="On this page" style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                                {TOC.map((t) => {
+                            <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>{tc("doc.onThisPage")}</span>
+                            <nav className="cl-toc" aria-label={tc("doc.onThisPage")} style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                                {toc.map((t) => {
                                     const on = t.id === active;
                                     return (
                                         <a key={t.id} href={`#${t.id}`} className={on ? "on" : undefined} aria-current={on ? "location" : undefined}>
@@ -228,10 +196,10 @@ export function KycReviewDesktop() {
                         </motion.div>
                     </aside>
                     <div style={{ display: "flex", flexDirection: "column", maxWidth: 820 }}>
-                        {SECTIONS.map((s, i) => (
+                        {sections.map((s, i) => (
                             <motion.section
-                                key={s.id}
-                                id={s.id}
+                                key={SECTION_IDS[i]}
+                                id={SECTION_IDS[i]}
                                 className="cl-sec"
                                 style={
                                     i === 0
@@ -240,14 +208,14 @@ export function KycReviewDesktop() {
                                 }
                                 {...secIn}
                             >
-                                <h2>{s.h2}</h2>
-                                {s.body}
+                                <h2>{s.title}</h2>
+                                <p>{s.body}</p>
                             </motion.section>
                         ))}
                         <motion.section id="faqs" className="cl-sec" style={{ marginTop: 56, paddingTop: 56, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 22 }} {...secIn}>
-                            <h2>Frequently asked questions</h2>
+                            <h2>{tc("doc.faqTitle")}</h2>
                             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.06}>
-                                {QA.map(([q, a], i) => (
+                                {(t.raw("faq") as [string, string][]).map(([q, a], i) => (
                                     <FaqItem key={q} q={q} a={a} id={`kycrev-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                                 ))}
                             </Stagger>
@@ -260,16 +228,16 @@ export function KycReviewDesktop() {
                             viewport={REVEAL_VIEWPORT}
                             transition={{ duration: 0.7, ease: EASE }}
                         >
-                            <h2 style={{ color: "#ffffff", fontSize: 26, maxWidth: 460 }}>See how Carat Logic KYC supports review and follow-up</h2>
-                            <a href="/contact?tab=demo" className="cl-btn" style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
-                                <span style={{ color: "#111827" }}>Book a demo</span>
+                            <h2 style={{ color: "#ffffff", fontSize: 26, maxWidth: 460 }}>{t("ctaTitle")}</h2>
+                            <Link href="/contact-us?tab=demo" className="cl-btn" style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
+                                <span style={{ color: "#111827" }}>{tc("cta.bookDemo")}</span>
                                 <span style={{ width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M5 12h14" />
                                         <path d="m13 6 6 6-6 6" />
                                     </svg>
                                 </span>
-                            </a>
+                            </Link>
                         </motion.section>
                     </div>
                 </div>

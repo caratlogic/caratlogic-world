@@ -1,0 +1,106 @@
+{
+    "meta": {
+        "title": "Contatti commerciali, partner e stock condiviso | Carat Logic",
+        "description": "Riunisca le schede di clienti, fornitori, broker e partner, divida e unisca le pietre senza perdere un solo carato e tenga traccia delle pietre in comproprietà con i partner, inclusi la quota e l’apporto di capitale di ciascuno."
+    },
+    "doc": {
+        "key": "contacts",
+        "title": "Gestisca contatti commerciali, partner e stock condiviso",
+        "intro": "Riunisca le schede di clienti, fornitori, broker e partner, divida e unisca le pietre senza perdere un solo carato e tenga traccia delle pietre in comproprietà con i partner, inclusi la quota e l’apporto di capitale di ciascuno.",
+        "video": "splitMerge",
+        "sections": [
+            {
+                "id": "records",
+                "toc": "Anagrafiche commerciali",
+                "title": "Tutte le anagrafiche commerciali in un unico posto",
+                "paragraphs": [
+                    "Carat Logic offre al Suo team un archivio centrale per i contatti commerciali. Organizzi le schede per tipo di contatto e conservi i dati aziendali insieme al nome e ai recapiti della persona di riferimento. Aggiunga informazioni aziendali, stato KYC e dati commerciali per aiutare il team a comprendere ogni rapporto."
+                ]
+            },
+            {
+                "id": "split",
+                "toc": "Divisione delle pietre",
+                "title": "Divida qualsiasi diamante o gemma",
+                "paragraphs": [
+                    "Divida una pietra o un lotto in tutte le porzioni necessarie, sia per i diamanti sia per le gemme. Definisca ogni porzione con il proprio codice stock, peso in carati, costo e prezzo di vendita.",
+                    "Ogni porzione viene verificata rispetto all’originale, così nulla va perso. Alla conferma, ciascuna porzione compare in inventario come scheda di stock a sé."
+                ],
+                "callout": "Ad esempio, divida un lotto da 12 ct in una porzione da 5 ct per un acquirente e una da 7 ct per un altro, ciascuna con il proprio prezzo: i carati corrispondono sempre all’originale."
+            },
+            {
+                "id": "merge",
+                "toc": "Unione delle pietre",
+                "title": "Riunisca le pietre in un’unica scheda",
+                "paragraphs": [
+                    "L’unione funziona al contrario. Selezioni le pietre o i lotti da combinare, imposti un nuovo codice stock e il prezzo per carato, e controlli il riepilogo finanziario prima di confermare."
+                ]
+            },
+            {
+                "id": "history",
+                "toc": "Cronologia di divisioni e unioni",
+                "title": "Ogni divisione e unione, registrata",
+                "paragraphs": [
+                    "Ogni divisione e unione viene registrata nella cronologia, con la pietra di origine, i nuovi pezzi e i carati residui, così il team può sempre ricostruire la provenienza di una pietra."
+                ]
+            },
+            {
+                "id": "shared",
+                "toc": "Gestione partner",
+                "title": "Gestisca le pietre condivise con i partner",
+                "paragraphs": [
+                    "Partner Management è pensato per le pietre in comproprietà. Aggiunga i partner a una pietra e il costo totale viene inserito automaticamente. Imposti poi la quota e l’apporto di capitale di ciascun partner: il dettaglio si aggiorna in tempo reale, mostrando quanto hanno investito i partner e quanto resta Suo.",
+                    "Salvi, e la pagina partner della pietra mostra il quadro completo: il costo totale, la quota di ogni partner e l’apporto di ciascuno."
+                ]
+            },
+            {
+                "id": "analytics",
+                "toc": "Analisi partner",
+                "title": "Il quadro completo con le analisi partner",
+                "paragraphs": [
+                    "La dashboard Partner Analytics mostra l’inventario totale in comproprietà, il capitale investito dall’azienda e dai partner e l’esposizione di ciascun partner. Indica inoltre come si distribuisce il valore per varietà, origine e concentrazione."
+                ]
+            },
+            {
+                "id": "locations",
+                "toc": "Ubicazioni dello stock partner",
+                "title": "Sappia dove si trova lo stock dei partner",
+                "paragraphs": [
+                    "Organizzi le ubicazioni dello stock come caveau, caveau dei partner o fiere. Le schede dei magazzini possono indicare azienda, ubicazione, referente e stato, aiutando il team a capire dove si trova lo stock e a chi è associato. Tenga sotto controllo lo stock in comproprietà insieme al relativo rapporto con il partner."
+                ]
+            },
+            {
+                "id": "exhibitions",
+                "toc": "Fiere",
+                "title": "Si prepari alle fiere",
+                "paragraphs": [
+                    "Crei schede fiera con nome, stato, luogo, periodo, categorie e stock totale. Personalizzi le colonne dell’elenco fiere per rendere più semplice la consultazione delle informazioni di cui il team ha bisogno."
+                ]
+            }
+        ],
+        "faq": [
+            [
+                "Quali contatti commerciali posso gestire in Carat Logic?",
+                "Può organizzare le schede di clienti, fornitori, broker e partner, con i dati dell’azienda e della persona di riferimento."
+            ],
+            [
+                "Posso dividere una pietra o un lotto in più pezzi?",
+                "Sì. Può dividere qualsiasi diamante o gemma in tutte le porzioni necessarie, ciascuna con il proprio codice stock, peso in carati, costo e prezzo di vendita. Le porzioni vengono verificate rispetto all’originale, così nessun carato va perso."
+            ],
+            [
+                "Posso unire più pietre in un’unica scheda?",
+                "Sì. Selezioni le pietre da combinare, imposti un nuovo codice stock e il prezzo per carato, e controlli il riepilogo finanziario prima di confermare."
+            ],
+            [
+                "Esiste una cronologia di divisioni e unioni?",
+                "Sì. Ogni divisione e unione viene registrata con la pietra di origine, i nuovi pezzi e i carati residui."
+            ],
+            [
+                "Come gestisce Carat Logic le pietre in comproprietà con i partner?",
+                "Aggiunga i partner a una pietra e imposti la quota e l’apporto di capitale di ciascuno. La pagina partner della pietra mostra il costo totale e la quota di ogni partner, mentre la dashboard Partner Analytics mostra l’esposizione di ciascun partner sull’intero inventario."
+            ]
+        ],
+        "cta": {
+            "title": "Scopra come Carat Logic può supportare le Sue attività"
+        }
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "title": "KYC Document Collection | Carat Logic",
+        "description": "Request business documents as part of KYC onboarding, track what has been submitted and follow up when information is incomplete or documents are nearing expiry. Carat Logic KYC supports jewellery, diamond and gemstone businesses working with customers, suppliers, brokers and partners."
+    },
+    "title": "Collect and Follow Up on KYC Documents",
+    "intro": "Request business documents as part of KYC onboarding, track what has been submitted and follow up when information is incomplete or documents are nearing expiry. Carat Logic KYC supports jewellery, diamond and gemstone businesses working with customers, suppliers, brokers and partners.",
+    "sections": [
+        {
+            "toc": "Request documents",
+            "title": "Request the documents each onboarding needs",
+            "body": "Add document-upload fields to your KYC forms and choose whether each document is required or optional. You can also specify accepted file formats. Depending on your process, requests might include company registration records, business licences or proof of address."
+        },
+        {
+            "toc": "Documents with submissions",
+            "title": "Keep documents with the form submission",
+            "body": "Contacts can upload documents alongside their KYC responses. Keeping the files with the submission helps your team review the documents in context with the information provided in the form."
+        },
+        {
+            "toc": "Document details and expiry",
+            "title": "Track document details and expiry",
+            "body": "Record expiry dates for documents that have them, such as licences or certificates. This helps your team see which documents may need follow-up as part of an ongoing KYC process."
+        },
+        {
+            "toc": "Follow-up and reminders",
+            "title": "Follow up on incomplete or expiring documents",
+            "body": "Carat Logic KYC supports reminders for incomplete forms and documents nearing expiry. If information or a specific document is missing, your team can request the additional details needed to continue the review."
+        },
+        {
+            "toc": "Review before an outcome",
+            "title": "Review documents before recording an outcome",
+            "body": "Review submitted information and documents as part of the KYC process. Your team can check whether requested items are present and readable, then ask for a replacement or more information when needed. A document upload or reminder does not verify a document by itself; your team remains responsible for reviewing it.",
+            "example": {
+                "label": "Example:",
+                "text": "When onboarding a supplier, your team could request a business licence and record its expiry date. If the form is incomplete or the licence is nearing expiry, a reminder can prompt follow-up. Your team reviews any updated document before recording the KYC outcome."
+            }
+        }
+    ],
+    "faq": [
+        [
+            "What documents can contacts upload through Carat Logic KYC?",
+            "You can add document-upload fields to KYC forms. Examples include business registration records, business licences and proof of address, depending on your process."
+        ],
+        [
+            "Can I make a document request required or optional?",
+            "Yes. You can configure document fields as required or optional in the form."
+        ],
+        [
+            "Can Carat Logic KYC track document expiry dates?",
+            "Yes. Expiry dates can be recorded for submitted documents, helping your team identify when follow-up may be needed."
+        ],
+        [
+            "Does Carat Logic KYC remind teams about incomplete forms or expiring documents?",
+            "Carat Logic KYC supports reminders for incomplete forms and documents nearing expiry."
+        ],
+        [
+            "Does uploading a document automatically verify it?",
+            "No. Uploading collects the document for review. Your team reviews it and decides whether further information or a replacement is needed."
+        ]
+    ],
+    "ctaTitle": "See how Carat Logic KYC supports document collection and review"
+}

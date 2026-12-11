@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Eigene KYC-Formulare | Carat Logic",
+        "description": "Erstellen Sie mehrseitige KYC-Formulare mit genau den Fragen und Dokumentanforderungen, die Ihr Prozess braucht. Carat Logic KYC hilft B2B-, B2C- und Fertigungsteams, das Onboarding von Kunden, Lieferanten, Maklern und Partnern individuell zu gestalten."
+    },
+    "title": "Eigene KYC-Formulare für Schmuck-, Diamanten- und Edelsteinunternehmen",
+    "intro": "Erstellen Sie mehrseitige KYC-Formulare mit genau den Fragen und Dokumentanforderungen, die Ihr Prozess braucht. Carat Logic KYC hilft B2B-, B2C- und Fertigungsteams, das Onboarding von Kunden, Lieferanten, Maklern und Partnern individuell zu gestalten.",
+    "sections": [
+        {
+            "toc": "Standard- und eigene Formulare",
+            "title": "Mit dem Standardformular starten oder ein eigenes erstellen",
+            "body": "Nutzen Sie das vorhandene Standardformular als Ausgangspunkt oder erstellen Sie ein neues Formular für einen anderen Onboarding-Prozess. Vergeben Sie Name und Beschreibung und gestalten Sie den Inhalt rund um die Angaben, die Ihr Team erfassen muss."
+        },
+        {
+            "toc": "Feldtypen",
+            "title": "Die Felder hinzufügen, die Ihr Prozess erfordert",
+            "body": "Erstellen Sie Formulare mit über 15 Feldtypen, darunter Text-, Datums-, Dropdown-, Checkbox-, Schalter- und Upload-Felder. So erfassen Sie Unternehmensangaben, Nachweise und weitere relevante Details in einem Formular."
+        },
+        {
+            "toc": "Feldeinstellungen",
+            "title": "Festlegen, wie jedes Feld funktioniert",
+            "body": "Geben Sie jedem Feld eine klare Bezeichnung, einen Platzhalter und eine Beschreibung. Legen Sie fest, ob es Pflicht, sichtbar oder bearbeitbar ist – so wissen Kontakte, was auszufüllen ist, und Ihr Team passt das Formular an seinen Zweck an."
+        },
+        {
+            "toc": "Mehrseitige Formulare",
+            "title": "Fragen auf Seiten verteilen",
+            "body": "Fassen Sie zusammengehörige Fragen auf Seiten zusammen, damit längere Formulare übersichtlich bleiben. Ein Formular kann etwa Firmen- und Kontaktdaten von Lizenzdokumenten, Finanz- oder Zahlungsangaben und Fragen zur Lieferkette trennen.",
+            "note": "Ein Diamantgroßhändler und ein Edelsteinlieferant benötigen womöglich unterschiedliche Angaben. Mit getrennten Formularen fordert jedes Team die Details an, die für seinen Onboarding-Prozess relevant sind."
+        },
+        {
+            "toc": "Veröffentlichen und Versionen",
+            "title": "Formularversionen speichern, veröffentlichen und verwalten",
+            "body": "Speichern Sie Änderungen während der Erstellung und veröffentlichen Sie das Formular, sobald es einsatzbereit ist. Beim Zuweisen an einen Geschäftskontakt wählt Ihr Team das veröffentlichte Formular und die Version, die zur Onboarding-Anfrage passt. Das Standardformular bleibt neben eigenen Formularen verfügbar.",
+            "note": "Das Erstellen oder Einreichen eines KYC-Formulars genehmigt ein Unternehmen nicht automatisch. Ihr Team prüft die eingereichten Angaben und hält das Ergebnis im KYC-Ablauf fest."
+        }
+    ],
+    "faq": [
+        [
+            "Was kann ich in einem KYC-Formular von Carat Logic anpassen?",
+            "Sie können ein Formular auf mehrere Seiten verteilen, aus über 15 Feldtypen wählen und für jedes Feld Bezeichnung, Platzhalter, Beschreibung, Pflichtstatus, Sichtbarkeit und Bearbeitbarkeit festlegen."
+        ],
+        [
+            "Kann ich verschiedene KYC-Formulare für verschiedene Geschäftsbeziehungen erstellen?",
+            "Ja. Sie können Formulare für unterschiedliche Onboarding-Anforderungen erstellen und einem Geschäftskontakt das passende veröffentlichte Formular samt Version zuweisen."
+        ],
+        [
+            "Können eigene KYC-Formulare Dokumente erfassen?",
+            "Ja. Formulare können Upload-Felder enthalten, über die Nachweise eingereicht werden."
+        ],
+        [
+            "Kann ich statt eines eigenen Formulars das Standard-KYC-Formular verwenden?",
+            "Ja. Das Standardformular steht neben den Formularen zur Verfügung, die Ihr Team erstellt."
+        ],
+        [
+            "Verifiziert oder genehmigt ein ausgefülltes Formular ein Unternehmen automatisch?",
+            "Nein. Das Formular sammelt Angaben, die Ihr Team prüft. Die KYC-Entscheidung trifft und dokumentiert Ihr Team."
+        ]
+    ],
+    "ctaTitle": "Sehen Sie, wie Carat Logic KYC zu Ihrem Onboarding-Prozess passt"
+}

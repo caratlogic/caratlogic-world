@@ -99,6 +99,9 @@
     }
 }
 @media (max-width: 1040px) {
+    .pg-inv .cl-invblock {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
     .pg-inv .cl-prod,
     .pg-inv .cl-prod.rev,
     .pg-inv .cl-faq {

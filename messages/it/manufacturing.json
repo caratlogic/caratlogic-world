@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "title": "Monitoraggio della produzione di diamanti e gemme | Carat Logic",
+        "description": "Gestisca ogni partita di produzione dall’accettazione del grezzo alla lavorazione, ai controlli qualità e alla certificazione. Carat Logic aiuta i team di diamanti e gemme a seguire il semilavorato, monitorare la resa e spostare le pietre finite in inventario."
+    },
+    "doc": {
+        "key": "mfg",
+        "title": "Segua la produzione di diamanti e gemme dal grezzo al lucidato",
+        "intro": "Gestisca ogni partita di produzione dall’accettazione del grezzo alla lavorazione, ai controlli qualità e alla certificazione. Carat Logic aiuta i team di diamanti e gemme a seguire il semilavorato, monitorare la resa e spostare le pietre finite in inventario.",
+        "sections": [
+            {
+                "id": "overview",
+                "toc": "La produzione in un’unica vista",
+                "title": "La produzione in un’unica vista",
+                "paragraphs": [
+                    "Veda partite attive, carati in lavorazione, calo in carati registrato e partite pronte per l’inventario in un’unica dashboard. Cerchi per numero di grezzo, fornitore o origine, quindi filtri per fase per trovare il lavoro che il team deve verificare.",
+                    "I campi personalizzati Le permettono di registrare le informazioni sulle partite rilevanti per il Suo processo. Tenga insieme dati del grezzo e aggiornamenti di produzione man mano che ogni partita avanza."
+                ]
+            },
+            {
+                "id": "lots",
+                "toc": "Monitoraggio delle partite",
+                "title": "Segua ogni partita dal grezzo al lucidato",
+                "paragraphs": [
+                    "Segua il percorso produttivo attraverso accettazione del grezzo, cernita, sbozzatura o segagione, taglio, trattamento, lucidatura, classificazione e controlli qualità, certificazione e inventario finito.",
+                    "Registri le persone, i terzisti o le macchine coinvolti in ogni fase, insieme a tempi di lavorazione, costi e note di produzione. Il team ha così una visione più chiara di dove si trova ogni partita e di quanto lavoro resta."
+                ]
+            },
+            {
+                "id": "yield",
+                "toc": "Resa, calo e costi",
+                "title": "Comprenda resa, calo e costi di produzione",
+                "paragraphs": [
+                    "Confronti il grezzo in entrata con il lucidato in uscita per valutare resa e calo peso di una partita. Conservi i costi di lavorazione nella scheda di produzione, così il team può esaminare i costi associati alle pietre finite e mantenere aggiornato il costo di produzione completo quando la merce è pronta per l’inventario."
+                ]
+            },
+            {
+                "id": "workflows",
+                "toc": "Processi per diamanti e gemme",
+                "title": "Gestisca i processi per diamanti e gemme",
+                "paragraphs": [
+                    "Usi Carat Logic per seguire la produzione sia di diamanti sia di gemme. Registri i dati pertinenti a ogni tipo di grezzo e al suo percorso di lavorazione, mantenendo l’avanzamento delle partite organizzato in un flusso coerente."
+                ]
+            },
+            {
+                "id": "finished",
+                "toc": "Pietre finite in inventario",
+                "title": "Sposti le pietre finite in inventario",
+                "paragraphs": [
+                    "A produzione completata, sposti le pietre ottenute nell’inventario attivo di diamanti o gemme con i relativi dati e costi di produzione. Le schede di produzione restano così collegate allo stock che il team gestirà in seguito."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Esempio",
+            "title": "Dal lotto di grezzo allo stock finito",
+            "text": "Un team riceve un lotto di gemme grezze e ne registra peso in carati, numero di pezzi, origine e dati d’acquisto. Man mano che il lotto viene selezionato, tagliato, lucidato e controllato, il team ne aggiorna la fase e le informazioni di produzione. Quando le pietre sono pronte, il team può esaminare la resa e il calo registrato, completare i dati di certificazione dove necessario e spostare le pietre finite nell’inventario gemme."
+        },
+        "faq": [
+            [
+                "Che cos’è il monitoraggio della produzione dal grezzo al lucidato?",
+                "Segue una partita di diamanti o gemme dall’accettazione iniziale, attraverso le fasi di produzione e i controlli qualità, fino all’inventario finito. Aiuta il team a vedere avanzamento, dati di produzione e resa in un unico flusso."
+            ],
+            [
+                "Quali fasi di produzione può monitorare Carat Logic?",
+                "Carat Logic può monitorare accettazione del grezzo, cernita, sbozzatura o segagione, taglio, trattamento, lucidatura, classificazione e controlli qualità, certificazione e inventario finito."
+            ],
+            [
+                "Posso monitorare la produzione di diamanti e di gemme?",
+                "Sì. Carat Logic supporta processi produttivi sia per diamanti sia per gemme, con campi che il team può usare per registrare i dati rilevanti delle partite e della produzione."
+            ],
+            [
+                "Come posso monitorare resa e calo in carati?",
+                "Registri il grezzo in entrata e il lucidato in uscita di una partita per valutarne resa e calo peso. Carat Logic mostra inoltre il calo totale in carati e i carati in lavorazione nella dashboard di produzione."
+            ],
+            [
+                "Le pietre finite possono passare in inventario?",
+                "Sì. Le pietre finite possono essere spostate nell’inventario attivo di diamanti o gemme con i relativi dati di produzione e il costo di produzione completo."
+            ]
+        ]
+    }
+}

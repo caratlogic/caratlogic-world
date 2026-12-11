@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "title": "Personalización | Carat Logic Inventory",
+        "description": "Defina sus propios datos maestros de gemas y diamantes, etiquetas de código de barras, numeración de documentos, plantillas de documentos y correos, columnas de exportación y registro de auditoría. Configúrelo una vez y Carat Logic aplicará sus reglas cada día."
+    },
+    "doc": {
+        "key": "customisations",
+        "title": "Adapte Carat Logic a la forma de trabajar de su negocio",
+        "intro": "Defina sus propios datos maestros de gemas y diamantes, etiquetas de código de barras, numeración de documentos, plantillas de documentos y correos, columnas de exportación y registro de auditoría. Configúrelo una vez y Carat Logic aplicará sus reglas cada día.",
+        "video": "customisations",
+        "sections": [
+            {
+                "id": "gems",
+                "toc": "Configuración de gemas",
+                "title": "Defina sus datos maestros de gemas",
+                "paragraphs": [
+                    "La configuración de gemas contiene los datos maestros que su equipo selecciona a diario: prefijos de ID de stock, tipos de gema, colores, grados de pureza, formas, laboratorios de certificación, tratamientos y orígenes. Añada los valores que utiliza su empresa para que todos los registros de gemas sigan el mismo estándar."
+                ]
+            },
+            {
+                "id": "diamonds",
+                "toc": "Configuración de diamantes",
+                "title": "Defina cada detalle de la clasificación de diamantes",
+                "paragraphs": [
+                    "La configuración de diamantes hace lo mismo para los diamantes: prefijos de ID de stock para piedras naturales y cultivadas en laboratorio, formas, escalas de color y pureza, talla, pulido y fluorescencia."
+                ]
+            },
+            {
+                "id": "labels",
+                "toc": "Etiquetas de código de barras",
+                "title": "Diseñe sus etiquetas de código de barras",
+                "paragraphs": [
+                    "Elija qué campos aparecen en sus etiquetas de código de barras, en qué orden y con qué tamaño, con opciones como unidades y abreviaturas. Una vista previa en tiempo real muestra la etiqueta mientras la modifica, y puede imprimirla con un solo clic."
+                ]
+            },
+            {
+                "id": "numbering",
+                "toc": "Numeración de documentos",
+                "title": "Numere los documentos con su propio formato",
+                "paragraphs": [
+                    "Defina el formato de numeración de facturas, notas de crédito, notas de débito, presupuestos y memos. Utilice marcadores para el año, el mes y el número correlativo, y vea al instante una vista previa del siguiente número."
+                ],
+                "callout": "Por ejemplo, componga los números de factura con un prefijo, el año, el mes y un número correlativo, para que cualquiera vea de un vistazo cuándo se emitió una factura."
+            },
+            {
+                "id": "templates",
+                "toc": "Plantillas de documentos",
+                "title": "Una plantilla de documento por región o cliente",
+                "paragraphs": [
+                    "La configuración de plantillas define el aspecto de sus documentos. Mantenga una plantilla distinta para cada región o cliente, elija lo que aparece en ella y obtenga una vista previa del resultado antes de usarla.",
+                    "Por ejemplo, una plantilla de factura para los Países Bajos puede incluir sus datos bancarios y un código QR, mientras que otras plantillas conservan su propio diseño. Lo mismo se aplica al resto de sus plantillas de documentos."
+                ]
+            },
+            {
+                "id": "exports",
+                "toc": "Columnas de exportación a Excel",
+                "title": "Exporte exactamente lo que elija",
+                "paragraphs": [
+                    "Las columnas de exportación a Excel determinan exactamente qué campos salen del sistema. Si exporta un memo, la hoja de cálculo contendrá solo las columnas que haya elegido, de modo que los datos internos, como los precios de coste, pueden quedarse dentro de Carat Logic."
+                ]
+            },
+            {
+                "id": "emails",
+                "toc": "Plantillas de correo electrónico",
+                "title": "Redacte los correos con su propio estilo",
+                "paragraphs": [
+                    "Edite el saludo, el mensaje, los puntos destacados y las notas de los correos que envía Carat Logic, con vista previa en tiempo real. El correo que recibe su cliente es exactamente igual que la vista previa."
+                ]
+            },
+            {
+                "id": "audit",
+                "toc": "Registro de auditoría",
+                "title": "Controle su registro de auditoría",
+                "paragraphs": [
+                    "La gestión de registros le permite activar o desactivar el registro para cada función, desde facturas y pagos hasta inventario, memos y datos maestros, para que su registro de auditoría recoja lo que su negocio necesita conservar."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Ejemplo",
+            "title": "Configúrelo una vez, úselo cada día",
+            "text": "Un comerciante con oficinas en Amberes y Dubái configura sus datos maestros de gemas y diamantes, un diseño de etiqueta para sus impresoras y un formato de numeración para cada tipo de documento. Mantiene una plantilla de factura distinta para cada región, elige qué columnas se incluyen en las hojas de memos exportadas y redacta su propio correo de recordatorio de pago. A partir de ese momento, cada registro, etiqueta, documento y correo sigue las mismas reglas."
+        },
+        "faq": [
+            [
+                "¿Qué puedo personalizar en Carat Logic?",
+                "Puede definir datos maestros de gemas y diamantes, diseños de etiquetas de código de barras, formatos de numeración de documentos, plantillas de documentos, columnas de exportación a Excel, plantillas de correo electrónico y qué funciones se registran en el registro de auditoría."
+            ],
+            [
+                "¿Puedo usar mis propios valores de clasificación y prefijos de ID de stock?",
+                "Sí. La configuración de gemas y de diamantes le permite añadir los prefijos de ID de stock, tipos, formas, grados de color y pureza, laboratorios, tratamientos y orígenes que utiliza su empresa, con prefijos distintos para diamantes naturales y cultivados en laboratorio."
+            ],
+            [
+                "¿Puedo definir mis propios números de factura y de documento?",
+                "Sí. Defina un formato de numeración para facturas, notas de crédito, notas de débito, presupuestos y memos, con marcadores para el año, el mes y el número correlativo."
+            ],
+            [
+                "¿Puedo usar plantillas de factura diferentes para distintos países?",
+                "Sí. Mantenga una plantilla por región o cliente, por ejemplo una factura para los Países Bajos con sus datos bancarios y un código QR, y obtenga una vista previa antes de usarla."
+            ],
+            [
+                "¿Puedo controlar qué se incluye en una exportación a Excel?",
+                "Sí. Las columnas de exportación a Excel determinan qué campos se incluyen, de modo que un memo exportado contiene solo las columnas que haya elegido."
+            ]
+        ]
+    }
+}

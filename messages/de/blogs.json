@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog | Carat Logic",
+        "description": "Artikel zu Diamant- und Edelsteinbestand, Memo-Verwaltung, KYC, Rechnungsstellung und der Führung eines Handelsteams mit Carat Logic."
+    },
+    "title": "Blog",
+    "search": "Blog durchsuchen",
+    "empty": "Keine Beiträge zu „{query}“ gefunden.",
+    "readTime": "{minutes} Min. Lesezeit",
+    "article": {
+        "breadcrumb": "Brotkrumennavigation",
+        "onThisPage": "Auf dieser Seite",
+        "demoTitle": "Sehen Sie, wie Carat Logic KYC das Onboarding von Kunden und Lieferanten organisiert",
+        "more": "Weitere Artikel",
+        "allBlogs": "Alle Beiträge"
+    }
+}

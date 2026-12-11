@@ -1,0 +1,244 @@
+{
+    "kicker": "Legal",
+    "updated": "Last updated on {date}.",
+    "contents": "Contents",
+    "contactTitle": "Contact us",
+    "contact": "For any question about {topic}, email us at <mail></mail>, call us at <tel>+32 499 71 27 25</tel>, or reach out through our <contact>contact page</contact>.",
+    "entity": "KevalAI BV, a private limited company (besloten vennootschap) registered with the Crossroads Bank for Enterprises under number 1044.720.781, with its registered office at Avenue des Anciens Combattants 85, box 43, 1140 Evere, Belgium",
+    "privacy": {
+        "meta": {
+            "title": "Privacy Policy | Carat Logic",
+            "description": "How Carat Logic collects, uses and protects personal data when you visit our website, contact us or use the software, and the rights you have over it."
+        },
+        "title": "Privacy Policy of Carat Logic",
+        "updated": "November 30, 2026",
+        "lead": "This policy explains how Carat Logic collects and uses personal data when you visit our website, contact us or use the Carat Logic software, and what rights you have over that data.",
+        "contactTopic": "this policy or your personal data",
+        "sections": {
+            "who-we-are": {
+                "title": "Who we are",
+                "body": [
+                    "Carat Logic is a product of {entity}. In this policy, “Carat Logic”, “we” and “us” refer to KevalAI BV, the data controller for the personal data described here. We handle it in line with Regulation (EU) 2016/679 (GDPR) and the Belgian Law of 30 July 2018.",
+                    "For any question about your personal data, email us at <mail></mail>."
+                ]
+            },
+            "scope": {
+                "title": "When this policy applies",
+                "body": [
+                    "This policy applies when you visit our website, contact us or book a demo, try or subscribe to Carat Logic, or use the software as a user.",
+                    "Our clients also store personal data about their own customers, suppliers and other business contacts in Carat Logic, for example in business contact records and KYC forms and documents. For that data, the client is the data controller and Carat Logic only processes it on the client’s behalf, as described in Section 10 of our <terms>Terms and Conditions</terms>. If one of our clients collected your data, please read their privacy notice and contact them to exercise your rights."
+                ]
+            },
+            "data-we-collect": {
+                "title": "The data we collect and why",
+                "body": [
+                    [
+                        "<b>Contact and demo requests.</b> When you use our contact form, we receive your name, email address, company, phone number and the details of your request, such as the topic, the products you are interested in, your type of business, your team size and your message. We use them to answer you, arrange a demo or trial and follow up on your request. Legal basis: steps taken at your request before a contract, and our legitimate interest in answering business enquiries.",
+                        "<b>Accounts and users.</b> For each user of the software, we process their name, email address, phone number where provided, role and permissions, login details and technical records of their use of the software. We use them to give access to the software, keep it secure and provide support. Legal basis: performance of our contract with the client, and our legitimate interest in keeping the service secure.",
+                        "<b>Billing.</b> We process the company name, billing address, VAT number and the contact person for invoices to bill the subscription. If you pay by card, the payment is handled by our payment service provider and we do not store your full card details. Legal basis: performance of the contract and our accounting and tax obligations.",
+                        "<b>Support and communication.</b> We keep the emails, calls and messages you exchange with us to help you, keep track of requests and improve the service. Legal basis: performance of the contract and our legitimate interest in providing good support.",
+                        "<b>Technical data.</b> When you visit the website or use the software, our servers automatically record technical data such as your IP address, browser, device and the date and time of requests. We use it to deliver the pages, keep the website and software secure and fix problems. Legal basis: our legitimate interest in running a secure service.",
+                        "<b>Product news.</b> We may email clients and people who asked for a demo about new features and updates of Carat Logic. You can unsubscribe at any time with the link in each email or by writing to us. Legal basis: our legitimate interest, or your consent where the law requires it."
+                    ],
+                    "We do not sell personal data, and we do not use it to make automated decisions that have legal or similarly significant effects on you."
+                ]
+            },
+            "cookies": {
+                "title": "Cookies",
+                "body": [
+                    "Our website does not use analytics, advertising or other tracking cookies. The Carat Logic software only uses cookies and similar technologies that are strictly necessary to sign you in and keep your session secure, which do not require your consent. If we ever add other cookies, we will update this policy and ask for your consent where the law requires it."
+                ]
+            },
+            "sharing": {
+                "title": "Who we share it with",
+                "body": [
+                    "We share personal data only with service providers that help us run Carat Logic, and only as far as they need it: our hosting providers Amazon Web Services and MongoDB Atlas, our email provider, and payment and accounting service providers. They act on our instructions and are bound by data processing agreements.",
+                    "When a client connects Carat Logic to a third-party service, such as a diamond marketplace, an e-invoicing network or WhatsApp, data is sent to that service at the client’s request and is then handled under that service’s own terms and privacy policy.",
+                    "We may also disclose personal data when the law requires it, to protect our rights, or to a buyer or successor if our business is reorganized or sold."
+                ]
+            },
+            "transfers": {
+                "title": "International transfers",
+                "body": [
+                    "Carat Logic data is hosted and stored in the European Economic Area. If personal data is accessed or processed outside the European Economic Area, we make sure the transfer is protected, for example by an adequacy decision of the European Commission or the European Commission’s Standard Contractual Clauses."
+                ]
+            },
+            "retention": {
+                "title": "How long we keep it",
+                "body": [
+                    [
+                        "<b>Contact and demo requests:</b> as long as needed to handle your request and follow up, and no longer than 2 years after our last contact if you do not become a client.",
+                        "<b>Account and user data:</b> for as long as the subscription is active, then 30 days so the client can request an export, after which it is permanently deleted.",
+                        "<b>Billing records:</b> for the period required by accounting and tax law.",
+                        "<b>Technical logs:</b> only as long as needed for security and troubleshooting."
+                    ],
+                    "Deleted data can remain in our backups for a limited time until those backups are overwritten."
+                ]
+            },
+            "security": {
+                "title": "How we protect it",
+                "body": [
+                    "We protect personal data with appropriate technical and organizational measures, including encryption of data in transit and at rest, role-based access controls, monitoring and regular backups. Only people who need access to do their work can access personal data, and they are bound by confidentiality. If a personal data breach is likely to put your rights at risk, we will inform you and the competent authority as the law requires."
+                ]
+            },
+            "rights": {
+                "title": "Your rights",
+                "body": [
+                    "You have the right to access the personal data we hold about you, to have it corrected or deleted, to restrict or object to its processing, and to receive it in a portable format. Where we rely on your consent, you can withdraw it at any time. You can always object to receiving product news.",
+                    "To exercise your rights, email us at <mail></mail>. We will answer within one month, and we may first ask you to confirm your identity.",
+                    "If you are not satisfied with our answer, you can lodge a complaint with the Belgian Data Protection Authority (Rue de la Presse 35, 1000 Brussels, <dpa>www.dataprotectionauthority.be</dpa>) or with the data protection authority of the country where you live or work."
+                ]
+            },
+            "children": {
+                "title": "Children",
+                "body": [
+                    "Carat Logic is a professional service and is not intended for children. We do not knowingly collect personal data from anyone under 16."
+                ]
+            },
+            "changes": {
+                "title": "Changes to this policy",
+                "body": [
+                    "We may update this policy, for example when we add features or when the law changes. The date at the top shows when it was last updated. If we make significant changes, we will tell our clients by email before they take effect."
+                ]
+            }
+        }
+    },
+    "terms": {
+        "meta": {
+            "title": "Terms and Conditions | Carat Logic",
+            "description": "The terms that apply to every Carat Logic subscription: plans and billing, support, data protection, integrations, liability and cancellation."
+        },
+        "title": "Terms and Conditions of Carat Logic",
+        "updated": "November 30, 2026",
+        "lead": "These terms apply to every subscription to Carat Logic, the inventory management and KYC software for diamond and gemstone businesses. By creating an account or using the software, you agree to these terms. If you do not agree, please do not use the service.",
+        "contactTopic": "these terms",
+        "sections": {
+            "who-we-are": {
+                "title": "Who we are",
+                "body": [
+                    "Carat Logic is a product of {entity}. In these terms, “Carat Logic”, “we” and “us” refer to KevalAI BV.",
+                    "“Client” or “you” means the business that subscribes to Carat Logic. “Users” are the people the client gives access to the software. The service is intended for professional use only."
+                ]
+            },
+            "service": {
+                "title": "The service",
+                "body": [
+                    "Carat Logic is software as a service for diamond and gemstone businesses: we host the software and give you access to it over the internet. It includes Carat Logic Inventory, with modules for natural diamonds, lab-grown diamonds and gemstones, and the Carat Logic KYC application for onboarding customers and suppliers. The features of each package are described on our website and may evolve over time as we improve the product.",
+                    "We may add, change or retire features. We will not remove a feature that is essential to how you use the software without giving you notice under Section 16."
+                ]
+            },
+            "trial": {
+                "title": "Free trial",
+                "body": [
+                    "We may give you free access to Carat Logic for a limited trial period, usually after a demo. A trial lets you evaluate the software and is provided as is, without commitments on availability or support. Trial access may be limited in features, users or duration, and we can end it at any time. If you do not subscribe at the end of the trial, the data you entered during the trial may be deleted."
+                ]
+            },
+            "account": {
+                "title": "Your account and acceptable use",
+                "body": [
+                    "You are responsible for your users, for the roles and permissions you give them, for keeping their login details secure, and for everything done through your account. Tell us promptly if you suspect unauthorized access.",
+                    "You may not resell or sublicense the software, share one user account between several people, attempt to copy, reverse engineer or bypass its security, use it for unlawful purposes, or use it in a way that harms the service or other clients.",
+                    "You remain responsible for checking the information you enter and the documents you send or share from the software, such as stock lists, prices, memos, invoices, tax amounts and grading or certificate details, and for meeting the legal and tax obligations of your business.",
+                    "Your own computers, phones, tablets and network must be in good working order, kept up to date and free of malware."
+                ]
+            },
+            "plans": {
+                "title": "Plans and prices",
+                "body": [
+                    "Our packages and prices are shown on our <pricing>pricing page</pricing>. Each package includes one inventory module, a number of active users, a number of images and videos per stone and one API key. Extra inventory modules, users, API keys and the KYC application are available as add-ons and are billed at the rates in force when you add them. Prices are in euros and exclude VAT and other applicable taxes.",
+                    "Your price stays as agreed when you subscribed. If we ever change the price of your package or add-ons, we will tell you at least 30 days in advance, as described in Section 16. If your use goes beyond your package, for example more active users than it includes, we may ask you to add the relevant add-ons or move to a higher package."
+                ]
+            },
+            "billing": {
+                "title": "Billing and payment",
+                "body": [
+                    "Subscriptions are billed monthly in advance, unless we agree on another billing period in writing. Unless paid automatically by card, invoices are payable within 30 days of the invoice date.",
+                    "If an invoice remains unpaid, we will send you a reminder. If it is still unpaid two weeks after that reminder, we may suspend access to the software until all overdue amounts are paid. Your data is kept safe during a suspension. Late payments accrue interest at the statutory rate for late payment in commercial transactions."
+                ]
+            },
+            "onboarding": {
+                "title": "Onboarding, training and custom work",
+                "body": [
+                    "We help you get started with Carat Logic, and our <guides>product guides</guides> are available to all clients. Work beyond standard onboarding, such as custom development, custom integrations, extra training or complex data migrations, is quoted separately and only billed once you have approved the quote in writing."
+                ]
+            },
+            "support": {
+                "title": "Support, maintenance and updates",
+                "body": [
+                    "Support is provided by email at <mail></mail> and by phone during our business hours. Support covers help using the software, technical troubleshooting and the correction of software defects within a reasonable time.",
+                    "We continuously maintain and improve the software, including security updates and new features, at no extra cost. Updates are usually deployed outside business hours to keep disruptions to a minimum. If planned maintenance requires a longer interruption, we will tell you at least 24 hours in advance."
+                ]
+            },
+            "hosting": {
+                "title": "Hosting, availability and security",
+                "body": [
+                    "The software and your data are hosted in the European Economic Area, on Amazon Web Services and MongoDB Atlas infrastructure. These providers are responsible for the physical, network and server security of their data centers. We are responsible for the security of the software itself, including access controls, encryption of data in transit and at rest, monitoring and regular backups. Sensitive information, such as bank details and the credentials you use for integrations, is stored encrypted.",
+                    "We do our best to keep the software available at all times but cannot guarantee uninterrupted service. We are not responsible for interruptions caused by our hosting providers, internet outages, cyberattacks or other events outside our reasonable control. When we know of an issue that will affect you, we will let you know as early as possible."
+                ]
+            },
+            "data": {
+                "title": "Your data and data protection",
+                "body": [
+                    "All data you enter into, generate in or store in the software belongs to you at all times. This includes stock and stone details, images, videos and certificates, business contacts, KYC forms and documents, invoices and financial records. You can export your inventory data from the software at any time, and we will provide an export of your other data on request.",
+                    "We only use your data to provide the service, the support you ask for and the integrations you enable, and to meet our legal obligations. We do not sell it, use it for our own purposes, or use it to train artificial intelligence models.",
+                    "You confirm that you have the right to upload the content you store in Carat Logic, such as images, videos and certificates, and to share it through the software.",
+                    "For the personal data in your account, you are the data controller and Carat Logic acts as your data processor, in line with Regulation (EU) 2016/679 (GDPR) and the Belgian Law of 30 July 2018. We only process this data to provide the service to you, keep it confidential, and protect it with appropriate technical and organizational measures. If we become aware of a personal data breach affecting your data, we will inform you without undue delay and within 72 hours.",
+                    "When you use Carat Logic KYC, you collect personal data and identity or company documents from your customers and suppliers. You decide what you collect and why, and you are responsible for having a legal basis for it, informing the people concerned and keeping the data only as long as needed. Carat Logic provides the tools to collect, review and track this information. It does not verify identities, screen against sanctions lists or give legal or compliance advice, and using it does not by itself make your business compliant with anti-money laundering or other regulations.",
+                    "Although we make regular backups, we recommend that you keep your own exports as an extra precaution. More information is available in our <privacy>Privacy Policy</privacy>."
+                ]
+            },
+            "third-party": {
+                "title": "Integrations, API keys and AI features",
+                "body": [
+                    "The software can connect to third-party services you choose to use, such as diamond marketplaces (for example Rapaport Trade / RapNet, VDB, Nivoda and IDEX), e-invoicing networks (such as Peppol, KSeF and GST e-invoicing), your email accounts and messaging services like WhatsApp. You need your own account with these services, and they are governed by their own terms. We are not responsible for their availability, their fees, or changes they make that affect an integration.",
+                    "When you publish stock or send invoices through an integration, you remain responsible for their content and for meeting the e-invoicing and tax rules that apply to your business.",
+                    "If you connect an email account, we use that access only to send and receive emails through the software, request no more permissions than needed, and you can disconnect it at any time.",
+                    "API keys give access to your account. Keep them secret, use them only for your own business, and tell us promptly if one may have been exposed so we can revoke it. You are responsible for any use of the software made with your API keys.",
+                    "Some features may use artificial intelligence services from third-party providers, for example to answer questions, search or analyze your data, or automate tasks. We only use providers and settings that contractually exclude using your data to train or improve their models, and you can ask us to turn off optional AI features. AI output can be wrong, so review it before relying on it or sending it to your customers."
+                ]
+            },
+            "ip": {
+                "title": "Intellectual property and feedback",
+                "body": [
+                    "The software, source code, design, documentation and all related intellectual property belong to Carat Logic. Your subscription gives you a non-exclusive, non-transferable right to use the software for your business for as long as your subscription is active. It does not transfer any ownership of the software.",
+                    "New features and custom developments remain the property of Carat Logic, including those built at your request or based on your suggestions. You agree that we may use your feedback and ideas to improve the software, without any obligation or compensation to you."
+                ]
+            },
+            "confidentiality": {
+                "title": "Confidentiality",
+                "body": [
+                    "Both parties keep strictly confidential any non-public information received from the other, and use it only to perform these terms. This obligation continues after the subscription ends."
+                ]
+            },
+            "liability": {
+                "title": "Limitation of liability",
+                "body": [
+                    "Our commitments are obligations of means: we make every reasonable effort to deliver the service, but we do not guarantee a specific result.",
+                    "We are not liable for indirect or consequential damages, such as loss of profit, revenue, customers or data, for errors resulting from incorrect data entered by users, or for business decisions you make based on information in the software, such as prices, stock values, grading details or the outcome of a KYC review. Our total liability for any claim is limited to the fees you paid us in the 12 months before the event that gave rise to the claim.",
+                    "Nothing in these terms limits liability for fraud, intentional misconduct, or anything else that cannot be limited by law."
+                ]
+            },
+            "cancellation": {
+                "title": "Duration, renewal and cancellation",
+                "body": [
+                    "Your subscription renews automatically at the end of each billing period.",
+                    "You can cancel at any time by email to <mail></mail> or by registered letter. Cancellation takes effect at the end of your current billing period, and you keep full access until then. Fees already paid are not refunded.",
+                    "We can end a subscription with 30 days written notice. If we do so without any fault on your part, we will refund the prepaid fees for the period after the end date. We can end a subscription immediately in case of serious breach of these terms, or if access has stayed suspended for non-payment for more than 30 days.",
+                    "After the end date, your data remains available for export on request for 30 days. After that period, it is permanently deleted."
+                ]
+            },
+            "changes": {
+                "title": "Changes to these terms",
+                "body": [
+                    "We may update these terms, for example to reflect new features, legal requirements or price changes. We will notify you by email at least 30 days before a change that affects you takes effect. If you do not agree with the change, you can cancel your subscription before it takes effect without any penalty, and we will refund any prepaid fees for the period after cancellation. Minor changes that do not affect your rights, such as corrections or clarifications, may apply right away."
+                ]
+            },
+            "law": {
+                "title": "Governing law and disputes",
+                "body": [
+                    "These terms are governed by Belgian law. We will always first try to resolve a disagreement with you amicably. If that fails, the courts of the judicial district of Carat Logic’s registered office have exclusive jurisdiction."
+                ]
+            }
+        }
+    }
+}

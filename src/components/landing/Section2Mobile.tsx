@@ -2,6 +2,7 @@
 
 import { useRef, type CSSProperties, type ReactNode } from "react";
 import { motion, useInView, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, StaggerItem } from "./motion";
 import "./section2-mobile.css";
 
@@ -70,31 +71,33 @@ function Step({ n, title, text, active, children }: { n: number; title: string; 
 /** KYC card; the documents bar fills once the card is in view (observed on the card, not the scaleX(0) bar). */
 function KycCard() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.section2");
+    const tk = useTranslations("common.kycStatus");
     const ref = useRef<HTMLDivElement>(null);
     const inView = useInView(ref, { once: true, amount: 0.5 });
     return (
         <div ref={ref} style={card}>
             <div style={cardHead}>
-                <span style={cardTitle}>KYC review</span>
-                <span style={muted}>3 open</span>
+                <span style={cardTitle}>{t("cards.kycReview")}</span>
+                <span style={muted}>{t("cards.open", { count: "3" })}</span>
             </div>
             <div style={rowC}>
                 <span style={stack}>
                     <span style={strong}>Shah Diamonds</span>
-                    <span style={sub}>Customer</span>
+                    <span style={sub}>{t("cards.customer")}</span>
                 </span>
-                <Pill bg="#e3f1e7" color="#245c3e">Approved</Pill>
+                <Pill bg="#e3f1e7" color="#245c3e">{tk("approved")}</Pill>
             </div>
             <div style={rowC}>
                 <span style={stack}>
                     <span style={strong}>Gemline LLP</span>
-                    <span style={sub}>Supplier</span>
+                    <span style={sub}>{t("cards.supplier")}</span>
                 </span>
-                <Pill bg="#fdf0d8" color="#8a5300">In review</Pill>
+                <Pill bg="#fdf0d8" color="#8a5300">{tk("inReview")}</Pill>
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: 5, paddingTop: 6, borderTop: "1px solid #f0f2f1" }}>
                 <span style={{ display: "flex", justifyContent: "space-between", color: "#6b736f", fontSize: 11 }}>
-                    <span>Documents</span>
+                    <span>{t("cards.documents")}</span>
                     <span>4 / 5</span>
                 </span>
                 <span style={{ height: 5, borderRadius: 999, background: "#e7efe9", display: "flex" }}>
@@ -113,12 +116,13 @@ function KycCard() {
 /** Receivables card; the split bar wipes in once the card is in view (observed on the card, not the clipped bar). */
 function ReceivablesCard() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.section2");
     const ref = useRef<HTMLDivElement>(null);
     const inView = useInView(ref, { once: true, amount: 0.5 });
     return (
         <div ref={ref} style={{ ...card, boxShadow: "0 14px 30px rgba(28,72,48,0.14), 0 0 0 4px rgba(49,122,81,0.12)", gap: 10 }}>
             <div style={cardHead}>
-                <span style={cardTitle}>Receivables</span>
+                <span style={cardTitle}>{t("cards.receivables")}</span>
                 <span style={{ width: 22, height: 22, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="m5 12 5 5L20 7" />
@@ -139,15 +143,15 @@ function ReceivablesCard() {
             <span style={{ display: "flex", gap: 10, flexWrap: "wrap", color: "#4a514e", fontSize: 11 }}>
                 <span style={{ display: "flex", alignItems: "center", gap: 4 }}>
                     <span style={{ width: 7, height: 7, borderRadius: 2, background: "#317a51" }} />
-                    Paid
+                    {t("cards.paid")}
                 </span>
                 <span style={{ display: "flex", alignItems: "center", gap: 4 }}>
                     <span style={{ width: 7, height: 7, borderRadius: 2, background: "#e0a53a" }} />
-                    Outstanding
+                    {t("cards.outstanding")}
                 </span>
                 <span style={{ display: "flex", alignItems: "center", gap: 4 }}>
                     <span style={{ width: 7, height: 7, borderRadius: 2, background: "#c9d3ce" }} />
-                    Overdue
+                    {t("cards.overdue")}
                 </span>
             </span>
         </div>
@@ -169,39 +173,24 @@ const benefitCard: CSSProperties = {
     gap: 14,
 };
 
-const BENEFITS: { title: string; text: string; icon: ReactNode }[] = [
-    {
-        title: "Be Ready When Buyers Ask",
-        text: "Find available stones and their details when an enquiry comes in.",
-        icon: (
-            <>
-                <circle cx="11" cy="11" r="7" />
-                <path d="m21 21-4.3-4.3" />
-            </>
-        ),
-    },
-    {
-        title: "Keep Your Memos Under Control",
-        text: "Know what’s out on memo and which transactions need your attention.",
-        icon: (
-            <>
-                <path d="m22 2-7 20-4-9-9-4z" />
-                <path d="M22 2 11 13" />
-            </>
-        ),
-    },
-    {
-        title: "Keep Outstanding Payments Visible",
-        text: "See what’s been paid and what’s still owed as you plan your next move.",
-        icon: (
-            <>
-                <rect x="3" y="5" width="18" height="14" rx="2" />
-                <path d="M3 10h18" />
-                <path d="M7 15h4" />
-            </>
-        ),
-    },
+/** Benefit card icons; titles and texts are home.section2.benefits (same order). */
+const BENEFIT_ICONS: ReactNode[] = [
+    <>
+        <circle cx="11" cy="11" r="7" />
+        <path d="m21 21-4.3-4.3" />
+    </>,
+    <>
+        <path d="m22 2-7 20-4-9-9-4z" />
+        <path d="M22 2 11 13" />
+    </>,
+    <>
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 10h18" />
+        <path d="M7 15h4" />
+    </>,
 ];
+
+type Copy = { title: string; text: string };
 
 /** Tube draws downwards via clip-path (negative insets keep the pulses' ring visible); pulses are not distorted. */
 const TUBE_HIDDEN = "inset(-12px -12px 100% -12px)";
@@ -209,6 +198,9 @@ const TUBE_SHOWN = "inset(-12px -12px -2% -12px)";
 
 export function Section2Mobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.section2");
+    const steps = t.raw("steps") as Copy[];
+    const benefits = t.raw("benefits") as Copy[];
     const flowRef = useRef<HTMLDivElement>(null);
     // Observe the flow wrapper, not the fully clipped tube: a clipped element never registers as in view.
     const flowInView = useInView(flowRef, { once: true, amount: 0.1 });
@@ -218,10 +210,10 @@ export function Section2Mobile() {
             {/* heading */}
             <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", gap: 14 }}>
                 <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>
-                    Stop Chasing Stock Updates, Memos and Payments.
+                    {t("title")}
                 </h2>
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>
-                    Carat Logic brings your inventory, business contacts and transactions together&mdash;so you know what&rsquo;s available, what&rsquo;s out on memo and what&rsquo;s owed.
+                    {t("lead")}
                 </p>
             </Reveal>
 
@@ -247,11 +239,11 @@ export function Section2Mobile() {
                 </motion.div>
 
                 {/* 1 Inventory */}
-                <Step n={1} title="Organise Your Inventory" text="Keep stone details, prices and availability organised so you can find what a buyer needs.">
+                <Step n={1} title={steps[0].title} text={steps[0].text}>
                     <div style={card}>
                         <div style={cardHead}>
-                            <span style={cardTitle}>Inventory</span>
-                            <Pill bg="#e3f1e7" color="#245c3e">Available</Pill>
+                            <span style={cardTitle}>{t("cards.inventory")}</span>
+                            <Pill bg="#e3f1e7" color="#245c3e">{t("cards.available")}</Pill>
                         </div>
                         <div style={row}>
                             <span style={{ color: "#2b302e" }}>RD 1.02ct · F · VS1</span>
@@ -269,69 +261,69 @@ export function Section2Mobile() {
                 </Step>
 
                 {/* 2 KYC */}
-                <Step n={2} title="Onboard Your Customers & Suppliers" text="Collect business details, KYC forms and supporting documents, then track review and approval.">
+                <Step n={2} title={steps[1].title} text={steps[1].text}>
                     <KycCard />
                 </Step>
 
                 {/* 3 Memos */}
-                <Step n={3} title="Track Your Memos" text="See which stones are out on memo and follow their status.">
+                <Step n={3} title={steps[2].title} text={steps[2].text}>
                     <div style={card}>
                         <div style={cardHead}>
-                            <span style={cardTitle}>Memos</span>
-                            <span style={muted}>Out on memo</span>
+                            <span style={cardTitle}>{t("cards.memos")}</span>
+                            <span style={muted}>{t("cards.outOnMemo")}</span>
                         </div>
                         <div style={rowC}>
                             <span style={stack}>
                                 <span style={strong}>#M-1042</span>
-                                <span style={sub}>8 stones · 12.40 ct</span>
+                                <span style={sub}>{t("cards.stones", { count: "8", carats: "12.40" })}</span>
                             </span>
-                            <Pill bg="#e6eefc" color="#1f4fa8">Out</Pill>
+                            <Pill bg="#e6eefc" color="#1f4fa8">{t("cards.out")}</Pill>
                         </div>
                         <div style={rowC}>
                             <span style={stack}>
                                 <span style={strong}>#M-1039</span>
-                                <span style={sub}>3 stones · 4.15 ct</span>
+                                <span style={sub}>{t("cards.stones", { count: "3", carats: "4.15" })}</span>
                             </span>
-                            <Pill bg="#fdf0d8" color="#8a5300">Due soon</Pill>
+                            <Pill bg="#fdf0d8" color="#8a5300">{t("cards.dueSoon")}</Pill>
                         </div>
                     </div>
                 </Step>
 
                 {/* 4 Orders */}
-                <Step n={4} title="Manage Your Orders & Sales" text="Keep orders and sales organised alongside your stock and business contacts.">
+                <Step n={4} title={steps[3].title} text={steps[3].text}>
                     <div style={card}>
                         <div style={cardHead}>
-                            <span style={cardTitle}>Orders &amp; sales</span>
-                            <span style={muted}>This week</span>
+                            <span style={cardTitle}>{t("cards.orders")}</span>
+                            <span style={muted}>{t("cards.thisWeek")}</span>
                         </div>
                         <div style={rowC}>
                             <span style={{ color: "#2b302e", fontWeight: 600 }}>#SO-2320</span>
-                            <Pill bg="#e3f1e7" color="#245c3e">Shipped</Pill>
+                            <Pill bg="#e3f1e7" color="#245c3e">{t("cards.shipped")}</Pill>
                         </div>
                         <div style={rowC}>
                             <span style={{ color: "#2b302e", fontWeight: 600 }}>#SO-2321</span>
-                            <Pill bg="#e6eefc" color="#1f4fa8">Packed</Pill>
+                            <Pill bg="#e6eefc" color="#1f4fa8">{t("cards.packed")}</Pill>
                         </div>
                         <div style={rowC}>
                             <span style={{ color: "#2b302e", fontWeight: 600 }}>#SO-2322</span>
-                            <Pill bg="#f0f2f1" color="#4a514e">Confirmed</Pill>
+                            <Pill bg="#f0f2f1" color="#4a514e">{t("cards.confirmed")}</Pill>
                         </div>
                     </div>
                 </Step>
 
                 {/* 5 Financial overview */}
-                <Step n={5} active title={"See What’s Owed"} text="Monitor payments, outstanding invoices and key business figures from your dashboard.">
+                <Step n={5} active title={steps[4].title} text={steps[4].text}>
                     <ReceivablesCard />
                 </Step>
             </div>
 
             {/* benefit cards */}
             <Stagger style={{ display: "flex", flexDirection: "column", gap: 14, marginTop: 64 }} stagger={0.1}>
-                {BENEFITS.map((b) => (
-                    <StaggerItem key={b.title} style={benefitCard}>
+                {benefits.map((b, i) => (
+                    <StaggerItem key={i} style={benefitCard}>
                         <span style={{ width: 44, height: 44, borderRadius: 12, background: "#eef6f0", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                                {b.icon}
+                                {BENEFIT_ICONS[i]}
                             </svg>
                         </span>
                         <h3 style={{ margin: "8px 0 0", fontSize: 21, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{b.title}</h3>

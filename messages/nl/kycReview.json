@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "title": "KYC-beoordeling en statusopvolging | Carat Logic",
+        "description": "Zie waar elke KYC-indiening staat, beoordeel de verstrekte informatie en documenten en volg op wanneer er iets ontbreekt. Carat Logic KYC helpt juwelen-, diamant- en edelsteenbedrijven de onboarding van klanten, leveranciers, makelaars en partners te beheren."
+    },
+    "title": "Beoordeel KYC-indieningen en volg hun status op",
+    "intro": "Zie waar elke KYC-indiening staat, beoordeel de verstrekte informatie en documenten en volg op wanneer er iets ontbreekt. Carat Logic KYC helpt juwelen-, diamant- en edelsteenbedrijven de onboarding van klanten, leveranciers, makelaars en partners te beheren.",
+    "sections": [
+        {
+            "toc": "Status van indieningen",
+            "title": "Zie de status van elke indiening",
+            "body": "Volg de KYC-voortgang via statussen zoals Bezig, Ingediend, In beoordeling, Goedgekeurd, Afgewezen en Verlopen. Uw team ziet welke indieningen aandacht nodig hebben en over welke al een besluit is genomen."
+        },
+        {
+            "toc": "Informatie en documenten beoordelen",
+            "title": "Beoordeel informatie en documenten",
+            "body": "Wanneer een contact een KYC-formulier indient, kan uw team de ingediende informatie en bewijsstukken beoordelen. Leg het resultaat van de beoordeling en eventuele opvolgnotities vast bij de indiening, zodat de volgende stap duidelijk is."
+        },
+        {
+            "toc": "Ontbrekende informatie opvragen",
+            "title": "Vraag ontbrekende informatie op",
+            "body": "Is een indiening onvolledig of is verduidelijking nodig, vraag het contact dan om de specifieke informatie of het document dat nodig is. Zo weet het contact wat de volgende stap is en kan uw team de beoordeling voortzetten zodra het antwoord binnenkomt."
+        },
+        {
+            "toc": "E-mailupdates",
+            "title": "Houd e-mailupdates consistent",
+            "body": "Gebruik KYC-e-mailsjablonen voor de belangrijkste stappen, zoals uitnodigingen, updates over de indiening, verzoeken om aanvullende informatie en besluiten. U kunt de sjablonen bewerken en vooraf bekijken, zodat de berichten aansluiten bij uw communicatiestijl."
+        },
+        {
+            "toc": "Uw team beslist",
+            "title": "Het besluit blijft bij uw team",
+            "body": "Carat Logic KYC organiseert indieningen, statusupdates en opvolging. Uw team beoordeelt de informatie en legt het resultaat vast; een ingediend formulier keurt een bedrijf niet automatisch goed."
+        }
+    ],
+    "faq": [
+        [
+            "Welke KYC-statussen kan mijn team opvolgen?",
+            "De statussen zijn onder meer Bezig, Ingediend, In beoordeling, Goedgekeurd, Afgewezen en Verlopen."
+        ],
+        [
+            "Kunnen we na de beoordeling van een indiening meer informatie opvragen?",
+            "Ja. Uw team kan het contact om specifieke ontbrekende informatie of documenten vragen en de beoordeling voortzetten na het antwoord."
+        ],
+        [
+            "Kunnen contacten e-mailupdates ontvangen over hun KYC-indiening?",
+            "Carat Logic KYC bevat e-mailsjablonen voor uitnodigingen, updates over de indiening, verzoeken om aanvullende informatie en besluiten. De inhoud van de berichten kan worden bewerkt en vooraf bekeken."
+        ],
+        [
+            "Keurt Carat Logic KYC een indiening automatisch goed?",
+            "Nee. Uw team beoordeelt de ingediende informatie en legt het KYC-resultaat vast."
+        ]
+    ],
+    "ctaTitle": "Ontdek hoe Carat Logic KYC beoordeling en opvolging ondersteunt"
+}

@@ -2,18 +2,10 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useId, useState } from "react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants, REVEAL_VIEWPORT } from "./motion";
 import "./faq.css";
-
-const QA: [string, string][] = [
-    ["What is Carat Logic, and who is it for?", "Carat Logic provides inventory management and KYC software for diamond and gemstone businesses. It helps dealers, wholesalers and trading teams organise stock, manage memos and sales, monitor payments, and handle customer and supplier onboarding."],
-    ["What is the difference between Carat Logic Inventory and Carat Logic KYC?", "Carat Logic Inventory manages stone records, pricing, availability, memos, orders and payments. Carat Logic KYC manages onboarding forms, document collection, reviews, approvals and renewals. KYC is a separate add-on available on any package for €50 per month."],
-    ["Can I track stones out on memo and outstanding payments?", "Yes. Carat Logic Inventory lets you track stones sent on memo, follow their status and manage related orders and invoices. You can also review payments and outstanding balances to see which transactions need attention."],
-    ["Can I customise KYC forms for customers and suppliers?", "Yes. Build multi-page KYC forms with the fields and document requests your business needs. Assign published forms to business contacts, send email invitations and track submissions through review and approval. Contacts can save their progress and return to complete the form."],
-    ["Which marketplace and e-invoicing integrations does Carat Logic offer?", "Carat Logic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."],
-    ["How much does Carat Logic cost, and which package should I choose?", "Every package includes one inventory module of your choice (Gem, Natural Diamond or Lab Grown Diamond), all 17 platform features, 1 free API key and unlimited stones and documents. Standard costs €150 per month for 1 active user, with 2 images and 1 video (up to 50 MB) per stone. Premium costs €200 per month for up to 3 active users, with 5 images and 2 videos (up to 50 MB each) per stone. Enterprise costs €250 per month for up to 5 active users, with 10 images and 5 videos (up to 100 MB each) per stone. The KYC application is a €50 per month add-on with one plan for every package. Extra inventory modules are €50 per month each and extra API keys and extra users are €25 per month each."],
-    ["Can I see Carat Logic before choosing a package?", "Yes. Book a demo to explore Inventory, KYC or both. Tell us what you trade, how many people need access and which integrations matter to your business, so the walkthrough focuses on your requirements."],
-];
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
     const reduce = useReducedMotion();
@@ -91,6 +83,10 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 }
 
 export function FAQ() {
+    const t = useTranslations("home.faq");
+    const th = useTranslations("home.hero");
+    const tc = useTranslations("common.cta");
+    const QA = t.raw("items") as [string, string][];
     const [open, setOpen] = useState(0);
     const baseId = useId();
     const reduce = useReducedMotion();
@@ -102,26 +98,26 @@ export function FAQ() {
                     {/* left */}
                     <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
                         <Reveal>
-                            <h2 style={{ margin: 0, fontSize: "clamp(34px, 4vw, 54px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Frequently Asked Questions</h2>
+                            <h2 style={{ margin: 0, fontSize: "clamp(34px, 4vw, 54px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
                         </Reveal>
                         <Reveal delay={0.08}>
                             <p style={{ margin: 0, maxWidth: 440, fontSize: 18, lineHeight: 1.6, color: "#5f6663" }}>
-                                Find answers about Carat Logic’s diamond inventory software, customer and supplier KYC, integrations and pricing.
+                                {t("lead")}
                             </p>
                         </Reveal>
 
                         <Reveal delay={0.16} style={{ display: "flex", flexDirection: "column", gap: 10, maxWidth: 440, padding: "20px 22px", borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8" }}>
-                            <span style={{ fontSize: 16, fontWeight: 600, color: "#0c0c10" }}>Have a Question About Your Business?</span>
-                            <span style={{ fontSize: 14, lineHeight: 1.55, color: "#5f6663" }}>See the workflows that matter to your team in a product demo.</span>
-                            <a href="/contact?tab=demo" style={{ alignSelf: "flex-start", marginTop: 4, display: "flex", alignItems: "center", gap: 12, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
-                                <span style={{ color: "#ffffff" }}>Book a Demo</span>
+                            <span style={{ fontSize: 16, fontWeight: 600, color: "#0c0c10" }}>{t("helpTitle")}</span>
+                            <span style={{ fontSize: 14, lineHeight: 1.55, color: "#5f6663" }}>{t("helpText")}</span>
+                            <Link href="/contact-us?tab=demo" style={{ alignSelf: "flex-start", marginTop: 4, display: "flex", alignItems: "center", gap: 12, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                                <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
                                 <span style={{ width: 32, height: 32, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M5 12h14" />
                                         <path d="m13 6 6 6-6 6" />
                                     </svg>
                                 </span>
-                            </a>
+                            </Link>
                         </Reveal>
 
                         {/* phone */}
@@ -157,7 +153,7 @@ export function FAQ() {
                                     {/* eslint-disable-next-line @next/next/no-img-element */}
                                     <img
                                         src="/design/dd0c33c162c5ffcd836fd0c11b18e95c.png"
-                                        alt="Carat Logic Business Overview on mobile, showing net worth, capital position and partner exposure"
+                                        alt={th("phoneAlt")}
                                         style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }}
                                     />
                                 </div>

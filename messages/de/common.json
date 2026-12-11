@@ -1,0 +1,206 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamant-ERP und Bestandssoftware für den Handel",
+        "description": "Cloudbasierte Diamant-ERP-Software für Großhändler, Schmuckhersteller und Edelsteinhändler. Verwalten Sie Bestand, Memos, Verkäufe und WhatsApp – alles auf einer Plattform."
+    },
+    "brand": {
+        "home": "Carat Logic Startseite"
+    },
+    "cta": {
+        "getStarted": "Jetzt starten",
+        "getStartedTitle": "Jetzt starten",
+        "bookDemo": "Demo buchen",
+        "bookDemoTitle": "Demo buchen",
+        "viewDetails": "Details ansehen",
+        "exploreFeatures": "Funktionen entdecken"
+    },
+    "nav": {
+        "main": "Hauptmenü",
+        "menu": "Menü",
+        "openMenu": "Menü öffnen",
+        "closeMenu": "Menü schließen",
+        "products": "Produkte",
+        "features": "Funktionen",
+        "resources": "Ressourcen",
+        "pricing": "Preise",
+        "contact": "Kontakt"
+    },
+    "links": {
+        "inventory": "Carat Logic Inventory",
+        "kyc": "Carat Logic KYC",
+        "pricing": "Preise",
+        "demo": "Demo buchen",
+        "contact": "Kontakt",
+        "blogs": "Blog",
+        "guides": "Produktanleitungen",
+        "walkthrough": "Produkttour",
+        "faq": "FAQ",
+        "integrations": "Integrationen",
+        "allIntegrations": "Alle Integrationen",
+        "terms": "Allgemeine Geschäftsbedingungen",
+        "privacy": "Datenschutzerklärung",
+        "diamond": "Diamantbestand",
+        "gem": "Edelsteinbestand",
+        "memo": "Memo-Verwaltung",
+        "layouts": "Layouts",
+        "finance": "Rechnungen & Transaktionen",
+        "manufacturing": "Fertigung",
+        "contacts": "Geschäftskontakte & Partner",
+        "customisations": "Anpassungen",
+        "kycForms": "Eigene KYC-Formulare",
+        "kycOnboarding": "Onboarding von Geschäftskontakten",
+        "kycDocuments": "Dokumentenerfassung",
+        "kycReview": "Prüfung & Statusverfolgung",
+        "inventoryGuides": "Anleitungen Bestand",
+        "kycCompliance": "KYC & Compliance",
+        "industryInsights": "Brancheneinblicke",
+        "productUpdates": "Produktneuheiten"
+    },
+    "linkDesc": {
+        "inventory": "Bestand, Memos, Aufträge und Zahlungen",
+        "kyc": "Formulare, Dokumente, Prüfung und Erneuerung"
+    },
+    "menu": {
+        "products": {
+            "kicker": "Unsere Produkte",
+            "colProducts": "Produkte",
+            "colArticles": "Artikel",
+            "colMore": "Mehr",
+            "compare": "Pakete vergleichen",
+            "cardInventory": "Inventory",
+            "cardKyc": "KYC",
+            "diamondAlt": "Ansicht Diamantbestand"
+        },
+        "kycScreen": {
+            "label": "Ansicht KYC-Einreichungen",
+            "title": "KYC-Einreichungen",
+            "assign": "+ Zuweisen",
+            "all": "Alle"
+        },
+        "features": {
+            "inventoryKicker": "Bestandsfunktionen",
+            "integrationsKicker": "Marktplätze & E-Rechnung",
+            "kycKicker": "KYC-Funktionen",
+            "exploreAll": "Alle Funktionen entdecken",
+            "viewAllIntegrations": "Alle Integrationen ansehen",
+            "banner": "Jedes Paket enthält alle Plattformfunktionen. KYC lässt sich jedem Paket für €50 pro Monat hinzufügen.",
+            "compare": "Pakete vergleichen →"
+        },
+        "resources": {
+            "learn": "Die Plattform kennenlernen",
+            "walkthroughDesc": "Inventory und KYC in Aktion – Schritt für Schritt.",
+            "faqDesc": "Schnelle Antworten zu Funktionen, KYC und Preisen.",
+            "integrationsDesc": "Anbindungen an Marktplätze und E-Rechnung.",
+            "blogsKicker": "Blog & Artikel",
+            "viewAllArticles": "Alle Artikel ansehen",
+            "minRead": "{minutes} Min. Lesezeit",
+            "featured": "Empfohlen",
+            "featuredAlt": "Carat Logic Geschäftsübersicht (Dashboard)",
+            "featuredBadge": "Inventory · KYC",
+            "featuredTitle": "Sehen Sie, wie Carat Logic zu Ihrem Unternehmen passt",
+            "featuredText": "Eine kurze Produkttour durch Bestand, Memos, Zahlungen und KYC.",
+            "watch": "Tour ansehen"
+        },
+        "mobile": {
+            "talkToUs": "Sprechen Sie uns an",
+            "language": "Sprache",
+            "chooseLanguage": "Sprache wählen"
+        }
+    },
+    "kycStatus": {
+        "approved": "Genehmigt",
+        "inReview": "In Prüfung",
+        "docsPending": "Dokumente fehlen",
+        "renewalDue": "Erneuerung fällig",
+        "formSent": "Formular gesendet"
+    },
+    "strip": {
+        "region": "Ankündigung",
+        "appointment": "Termin buchen",
+        "announcement": "Diamantbestand an mehreren Standorten in Echtzeit steuern – ",
+        "discover": "Mehr erfahren",
+        "changeLanguage": "Sprache ändern, aktuelle Sprache: {language}"
+    },
+    "footer": {
+        "tagline": "Bestandsverwaltung und KYC-Software für Diamanten- und Edelsteinunternehmen.",
+        "questions": "Fragen? Sprechen wir darüber.",
+        "replyTime": "Wir antworten in der Regel innerhalb eines Werktags.",
+        "emailUs": "E-Mail senden",
+        "callUs": "Anrufen",
+        "copyright": "© 2026 Carat Logic",
+        "cols": {
+            "products": "Produkte",
+            "inventoryFeatures": "Bestandsfunktionen",
+            "kycFeatures": "KYC-Funktionen",
+            "resources": "Ressourcen",
+            "company": "Unternehmen"
+        }
+    },
+    "notFound": {
+        "meta": {
+            "title": "Seite nicht gefunden | Carat Logic"
+        },
+        "pill": "Fehler 404",
+        "title": "Diese Seite ist nicht in unserem Bestand.",
+        "titleMuted": "Wir bringen Sie zurück auf Kurs.",
+        "lead": "Die gesuchte Seite wurde möglicherweise verschoben, oder der Link ist veraltet. Kehren Sie zur Startseite zurück oder entdecken Sie Carat Logic unten.",
+        "home": "Zur Startseite",
+        "contact": "Kontakt",
+        "popular": "Beliebte Seiten"
+    },
+    "videos": {
+        "inventory": "Video-Tour: Edelstein- und Diamantbestand",
+        "memo": "Video-Tour: Memo aus, Memo ein und Reservierung",
+        "layouts": "Video-Tour: Layouts",
+        "splitMerge": "Video-Tour: Teilen, Zusammenführen und Partnerbestand",
+        "invoicing": "Video-Tour: Rechnungsstellung",
+        "transactions": "Video-Tour: Angebote, Proformarechnungen, Gutschriften und Lastschriften",
+        "customisations": "Video-Tour: Einstellungen und Anpassungen",
+        "kyc": "Video-Tour: Carat Logic KYC"
+    },
+    "integrations": {
+        "rapnet": {
+            "category": "Diamantmarktplatz",
+            "desc": "Senden Sie Bestand an Rapaport Trade / RapNet und übernehmen Sie Marktplatz-Updates zurück in Carat Logic."
+        },
+        "vdb": {
+            "category": "Diamantmarktplatz",
+            "desc": "Teilen Sie Bestand mit VDB und erhalten Sie Marktplatzaktivitäten zurück in Ihren Bestand."
+        },
+        "nivoda": {
+            "category": "Diamantmarktplatz",
+            "desc": "Listen Sie Bestand auf Nivoda und halten Sie Ihren Carat Logic Bestand laufend aktuell."
+        },
+        "idex": {
+            "category": "Diamantmarktplatz",
+            "desc": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic."
+        },
+        "peppol": {
+            "category": "E-Rechnung · Europa",
+            "desc": "Senden Sie E-Rechnungen an europäische Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic."
+        },
+        "ksef": {
+            "category": "E-Rechnung · Polen",
+            "desc": "Senden Sie E-Rechnungen über das polnische Nationale E-Rechnungssystem (KSeF) und empfangen Sie eingehende Rechnungen Ihrer polnischen Handelspartner."
+        },
+        "gst-e-invoicing": {
+            "category": "E-Rechnung · Indien",
+            "desc": "Senden Sie Rechnungen zur GST-E-Rechnungsregistrierung und erhalten Sie die registrierten Angaben zurück auf Ihre Rechnung."
+        }
+    },
+    "doc": {
+        "onThisPage": "Auf dieser Seite",
+        "example": "Beispiel",
+        "faqTitle": "Häufig gestellte Fragen"
+    },
+    "screens": {
+        "diamondInventory": "Carat Logic Diamantbestand mit Diamanten, Bild, Form, verfügbarem Karat und Status auf Lager oder in Kommission",
+        "gemInventory": "Carat Logic Edelsteinbestand mit Edelsteinen, Form, Bild, Edelsteinart und Einkaufspreis pro Karat",
+        "layoutDetails": "Carat Logic Layout-Details mit einem Ohrring-Layout aus Saphiren und Diamanten, seinen Spezifikationen und seinem Wert",
+        "inventoryTally": "Carat Logic Inventur-Bildschirm mit Barcode-Scanfeld, Fortschritt der Zählung und einer Liste offener Steine nach Stock-ID, Bestandsart und Form",
+        "kycDashboard": "Carat Logic KYC-Dashboard mit der Anzahl der Kontakte pro Status und einer Liste von Geschäftskontakten mit ihrer Kontaktart",
+        "kycForms": "Carat Logic Formularverwaltung mit KYC-Formularen, ihrer neuesten Version, Versionsverlauf, Ersteller und letzter Änderung",
+        "kycActivityLog": "Carat Logic KYC-Aktivitätsprotokoll mit einer Zeitleiste für einen Geschäftskontakt: Einladung gesendet, OTP angefordert und bestätigt, KYC-Formular eingereicht",
+        "kycReview": "Carat Logic KYC-Prüfung mit einem eingereichten KYC-Formular eines Kunden nach Abschnitten, einem hochgeladenen Ausweisdokument und Prüfaktionen"
+    }
+}

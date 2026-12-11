@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Memobeheer voor diamant- en edelsteenbedrijven | Carat Logic",
+        "description": "Volg stenen die u in memo aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Memobeheer",
+        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. Carat Logic volgt stenen die u in consignatie aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Memo uit",
+                "title": "Geef stenen in memo mee",
+                "paragraphs": [
+                    "Kies de klant, stel de retourdatum en een eventuele korting in en voeg de stenen toe die u meegeeft. U kunt een volledige steen toevoegen of slechts een deel van een partij, geprijsd per karaat.",
+                    "Voordat u iets meegeeft, ziet u welke stenen al in memo uit zijn. Elk item blijft gemarkeerd als niet teruggebracht tot het terugkomt."
+                ],
+                "callout": "Geef bijvoorbeeld één diamant en 12 karaat uit een saffierpartij mee op dezelfde memo. De partij blijft in uw voorraad met de resterende karaat."
+            },
+            {
+                "id": "returns",
+                "toc": "Memoretouren",
+                "title": "Neem een memo geheel of gedeeltelijk terug",
+                "paragraphs": [
+                    "Breng een volledige memo in één stap terug in de voorraad, of voer de karaat en stuks in die terugkomen en laat de memo bijhouden wat nog uit is.",
+                    "Elke retour wordt geregistreerd, zodat u altijd ziet wat er is meegegeven, wat er is teruggekomen en wanneer."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "Van memo naar factuur",
+                "title": "Zet goedgekeurde stenen om in een factuur",
+                "paragraphs": [
+                    "Wanneer een klant besluit stenen te houden, zet u de goedgekeurde items met één klik om in een factuur. De stenen, prijzen en klant worden overgenomen, zodat u niets twee keer hoeft in te typen."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Memo in",
+                "title": "Ontvang stenen van leveranciers op zicht",
+                "paragraphs": [
+                    "Registreer stenen die een leverancier u op zicht stuurt, met de uiterste retourdatum, betalingsvoorwaarden en eventuele bestanden die de leverancier meestuurt. De memopagina houdt het totaal, de vervaldatum en uw uploads bij elkaar.",
+                    "Goederen die u niet houdt, gaan op dezelfde manier terug naar de leverancier, zodat uw eigen voorraad en voorraad op zicht nooit door elkaar raken."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Reservering",
+                "title": "Reserveer stenen voor een klant",
+                "paragraphs": [
+                    "Met Reservering houdt u edelstenen en diamanten apart voor een klant zonder ze te verplaatsen. Stel in hoe lang de reservering duurt; de gereserveerde stenen zijn klaar om in een verkoop te worden omgezet zodra de klant beslist."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Memo-overzicht",
+                "title": "Zie in één oogopslag wat in memo uit is",
+                "paragraphs": [
+                    "Het bedrijfsdashboard toont uw voorraad in memo en de ouderdom van memo’s naast de voorraadwaarde en openstaande vorderingen, zodat u ziet hoeveel voorraad uit is en hoe lang al."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Nummering en exports",
+                "title": "Memonummers en exports in uw formaat",
+                "paragraphs": [
+                    "Stel uw eigen nummeringsformaat voor memo’s in, met plaatshouders voor het jaar, de maand en het volgnummer. Wanneer u een memo naar Excel exporteert, bevat het bestand alleen de kolommen die u kiest, zodat interne gegevens zoals kostprijzen binnen Carat Logic blijven."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Voorbeeld",
+            "title": "Van memo uit tot factuur",
+            "text": "Een handelaar geeft zes diamanten en een deel van een saffierpartij in memo mee aan een juwelier, met een retourdatum over twee weken. De juwelier houdt twee diamanten en brengt de rest terug. De handelaar registreert de gedeeltelijke retour, zet de twee goedgekeurde diamanten met één klik om in een factuur en de memo toont niets meer als openstaand."
+        },
+        "faq": [
+            [
+                "Wat is memobeheer in Carat Logic?",
+                "Het volgt stenen die bewegen zonder verkocht te zijn: Memo uit voor stenen die u in consignatie aan klanten meegeeft, Memo in voor stenen die u van leveranciers op zicht ontvangt, en Reservering voor stenen die u voor een klant apart houdt."
+            ],
+            [
+                "Kan ik een deel van een partij in memo meegeven?",
+                "Ja. Voeg slechts een deel van een partij toe aan een memo, geprijsd per karaat. De rest van de partij blijft in uw voorraad."
+            ],
+            [
+                "Kan een klant slechts een deel van de stenen terugbrengen?",
+                "Ja. Voer de karaat en stuks in die terugkomen, en de memo houdt bij wat nog uit is. Elke retour wordt geregistreerd."
+            ],
+            [
+                "Kan ik een memo omzetten in een factuur?",
+                "Ja. Goedgekeurde stenen op een memo kunt u met één klik rechtstreeks omzetten in een factuur."
+            ],
+            [
+                "Hoe volg ik stenen die ik van een leverancier op zicht heb ontvangen?",
+                "Registreer ze als Memo in, met de uiterste retourdatum, betalingsvoorwaarden en eventuele bestanden van de leverancier. Stenen die u terugstuurt, gaan op dezelfde manier terug naar de leverancier."
+            ]
+        ]
+    }
+}

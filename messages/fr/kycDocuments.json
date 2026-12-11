@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "title": "Collecte de documents KYC | Carat Logic",
+        "description": "Demandez les documents de l’entreprise lors de l’entrée en relation KYC, suivez ce qui a été transmis et relancez lorsque des informations manquent ou que des documents arrivent à expiration. Carat Logic KYC accompagne les entreprises de la bijouterie, du diamant et des pierres précieuses dans leurs relations avec clients, fournisseurs, courtiers et partenaires."
+    },
+    "title": "Collectez et suivez vos documents KYC",
+    "intro": "Demandez les documents de l’entreprise lors de l’entrée en relation KYC, suivez ce qui a été transmis et relancez lorsque des informations manquent ou que des documents arrivent à expiration. Carat Logic KYC accompagne les entreprises de la bijouterie, du diamant et des pierres précieuses dans leurs relations avec clients, fournisseurs, courtiers et partenaires.",
+    "sections": [
+        {
+            "toc": "Demander des documents",
+            "title": "Demandez les documents nécessaires à chaque entrée en relation",
+            "body": "Ajoutez des champs de téléversement à vos formulaires KYC et indiquez si chaque document est obligatoire ou facultatif. Vous pouvez aussi préciser les formats de fichier acceptés. Selon votre processus, les demandes peuvent porter sur un extrait du registre des sociétés, des licences commerciales ou un justificatif de domicile."
+        },
+        {
+            "toc": "Documents et dossiers",
+            "title": "Gardez les documents avec le dossier soumis",
+            "body": "Les contacts peuvent téléverser leurs documents en même temps que leurs réponses KYC. Conserver les fichiers avec le dossier aide votre équipe à examiner les documents en regard des informations fournies dans le formulaire."
+        },
+        {
+            "toc": "Détails et expiration",
+            "title": "Suivez les détails et l’expiration des documents",
+            "body": "Enregistrez la date d’expiration des documents qui en ont une, comme les licences ou les certificats. Votre équipe voit ainsi quels documents peuvent nécessiter une relance dans le cadre d’un KYC continu."
+        },
+        {
+            "toc": "Relances et rappels",
+            "title": "Relancez pour les documents incomplets ou expirants",
+            "body": "Carat Logic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration. Si une information ou un document précis manque, votre équipe peut demander les compléments nécessaires pour poursuivre la revue."
+        },
+        {
+            "toc": "Revue avant décision",
+            "title": "Examinez les documents avant de consigner une décision",
+            "body": "Examinez les informations et documents soumis dans le cadre du processus KYC. Votre équipe vérifie que les éléments demandés sont présents et lisibles, puis demande un remplacement ou des informations complémentaires si nécessaire. Le téléversement d’un document ou un rappel ne vaut pas vérification ; l’examen reste sous la responsabilité de votre équipe.",
+            "example": {
+                "label": "Exemple :",
+                "text": "Lors de l’entrée en relation avec un fournisseur, votre équipe peut demander une licence commerciale et enregistrer sa date d’expiration. Si le formulaire est incomplet ou si la licence approche de son expiration, un rappel peut déclencher une relance. Votre équipe examine tout document mis à jour avant de consigner la décision KYC."
+            }
+        }
+    ],
+    "faq": [
+        [
+            "Quels documents les contacts peuvent-ils téléverser via Carat Logic KYC ?",
+            "Vous pouvez ajouter des champs de téléversement à vos formulaires KYC. Selon votre processus, il peut s’agir d’un extrait du registre des sociétés, de licences commerciales ou d’un justificatif de domicile."
+        ],
+        [
+            "Puis-je rendre une demande de document obligatoire ou facultative ?",
+            "Oui. Vous pouvez configurer les champs de document comme obligatoires ou facultatifs dans le formulaire."
+        ],
+        [
+            "Carat Logic KYC peut-il suivre les dates d’expiration des documents ?",
+            "Oui. Les dates d’expiration peuvent être enregistrées pour les documents soumis, ce qui aide votre équipe à repérer quand une relance peut être nécessaire."
+        ],
+        [
+            "Carat Logic KYC rappelle-t-il aux équipes les formulaires incomplets ou les documents expirants ?",
+            "Carat Logic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration."
+        ],
+        [
+            "Le téléversement d’un document vaut-il vérification automatique ?",
+            "Non. Le téléversement collecte le document en vue de sa revue. Votre équipe l’examine et décide si des informations complémentaires ou un remplacement sont nécessaires."
+        ]
+    ],
+    "ctaTitle": "Découvrez comment Carat Logic KYC facilite la collecte et la revue des documents"
+}

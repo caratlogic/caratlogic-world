@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Formularios KYC personalizados | Carat Logic",
+        "description": "Cree formularios KYC de varias páginas con las preguntas y solicitudes de documentos que necesita su proceso. Carat Logic KYC ayuda a equipos B2B, B2C y de fabricación a adaptar el alta de clientes, proveedores, brókeres y socios."
+    },
+    "title": "Formularios KYC personalizados para empresas de joyería, diamantes y gemas",
+    "intro": "Cree formularios KYC de varias páginas con las preguntas y solicitudes de documentos que necesita su proceso. Carat Logic KYC ayuda a equipos B2B, B2C y de fabricación a adaptar el alta de clientes, proveedores, brókeres y socios.",
+    "sections": [
+        {
+            "toc": "Formularios predeterminados y personalizados",
+            "title": "Parta del formulario predeterminado o cree el suyo",
+            "body": "Utilice el formulario predeterminado como punto de partida o cree un formulario nuevo para otro proceso de alta. Añada un nombre y una descripción y, después, adapte su contenido a la información que su equipo necesita recopilar."
+        },
+        {
+            "toc": "Tipos de campo",
+            "title": "Añada los campos que requiere su proceso",
+            "body": "Cree formularios con más de 15 tipos de campo, como texto, fecha, lista desplegable, casilla de verificación, interruptor y carga de documentos. Así puede recopilar información empresarial, documentos justificativos y otros datos relevantes en un solo formulario."
+        },
+        {
+            "toc": "Configuración de campos",
+            "title": "Defina cómo funciona cada campo",
+            "body": "Asigne a cada campo una etiqueta, un texto de ejemplo y una descripción claros. Elija si es obligatorio, visible o editable para que los contactos sepan qué deben completar y su equipo pueda adaptar el formulario a su finalidad."
+        },
+        {
+            "toc": "Formularios de varias páginas",
+            "title": "Organice las preguntas en páginas",
+            "body": "Agrupe las preguntas relacionadas en páginas para que los formularios largos sean más fáciles de seguir. Por ejemplo, un formulario puede separar los datos de la empresa y de contacto de los documentos de licencia, la información financiera o de pago y las preguntas sobre la cadena de suministro.",
+            "note": "Un mayorista de diamantes y un proveedor de gemas pueden necesitar información distinta. Con formularios separados, cada equipo solicita los datos relevantes para su propio proceso de alta."
+        },
+        {
+            "toc": "Publicación y versiones",
+            "title": "Guarde, publique y gestione versiones de formularios",
+            "body": "Guarde los cambios mientras crea un formulario y publíquelo cuando esté listo para usarse. Al asignar un formulario a un contacto comercial, su equipo puede seleccionar el formulario publicado y la versión que mejor se ajuste a la solicitud de alta. El formulario predeterminado sigue disponible junto a los formularios personalizados.",
+            "note": "Crear o enviar un formulario KYC no aprueba automáticamente a una empresa. Su equipo revisa la información presentada y registra el resultado mediante el flujo de trabajo KYC."
+        }
+    ],
+    "faq": [
+        [
+            "¿Qué puedo personalizar en un formulario de Carat Logic KYC?",
+            "Puede organizar un formulario en varias páginas, elegir entre más de 15 tipos de campo y configurar la etiqueta, el texto de ejemplo, la descripción, el carácter obligatorio, la visibilidad y la posibilidad de edición de cada campo."
+        ],
+        [
+            "¿Puedo crear formularios KYC distintos para diferentes relaciones comerciales?",
+            "Sí. Puede crear formularios para distintas necesidades de alta y asignar a cada contacto comercial el formulario publicado y la versión adecuados."
+        ],
+        [
+            "¿Pueden los formularios KYC personalizados recopilar documentos?",
+            "Sí. Los formularios pueden incluir campos de carga de documentos para recopilar archivos justificativos."
+        ],
+        [
+            "¿Puedo usar el formulario KYC predeterminado en lugar de crear uno personalizado?",
+            "Sí. El formulario predeterminado está disponible junto a los formularios que cree su equipo."
+        ],
+        [
+            "¿Un formulario completado verifica o aprueba automáticamente a una empresa?",
+            "No. El formulario recopila información para que su equipo la revise. Es su equipo quien toma y registra la decisión KYC."
+        ]
+    ],
+    "ctaTitle": "Descubra cómo Carat Logic KYC se adapta a su proceso de alta"
+}

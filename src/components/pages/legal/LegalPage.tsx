@@ -1,54 +1,90 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import "./legal.css";
 
-export type LegalSection = { id: string; title: string; body: ReactNode };
+/**
+ * Shared layout for /terms and /privacy-policy: header, sticky contents list, numbered sections, contact block.
+ * The text is in messages/<locale>/legal.json: `legal.<doc>.sections.<id>` holds a title and a body, where each
+ * body entry is a paragraph (string) or a bullet list (string[]). Inline markup in that text: <b>, <mail></mail>,
+ * <tel>, internal links (<terms>, <privacy>, <pricing>, <guides>, <contact>), <dpa> (the Belgian DPA's website)
+ * and the {entity} placeholder (the company behind Carat Logic).
+ */
 
-/** The company behind Carat Logic, as named in the terms and the privacy policy. */
-export const ENTITY =
-    "KevalAI BV, a private limited company (besloten vennootschap) registered with the Crossroads Bank for Enterprises under number 1044.720.781, with its registered office at Avenue des Anciens Combattants 85, box 43, 1140 Evere, Belgium";
+export type LegalDoc = "privacy" | "terms";
+type Section = { title: string; body: (string | string[])[] };
 
 const EMAIL = "hello@caratlogic.com";
-export const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
+const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
 
-/** Shared layout for /terms and /privacy-policy: header, sticky contents list, numbered sections, contact block. */
-export function LegalPage({ title, updated, lead, sections, contactTopic }: { title: string; updated: string; lead: string; sections: LegalSection[]; contactTopic: string }) {
+const TAGS = {
+    b: (c: ReactNode) => <strong>{c}</strong>,
+    mail: () => <Mail />,
+    tel: (c: ReactNode) => <a href="tel:+32499712725">{c}</a>,
+    contact: (c: ReactNode) => <Link href="/contact-us">{c}</Link>,
+    terms: (c: ReactNode) => <Link href="/terms">{c}</Link>,
+    privacy: (c: ReactNode) => <Link href="/privacy-policy">{c}</Link>,
+    pricing: (c: ReactNode) => <Link href="/pricing">{c}</Link>,
+    guides: (c: ReactNode) => <Link href="/product-guides">{c}</Link>,
+    dpa: (c: ReactNode) => (
+        <a href="https://www.dataprotectionauthority.be" target="_blank" rel="noopener noreferrer">
+            {c}
+        </a>
+    ),
+};
+
+export function LegalPage({ doc }: { doc: LegalDoc }) {
+    const t = useTranslations("legal");
+    // keys inside the sections are built at runtime, so they are not checked against the message types
+    const sections = Object.entries(t.raw(`${doc}.sections` as Parameters<typeof t.raw>[0]) as Record<string, Section>);
+    const values = { ...TAGS, entity: t("entity") };
+    const rich = (key: string) => t.rich(key as Parameters<typeof t.rich>[0], values);
+
     return (
         <div className="pg-legal">
             <header className="lg-head">
-                <span className="lg-kicker">Legal</span>
-                <h1 className="lg-h1">{title}</h1>
-                <p className="lg-date">Last updated on {updated}.</p>
-                <p className="lg-lead">{lead}</p>
+                <span className="lg-kicker">{t("kicker")}</span>
+                <h1 className="lg-h1">{t(`${doc}.title`)}</h1>
+                <p className="lg-date">{t("updated", { date: t(`${doc}.updated`) })}</p>
+                <p className="lg-lead">{t(`${doc}.lead`)}</p>
             </header>
 
             <div className="lg-layout">
-                <nav className="lg-toc" aria-label="Contents">
-                    <span className="lg-toc-title">Contents</span>
+                <nav className="lg-toc" aria-label={t("contents")}>
+                    <span className="lg-toc-title">{t("contents")}</span>
                     <ol>
-                        {sections.map((s) => (
-                            <li key={s.id}>
-                                <a href={`#${s.id}`}>{s.title}</a>
+                        {sections.map(([id, s]) => (
+                            <li key={id}>
+                                <a href={`#${id}`}>{s.title}</a>
                             </li>
                         ))}
                     </ol>
                 </nav>
 
                 <article className="lg-body">
-                    {sections.map((s, i) => (
-                        <section key={s.id} id={s.id} aria-labelledby={`${s.id}-h`}>
-                            <h2 id={`${s.id}-h`}>
+                    {sections.map(([id, s], i) => (
+                        <section key={id} id={id} aria-labelledby={`${id}-h`}>
+                            <h2 id={`${id}-h`}>
                                 {i + 1}. {s.title}
                             </h2>
-                            {s.body}
+                            {s.body.map((block, j) => {
+                                const key = `${doc}.sections.${id}.body.${j}`;
+                                return Array.isArray(block) ? (
+                                    <ul key={j}>
+                                        {block.map((_, k) => (
+                                            <li key={k}>{rich(`${key}.${k}`)}</li>
+                                        ))}
+                                    </ul>
+                                ) : (
+                                    <p key={j}>{rich(key)}</p>
+                                );
+                            })}
                         </section>
                     ))}
 
                     <section className="lg-contact" aria-labelledby="contact-h">
-                        <h2 id="contact-h">Contact us</h2>
-                        <p>
-                            For any question about {contactTopic}, email us at <Mail />, call us at <a href="tel:+32499712725">+32 499 71 27 25</a>, or reach out through our <Link href="/contact">contact page</Link>.
-                        </p>
+                        <h2 id="contact-h">{t("contactTitle")}</h2>
+                        <p>{t.rich("contact", { ...values, topic: t(`${doc}.contactTopic`) })}</p>
                     </section>
                 </article>
             </div>

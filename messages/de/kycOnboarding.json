@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Onboarding von Geschäftskontakten | Carat Logic",
+        "description": "Halten Sie Angaben zu Kunden, Lieferanten, Maklern und Partnern geordnet und verknüpfen Sie jeden Geschäftskontakt mit dem passenden KYC-Formular. Carat Logic KYC unterstützt das Onboarding für B2B-, B2C- und Fertigungsteams."
+    },
+    "title": "Onboarding von Geschäftskontakten für Schmuck-, Diamanten- und Edelsteinunternehmen",
+    "intro": "Halten Sie Angaben zu Kunden, Lieferanten, Maklern und Partnern geordnet und verknüpfen Sie jeden Geschäftskontakt mit dem passenden KYC-Formular. Carat Logic KYC unterstützt das Onboarding für B2B-, B2C- und Fertigungsteams.",
+    "sections": [
+        {
+            "toc": "Bestehende Kontakte finden",
+            "title": "Erst das Unternehmen suchen, dann neu anlegen",
+            "body": "Suchen Sie einen bestehenden Kontakt nach Firmenname und bei Bedarf nach Ansprechpartner oder E-Mail-Adresse. Ist das Unternehmen bereits erfasst, arbeiten Sie mit diesem Datensatz weiter. Ist es neu, wählen Sie „Geschäftskontakt hinzufügen“. Die vorherige Suche hilft Ihrem Team, doppelte Datensätze zu vermeiden."
+        },
+        {
+            "toc": "Firmen- und Kontaktdaten",
+            "title": "Firmen- und Kontaktdaten zusammenhalten",
+            "body": "Legen Sie einen Datensatz mit Firmenname und den Angaben Ihres Ansprechpartners an, darunter Name, primäre E-Mail-Adresse und Mobilnummer. Ergänzen Sie Adresse und Website, sofern vorhanden. Auch relevante geschäftliche oder kaufmännische Angaben wie USt-Daten und Währung lassen sich erfassen."
+        },
+        {
+            "toc": "Kontaktart und KYC-Status",
+            "title": "Beziehung einordnen und KYC-Status festlegen",
+            "body": "Wählen Sie die passende Kontaktart, etwa Kunde, Lieferant, Makler oder Partner. Legen Sie den KYC-Status fest und ergänzen Sie bei Bedarf Empfehlungsangaben oder Notizen. So hat Ihr Team den Kontext der Beziehung und ihres Onboarding-Fortschritts."
+        },
+        {
+            "toc": "KYC-Formular zuweisen",
+            "title": "Den Kontakt mit dem passenden KYC-Formular verknüpfen",
+            "body": "Weisen Sie dem gespeicherten Geschäftskontakt das passende veröffentlichte KYC-Formular samt Version zu. Bestätigen Sie die Empfängerdaten und senden Sie das Formular bei Bedarf per E-Mail. Im Kontaktdatensatz verwaltet Ihr Team die Beziehung; das KYC-Formular sammelt die Angaben zur Prüfung."
+        },
+        {
+            "toc": "Einreichung und Prüfung",
+            "title": "Von der Einreichung zur Prüfung",
+            "body": "Sobald der Kontakt das Formular eingereicht hat, prüft Ihr Team die Angaben und fasst nach, falls noch etwas fehlt.",
+            "note": "Das Speichern eines Kontakts oder Versenden eines Formulars schließt KYC nicht ab; Ihr Team prüft die Einreichung, bevor ein Ergebnis festgehalten wird."
+        }
+    ],
+    "faq": [
+        [
+            "Was ist ein Geschäftskontakt in Carat Logic KYC?",
+            "Ein Geschäftskontakt ist ein Datensatz zu einem Unternehmen, mit dem Ihr Team zusammenarbeitet – zusammen mit den Angaben zu Ihrem Ansprechpartner."
+        ],
+        [
+            "Welche Geschäftsbeziehungen kann ich erfassen?",
+            "Carat Logic KYC unterstützt Kontaktdatensätze für Kunden, Lieferanten, Makler und Partner."
+        ],
+        [
+            "Welche Angaben kann ein Geschäftskontakt enthalten?",
+            "Ein Datensatz kann Firmen- und Ansprechpartnerdaten, Kontaktart und KYC-Status enthalten. Je nach Ablauf auch Adresse, Website, USt- oder Währungsangaben, weitere Kontaktdaten, Empfehlungsangaben und Notizen."
+        ],
+        [
+            "Sollte ich vor dem Anlegen nach einem bestehenden Kontakt suchen?",
+            "Ja. Suchen Sie nach Firmenname und bei Bedarf nach Ansprechpartner oder E-Mail-Adresse. Nutzen Sie den vorhandenen Datensatz, wenn Sie das richtige Unternehmen finden."
+        ],
+        [
+            "Schließt das Speichern eines Geschäftskontakts KYC ab?",
+            "Nein. Beim Speichern wird der Kontaktdatensatz angelegt. KYC geht weiter, wenn der Kontakt das zugewiesene Formular einreicht und Ihr Team die Angaben prüft."
+        ]
+    ],
+    "ctaTitle": "Sehen Sie, wie Carat Logic KYC das Onboarding von Geschäftspartnern unterstützt"
+}

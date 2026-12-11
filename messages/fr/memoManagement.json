@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Gestion des mémos pour les négociants en diamants et pierres de couleur | Carat Logic",
+        "description": "Suivez les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, dès qu’elles quittent votre coffre jusqu’à leur retour ou leur vente."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Gestion des mémos",
+        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. Carat Logic suit les pierres confiées en consignation à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, dès qu’elles partent jusqu’à leur retour ou leur vente.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Mémo sortant",
+                "title": "Confiez des pierres en mémo",
+                "paragraphs": [
+                    "Choisissez le client, fixez la date de retour et une éventuelle remise, puis ajoutez les pierres que vous confiez. Vous pouvez ajouter une pierre entière ou seulement une partie d’un lot, au prix par carat.",
+                    "Avant tout envoi, vous voyez quelles pierres sont déjà sorties en mémo. Chaque article reste marqué comme non retourné jusqu’à son retour."
+                ],
+                "callout": "Par exemple, confiez un seul diamant et 12 carats d’un lot de saphirs sur le même mémo. Le lot reste dans votre inventaire avec les carats restants."
+            },
+            {
+                "id": "returns",
+                "toc": "Retours de mémo",
+                "title": "Retour total ou partiel d’un mémo",
+                "paragraphs": [
+                    "Réintégrez un mémo complet dans l’inventaire en une seule étape, ou saisissez les carats et les pièces qui reviennent et laissez le mémo suivre ce qui est encore sorti.",
+                    "Chaque retour est enregistré : vous voyez toujours ce qui est sorti, ce qui est revenu et quand."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "Du mémo à la facture",
+                "title": "Transformez les pierres acceptées en facture",
+                "paragraphs": [
+                    "Lorsqu’un client décide de garder des pierres, convertissez les articles acceptés directement en facture en un clic. Les pierres, les prix et le client sont repris : rien n’est saisi deux fois."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Mémo entrant",
+                "title": "Recevez des pierres en mémo de vos fournisseurs",
+                "paragraphs": [
+                    "Enregistrez les pierres qu’un fournisseur vous confie en mémo, avec la date limite de retour, les conditions de paiement et les fichiers qu’il vous envoie. La page du mémo réunit le total, l’échéance et vos documents.",
+                    "Les marchandises que vous ne gardez pas retournent au fournisseur de la même manière : votre propre stock et le stock reçu en mémo ne se mélangent jamais."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Réservation",
+                "title": "Réservez des pierres pour un client",
+                "paragraphs": [
+                    "La réservation met de côté des pierres et des diamants pour un client sans les déplacer. Définissez sa durée : les pierres réservées sont prêtes à être converties en vente dès que le client se décide."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Vue d’ensemble des mémos",
+                "title": "Voyez d’un coup d’œil ce qui est sorti en mémo",
+                "paragraphs": [
+                    "Le tableau de bord affiche votre stock en mémo et l’ancienneté des mémos à côté de la valeur de l’inventaire et des créances en cours, pour savoir combien de stock est sorti et depuis combien de temps."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Numérotation et exports",
+                "title": "Numéros de mémo et exports à votre format",
+                "paragraphs": [
+                    "Définissez votre propre format de numérotation des mémos, avec des variables pour l’année, le mois et le numéro séquentiel. Lorsque vous exportez un mémo vers Excel, le fichier ne contient que les colonnes choisies : les informations internes, comme les prix de revient, restent dans Carat Logic."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Exemple",
+            "title": "Du mémo sortant à la facture",
+            "text": "Un négociant confie en mémo six diamants et une partie d’un lot de saphirs à un joaillier, avec un retour prévu sous deux semaines. Le joaillier garde deux diamants et retourne le reste. Le négociant enregistre le retour partiel, convertit les deux diamants acceptés en facture en un clic, et le mémo n’affiche plus rien en suspens."
+        },
+        "faq": [
+            [
+                "Qu’est-ce que la gestion des mémos dans Carat Logic ?",
+                "Elle suit les pierres qui circulent sans être vendues : Mémo sortant pour les pierres confiées en consignation à vos clients, Mémo entrant pour celles reçues en mémo de vos fournisseurs, et Réservation pour les pierres mises de côté pour un client."
+            ],
+            [
+                "Puis-je confier une partie d’un lot en mémo ?",
+                "Oui. Ajoutez seulement une partie d’un lot à un mémo, au prix par carat. Le reste du lot reste dans votre inventaire."
+            ],
+            [
+                "Un client peut-il ne retourner qu’une partie des pierres ?",
+                "Oui. Saisissez les carats et les pièces qui reviennent, et le mémo suit ce qui est encore sorti. Chaque retour est enregistré."
+            ],
+            [
+                "Puis-je transformer un mémo en facture ?",
+                "Oui. Les pierres acceptées d’un mémo peuvent être converties directement en facture en un clic."
+            ],
+            [
+                "Comment suivre les pierres reçues en mémo d’un fournisseur ?",
+                "Enregistrez-les en Mémo entrant, avec la date limite de retour, les conditions de paiement et les fichiers envoyés par le fournisseur. Les pierres que vous renvoyez retournent au fournisseur de la même manière."
+            ]
+        ]
+    }
+}

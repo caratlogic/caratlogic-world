@@ -1,0 +1,128 @@
+{
+    "meta": {
+        "title": "Software für Diamantbestandsverwaltung | Carat Logic",
+        "description": "Verwalten Sie natürliche und im Labor gezüchtete Diamanten, Partien, Paare und Rohsteinlose in einem Bestandssystem. Carat Logic verbindet Diamantspezifikationen, eigene Spalten, Zertifikate, Preise, Lagerorte, Produktion und Verkaufsabläufe."
+    },
+    "hero": {
+        "title": "Software für die Diamantbestandsverwaltung – für Händler und Hersteller",
+        "lead": "Verwalten Sie natürliche und im Labor gezüchtete Diamanten, Partien, Paare und Rohsteinlose in einem Bestandssystem. Carat Logic verbindet Diamantspezifikationen, eigene Spalten, Zertifikate, Preise, Lagerorte, Produktion und Verkaufsabläufe."
+    },
+    "toc": {
+        "label": "Auf dieser Seite",
+        "items": [
+            "Diamantdaten und Zertifikate",
+            "Bestand personalisieren",
+            "Bestand importieren und suchen",
+            "RapNet-Preise",
+            "Lagerorte und Inventur",
+            "Partien, Paare und Layouts",
+            "Rohdiamanten-Produktion",
+            "Einkauf und Verkauf",
+            "FAQ"
+        ]
+    },
+    "sections": [
+        {
+            "title": "Spezifikationen und Zertifikat jedes Diamanten zusammenhalten",
+            "body": [
+                "Legen Sie für jeden Diamanten einen Datensatz mit den Angaben an, mit denen Ihr Team Steine identifiziert und vergleicht. Carat Logic unterstützt natürliche und im Labor gezüchtete Diamanten, einschließlich CVD und HPHT, und erfasst Angaben wie Karatgewicht, Farbe, Reinheit, Schliff und Form.",
+                "Für detailliertere Graduierungsdaten erfassen Sie Politur, Symmetrie, Fluoreszenz, Tafel- und Tiefenprozent, Verhältnis, Kalette und Rundiste. Das Bestands-Dashboard zeigt Auswertungen nach Karat, Form, Farbe, Reinheit, Herkunft und Status.",
+                "Bewahren Sie Zertifikatsangaben von GIA, IGI und HRD direkt beim jeweiligen Diamanten auf. So hat Ihr Team Spezifikationen und Zertifikat zusammen im Blick, wenn es Bestand prüft oder einem Käufer antwortet."
+            ]
+        },
+        {
+            "title": "Spalten des Diamantbestands personalisieren",
+            "body": [
+                "Passen Sie die Spalten an, in denen Diamantdaten erfasst und angezeigt werden, damit sich Ihr Team auf die Informationen konzentrieren kann, die es für jeden Stein braucht. Diamant-Einstellungen wie Formen, Farben, Reinheitsgrade und Labore lassen sich ebenfalls an die Katalogisierungsstandards Ihres Unternehmens anpassen.",
+                "Die Personalisierung reicht bis zu Barcode- und QR-Etiketten, bei denen Sie die gedruckten Angaben wählen, und zu Bestandsexporten, bei denen Sie die enthaltenen Spalten bestimmen. Rollenbasierte Berechtigungen schränken den Zugriff auf sensible Informationen wie Einkaufspreise oder Lieferantendaten ein."
+            ],
+            "note": "So kann sich etwa das Verkaufsteam auf Karat, Form, Graduierung, Zertifikat und Verfügbarkeit konzentrieren, während Kosteninformationen nur für berechtigte Benutzer sichtbar bleiben."
+        },
+        {
+            "title": "Diamantbestand importieren und durchsuchen",
+            "body": [
+                "Übernehmen Sie vorhandene Bestandslisten per CSV-Import in Carat Logic. Über die Spaltenzuordnung werden Tabellendaten den passenden Bestandsfeldern zugewiesen – so lassen sich auch große Bestandslisten ohne manuelle Erfassung jedes Datensatzes übernehmen.",
+                "Sind die Diamanten im System, suchen und filtern Sie nach den Spezifikationen, die Käufer anfragen, etwa Karat, Form, Farbe, Reinheit, Schliff und Verfügbarkeit. Fragt ein Käufer nach einem runden Diamanten zwischen 1,20 und 1,50 Karat in Farbe G–H und Reinheit VS1–VS2, grenzt das Verkaufsteam den Bestand auf passende Steine ein und prüft deren Status."
+            ]
+        },
+        {
+            "title": "RapNet-Preise und Bestandswert prüfen",
+            "body": [
+                "Für Teams, die RapNet nutzen, bietet Carat Logic die Abfrage der Rap-Preisliste und berechnet den „Back %“ des Diamanten – den Ab- oder Aufschlag gegenüber Rap – sowie seinen Gesamtwert. Händler nutzen diesen Preiskontext, um den Bestandswert zu prüfen oder einen Preis für einen Käufer zu kalkulieren."
+            ]
+        },
+        {
+            "title": "Lagerorte verfolgen und physischen Bestand abgleichen",
+            "body": [
+                "Ordnen Sie Diamanten einem Lager oder einer Filiale zu und erfassen Sie dann einen genaueren Ort wie Tresor, Box oder Fach. Wechselt Bestand den Ort, dokumentieren Sie die Umlagerung und bestätigen Versand und Eingang.",
+                "Für eine Inventur legen Sie die Zählung nach Lager, Tresor, Bestandsart oder Eigentum fest und scannen dann die Steinetiketten per Barcode oder RFID. Die Zählung zeigt, welche erfassten Steine abgeglichen wurden, welche noch ausstehen und wo eine Abweichung festgestellt wurde. Bei Partien kann eine Abweichung auch ein Unterschied zwischen gezähltem Karatgewicht und Systemgewicht sein. Der Sitzungsverlauf dokumentiert jede Inventur.",
+                "Carat Logic erstellt Barcode- oder QR-Etiketten für Ihren Diamantbestand. Wählen Sie, welche Angaben auf einem Etikett erscheinen, etwa Bestands-ID, Karatgewicht, Farbe und Reinheit, Zertifikatsnummer oder Form."
+            ]
+        },
+        {
+            "title": "Partien, passende Paare und Layouts verwalten",
+            "body": [
+                "Muss eine Partie aufgeteilt werden, teilen Sie sie in Einzelsteine oder kleinere Partien und ordnen den jeweiligen Anteil ihrer Kostenbasis zu. Carat Logic vergibt neue Bestands-IDs und verknüpft die neuen Positionen mit ihrer Ausgangspartie. Werden ähnliche Restpartien zusammengeführt, bleiben Verlauf und Kostenabgleich nachvollziehbar.",
+                "Für passende Paare oder größere Diamant-Layouts fassen Sie ausgewählte Steine unter einem benannten Layout zusammen. Carat Logic berechnet Angaben wie Gesamtkaratgewicht, durchschnittliche Steingröße, Gesamtkosten und Paketverkaufspreis. Die Steine werden im Layout als reserviert markiert, damit sie nicht versehentlich einzeln angeboten werden. Mit einem Layout-Datenblatt und einem Präsentationslink zeigen Sie das Set Ihrem Kunden."
+            ]
+        },
+        {
+            "title": "Rohdiamanten durch die Produktion verfolgen",
+            "body": [
+                "Für Hersteller verbindet Carat Logic den Diamantbestand mit einem Produktionsablauf vom Rohstein zum polierten Diamanten. Verfolgen Sie Rohsteinlose durch Eingang, Sortierung, Vorformen oder Sägen, Schleifen, Behandlung, Polieren, Graduierung und Qualitätskontrolle, Zertifizierung und Endausbeute.",
+                "Erfassen Sie das Gewicht, während ein Los die Produktion durchläuft. Carat Logic berechnet Polierausbeute und Gewichtsverlust, und fertige Diamanten gehen mit ihren Produktionskosten in den aktiven Bestand über. Teams können außerdem erfassen, welcher Handwerker, Auftragnehmer oder welche Maschine eine Stufe bearbeitet hat, samt Bearbeitungszeit und Kosten."
+            ],
+            "note": "So kann eine Schleiferei etwa ein Rohsteinlos beim Eingang erfassen, es durch Schleifen und Polieren verfolgen und dann das Fertiggewicht mit dem ursprünglichen Rohgewicht vergleichen. Die polierten Diamanten werden anschließend mit den zugeordneten Produktionskosten in den aktiven Bestand übernommen."
+        },
+        {
+            "title": "Bestand mit Einkauf und Verkauf verbinden",
+            "body": [
+                "Erstellen Sie Bestellungen für Diamanten oder Rohsteinpartien. Beim Wareneingang lassen sich Bestandsdatensätze direkt aus der Bestellung anlegen, wobei Zoll, Fracht und Versicherung in die Einstandskosten einfließen. Zusätzliche Kosten wie Zertifizierung, Polieren oder Versand können einem Diamanten oder einer Partie zugeordnet werden, damit die Kostenbasis aktuell bleibt.",
+                "Möchte ein Käufer Steine begutachten, erstellen Sie ein Memo für die ausgewählten Diamanten. Verfolgen Sie Rückgaben, auch Teilrückgaben, und wandeln Sie genehmigte Memo-Positionen ohne erneute Eingabe in eine Rechnung um. Auch Lieferantenware, die Sie in Kommission (Memo) erhalten, lässt sich mit Rückgabefristen verfolgen und zurückgeben oder in einen Einkauf umwandeln.",
+                "Für Messen ordnen Sie ausgewählten Bestand einer Veranstaltung zu und verfolgen ihn getrennt vom regulären Lagerbestand. Erfassen Sie Messeverkäufe und buchen Sie unverkaufte Diamanten anschließend an ihren üblichen Lagerort zurück.",
+                "Verkaufte, zurückgegebene oder ausgemusterte Diamanten lassen sich ins Archiv verschieben. Historische Angaben wie Verkaufspreise, Zertifikatskopien und Kundentransaktionen bleiben abrufbar. Beim Export von Bestandslisten wählen Sie die enthaltenen Spalten, sodass Dateien für Käufer keine internen Kostenangaben enthalten."
+            ]
+        }
+    ],
+    "example": {
+        "badge": "Beispiel",
+        "title": "Vom neuen Bestand zum Kundenauftrag",
+        "body": [
+            "Ein Händler importiert eine Tabelle mit seinem Diamantbestand und ordnet die Spalten in Carat Logic zu. Das Team durchsucht den Bestand nach den Vorgaben eines Käufers, prüft Graduierung und Zertifikatsangaben passender Steine und erstellt anhand der RapNet-Preisinformationen ein Angebot.",
+            "Möchte der Käufer eine Auswahl begutachten, sendet der Händler diese Diamanten in Kommission (Memo). Genehmigt der Käufer die Steine, wird das Memo in eine Rechnung umgewandelt. Bestandsstatus und Transaktionsverlauf bleiben mit den Diamant-Datensätzen verknüpft."
+        ]
+    },
+    "faq": {
+        "title": "Häufig gestellte Fragen",
+        "items": [
+            [
+                "Was leistet eine Software für die Diamantbestandsverwaltung?",
+                "Sie hilft Diamantunternehmen, Steinspezifikationen zu erfassen und zu durchsuchen, Zertifikate und Preise zu verwalten, Lagerorte und Status zu verfolgen und den Bestand mit Abläufen wie Inventur, Memos und Verkauf zu verbinden."
+            ],
+            [
+                "Kann Carat Logic natürliche und im Labor gezüchtete Diamanten verwalten?",
+                "Ja. Carat Logic unterstützt natürliche und im Labor gezüchtete Diamanten, einschließlich CVD- und HPHT-Steinen."
+            ],
+            [
+                "Kann ich die Spalten des Diamantbestands anpassen?",
+                "Ja. Teams können die Spalten zur Erfassung und Anzeige von Diamantdaten anpassen, Felder für Barcode- und QR-Etiketten wählen und Spalten für exportierte Bestandslisten festlegen."
+            ],
+            [
+                "Kann ich Diamantbestand aus einer Tabelle importieren?",
+                "Ja. Mit dem CSV-Import ordnen Teams Tabellenspalten den Feldern des Diamantbestands zu, wenn sie Bestand in Carat Logic übernehmen."
+            ],
+            [
+                "Kann Carat Logic Rohdiamanten und die Produktion verfolgen?",
+                "Ja. Hersteller verfolgen Rohsteinlose durch die Produktionsstufen, erfassen Gewicht und Bearbeitungskosten und übernehmen fertig polierte Diamanten in den aktiven Bestand."
+            ],
+            [
+                "Kann Carat Logic Diamantpartien und passende Sets verwalten?",
+                "Ja. Teams können Partien mit nachvollziehbaren Datensätzen teilen oder zusammenführen und Diamanten zu passenden Paaren oder größeren Layouts gruppieren – mit Gesamtgewicht und Paketwert im Blick."
+            ],
+            [
+                "Unterstützt Carat Logic RapNet-Preise?",
+                "Carat Logic bietet die Abfrage der Rap-Preisliste und berechnet den Ab- oder Aufschlag gegenüber Rap sowie den Gesamtwert."
+            ]
+        ]
+    }
+}

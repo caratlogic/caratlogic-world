@@ -1,0 +1,63 @@
+{
+    "meta": {
+        "title": "Guides produit | Carat Logic",
+        "description": "Guides pas à pas pour configurer et utiliser Carat Logic Inventory et Carat Logic KYC : stock, mémos, commandes, factures, utilisateurs et revues KYC."
+    },
+    "title": "Guides produit",
+    "guides": [
+        {
+            "t": "Bien démarrer avec Carat Logic Inventory",
+            "e": "Configurez votre société, vos utilisateurs et vos premières pierres en quelques étapes.",
+            "d": "Carat Logic Inventory",
+            "r": "6 min de lecture"
+        },
+        {
+            "t": "Ajouter et importer votre stock de diamants",
+            "e": "Ajoutez les pierres une à une ou importez votre stock existant depuis un tableur.",
+            "d": "Carat Logic Inventory",
+            "r": "5 min de lecture"
+        },
+        {
+            "t": "Configurer les champs de l’inventaire de pierres précieuses",
+            "e": "Enregistrez l’espèce, l’origine, le traitement et les certificats de chaque pierre précieuse.",
+            "d": "Carat Logic Inventory",
+            "r": "4 min de lecture"
+        },
+        {
+            "t": "Créer et retourner des mémos",
+            "e": "Confiez des pierres en mémo à un client, suivez-les et clôturez le mémo à leur retour.",
+            "d": "Carat Logic Inventory",
+            "r": "4 min de lecture"
+        },
+        {
+            "t": "Créer des commandes et des factures",
+            "e": "Transformez un devis en commande, puis émettez la facture et enregistrez le paiement.",
+            "d": "Carat Logic Inventory",
+            "r": "5 min de lecture"
+        },
+        {
+            "t": "Gérer les utilisateurs, rôles et autorisations",
+            "e": "Invitez votre équipe et contrôlez ce que chacun peut voir et modifier.",
+            "d": "Carat Logic Inventory",
+            "r": "3 min de lecture"
+        },
+        {
+            "t": "Créer un formulaire KYC personnalisé",
+            "e": "Choisissez les champs et documents requis pour vos clients et fournisseurs.",
+            "d": "Carat Logic KYC",
+            "r": "5 min de lecture"
+        },
+        {
+            "t": "Inviter un contact professionnel à compléter son KYC",
+            "e": "Envoyez une invitation KYC et suivez le dossier jusqu’à la revue.",
+            "d": "Carat Logic KYC",
+            "r": "4 min de lecture"
+        },
+        {
+            "t": "Examiner les dossiers KYC et définir leur statut",
+            "e": "Vérifiez les informations et documents, demandez des compléments et consignez la décision.",
+            "d": "Carat Logic KYC",
+            "r": "4 min de lecture"
+        }
+    ]
+}

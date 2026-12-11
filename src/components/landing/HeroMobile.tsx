@@ -1,6 +1,9 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { MotionLink } from "@/i18n/MotionLink";
 import { EASE } from "./motion";
 import "./hero-mobile.css";
 
@@ -19,20 +22,21 @@ function Arrow({ stroke }: { stroke: string }) {
 export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     const base = { flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, color: "#ffffff", fontSize: 15, fontWeight: 600 } as const;
     const knob = { flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" } as const;
+    const t = useTranslations("common.cta");
     return (
         <>
-            <a href="/contact" style={{ ...base, background: "#111827", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" } : {}) }}>
-                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+            <Link href="/contact-us" style={{ ...base, background: "#111827", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" } : {}) }}>
+                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("getStarted")}</span>
                 <span style={knob}>
                     <Arrow stroke="#111827" />
                 </span>
-            </a>
-            <a href="/contact?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
-                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+            </Link>
+            <Link href="/contact-us?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
+                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("bookDemo")}</span>
                 <span style={knob}>
                     <Arrow stroke="#245c3e" />
                 </span>
-            </a>
+            </Link>
         </>
     );
 }
@@ -55,6 +59,7 @@ export function MobileActionBar() {
 
 export function HeroMobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.hero");
     const rise = (i: number) =>
         reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.1 + i * 0.1 } };
     const fade = (i: number) =>
@@ -66,17 +71,17 @@ export function HeroMobile() {
                 <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 760, borderRadius: "24px 24px 0 0", background: "#ffffff" }} />
 
                 <div style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 18 }}>
-                    <motion.a {...rise(0)} href="/inventory" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 999, fontSize: 12, fontWeight: 600, color: "#111114", border: "1.5px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
-                        Cloud-based diamond &amp; gem inventory software
+                    <MotionLink {...rise(0)} href="/inventory" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 999, fontSize: 12, fontWeight: 600, color: "#111114", border: "1.5px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
+                        {t("pill")}
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
-                    </motion.a>
+                    </MotionLink>
                     <motion.h1 {...rise(1)} style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
-                        Diamond and Gem Inventory, Sales &amp; KYC. <span style={{ color: "#6b6b75" }}>All in One Place.</span>
+                        {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
                     </motion.h1>
                     <motion.p {...rise(2)} style={{ margin: 0, fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
-                        Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with <span style={{ color: "#111114" }}>customizable KYC workflows.</span>
+                        {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                     </motion.p>
                 </div>
 
@@ -91,13 +96,13 @@ export function HeroMobile() {
                                 <span aria-hidden="true" style={{ width: 84, height: 22, borderRadius: 999, background: "#0c0f0e" }} />
                             </div>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src={PHONE_SHOT} alt="Carat Logic Business Overview on mobile, showing net worth, capital position and partner exposure" style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            <img src={PHONE_SHOT} alt={t("phoneAlt")} style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
                         </div>
                     </motion.div>
 
                     {/* floating chips */}
                     <motion.div {...fade(0)} className="cl-bob" aria-hidden="true" style={{ position: "absolute", left: -48, top: 96, width: 150, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", flexDirection: "column", gap: 6, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
-                        <span style={{ fontSize: 11, fontWeight: 500, color: "#5b6360" }}>Total owned at cost</span>
+                        <span style={{ fontSize: 11, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
                         <span style={{ fontSize: 20, fontWeight: 700, letterSpacing: "-0.02em", color: "#0c0c10", lineHeight: 1 }}>$2.1M</span>
                         <span style={{ display: "flex", alignItems: "flex-end", gap: 3, height: 22 }}>
                             {[
@@ -119,7 +124,7 @@ export function HeroMobile() {
                             </svg>
                         </span>
                         <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 11, color: "#5b6360" }}>Out on memo</span>
+                            <span style={{ fontSize: 11, color: "#5b6360" }}>{t("chips.outOnMemo")}</span>
                             <span style={{ fontSize: 16, fontWeight: 700, color: "#0c0c10" }}>$1.2M</span>
                         </span>
                     </motion.div>

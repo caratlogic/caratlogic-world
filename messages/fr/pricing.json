@@ -1,0 +1,248 @@
+{
+    "meta": {
+        "title": "Tarifs | Carat Logic",
+        "description": "Comparez les formules Carat Logic pour les entreprises du diamant et des pierres précieuses : Standard (€150), Premium (€200) et Enterprise (€250) par mois, avec KYC (€50), modules d’inventaire, clés API et utilisateurs supplémentaires en option."
+    },
+    "title": "Des tarifs clairs pour les entreprises du diamant et des pierres précieuses",
+    "choose": "Choisissez votre formule",
+    "perMonth": "/ mois",
+    "plans": [
+        {
+            "name": "Formule Standard",
+            "desc": "Pour un utilisateur unique gérant un module d’inventaire.",
+            "features": [
+                "1 module d’inventaire au choix",
+                "1 utilisateur actif",
+                "2 images et 1 vidéo par pierre (jusqu’à 50 Mo)",
+                "1 clé API offerte",
+                "Les 17 fonctionnalités de la plateforme",
+                "Rôles et autorisations personnalisés",
+                "Pierres et documents illimités"
+            ]
+        },
+        {
+            "name": "Formule Premium",
+            "desc": "Pour les équipes qui ont besoin de plus d’utilisateurs sur un module d’inventaire.",
+            "features": [
+                "1 module d’inventaire au choix",
+                "Jusqu’à 3 utilisateurs actifs",
+                "5 images et 2 vidéos par pierre (jusqu’à 50 Mo chacune)",
+                "1 clé API offerte",
+                "Les 17 fonctionnalités de la plateforme",
+                "Rôles et autorisations personnalisés",
+                "Pierres et documents illimités"
+            ]
+        },
+        {
+            "name": "Formule Enterprise",
+            "desc": "Pour les grandes équipes qui ont besoin d’un maximum d’utilisateurs et de médias par pierre.",
+            "features": [
+                "1 module d’inventaire au choix",
+                "Jusqu’à 5 utilisateurs actifs",
+                "10 images et 5 vidéos par pierre (jusqu’à 100 Mo chacune)",
+                "1 clé API offerte",
+                "Les 17 fonctionnalités de la plateforme",
+                "Rôles et autorisations personnalisés",
+                "Pierres et documents illimités"
+            ]
+        }
+    ],
+    "addons": {
+        "title": "Options disponibles pour toutes les formules",
+        "modulesLabel": "Modules d’inventaire disponibles",
+        "modules": [
+            "Inventaire de pierres précieuses",
+            "Inventaire de diamants naturels",
+            "Inventaire de diamants de laboratoire"
+        ],
+        "items": [
+            {
+                "name": "Module d’inventaire supplémentaire",
+                "desc": "Chaque formule inclut un module d’inventaire. Ajoutez n’importe quel autre module pour €50 par module et par mois."
+            },
+            {
+                "name": "Clé API supplémentaire",
+                "desc": "Chaque formule inclut 1 clé API offerte. Chaque clé API supplémentaire coûte €25 par clé et par mois."
+            },
+            {
+                "name": "Utilisateur supplémentaire",
+                "desc": "Besoin de plus d’utilisateurs que n’en prévoit votre formule ? Chaque utilisateur actif supplémentaire coûte €25 par utilisateur et par mois."
+            },
+            {
+                "name": "Application KYC",
+                "desc": "Le KYC clients et fournisseurs est une option distincte, avec un tarif unique quelle que soit la formule : €50 par mois pour les formulaires d’entrée en relation, la collecte de documents, les revues, les approbations et les renouvellements."
+            }
+        ]
+    },
+    "priceNote": "Les prix des formules et options payantes sont indiqués par mois, en euros.",
+    "trusted": "Adopté par des entreprises du diamant et des pierres précieuses du monde entier",
+    "compare": {
+        "title": "Comparez les formules Carat Logic",
+        "caption": "Comparatif des formules Carat Logic",
+        "feature": "Fonctionnalité",
+        "included": "Inclus",
+        "plans": [
+            "Standard",
+            "Premium",
+            "Enterprise"
+        ],
+        "rows": [
+            {
+                "label": "Prix mensuel",
+                "cells": [
+                    "€150",
+                    "€200",
+                    "€250"
+                ]
+            },
+            {
+                "label": "Modules d’inventaire inclus",
+                "cells": [
+                    "1 au choix",
+                    "1 au choix",
+                    "1 au choix"
+                ],
+                "short": [
+                    "1 au choix",
+                    "1 au choix",
+                    "1 au choix"
+                ]
+            },
+            {
+                "label": "Utilisateurs actifs",
+                "cells": [
+                    "1",
+                    "Jusqu’à 3",
+                    "Jusqu’à 5"
+                ]
+            },
+            {
+                "label": "Images par pierre",
+                "cells": [
+                    "2",
+                    "5",
+                    "10"
+                ]
+            },
+            {
+                "label": "Vidéos par pierre",
+                "cells": [
+                    "1",
+                    "2",
+                    "5"
+                ]
+            },
+            {
+                "label": "Taille max. des vidéos",
+                "cells": [
+                    "50 Mo",
+                    "50 Mo",
+                    "100 Mo"
+                ]
+            },
+            {
+                "label": "Clés API incluses",
+                "cells": [
+                    "1 offerte",
+                    "1 offerte",
+                    "1 offerte"
+                ]
+            },
+            {
+                "label": "Clé API supplémentaire",
+                "cells": [
+                    "+€25 / mois",
+                    "+€25 / mois",
+                    "+€25 / mois"
+                ],
+                "short": [
+                    "+€25 / mois",
+                    "+€25 / mois",
+                    "+€25 / mois"
+                ]
+            },
+            {
+                "label": "Utilisateur supplémentaire",
+                "cells": [
+                    "+€25 / mois",
+                    "+€25 / mois",
+                    "+€25 / mois"
+                ],
+                "short": [
+                    "+€25 / mois",
+                    "+€25 / mois",
+                    "+€25 / mois"
+                ]
+            },
+            {
+                "label": "Fonctionnalités de la plateforme",
+                "cells": [
+                    "Les 17 fonctionnalités",
+                    "Les 17 fonctionnalités",
+                    "Les 17 fonctionnalités"
+                ],
+                "short": [
+                    "Les 17",
+                    "Les 17",
+                    "Les 17"
+                ]
+            },
+            {
+                "label": "KYC clients et fournisseurs",
+                "cells": [
+                    "+€50 / mois",
+                    "+€50 / mois",
+                    "+€50 / mois"
+                ]
+            },
+            {
+                "label": "Rôles et autorisations personnalisés",
+                "cells": [],
+                "included": true
+            },
+            {
+                "label": "Pierres et documents",
+                "cells": [
+                    "Illimités",
+                    "Illimités",
+                    "Illimités"
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "Questions fréquentes",
+        "lead": "Questions sur l’essai, les formules et le contenu de chacune.",
+        "items": [
+            [
+                "Comment accéder à l’essai à €0 ?",
+                "Réservez d’abord une démo gratuite. Après la présentation, l’équipe Carat Logic peut vous aider à obtenir l’accès à l’essai."
+            ],
+            [
+                "Qu’est-ce qui est inclus dans chaque formule ?",
+                "Chaque formule inclut un module d’inventaire au choix (pierres précieuses, diamants naturels ou diamants de laboratoire), les 17 fonctionnalités de la plateforme, 1 clé API offerte, des rôles et autorisations personnalisés, ainsi que des pierres et documents illimités."
+            ],
+            [
+                "Comment le prix des formules est-il calculé ?",
+                "Chaque prix correspond au tarif de la formule plus €50 pour un module d’inventaire : Standard €100 + €50 = €150, Premium €150 + €50 = €200 et Enterprise €200 + €50 = €250 par mois."
+            ],
+            [
+                "Puis-je ajouter le KYC, des modules d’inventaire, des clés API ou des utilisateurs ?",
+                "Oui. Quelle que soit la formule, l’application KYC coûte €50 par mois, chaque module d’inventaire supplémentaire €50 par mois, chaque clé API supplémentaire €25 par mois et chaque utilisateur supplémentaire €25 par mois. Le KYC n’a qu’un seul tarif : le prix est le même quelle que soit la formule choisie."
+            ],
+            [
+                "Les pierres, documents ou médias sont-ils limités selon la formule ?",
+                "Les pierres et documents sont illimités dans toutes les formules. Les médias par pierre dépendent de la formule : Standard permet 2 images et 1 vidéo, Premium 5 images et 2 vidéos, et Enterprise 10 images et 5 vidéos. Les vidéos peuvent atteindre 50 Mo chacune en Standard et Premium, et 100 Mo chacune en Enterprise."
+            ],
+            [
+                "Quelle formule choisir ?",
+                "Choisissez Standard pour un utilisateur unique. Choisissez Premium si vous avez besoin de 3 utilisateurs maximum ou de plus de médias par pierre. Choisissez Enterprise si vous avez besoin de 5 utilisateurs maximum et du plus grand nombre de médias par pierre. Les 17 fonctionnalités de la plateforme sont incluses dans chaque formule. Ajoutez le KYC, des modules d’inventaire, des clés API ou des utilisateurs à n’importe quelle formule."
+            ]
+        ]
+    },
+    "closing": {
+        "title": "Découvrez Carat Logic en démo",
+        "lead": "Réservez une démo gratuite pour explorer la plateforme et trouver la formule adaptée à votre équipe.",
+        "button": "Réserver une démo gratuite"
+    }
+}

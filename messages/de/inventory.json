@@ -1,0 +1,238 @@
+{
+    "meta": {
+        "title": "Software für Diamant- und Edelsteinbestand | Carat Logic",
+        "description": "Verwalten Sie Diamant- und Edelsteinbestand, Memos und Aufträge an einem Ort."
+    },
+    "hero": {
+        "title": "Diamant- und Edelsteinbestand",
+        "titleMuted": "Software",
+        "lead": "Verwalten Sie Diamant- und Edelsteinbestand, Memos und Aufträge <dark>an einem Ort.</dark>",
+        "audienceLabel": "Entwickelt für",
+        "audience": [
+            "Diamantenhändler",
+            "Edelstein-Großhändler",
+            "Hersteller"
+        ]
+    },
+    "phone": {
+        "title": "Diamantbestand",
+        "summary": "309 Steine · 5,669.08 ct",
+        "search": "Stock-ID, Form, Karat suchen…",
+        "filters": [
+            "Alle",
+            "Natürlich",
+            "Labor",
+            "In Memo"
+        ],
+        "stones": [
+            {
+                "name": "Rund · 1.02 ct",
+                "status": "Auf Lager"
+            },
+            {
+                "name": "Oval · 1.50 ct",
+                "status": "In Memo"
+            },
+            {
+                "name": "Emerald · 2.01 ct",
+                "status": "Auf Lager"
+            },
+            {
+                "name": "Tropfen · 0.90 ct",
+                "status": "Reserviert"
+            },
+            {
+                "name": "Cushion · 1.21 ct",
+                "status": "Verkauft"
+            }
+        ],
+        "stockByType": "Bestand nach Art",
+        "diamonds": "Diamanten",
+        "gems": "Edelsteine",
+        "memoReturned": "Memo zurück",
+        "backToStock": "Wieder im Bestand"
+    },
+    "overview": {
+        "kicker": "Carat Logic Inventory",
+        "title": "Mehr Kontrolle über jeden Stein, jeden Verkauf und jede Zahlung",
+        "lead": "Verwalten Sie Ihren Diamant- und Edelsteinbestand, verfolgen Sie Memos und begleiten Sie Verkäufe bis zu Rechnung und Zahlung – alles in einem Arbeitsbereich.",
+        "cards": [
+            {
+                "title": "Den richtigen Stein schneller finden",
+                "desc": "Durchsuchen Sie Diamant- und Edelsteinbestand nach Spezifikationen, Zertifikat, Preis und Verfügbarkeit."
+            },
+            {
+                "title": "Verkäufe und Memos in Bewegung halten",
+                "desc": "Vom Angebot zum Memo oder zur Rechnung – und dann Rückgaben und Zahlungen erfassen."
+            },
+            {
+                "title": "Bestand mit Käufern teilen",
+                "desc": "Teilen Sie Steinlinks in Ihrem Branding, während interne Kosten und Lieferantendaten vertraulich bleiben."
+            },
+            {
+                "title": "Wissen, was auf Lager und offen ist",
+                "desc": "Bestandswert, Memo-Volumen und offene Forderungen in einer Ansicht."
+            },
+            {
+                "title": "Teamzugriff steuern",
+                "desc": "Legen Sie Rollen fest und bestimmen Sie, wer Bestandsdaten sehen oder ändern darf."
+            }
+        ]
+    },
+    "blocks": {
+        "diamond": {
+            "tag": "Diamantbestand",
+            "title": "Diamantbestand sicher finden und verwalten",
+            "intro": "Halten Sie Daten, Zertifikate, Preise und Verfügbarkeit natürlicher und im Labor gezüchteter Diamanten zusammen, damit Ihr Team den richtigen Stein schneller findet.",
+            "bullets": [
+                {
+                    "title": "Nach Steindaten suchen",
+                    "desc": "Erfassen Sie die wichtigsten Diamantspezifikationen und finden Sie damit passenden Bestand."
+                },
+                {
+                    "title": "Zertifikate bei jedem Stein",
+                    "desc": "Hinterlegen Sie Zertifikatsangaben und Produktmedien direkt beim Diamanten."
+                },
+                {
+                    "title": "Bestand in großen Mengen erfassen",
+                    "desc": "Übernehmen Sie Diamantdaten mit CSV-Werkzeugen in Ihren Bestand."
+                }
+            ]
+        },
+        "gem": {
+            "tag": "Edelsteinbestand",
+            "title": "Edelsteine, Partien und Sets organisieren",
+            "intro": "Verwalten Sie Farbedelsteine mit Datensätzen, die auf Varietät, Herkunft, Behandlung und Maße zugeschnitten sind.",
+            "bullets": [
+                {
+                    "title": "Edelsteindaten erfassen",
+                    "desc": "Wichtige Merkmale, Preise und Verfügbarkeit stets zusammen."
+                },
+                {
+                    "title": "Zertifikate und Medien anhängen",
+                    "desc": "Fügen Sie Zertifikatsangaben, Fotos und Videos zu Edelstein-Datensätzen hinzu."
+                },
+                {
+                    "title": "Passende Layouts zusammenstellen",
+                    "desc": "Gruppieren Sie Steine zu Sets oder Garnituren und sehen Sie ihre Gesamtwerte."
+                }
+            ]
+        },
+        "control": {
+            "tag": "Bestandskontrolle",
+            "title": "Wissen, wo Ihr Bestand ist",
+            "intro": "Verfolgen Sie Bestand über Lager und Filialen hinweg und halten Sie physische Zählungen im Einklang mit den Bestandsdaten.",
+            "bullets": [
+                {
+                    "title": "Lagerorte verfolgen",
+                    "desc": "Sehen Sie, wo sich Positionen in Ihrem Unternehmen befinden."
+                },
+                {
+                    "title": "Physischen Bestand prüfen",
+                    "desc": "Gleichen Sie den physischen Bestand per Barcode- oder RFID-Scan mit den Systemdaten ab."
+                },
+                {
+                    "title": "Produktionsbestand verfolgen",
+                    "desc": "Übernehmen Sie fertige Steine aus der Produktion vom Rohstein zum Schliff in den aktiven Bestand."
+                }
+            ]
+        }
+    },
+    "visuals": {
+        "certificate": "Zertifikat",
+        "certificateValue": "Dem Stein zugeordnet",
+        "csvImport": "CSV-Import",
+        "csvImportValue": "Diamanten hinzugefügt",
+        "matchedLayout": "Passendes Layout",
+        "matchedLayoutValue": "Ohrring-Paar",
+        "reportMedia": "Zertifikat & Medien",
+        "reportMediaValue": "Fotos · Video",
+        "production": "Produktion fertig",
+        "productionValue": "In den Bestand übernommen"
+    },
+    "memo": {
+        "tag": "Memo-Verwaltung",
+        "title": "In Kommission, zur Ansicht, reserviert",
+        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. Carat Logic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment der Bewegung bis zur Rückkehr oder zum Verkauf.",
+        "cards": [
+            {
+                "tag": "Memo aus",
+                "title": "Steine in Kommission geben",
+                "desc": "Wählen Sie den Kunden, legen Sie Rückgabedatum und etwaigen Rabatt fest und fügen Sie Steine hinzu – auch nur einen Teil einer Partie mit Preis pro Karat. Sie sehen, welche Steine bereits in Memo sind, und jede Position bleibt als nicht zurückgegeben markiert, bis sie zurückkommt."
+            },
+            {
+                "tag": "Memo-Rückgabe",
+                "title": "Memo ganz oder teilweise zurücknehmen",
+                "desc": "Buchen Sie ein ganzes Memo zurück in den Bestand oder geben Sie die zurückkommenden Karat und Stückzahlen an – das Memo verfolgt, was noch draußen ist. Jede Rückgabe wird protokolliert, und genehmigte Steine lassen sich mit einem Klick direkt in eine Rechnung umwandeln."
+            },
+            {
+                "tag": "Memo ein",
+                "title": "Steine zur Ansicht erhalten",
+                "desc": "Erfassen Sie Steine, die Ihnen ein Lieferant zur Ansicht sendet, mit Rückgabedatum, Zahlungsbedingungen und mitgesendeten Dateien. Die Memo-Seite hält Gesamtbetrag, Fälligkeitsdatum und Ihre Uploads zusammen, und Ware geht auf demselben Weg an den Lieferanten zurück."
+            },
+            {
+                "tag": "Reservierung",
+                "title": "Steine für einen Kunden reservieren",
+                "desc": "Mit einer Reservierung halten Sie Edelsteine und Diamanten für einen Kunden zurück, ohne sie zu bewegen. Legen Sie die Dauer fest – die reservierten Steine lassen sich in einen Verkauf umwandeln, sobald der Kunde sich entscheidet."
+            }
+        ]
+    },
+    "invoicing": {
+        "tag": "Rechnungen & Transaktionen",
+        "title": "Genehmigte Steine in Rechnungen umwandeln",
+        "text": "Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften sind mit denselben Bestandsdaten verknüpft.",
+        "textMore": "Sehen Sie, wie die Rechnungsstellung funktioniert – vom Übernehmen von Memo-Positionen bis zur Zahlungsverfolgung.",
+        "cta": "Rechnungen & Transaktionen ansehen",
+        "docs": [
+            "Rechnung",
+            "Angebot",
+            "Proformarechnung",
+            "Gutschrift",
+            "Lastschrift",
+            "Zahlungsbeleg"
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Häufig gestellte Fragen",
+        "lead": "Antworten zu Carat Logic Inventory, dem verwalteten Bestand und wie es zu Ihren Abläufen passt.",
+        "items": [
+            [
+                "Was ist Carat Logic Inventory?",
+                "Carat Logic Inventory ist Bestands- und Betriebssoftware für Diamanten- und Edelsteinunternehmen. Sie verbindet Steindaten mit Bestandskontrolle, Memos, Aufträgen, Rechnungen und Inventuren."
+            ],
+            [
+                "Welche Arten von Bestand kann Carat Logic verwalten?",
+                "Natürliche und im Labor gezüchtete Diamanten, Farbedelsteine, lose Steine, Partien, Paare, passende Sets und Layouts."
+            ],
+            [
+                "Kann ich Diamanten und Edelsteine in Memo verfolgen?",
+                "Ja. Verfolgen Sie Positionen unter „Memo aus“, die an Kunden gehen, und unter „Memo ein“, die Sie von Lieferanten erhalten – mit Fälligkeiten, Rückgaben und zum Verkauf genehmigten Steinen."
+            ],
+            [
+                "Kann mein Team Bestand an mehreren Standorten verwalten?",
+                "Ja. Carat Logic verfolgt Bestand über Lager und Filialen hinweg, mit Standortangaben und Umlagerungsbelegen."
+            ],
+            [
+                "Kann ich den physischen Bestand mit Barcode- oder RFID-Scannern prüfen?",
+                "Ja. Mit der Inventur scannt Ihr Team den Bestand und gleicht die Zählung mit den Systemdaten ab – so werden abgeglichene, ausstehende und abweichende Positionen sichtbar."
+            ],
+            [
+                "Kann Carat Logic die Produktion vom Rohstein zum Schliff verfolgen?",
+                "Ja. Das Fertigungsmodul verfolgt Lose von Rohdiamanten und Roh-Edelsteinen durch die Produktionsstufen. Fertige Steine werden anschließend in den aktiven Bestand übernommen."
+            ],
+            [
+                "Kann ich Angebote, Rechnungen und Zahlungen verwalten?",
+                "Ja. Erstellen Sie Angebote und übernehmen Sie angenommene Auswahlen in ein Memo oder eine Rechnung. Carat Logic unterstützt außerdem Proformarechnungen, Gutschriften, Zahlungsbelege und die Zuordnung von Zahlungen zu Rechnungen."
+            ],
+            [
+                "Kann ich Steindaten mit Käufern teilen, ohne interne Kosten zu zeigen?",
+                "Ja. Erstellen Sie Produktlinks in Ihrem Branding mit ausgewählten Steindaten, Zertifikaten und Medien. Links können passwortgeschützt sein, und Kundenansichten können interne Kosten und Lieferantendaten ausblenden."
+            ],
+            [
+                "Ist Carat Logic Inventory dasselbe wie Carat Logic KYC?",
+                "Nein. Carat Logic Inventory verwaltet Bestand und Handelsabläufe. Carat Logic KYC ist ein eigenständiges Produkt für das Onboarding von Kunden und Lieferanten."
+            ]
+        ]
+    }
+}

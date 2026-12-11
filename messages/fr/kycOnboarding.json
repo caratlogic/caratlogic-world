@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Entrée en relation avec les contacts professionnels | Carat Logic",
+        "description": "Organisez les données de vos clients, fournisseurs, courtiers et partenaires, puis associez chaque contact professionnel au bon formulaire KYC. Carat Logic KYC accompagne l’entrée en relation pour les équipes B2B, B2C et de fabrication."
+    },
+    "title": "Entrée en relation avec les contacts professionnels pour la bijouterie, le diamant et les pierres précieuses",
+    "intro": "Organisez les données de vos clients, fournisseurs, courtiers et partenaires, puis associez chaque contact professionnel au bon formulaire KYC. Carat Logic KYC accompagne l’entrée en relation pour les équipes B2B, B2C et de fabrication.",
+    "sections": [
+        {
+            "toc": "Rechercher les contacts existants",
+            "title": "Recherchez l’entreprise avant de créer une fiche",
+            "body": "Recherchez un contact existant par nom de société et, si utile, par personne de contact ou e-mail. Si l’entreprise figure déjà dans la liste, poursuivez avec cette fiche. Si elle est nouvelle, choisissez Ajouter un contact professionnel. Cette vérification préalable aide votre équipe à éviter les doublons."
+        },
+        {
+            "toc": "Société et personne de contact",
+            "title": "Réunissez les données de la société et du contact",
+            "body": "Créez une fiche avec le nom de la société et les coordonnées de votre interlocuteur : nom, e-mail principal et numéro de mobile. Ajoutez l’adresse et le site web si vous en disposez. Vous pouvez aussi enregistrer des informations commerciales utiles, comme le numéro de TVA et la devise."
+        },
+        {
+            "toc": "Type de contact et statut KYC",
+            "title": "Qualifiez la relation et définissez son statut KYC",
+            "body": "Choisissez le type de contact correspondant à la relation : client, fournisseur, courtier ou partenaire. Définissez le statut KYC approprié et ajoutez, si utile, des informations de recommandation ou des notes. Votre équipe dispose ainsi du contexte de la relation et de l’avancement de l’entrée en relation."
+        },
+        {
+            "toc": "Attribuer un formulaire KYC",
+            "title": "Associez le contact au bon formulaire KYC",
+            "body": "Après avoir enregistré le contact professionnel, attribuez-lui le formulaire KYC publié et la version adaptés. Confirmez les coordonnées du destinataire, puis envoyez le formulaire par e-mail si nécessaire. La fiche contact sert à gérer la relation ; le formulaire KYC recueille les informations à examiner."
+        },
+        {
+            "toc": "Soumission et revue",
+            "title": "De la soumission à la revue",
+            "body": "Une fois le formulaire soumis par le contact, votre équipe peut examiner les informations et relancer si d’autres éléments sont nécessaires.",
+            "note": "Enregistrer un contact ou envoyer un formulaire ne clôture pas le KYC ; votre équipe examine le dossier avant de consigner une décision."
+        }
+    ],
+    "faq": [
+        [
+            "Qu’est-ce qu’un contact professionnel dans Carat Logic KYC ?",
+            "Un contact professionnel est la fiche d’une société avec laquelle votre équipe travaille, accompagnée des coordonnées de votre interlocuteur."
+        ],
+        [
+            "Quelles relations d’affaires puis-je enregistrer ?",
+            "Carat Logic KYC prend en charge les fiches de clients, fournisseurs, courtiers et partenaires."
+        ],
+        [
+            "Quelles informations une fiche de contact professionnel peut-elle contenir ?",
+            "Une fiche peut contenir les données de la société et de la personne de contact, le type de contact et le statut KYC. Selon votre processus, elle peut aussi inclure l’adresse, le site web, la TVA ou la devise, des coordonnées supplémentaires, des informations de recommandation et des notes."
+        ],
+        [
+            "Dois-je vérifier si un contact existe avant d’en ajouter un ?",
+            "Oui. Recherchez par nom de société et, si utile, par personne de contact ou e-mail. Utilisez la fiche existante si vous trouvez la bonne entreprise."
+        ],
+        [
+            "L’enregistrement d’un contact professionnel clôture-t-il le KYC ?",
+            "Non. L’enregistrement crée la fiche contact. Le KYC se poursuit lorsque le contact soumet le formulaire attribué et que votre équipe examine les informations."
+        ]
+    ],
+    "ctaTitle": "Découvrez comment Carat Logic KYC facilite l’entrée en relation"
+}

@@ -1,56 +1,41 @@
-import { ROUTES } from "./Header";
+import { INVENTORY_FEATURE_LINKS, KYC_FEATURE_LINKS, ROUTES, type LinkItem } from "./Header";
+import type { Messages } from "@/i18n/messages-en";
 
 export type FooterColumn = {
-    title: string;
-    links: { label: string; href: string }[];
+    /** Key of the column title in common.footer.cols. */
+    title: keyof Messages["common"]["footer"]["cols"];
+    links: LinkItem[];
     /** Shows the "© 2026 Carat Logic" line under this column (desktop design). */
     copy?: boolean;
 };
 
-/** Footer link columns from the design. */
+/** Footer link columns from the design; labels come from common.links. */
 export const FOOTER_COLUMNS: FooterColumn[] = [
     {
-        title: "Products",
+        title: "products",
         links: [
-            { label: "Carat Logic Inventory", href: ROUTES.inventory },
-            { label: "Carat Logic KYC", href: ROUTES.kyc },
-            { label: "Pricing", href: ROUTES.pricing },
+            { k: "inventory", href: ROUTES.inventory },
+            { k: "kyc", href: ROUTES.kyc },
+            { k: "pricing", href: ROUTES.pricing },
+        ],
+    },
+    { title: "inventoryFeatures", links: INVENTORY_FEATURE_LINKS },
+    { title: "kycFeatures", copy: true, links: KYC_FEATURE_LINKS },
+    {
+        title: "resources",
+        links: [
+            { k: "blogs", href: ROUTES.blogs },
+            { k: "guides", href: ROUTES.guides },
+            { k: "walkthrough", href: ROUTES.walkthrough },
         ],
     },
     {
-        title: "Inventory Features",
+        title: "company",
         links: [
-            { label: "Diamond Inventory", href: ROUTES.diamond },
-            { label: "Gem Inventory", href: ROUTES.gem },
-            { label: "Financial Operations", href: ROUTES.finance },
-            { label: "Manufacturing", href: ROUTES.manufacturing },
-            { label: "Business Contacts & Partners", href: ROUTES.contacts },
-        ],
-    },
-    {
-        title: "KYC Features",
-        copy: true,
-        links: [
-            { label: "Custom KYC Forms", href: ROUTES.kycForms },
-            { label: "Business Contact Onboarding", href: ROUTES.kycOnboarding },
-            { label: "Document Collection", href: ROUTES.kycDocuments },
-            { label: "Review & Status Tracking", href: ROUTES.kycReview },
-        ],
-    },
-    {
-        title: "Resources",
-        links: [
-            { label: "Blogs", href: ROUTES.blogs },
-            { label: "Product Guides", href: ROUTES.guides },
-        ],
-    },
-    {
-        title: "Company",
-        links: [
-            { label: "Contact Us", href: ROUTES.contact },
-            { label: "Book a Demo", href: ROUTES.demo },
-            { label: "Terms and Conditions", href: ROUTES.terms },
-            { label: "Privacy Policy", href: ROUTES.privacy },
+            { k: "contact", href: ROUTES.contact },
+            { k: "demo", href: ROUTES.demo },
+            { k: "terms", href: ROUTES.terms },
+            { k: "privacy", href: ROUTES.privacy },
         ],
     },
 ];

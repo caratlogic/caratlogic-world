@@ -1,0 +1,114 @@
+{
+    "meta": {
+        "title": "Produkttour | Carat Logic",
+        "description": "Eine kurze Tour durch alles, was Carat Logic für Diamanten-, Edelstein- und Schmuckunternehmen leistet – Funktion für Funktion. Lesen Sie kurz zu jeder Funktion und sehen Sie sie dann in Aktion."
+    },
+    "hero": {
+        "pill": "{count} kurze Videos",
+        "title": "Carat Logic Produkttour",
+        "lead": "Eine kurze Tour durch alles, was Carat Logic für Diamanten-, Edelstein- und Schmuckunternehmen leistet – Funktion für Funktion. Lesen Sie kurz zu jeder Funktion und sehen Sie sie dann in Aktion."
+    },
+    "chaptersNav": "Kapitel der Tour",
+    "chapters": {
+        "inventory": {
+            "nav": "Bestand",
+            "kicker": "01 · Bestand",
+            "title": "Edelstein- und Diamantbestand",
+            "text": "Führen Sie jeden Diamanten, Edelstein und jede Partie in einem Bestand – mit Spezifikationen, Zertifikaten, Preisen, Bildern und Lagerort. Suchen und filtern Sie nach den Angaben, die Käufer anfragen, und sehen Sie auf einen Blick, was auf Lager, in Memo oder verkauft ist.",
+            "points": [
+                "Natürliche und im Labor gezüchtete Diamanten, Farbedelsteine und Partien",
+                "Zertifikate, Preise und Bilder bei jedem Stein",
+                "Lagerorte, Barcode-Etiketten und Inventuren"
+            ],
+            "link": "Carat Logic Inventory entdecken"
+        },
+        "memo": {
+            "nav": "Memo",
+            "kicker": "02 · Memo",
+            "title": "Memo aus, Memo ein und Reservierung",
+            "text": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. Verfolgen Sie Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – bis sie zurückkommen oder verkauft werden.",
+            "points": [
+                "Steine in Memo geben – auch einen Teil einer Partie",
+                "Voll- oder Teilrückgaben erfassen oder ein Memo in eine Rechnung umwandeln",
+                "Lieferantenware zur Ansicht erhalten und Steine für Kunden reservieren"
+            ],
+            "link": "Memo-Verwaltung entdecken"
+        },
+        "layouts": {
+            "nav": "Layouts",
+            "kicker": "03 · Layouts",
+            "title": "Layouts für Schmuckstücke und Kundenauswahlen",
+            "text": "Stellen Sie Steine aus Ihrem Bestand zu einem Collier, einem Armband oder einer Kundenauswahl zusammen. Jedes Layout zeigt sein Bild, jeden enthaltenen Stein und den Gesamtwert und lässt sich mit einem Klick mit jedem teilen.",
+            "points": [
+                "Layouts direkt aus dem Bestand erstellen",
+                "Ein Stein kann in vielen Layouts stehen",
+                "Öffentliche Ansicht per Link oder WhatsApp teilen oder QR-Code drucken"
+            ],
+            "link": "Layouts entdecken"
+        },
+        "split": {
+            "nav": "Teilen, Vereinen, Partner",
+            "kicker": "04 · Teilen, Vereinen, Partner",
+            "title": "Teilen, Vereinen und Partnerbestand",
+            "text": "Teilen Sie einen Stein oder eine Partie in Teile mit eigenen Stock-IDs und Preisen oder vereinen Sie Steine wieder zu einem – jedes Karat bleibt erfasst. Für Steine in gemeinsamem Besitz erfassen Sie Anteil und Kapitaleinlage jedes Partners.",
+            "points": [
+                "Karatgenau teilen und vereinen",
+                "Lückenloser Verlauf aller Teilungen und Zusammenführungen",
+                "Partneranteile, Einlagen und Analysen"
+            ],
+            "link": "Geschäftskontakte & Partner entdecken"
+        },
+        "invoicing": {
+            "nav": "Rechnungen",
+            "kicker": "05 · Rechnungen",
+            "title": "Rechnungsstellung ohne Tabellenkalkulation",
+            "text": "Kunde wählen, Währung festlegen, Steine aus einer Liste, einem Memo oder per Barcode-Scan hinzufügen – Carat Logic berechnet Steuern, Rabatte und Summen. Dann jede Rechnung verfolgen und ein PDF in Ihrem Branding senden.",
+            "points": [
+                "Jede Währung und jeder Wechselkurs",
+                "Teil einer Partie verkaufen, Preis automatisch berechnet",
+                "Offener Betrag und Status bei jeder Rechnung"
+            ],
+            "link": "Rechnungen & Transaktionen entdecken"
+        },
+        "transactions": {
+            "nav": "Transaktionen",
+            "kicker": "06 · Transaktionen",
+            "title": "Angebote, Proforma, Gutschriften und Lastschriften",
+            "text": "Angebote und Proformarechnungen kommen vor dem Verkauf, Gutschriften und Lastschriften danach. Jedes Dokument bleibt mit der zugehörigen Rechnung verknüpft.",
+            "points": [
+                "Angebote per E-Mail an Kunden senden",
+                "Proformarechnungen in endgültige Rechnungen umwandeln",
+                "Gutschriften für Rückgaben, Lastschriften für Maklerprovisionen"
+            ],
+            "link": "Rechnungen & Transaktionen entdecken"
+        },
+        "customisations": {
+            "nav": "Anpassungen",
+            "kicker": "07 · Anpassungen",
+            "title": "Einstellungen, die zu Ihrem Unternehmen passen",
+            "text": "Gestalten Sie Carat Logic nach Ihrer Arbeitsweise: eigene Stammdaten für Edelsteine und Diamanten, Etikettenlayouts, Belegnummern, Vorlagen pro Region, Exportspalten, E-Mail-Vorlagen und Audit-Protokoll.",
+            "points": [
+                "Stammdaten für Edelsteine und Diamanten",
+                "Barcode-Etiketten, Nummernkreise und Dokumentvorlagen",
+                "Exportspalten, E-Mail-Vorlagen und Audit-Protokoll"
+            ],
+            "link": "Anpassungen entdecken"
+        },
+        "kyc": {
+            "nav": "KYC",
+            "kicker": "08 · KYC",
+            "title": "Carat Logic KYC",
+            "text": "Erstellen Sie ein KYC-Formular, senden Sie es an einen Kunden oder Lieferanten, sammeln Sie dessen Dokumente und prüfen Sie die Einreichung, bis der Geschäftskontakt verifiziert ist.",
+            "points": [
+                "Eigene KYC-Formulare",
+                "Onboarding von Geschäftskontakten und Dokumentenerfassung",
+                "Prüfung und Statusverfolgung"
+            ],
+            "link": "Carat Logic KYC entdecken"
+        }
+    },
+    "closing": {
+        "title": "Carat Logic mit Ihrem eigenen Bestand erleben",
+        "text": "Buchen Sie eine Demo, und wir zeigen Ihnen die Funktionen, die für Ihr Unternehmen am wichtigsten sind."
+    }
+}

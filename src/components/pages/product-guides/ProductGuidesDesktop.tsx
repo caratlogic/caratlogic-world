@@ -2,11 +2,14 @@
 
 import { motion, useReducedMotion } from "motion/react";
 import { EASE, Stagger, itemVariants } from "@/components/landing/motion";
-import { GUIDES } from "./guides";
+import { useTranslations } from "next-intl";
+import { useGuides } from "./guides";
 import "./product-guides.css";
 
 export function ProductGuidesDesktop() {
     const reduce = useReducedMotion();
+    const t = useTranslations("productGuides");
+    const GUIDES = useGuides();
 
     return (
         <div className="pg-guides" style={{ color: "#111114", background: "#ffffff" }}>
@@ -18,7 +21,7 @@ export function ProductGuidesDesktop() {
                     transition={{ duration: 0.8, ease: EASE }}
                     style={{ margin: 0, fontSize: 68, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}
                 >
-                    Product Guides
+                    {t("title")}
                 </motion.h1>
             </section>
 

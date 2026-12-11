@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "title": "Preise | Carat Logic",
+        "description": "Vergleichen Sie die Carat Logic Pakete für Diamanten- und Edelsteinunternehmen: Standard (€150), Premium (€200) und Enterprise (€250) pro Monat, mit optionalem KYC (€50), Bestandsmodulen, API-Schlüsseln und zusätzlichen Benutzern."
+    },
+    "title": "Klare Preise für Diamanten- und Edelsteinunternehmen",
+    "choose": "Wählen Sie Ihr Paket",
+    "perMonth": "/ Monat",
+    "plans": [
+        {
+            "name": "Standard-Paket",
+            "desc": "Für einen einzelnen Benutzer mit einem Bestandsmodul.",
+            "features": ["1 Bestandsmodul Ihrer Wahl", "1 aktiver Benutzer", "2 Bilder und 1 Video pro Stein (bis 50 MB)", "1 kostenloser API-Schlüssel", "Alle 17 Plattformfunktionen", "Eigene Rollen und Berechtigungen", "Unbegrenzt Steine und Dokumente"]
+        },
+        {
+            "name": "Premium-Paket",
+            "desc": "Für Teams, die mehr Benutzer für ein Bestandsmodul brauchen.",
+            "features": ["1 Bestandsmodul Ihrer Wahl", "Bis zu 3 aktive Benutzer", "5 Bilder und 2 Videos pro Stein (je bis 50 MB)", "1 kostenloser API-Schlüssel", "Alle 17 Plattformfunktionen", "Eigene Rollen und Berechtigungen", "Unbegrenzt Steine und Dokumente"]
+        },
+        {
+            "name": "Enterprise-Paket",
+            "desc": "Für größere Teams, die die meisten Benutzer und Medien pro Stein brauchen.",
+            "features": ["1 Bestandsmodul Ihrer Wahl", "Bis zu 5 aktive Benutzer", "10 Bilder und 5 Videos pro Stein (je bis 100 MB)", "1 kostenloser API-Schlüssel", "Alle 17 Plattformfunktionen", "Eigene Rollen und Berechtigungen", "Unbegrenzt Steine und Dokumente"]
+        }
+    ],
+    "addons": {
+        "title": "Erweiterungen für jedes Paket",
+        "modulesLabel": "Verfügbare Bestandsmodule",
+        "modules": ["Edelsteinbestand", "Bestand natürliche Diamanten", "Bestand Labordiamanten"],
+        "items": [
+            { "name": "Zusätzliches Bestandsmodul", "desc": "Jedes Paket enthält ein Bestandsmodul. Jedes weitere Modul kostet €50 pro Modul und Monat." },
+            { "name": "Zusätzlicher API-Schlüssel", "desc": "Jedes Paket enthält 1 kostenlosen API-Schlüssel. Jeder weitere API-Schlüssel kostet €25 pro Schlüssel und Monat." },
+            { "name": "Zusätzlicher Benutzer", "desc": "Sie brauchen mehr Benutzer, als Ihr Paket enthält? Jeder weitere aktive Benutzer kostet €25 pro Benutzer und Monat." },
+            { "name": "KYC-Anwendung", "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €50 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen." }
+        ]
+    },
+    "priceNote": "Die Preise für Pakete und Erweiterungen gelten pro Monat in Euro.",
+    "trusted": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns",
+    "compare": {
+        "title": "Carat Logic Pakete vergleichen",
+        "caption": "Vergleich der Carat Logic Pakete",
+        "feature": "Funktion",
+        "included": "Enthalten",
+        "plans": ["Standard", "Premium", "Enterprise"],
+        "rows": [
+            { "label": "Monatspreis", "cells": ["€150", "€200", "€250"] },
+            { "label": "Enthaltene Bestandsmodule", "cells": ["1 Ihrer Wahl", "1 Ihrer Wahl", "1 Ihrer Wahl"], "short": ["1 nach Wahl", "1 nach Wahl", "1 nach Wahl"] },
+            { "label": "Aktive Benutzer", "cells": ["1", "Bis zu 3", "Bis zu 5"] },
+            { "label": "Bilder pro Stein", "cells": ["2", "5", "10"] },
+            { "label": "Videos pro Stein", "cells": ["1", "2", "5"] },
+            { "label": "Max. Videogröße", "cells": ["50 MB", "50 MB", "100 MB"] },
+            { "label": "Enthaltene API-Schlüssel", "cells": ["1 gratis", "1 gratis", "1 gratis"] },
+            { "label": "Zusätzlicher API-Schlüssel", "cells": ["+€25 / Monat", "+€25 / Monat", "+€25 / Monat"], "short": ["+€25 / Mon.", "+€25 / Mon.", "+€25 / Mon."] },
+            { "label": "Zusätzlicher Benutzer", "cells": ["+€25 / Monat", "+€25 / Monat", "+€25 / Monat"], "short": ["+€25 / Mon.", "+€25 / Mon.", "+€25 / Mon."] },
+            { "label": "Plattformfunktionen", "cells": ["Alle 17 Funktionen", "Alle 17 Funktionen", "Alle 17 Funktionen"], "short": ["Alle 17", "Alle 17", "Alle 17"] },
+            { "label": "KYC für Kunden und Lieferanten", "cells": ["+€50 / Monat", "+€50 / Monat", "+€50 / Monat"] },
+            { "label": "Eigene Rollen und Berechtigungen", "cells": [], "included": true },
+            { "label": "Steine und Dokumente", "cells": ["Unbegrenzt", "Unbegrenzt", "Unbegrenzt"] }
+        ]
+    },
+    "faq": {
+        "title": "Häufig gestellte Fragen",
+        "lead": "Fragen zur Testphase, zu den Paketen und ihren Leistungen.",
+        "items": [
+            ["Wie erhalte ich Zugang zur kostenlosen €0-Testphase?", "Buchen Sie zuerst eine kostenlose Demo. Nach der Vorführung hilft Ihnen das Carat Logic Team, den Zugang zur Testphase einzurichten."],
+            ["Was ist in jedem Paket enthalten?", "Jedes Paket enthält ein Bestandsmodul Ihrer Wahl – Edelsteine, natürliche Diamanten oder Labordiamanten – sowie alle 17 Plattformfunktionen, 1 kostenlosen API-Schlüssel, eigene Rollen und Berechtigungen und unbegrenzt Steine und Dokumente."],
+            ["Wie setzt sich der Paketpreis zusammen?", "Jeder Preis besteht aus der Paketgebühr plus €50 für ein Bestandsmodul: Standard €100 + €50 = €150, Premium €150 + €50 = €200 und Enterprise €200 + €50 = €250 pro Monat."],
+            ["Kann ich KYC, weitere Bestandsmodule, API-Schlüssel oder Benutzer hinzufügen?", "Ja. Bei jedem Paket kostet die KYC-Anwendung €50 pro Monat, jedes weitere Bestandsmodul €50 pro Monat, jeder weitere API-Schlüssel €25 pro Monat und jeder weitere Benutzer €25 pro Monat. Für KYC gibt es einen einzigen Tarif – der Preis ist also bei jedem Paket gleich."],
+            ["Sind Steine, Dokumente oder Medien je nach Paket begrenzt?", "Steine und Dokumente sind in jedem Paket unbegrenzt. Die Medien pro Stein hängen vom Paket ab: Standard erlaubt 2 Bilder und 1 Video, Premium 5 Bilder und 2 Videos und Enterprise 10 Bilder und 5 Videos. Videos dürfen bei Standard und Premium je bis zu 50 MB groß sein, bei Enterprise je bis zu 100 MB."],
+            ["Welches Paket sollte ich wählen?", "Wählen Sie Standard für einen einzelnen Benutzer, Premium, wenn Sie bis zu 3 Benutzer oder mehr Medien pro Stein brauchen, und Enterprise für bis zu 5 Benutzer und die meisten Medien pro Stein. Alle 17 Plattformfunktionen sind in jedem Paket enthalten. KYC, weitere Bestandsmodule, API-Schlüssel oder Benutzer lassen sich jedem Paket hinzufügen."]
+        ]
+    },
+    "closing": {
+        "title": "Carat Logic in einer Demo erleben",
+        "lead": "Buchen Sie eine kostenlose Demo, um die Plattform kennenzulernen und das passende Paket für Ihr Team zu finden.",
+        "button": "Kostenlose Demo buchen"
+    }
+}

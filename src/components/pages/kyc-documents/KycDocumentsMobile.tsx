@@ -1,57 +1,17 @@
 "use client";
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
+import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { Link } from "@/i18n/navigation";
 import "./kyc-documents-mobile.css";
 
-type Sec = { id: string; h2: string; body: ReactNode };
+/* Copy lives in messages/en/kycDocuments.json; section ids stay here (same order as `sections`). */
 
-const SECTIONS: Sec[] = [
-    {
-        id: "m-request",
-        h2: "Request the documents each onboarding needs",
-        body: <p>Add document-upload fields to your KYC forms and choose whether each document is required or optional. You can also specify accepted file formats. Depending on your process, requests might include company registration records, business licences or proof of address.</p>,
-    },
-    {
-        id: "m-submission",
-        h2: "Keep documents with the form submission",
-        body: <p>Contacts can upload documents alongside their KYC responses. Keeping the files with the submission helps your team review the documents in context with the information provided in the form.</p>,
-    },
-    {
-        id: "m-expiry",
-        h2: "Track document details and expiry",
-        body: <p>Record expiry dates for documents that have them, such as licences or certificates. This helps your team see which documents may need follow-up as part of an ongoing KYC process.</p>,
-    },
-    {
-        id: "m-followup",
-        h2: "Follow up on incomplete or expiring documents",
-        body: <p>Carat Logic KYC supports reminders for incomplete forms and documents nearing expiry. If information or a specific document is missing, your team can request the additional details needed to continue the review.</p>,
-    },
-    {
-        id: "m-review",
-        h2: "Review documents before recording an outcome",
-        body: (
-            <>
-                <p>Review submitted information and documents as part of the KYC process. Your team can check whether requested items are present and readable, then ask for a replacement or more information when needed. A document upload or reminder does not verify a document by itself; your team remains responsible for reviewing it.</p>
-                <div style={{ display: "flex", gap: 14, padding: "14px 16px", borderRadius: 14, background: "#f6f7f7", border: "1px solid #eceeed" }}>
-                    <span style={{ flex: "none", width: 4, borderRadius: 999, background: "#317a51" }} />
-                    <p style={{ fontSize: 15, color: "#2b302e" }}>
-                        <strong style={{ color: "#0c0c10" }}>Example:</strong> When onboarding a supplier, your team could request a business licence and record its expiry date. If the form is incomplete or the licence is nearing expiry, a reminder can prompt follow-up. Your team reviews any updated document before recording the KYC outcome.
-                    </p>
-                </div>
-            </>
-        ),
-    },
-];
+type Section = { title: string; body: string; example?: { label: string; text: string } };
 
-const QA: [string, string][] = [
-    ["What documents can contacts upload through Carat Logic KYC?", "You can add document-upload fields to KYC forms. Examples include business registration records, business licences and proof of address, depending on your process."],
-    ["Can I make a document request required or optional?", "Yes. You can configure document fields as required or optional in the form."],
-    ["Can Carat Logic KYC track document expiry dates?", "Yes. Expiry dates can be recorded for submitted documents, helping your team identify when follow-up may be needed."],
-    ["Does Carat Logic KYC remind teams about incomplete forms or expiring documents?", "Carat Logic KYC supports reminders for incomplete forms and documents nearing expiry."],
-    ["Does uploading a document automatically verify it?", "No. Uploading collects the document for review. Your team reviews it and decides whether further information or a replacement is needed."],
-];
+const SECTION_IDS = ["m-request", "m-submission", "m-expiry", "m-followup", "m-review"];
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
     const reduce = useReducedMotion();
@@ -131,6 +91,9 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 export function KycDocumentsMobile() {
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
+    const t = useTranslations("kycDocuments");
+    const tc = useTranslations("common");
+    const sections = t.raw("sections") as Section[];
 
     const secIn = {
         initial: reduce ? false : { opacity: 0, y: 20 },
@@ -144,10 +107,10 @@ export function KycDocumentsMobile() {
             {/* page header */}
             <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
                 <Reveal y={18}>
-                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Collect and Follow Up on KYC Documents</h1>
+                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h1>
                 </Reveal>
                 <Reveal y={18} delay={0.08}>
-                    <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>Request business documents as part of KYC onboarding, track what has been submitted and follow up when information is incomplete or documents are nearing expiry. Carat Logic KYC supports jewellery, diamond and gemstone businesses working with customers, suppliers, brokers and partners.</p>
+                    <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
                 </Reveal>
                 <div style={{ height: 120 }} />
             </section>
@@ -159,32 +122,32 @@ export function KycDocumentsMobile() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, ease: EASE, delay: 0.25 }}
             >
-                <a href="/contact" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+                <Link href="/contact-us" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111827" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="m13 6 6 6-6 6" />
                         </svg>
                     </span>
-                </a>
-                <a href="/contact?tab=demo" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+                </Link>
+                <Link href="/contact-us?tab=demo" className="cl-bar" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.bookDemo")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="M5 12h14" />
                             <path d="m13 6 6 6-6 6" />
                         </svg>
                     </span>
-                </a>
+                </Link>
             </motion.div>
 
             {/* content */}
             <div style={{ padding: "8px 20px 64px" }}>
-                {SECTIONS.map((s, i) => (
+                {sections.map((s, i) => (
                     <motion.section
-                        key={s.id}
-                        id={s.id}
+                        key={SECTION_IDS[i]}
+                        id={SECTION_IDS[i]}
                         className="cl-m"
                         style={
                             i === 0
@@ -193,14 +156,22 @@ export function KycDocumentsMobile() {
                         }
                         {...secIn}
                     >
-                        <h2>{s.h2}</h2>
-                        {s.body}
+                        <h2>{s.title}</h2>
+                        <p>{s.body}</p>
+                        {s.example && (
+                            <div style={{ display: "flex", gap: 14, padding: "14px 16px", borderRadius: 14, background: "#f6f7f7", border: "1px solid #eceeed" }}>
+                                <span style={{ flex: "none", width: 4, borderRadius: 999, background: "#317a51" }} />
+                                <p style={{ fontSize: 15, color: "#2b302e" }}>
+                                    <strong style={{ color: "#0c0c10" }}>{s.example.label}</strong> {s.example.text}
+                                </p>
+                            </div>
+                        )}
                     </motion.section>
                 ))}
                 <motion.section id="m-faqs" className="cl-m" style={{ marginTop: 40, paddingTop: 40, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 18 }} {...secIn}>
-                    <h2>Frequently asked questions</h2>
+                    <h2>{tc("doc.faqTitle")}</h2>
                     <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.06}>
-                        {QA.map(([q, a], i) => (
+                        {(t.raw("faq") as [string, string][]).map(([q, a], i) => (
                             <FaqItem key={q} q={q} a={a} id={`m-kycdoc-faq-${i}`} open={i === open} onToggle={() => setOpen(i === open ? -1 : i)} />
                         ))}
                     </Stagger>
@@ -213,7 +184,7 @@ export function KycDocumentsMobile() {
                     viewport={REVEAL_VIEWPORT}
                     transition={{ duration: 0.6, ease: EASE }}
                 >
-                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>See how Carat Logic KYC supports document collection and review</h2>
+                    <h2 style={{ color: "#ffffff", fontSize: 23 }}>{t("ctaTitle")}</h2>
                 </motion.section>
             </div>
         </div>

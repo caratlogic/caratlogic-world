@@ -1,0 +1,114 @@
+{
+    "meta": {
+        "title": "Tour del prodotto | Carat Logic",
+        "description": "Un breve tour di tutto ciò che Carat Logic fa per le aziende di diamanti, gemme e gioielli, una funzionalità alla volta. Legga una breve descrizione di ogni funzionalità, poi la guardi in azione."
+    },
+    "hero": {
+        "pill": "{count} brevi video",
+        "title": "Tour del prodotto Carat Logic",
+        "lead": "Un breve tour di tutto ciò che Carat Logic fa per le aziende di diamanti, gemme e gioielli, una funzionalità alla volta. Legga una breve descrizione di ogni funzionalità, poi la guardi in azione."
+    },
+    "chaptersNav": "Capitoli del tour",
+    "chapters": {
+        "inventory": {
+            "nav": "Inventario",
+            "kicker": "01 · Inventario",
+            "title": "Inventario di gemme e diamanti",
+            "text": "Tenga ogni diamante, gemma e lotto in un unico inventario, con specifiche, certificati, prezzi, immagini e ubicazione. Cerchi e filtri in base ai dati richiesti dagli acquirenti e veda a colpo d’occhio cosa è disponibile, in memo o venduto.",
+            "points": [
+                "Diamanti naturali e sintetici, gemme colorate e lotti",
+                "Certificati, prezzi e immagini per ogni pietra",
+                "Ubicazioni, etichette con codice a barre e inventari fisici"
+            ],
+            "link": "Scopri Carat Logic Inventory"
+        },
+        "memo": {
+            "nav": "Memo",
+            "kicker": "02 · Memo",
+            "title": "Memo in uscita, Memo in entrata e Riserva",
+            "text": "Non ogni pietra che esce dalla cassaforte è venduta. Segua le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, fino al rientro o alla vendita.",
+            "points": [
+                "Invii pietre in memo, anche solo una parte di un lotto",
+                "Registri rientri totali o parziali, o converta un memo in fattura",
+                "Riceva merce dai fornitori in visione e riservi pietre per i clienti"
+            ],
+            "link": "Scopri la gestione memo"
+        },
+        "layouts": {
+            "nav": "Layout",
+            "kicker": "03 · Layout",
+            "title": "Layout per pezzi e selezioni per i clienti",
+            "text": "Componga le pietre dell’inventario in una collana, un bracciale o una selezione per un cliente. Ogni layout mostra immagine, ogni pietra che lo compone e valore totale, e può essere condiviso con chiunque in un clic.",
+            "points": [
+                "Layout creati direttamente dall’inventario",
+                "Una pietra può far parte di più layout",
+                "Vista pubblica condivisibile via link o WhatsApp, o codice QR stampabile"
+            ],
+            "link": "Scopri i layout"
+        },
+        "split": {
+            "nav": "Divisione, unione e partner",
+            "kicker": "04 · Divisione, unione e partner",
+            "title": "Divisione, unione e stock dei partner",
+            "text": "Divida una pietra o un lotto in porzioni con codici stock e prezzi propri, o riunisca le pietre in una sola, senza perdere un carato. Per le pietre in comproprietà, registri la quota e l’apporto di capitale di ciascun partner.",
+            "points": [
+                "Divisione e unione al carato esatto",
+                "Cronologia completa di ogni divisione e unione",
+                "Quote, apporti e analisi dei partner"
+            ],
+            "link": "Scopri Contatti commerciali e partner"
+        },
+        "invoicing": {
+            "nav": "Fatturazione",
+            "kicker": "05 · Fatturazione",
+            "title": "Fatturazione senza fogli di calcolo",
+            "text": "Scelga un cliente, imposti la valuta, aggiunga pietre da una lista, da un memo o tramite scansione del codice a barre, e lasci che Carat Logic calcoli imposte, sconti e totali. Poi segua ogni fattura e invii un PDF con il Suo marchio.",
+            "points": [
+                "Qualsiasi valuta e tasso di cambio",
+                "Vendita di parte di un lotto, con prezzo calcolato",
+                "Saldo da incassare e stato di ogni fattura"
+            ],
+            "link": "Scopri Fatturazione e transazioni"
+        },
+        "transactions": {
+            "nav": "Transazioni",
+            "kicker": "06 · Transazioni",
+            "title": "Preventivi, proforma, note di credito e di debito",
+            "text": "Preventivi e fatture proforma precedono la vendita. Note di credito e note di debito la seguono. Ogni documento resta collegato alla fattura di riferimento.",
+            "points": [
+                "Preventivi inviati ai clienti via e-mail",
+                "Fatture proforma convertite in fatture definitive",
+                "Note di credito per i resi, note di debito per le provvigioni dei broker"
+            ],
+            "link": "Scopri Fatturazione e transazioni"
+        },
+        "customisations": {
+            "nav": "Personalizzazioni",
+            "kicker": "07 · Personalizzazioni",
+            "title": "Impostazioni su misura per la Sua attività",
+            "text": "Adatti Carat Logic al Suo modo di lavorare: anagrafiche di gemme e diamanti, layout delle etichette, numerazione dei documenti, modelli per area geografica, colonne di esportazione, modelli e-mail e registro di audit.",
+            "points": [
+                "Anagrafiche di gemme e diamanti",
+                "Etichette con codice a barre, numerazione e modelli di documento",
+                "Colonne di esportazione, modelli e-mail e registro di audit"
+            ],
+            "link": "Scopri le personalizzazioni"
+        },
+        "kyc": {
+            "nav": "KYC",
+            "kicker": "08 · KYC",
+            "title": "Carat Logic KYC",
+            "text": "Crei un modulo KYC, lo invii a un cliente o fornitore, raccolga i documenti ed esamini l’invio fino alla verifica del contatto commerciale.",
+            "points": [
+                "Moduli KYC personalizzati",
+                "Onboarding dei contatti commerciali e raccolta documenti",
+                "Verifica e monitoraggio dello stato"
+            ],
+            "link": "Scopri Carat Logic KYC"
+        }
+    },
+    "closing": {
+        "title": "Veda Carat Logic con il Suo stock",
+        "text": "Prenoti una demo e Le mostreremo le funzionalità più importanti per la Sua attività."
+    }
+}

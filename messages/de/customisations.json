@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "title": "Anpassungen | Carat Logic Inventory",
+        "description": "Legen Sie eigene Stammdaten für Edelsteine und Diamanten, Barcode-Etiketten, Belegnummern, Dokument- und E-Mail-Vorlagen, Exportspalten und Audit-Protokollierung fest. Einmal eingerichtet, folgt Carat Logic jeden Tag Ihren Regeln."
+    },
+    "doc": {
+        "key": "customisations",
+        "title": "Carat Logic an die Arbeitsweise Ihres Unternehmens anpassen",
+        "intro": "Legen Sie eigene Stammdaten für Edelsteine und Diamanten, Barcode-Etiketten, Belegnummern, Dokument- und E-Mail-Vorlagen, Exportspalten und Audit-Protokollierung fest. Einmal eingerichtet, folgt Carat Logic jeden Tag Ihren Regeln.",
+        "video": "customisations",
+        "sections": [
+            {
+                "id": "gems",
+                "toc": "Edelstein-Einstellungen",
+                "title": "Stammdaten für Edelsteine festlegen",
+                "paragraphs": [
+                    "Die Edelstein-Einstellungen enthalten die Stammdaten, aus denen Ihr Team täglich auswählt: Präfixe für Stock-IDs, Edelsteinarten, Farben, Reinheitsgrade, Schliffformen, Zertifikatslabore, Behandlungen und Herkünfte. Hinterlegen Sie die Werte, die Ihr Unternehmen verwendet, damit jeder Edelstein-Datensatz demselben Standard folgt."
+                ]
+            },
+            {
+                "id": "diamonds",
+                "toc": "Diamant-Einstellungen",
+                "title": "Jedes Detail der Diamantgraduierung definieren",
+                "paragraphs": [
+                    "Die Diamant-Einstellungen leisten dasselbe für Diamanten: Präfixe für Stock-IDs natürlicher und im Labor gezüchteter Steine, Schliffformen, Farb- und Reinheitsskalen, Schliff, Politur und Fluoreszenz."
+                ]
+            },
+            {
+                "id": "labels",
+                "toc": "Barcode-Etiketten",
+                "title": "Barcode-Etiketten gestalten",
+                "paragraphs": [
+                    "Legen Sie fest, welche Felder auf Ihren Barcode-Etiketten erscheinen, in welcher Reihenfolge und Größe – mit Optionen wie Einheiten und Abkürzungen. Eine Live-Vorschau zeigt das Etikett während der Bearbeitung, gedruckt wird mit einem Klick."
+                ]
+            },
+            {
+                "id": "numbering",
+                "toc": "Belegnummern",
+                "title": "Belege im eigenen Format nummerieren",
+                "paragraphs": [
+                    "Legen Sie das Nummernformat für Rechnungen, Gutschriften, Lastschriften, Angebote und Memos fest. Verwenden Sie Platzhalter für Jahr, Monat und laufende Nummer und sehen Sie sofort eine Vorschau der nächsten Nummer."
+                ],
+                "callout": "Bilden Sie Rechnungsnummern zum Beispiel aus Präfix, Jahr, Monat und laufender Nummer – so erkennt jeder auf einen Blick, wann eine Rechnung ausgestellt wurde."
+            },
+            {
+                "id": "templates",
+                "toc": "Dokumentvorlagen",
+                "title": "Eine Vorlage pro Region oder Kunde",
+                "paragraphs": [
+                    "Mit den Vorlagenkonfigurationen bestimmen Sie das Aussehen Ihrer Dokumente. Führen Sie eine eigene Vorlage für jede Region oder jeden Kunden, wählen Sie die angezeigten Inhalte und prüfen Sie das Ergebnis in der Vorschau, bevor Sie es verwenden.",
+                    "So kann eine niederländische Rechnungsvorlage Ihre Bankverbindung und einen QR-Code enthalten, während andere Vorlagen ihr eigenes Layout behalten. Das gilt ebenso für Ihre übrigen Dokumentvorlagen."
+                ]
+            },
+            {
+                "id": "exports",
+                "toc": "Excel-Exportspalten",
+                "title": "Genau das exportieren, was Sie wählen",
+                "paragraphs": [
+                    "Die Excel-Exportspalten bestimmen genau, welche Felder das System verlassen. Exportieren Sie ein Memo, enthält die Tabelle nur die gewählten Spalten – interne Angaben wie Einkaufspreise bleiben in Carat Logic."
+                ]
+            },
+            {
+                "id": "emails",
+                "toc": "E-Mail-Vorlagen",
+                "title": "E-Mails in Ihrem eigenen Ton",
+                "paragraphs": [
+                    "Bearbeiten Sie Anrede, Nachricht, Hervorhebungen und Hinweise der E-Mails, die Carat Logic versendet – mit Live-Vorschau. Die E-Mail, die Ihr Kunde erhält, sieht genau so aus wie die Vorschau."
+                ]
+            },
+            {
+                "id": "audit",
+                "toc": "Audit-Protokoll",
+                "title": "Ihren Audit-Trail steuern",
+                "paragraphs": [
+                    "In der Protokollverwaltung schalten Sie die Protokollierung für jede Funktion ein oder aus – von Rechnungen und Zahlungen bis zu Bestand, Memos und Stammdaten. So hält Ihr Audit-Trail genau das fest, was Ihr Unternehmen aufbewahren muss."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Beispiel",
+            "title": "Einmal einrichten, jeden Tag nutzen",
+            "text": "Ein Händler mit Büros in Antwerpen und Dubai richtet seine Stammdaten für Edelsteine und Diamanten, ein Etikettenlayout für seine Drucker und ein Nummernformat für jede Belegart ein. Er führt eine eigene Rechnungsvorlage für jede Region, legt fest, welche Spalten in exportierte Memo-Listen kommen, und formuliert seine eigene Zahlungserinnerung. Ab dann folgen alle Datensätze, Etiketten, Dokumente und E-Mails denselben Regeln."
+        },
+        "faq": [
+            [
+                "Was kann ich in Carat Logic anpassen?",
+                "Sie können Stammdaten für Edelsteine und Diamanten, Etikettenlayouts, Nummernformate, Dokumentvorlagen, Excel-Exportspalten und E-Mail-Vorlagen festlegen sowie bestimmen, welche Funktionen im Audit-Protokoll erfasst werden."
+            ],
+            [
+                "Kann ich eigene Graduierungswerte und Stock-ID-Präfixe verwenden?",
+                "Ja. In den Edelstein- und Diamant-Einstellungen hinterlegen Sie die Stock-ID-Präfixe, Arten, Schliffformen, Farb- und Reinheitsgrade, Labore, Behandlungen und Herkünfte, die Ihr Unternehmen nutzt – mit getrennten Präfixen für natürliche und im Labor gezüchtete Diamanten."
+            ],
+            [
+                "Kann ich eigene Rechnungs- und Belegnummern festlegen?",
+                "Ja. Legen Sie ein Nummernformat für Rechnungen, Gutschriften, Lastschriften, Angebote und Memos fest – mit Platzhaltern für Jahr, Monat und laufende Nummer."
+            ],
+            [
+                "Kann ich für verschiedene Länder unterschiedliche Rechnungsvorlagen verwenden?",
+                "Ja. Führen Sie eine Vorlage pro Region oder Kunde, etwa eine niederländische Rechnung mit Ihrer Bankverbindung und einem QR-Code, und prüfen Sie sie vor der Verwendung in der Vorschau."
+            ],
+            [
+                "Kann ich steuern, was in einen Excel-Export gelangt?",
+                "Ja. Die Excel-Exportspalten bestimmen, welche Felder enthalten sind – ein exportiertes Memo enthält nur die von Ihnen gewählten Spalten."
+            ]
+        ]
+    }
+}

@@ -1,0 +1,101 @@
+{
+    "meta": {
+        "title": "Memo Management for Diamond and Gem Businesses | Carat Logic",
+        "description": "Track stones sent to customers on memo, stones received from suppliers on approval and stones held for a client, from the moment they move until they come back or become a sale."
+    },
+    "doc": {
+        "key": "memo",
+        "title": "Memo Management",
+        "intro": "Not every stone that leaves your safe is sold. Carat Logic tracks stones sent to customers on consignment, stones received from suppliers on approval, and stones held for a client, from the moment they move until they come back or become a sale.",
+        "video": "memo",
+        "sections": [
+            {
+                "id": "memo-out",
+                "toc": "Memo out",
+                "title": "Send stones out on memo",
+                "paragraphs": [
+                    "Choose the customer, set the return date and any discount, and add the stones you are sending. You can add a whole stone or just part of a parcel, priced per carat.",
+                    "Before you send anything, you can see which stones are already out on memo. Every item stays marked as not returned until it comes back."
+                ],
+                "callout": "For example, send a single diamond and 12 carats from a sapphire parcel on the same memo. The parcel stays in your inventory with the remaining carats."
+            },
+            {
+                "id": "returns",
+                "toc": "Memo returns",
+                "title": "Return all or part of a memo",
+                "paragraphs": [
+                    "Bring a whole memo back into inventory in one step, or enter the carats and pieces coming back and let the memo keep track of what is still out.",
+                    "Every return is logged, so you can always see what went out, what came back and when."
+                ]
+            },
+            {
+                "id": "invoice",
+                "toc": "Memo to invoice",
+                "title": "Turn approved stones into an invoice",
+                "paragraphs": [
+                    "When a customer decides to keep stones, convert the approved items straight into an invoice in one click. The stones, prices and customer carry over, so nothing is typed twice."
+                ]
+            },
+            {
+                "id": "memo-in",
+                "toc": "Memo in",
+                "title": "Receive stones from suppliers on approval",
+                "paragraphs": [
+                    "Record stones a supplier sends you on approval, with the return due date, payment terms and any files they send. The memo page keeps the total, the due date and your uploads together.",
+                    "Goods you decide not to keep go back to the supplier the same way, so your own stock and stock on approval never get mixed up."
+                ]
+            },
+            {
+                "id": "hold",
+                "toc": "Hold",
+                "title": "Reserve stones for a client",
+                "paragraphs": [
+                    "Hold reserves gems and diamonds for a client without moving them. Set how long the hold lasts, and the held stones are ready to be converted into a sale when the client decides."
+                ]
+            },
+            {
+                "id": "overview",
+                "toc": "Memo overview",
+                "title": "See what is out on memo at a glance",
+                "paragraphs": [
+                    "The business dashboard shows your stock on memo and memo aging next to inventory value and outstanding receivables, so you can see how much stock is out and for how long."
+                ]
+            },
+            {
+                "id": "documents",
+                "toc": "Numbering and exports",
+                "title": "Memo numbers and exports in your format",
+                "paragraphs": [
+                    "Set your own numbering format for memos, with placeholders for the year, month and running number. When you export a memo to Excel, the sheet contains only the columns you chose, so internal details such as cost prices stay inside Carat Logic."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Example",
+            "title": "From memo out to invoice",
+            "text": "A dealer sends six diamonds and part of a sapphire parcel to a jeweller on memo, with a two-week return date. The jeweller keeps two diamonds and returns the rest. The dealer records the partial return, converts the two approved diamonds into an invoice in one click, and the memo shows nothing left outstanding."
+        },
+        "faq": [
+            [
+                "What is memo management in Carat Logic?",
+                "It tracks stones that move without being sold: Memo Out for stones sent to customers on consignment, Memo In for stones received from suppliers on approval, and Hold for stones reserved for a client."
+            ],
+            [
+                "Can I send part of a parcel on memo?",
+                "Yes. Add just part of a parcel to a memo, priced per carat. The rest of the parcel stays in your inventory."
+            ],
+            [
+                "Can a customer return only some of the stones?",
+                "Yes. Enter the carats and pieces coming back, and the memo keeps track of what is still out. Every return is logged."
+            ],
+            [
+                "Can I turn a memo into an invoice?",
+                "Yes. Approved stones on a memo can be converted straight into an invoice in one click."
+            ],
+            [
+                "How do I track stones I received from a supplier on approval?",
+                "Record them as Memo In, with the return due date, payment terms and any files the supplier sent. Stones you return go back to the supplier the same way."
+            ]
+        ]
+    }
+}

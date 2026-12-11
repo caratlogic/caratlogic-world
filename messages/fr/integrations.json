@@ -1,0 +1,813 @@
+{
+    "index": {
+        "meta": {
+            "title": "Intégrations : places de marché diamants et facturation électronique | Carat Logic",
+            "description": "Connectez Carat Logic Inventory à Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF et à la facturation électronique GST. Envoyez stock et factures, et rapatriez les mises à jour."
+        },
+        "kicker": "Intégrations",
+        "title": "Connectez Carat Logic à vos places de marché et à la facturation électronique",
+        "lead": "Envoyez des données depuis Carat Logic Inventory et recevez-les en retour. Partagez stock et factures avec les places de marché et les réseaux de facturation électronique, et intégrez directement les mises à jour et les factures électroniques entrantes à votre activité.",
+        "groups": {
+            "marketplace": {
+                "kicker": "Places de marché diamants",
+                "title": "Partagez votre stock là où cherchent les acheteurs",
+                "intro": "Envoyez votre stock vers les places de marché sur lesquelles vous négociez et rapatriez leurs mises à jour dans votre inventaire Carat Logic."
+            },
+            "e-invoicing": {
+                "kicker": "Facturation électronique",
+                "title": "Échangez des factures électroniques avec vos partenaires commerciaux",
+                "intro": "Envoyez des factures électroniques structurées via les réseaux nationaux et transfrontaliers, et recevez les factures entrantes directement dans Carat Logic."
+            }
+        },
+        "cardLabel": "Intégration {name}",
+        "viewIntegration": "Voir l’intégration",
+        "request": {
+            "title": "Besoin d’une autre connexion ?",
+            "desc": "Vous négociez sur une autre place de marché ou utilisez un autre système de facturation électronique ou de facturation ? Indiquez-nous les connexions importantes pour votre entreprise.",
+            "button": "Demander une connexion"
+        },
+        "ctaTitle": "Découvrez comment ces intégrations s’intègrent à vos processus"
+    },
+    "rapnet": {
+        "meta": {
+            "title": "Intégration Rapaport Trade (RapNet) | Carat Logic",
+            "description": "Gérez votre inventaire de diamants naturels dans Carat Logic et connectez-le à votre activité sur la place de marché Rapaport Trade (anciennement RapNet). Envoyez votre stock vers la place de marché et rapatriez ses mises à jour dans Carat Logic."
+        },
+        "doc": {
+            "key": "int-rapaport-trade-rapnet",
+            "title": "Connectez Carat Logic à Rapaport Trade",
+            "intro": "Gérez votre inventaire de diamants naturels dans Carat Logic et connectez-le à votre activité sur la place de marché Rapaport Trade (anciennement RapNet). Envoyez votre stock vers la place de marché et rapatriez ses mises à jour dans Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Gardez votre activité sur la place de marché liée à votre inventaire",
+                    "paragraphs": [
+                        "Lorsque l’inventaire et l’activité sur la place de marché suivent des processus séparés, les équipes perdent du temps à vérifier les informations à plusieurs endroits. Carat Logic connecte votre inventaire de diamants naturels à Rapaport Trade, pour que votre équipe gère stock et activité de place de marché dans un même processus d’inventaire."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Envoyer votre stock vers Rapaport Trade"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connectez l’inventaire Carat Logic à votre activité sur la place de marché Rapaport Trade. Votre équipe gère le stock de diamants dans Carat Logic et l’envoie vers la place de marché depuis le logiciel."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Rapatrier les mises à jour de la place de marché dans Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Gardez l’activité de la place de marché liée à vos fiches d’inventaire. Les mises à jour de Rapaport Trade peuvent remonter dans Carat Logic, offrant à votre équipe une vue plus claire du stock tout au long du processus."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Consulter les prix Rap à côté de l’inventaire"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Pour les équipes qui utilisent Rapaport Trade, Carat Logic permet aussi de consulter la liste de prix Rap et calcule le Back % d’un diamant, c’est-à-dire sa remise ou sa prime par rapport au Rap, ainsi que sa valorisation totale. Votre équipe dispose ainsi de repères de prix pour évaluer l’inventaire ou préparer un prix pour un acheteur."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Gérez votre inventaire de diamants dans Carat Logic.",
+                                    "text": "Conservez votre stock de diamants naturels et ses fiches dans votre processus d’inventaire."
+                                },
+                                {
+                                    "strong": "Connectez votre activité de place de marché.",
+                                    "text": "Mettez en place la connexion Rapaport Trade avec l’équipe Carat Logic."
+                                },
+                                {
+                                    "strong": "Envoyez le stock et recevez les mises à jour.",
+                                    "text": "Partagez votre stock avec Rapaport Trade et rapatriez les mises à jour de la place de marché dans Carat Logic."
+                                },
+                                {
+                                    "strong": "Analysez l’inventaire et les prix.",
+                                    "text": "Utilisez la consultation des prix Rap et les données de valorisation pour examiner votre stock."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Conçu pour les entreprises du diamant qui utilisent Rapaport Trade",
+                    "paragraphs": [
+                        "L’intégration s’adresse aux négociants, fournisseurs et fabricants de diamants qui gèrent leur stock de diamants naturels dans Carat Logic et utilisent Rapaport Trade pour échanger avec acheteurs et vendeurs de la place de marché.",
+                        "Gardez la gestion de l’inventaire et l’activité sur la place de marché liées pendant que votre équipe s’approvisionne, fixe ses prix et vend ses diamants."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "RapNet et Rapaport Trade, est-ce la même chose ?",
+                    "Oui. RapNet a officiellement adopté le nom Rapaport Trade. Les fonctionnalités de négoce et d’approvisionnement de la place de marché se poursuivent sous la nouvelle marque."
+                ],
+                [
+                    "Que fait l’intégration Carat Logic ?",
+                    "Carat Logic peut envoyer votre stock vers Rapaport Trade et rapatrier les mises à jour de la place de marché dans Carat Logic."
+                ],
+                [
+                    "Puis-je consulter les prix Rap dans Carat Logic ?",
+                    "Oui. Carat Logic permet de consulter la liste de prix Rap et calcule le Back % et la valorisation totale de votre inventaire de diamants."
+                ],
+                [
+                    "Cette intégration concerne-t-elle les diamants naturels ?",
+                    "Cette page d’intégration concerne l’activité de place de marché pour les diamants naturels. Rapaport Trade présente sa plateforme comme dédiée au secteur du diamant naturel."
+                ],
+                [
+                    "Comment connecter mon compte ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus d’inventaire et des exigences de configuration de votre compte Rapaport Trade."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "vdb": {
+        "meta": {
+            "title": "Intégration de la place de marché VDB à votre inventaire | Carat Logic",
+            "description": "Partagez votre stock avec VDB et recevez l’activité de la place de marché dans votre inventaire Carat Logic. Gardez stock et activité de place de marché connectés pendant que votre équipe publie et gère l’inventaire."
+        },
+        "doc": {
+            "key": "int-vdb",
+            "title": "Connectez Carat Logic à VDB",
+            "intro": "Partagez votre stock avec VDB et recevez l’activité de la place de marché dans votre inventaire Carat Logic. Gardez stock et activité de place de marché connectés pendant que votre équipe publie et gère l’inventaire.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Gardez l’activité de la place de marché liée à votre inventaire",
+                    "paragraphs": [
+                        "Lorsque votre équipe partage du stock via VDB, il est utile de garder l’activité de la place de marché liée aux fiches d’inventaire qu’elle gère. Carat Logic relie les deux processus : le stock peut être partagé avec VDB et l’activité de la place de marché remonter dans votre inventaire."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration VDB vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Partager votre stock avec VDB"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connectez votre inventaire Carat Logic à votre activité sur la place de marché VDB. Partagez votre stock depuis Carat Logic vers VDB dans le cadre du processus de publication de votre équipe."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir l’activité de la place de marché dans votre inventaire"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Rapatriez l’activité de la place de marché dans votre processus d’inventaire Carat Logic. Votre équipe examine les mises à jour à côté des fiches de stock qu’elle gère."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Centraliser les opérations d’inventaire"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic offre à votre équipe un espace pour gérer son stock de diamants et de pierres précieuses. La connexion à VDB relie ce processus d’inventaire à l’activité de la place de marché."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement de la connexion",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Gérez votre stock dans Carat Logic.",
+                                    "text": "Conservez vos fiches d’inventaire dans le système utilisé par votre équipe pour gérer le stock."
+                                },
+                                {
+                                    "strong": "Partagez votre stock avec VDB.",
+                                    "text": "Connectez votre inventaire Carat Logic à votre activité sur la place de marché VDB."
+                                },
+                                {
+                                    "strong": "Recevez l’activité de la place de marché.",
+                                    "text": "Rapatriez l’activité VDB dans votre processus d’inventaire Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les équipes qui vendent via VDB",
+                    "paragraphs": [
+                        "L’intégration s’adresse aux entreprises du diamant et de la bijouterie qui gèrent leur stock dans Carat Logic et utilisent VDB pour atteindre les acheteurs de la place de marché. La place de marché VDB réunit acheteurs et vendeurs professionnels de diamants, de pierres précieuses et de bijoux.",
+                        "Gardez votre activité de place de marché liée à l’inventaire avec lequel votre équipe travaille chaque jour."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Qu’est-ce que VDB ?",
+                    "VDB est un fournisseur de technologies pour la bijouterie qui propose une place de marché réunissant acheteurs et vendeurs du secteur. Cette place de marché permet de s’approvisionner et de publier du stock de diamants, de pierres précieuses et de bijoux."
+                ],
+                [
+                    "Que fait l’intégration VDB ?",
+                    "Elle permet à votre équipe de partager son stock avec VDB et de recevoir l’activité de la place de marché dans son processus d’inventaire Carat Logic."
+                ],
+                [
+                    "Puis-je gérer mon inventaire dans Carat Logic et utiliser VDB comme place de marché ?",
+                    "Oui. Carat Logic gère votre inventaire, et l’intégration relie ce processus à l’activité de la place de marché VDB."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus d’inventaire et confirmer la configuration de la connexion à votre compte VDB."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "nivoda": {
+        "meta": {
+            "title": "Intégration Nivoda pour votre inventaire de diamants | Carat Logic",
+            "description": "Publiez votre stock sur Nivoda et recevez en continu les mises à jour de la place de marché dans votre inventaire Carat Logic. Reliez votre processus d’inventaire à l’activité de place de marché que votre équipe doit gérer."
+        },
+        "doc": {
+            "key": "int-nivoda",
+            "title": "Connectez Carat Logic à Nivoda",
+            "intro": "Publiez votre stock sur Nivoda et recevez en continu les mises à jour de la place de marché dans votre inventaire Carat Logic. Reliez votre processus d’inventaire à l’activité de place de marché que votre équipe doit gérer.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Gardez vos annonces Nivoda liées à votre inventaire",
+                    "paragraphs": [
+                        "Gérer du stock entre un système d’inventaire et une place de marché oblige souvent à consulter les deux pour rester à jour. Carat Logic connecte votre inventaire à Nivoda : votre équipe publie son stock sur la place de marché et rapatrie les mises à jour dans son processus d’inventaire."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration Nivoda vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Publier votre stock sur Nivoda"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connectez l’inventaire Carat Logic à votre activité sur la place de marché Nivoda. Partagez votre stock depuis Carat Logic pour le publier sur Nivoda."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir les mises à jour en continu"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Rapatriez les mises à jour de la place de marché dans votre inventaire Carat Logic. Votre équipe les examine à côté du stock qu’elle gère."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Relier l’activité de la place de marché à la gestion de l’inventaire"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Carat Logic aide votre équipe à gérer son stock de diamants et de pierres précieuses. La connexion à Nivoda crée un lien entre la gestion de l’inventaire et l’activité de la place de marché."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Gérez votre stock dans Carat Logic.",
+                                    "text": "Conservez vos fiches d’inventaire dans le système utilisé par votre équipe pour gérer le stock."
+                                },
+                                {
+                                    "strong": "Connectez votre activité Nivoda.",
+                                    "text": "Mettez en place la connexion à la place de marché avec l’équipe Carat Logic."
+                                },
+                                {
+                                    "strong": "Publiez votre stock sur Nivoda.",
+                                    "text": "Partagez votre stock via le processus connecté."
+                                },
+                                {
+                                    "strong": "Recevez les mises à jour dans Carat Logic.",
+                                    "text": "Les mises à jour de la place de marché remontent en continu dans votre inventaire."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les équipes qui publient leur stock sur Nivoda",
+                    "paragraphs": [
+                        "Nivoda est une place de marché en ligne de diamants et de pierres précieuses qui met en relation acheteurs et fournisseurs. Carat Logic relie cette activité de place de marché à l’inventaire géré par votre équipe."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Que fait l’intégration Nivoda ?",
+                    "Elle permet à votre équipe de publier son stock sur Nivoda et de recevoir en continu les mises à jour de la place de marché dans son inventaire Carat Logic."
+                ],
+                [
+                    "Qu’est-ce que Nivoda ?",
+                    "Nivoda est une place de marché en ligne de diamants et de pierres précieuses où les acheteurs peuvent s’approvisionner auprès de plusieurs fournisseurs."
+                ],
+                [
+                    "Les mises à jour de la place de marché remontent-elles dans Carat Logic ?",
+                    "Oui. L’intégration est conçue pour faire remonter les mises à jour en continu dans votre inventaire Carat Logic."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus d’inventaire et confirmer la configuration de votre connexion Nivoda."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "idex": {
+        "meta": {
+            "title": "Intégration IDEX Online pour votre inventaire de diamants | Carat Logic",
+            "description": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic. Gardez votre processus d’inventaire lié à l’activité de place de marché gérée par votre équipe."
+        },
+        "doc": {
+            "key": "int-idex",
+            "title": "Connectez Carat Logic à IDEX",
+            "intro": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic. Gardez votre processus d’inventaire lié à l’activité de place de marché gérée par votre équipe.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Reliez votre inventaire au négoce sur IDEX",
+                    "paragraphs": [
+                        "Lorsque votre équipe publie du stock sur IDEX, il est utile de garder l’activité de négoce liée aux fiches d’inventaire que vous gérez. Carat Logic relie votre processus d’inventaire à IDEX : le stock peut être envoyé vers la plateforme et les mises à jour de négoce remonter dans Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration IDEX vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Envoyer votre stock vers IDEX"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Connectez votre inventaire Carat Logic à votre activité de négoce sur IDEX. Partagez votre stock depuis Carat Logic pour le publier sur IDEX."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir les mises à jour de négoce dans Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Les mises à jour de négoce remontent en continu dans votre inventaire. Votre équipe examine l’activité de la place de marché à côté des fiches de stock qu’elle gère."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Garder inventaire et négoce connectés"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Gérez votre stock dans Carat Logic tout en utilisant IDEX pour échanger avec acheteurs et vendeurs de diamants. L’intégration relie les deux processus."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Gérez votre stock dans Carat Logic.",
+                                    "text": "Conservez vos fiches d’inventaire dans le système utilisé par votre équipe pour gérer le stock."
+                                },
+                                {
+                                    "strong": "Connectez votre activité IDEX.",
+                                    "text": "Mettez en place la connexion avec l’équipe Carat Logic."
+                                },
+                                {
+                                    "strong": "Envoyez votre stock vers IDEX.",
+                                    "text": "Partagez votre stock via le processus connecté."
+                                },
+                                {
+                                    "strong": "Recevez les mises à jour de négoce.",
+                                    "text": "Les mises à jour remontent en continu dans votre inventaire Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les entreprises du diamant qui négocient via IDEX",
+                    "paragraphs": [
+                        "IDEX est une plateforme en ligne de négoce de diamants destinée aux négociants professionnels et aux bijoutiers détaillants. Ses membres peuvent y consulter des annonces de diamants, publier leur stock et contacter des vendeurs.",
+                        "Carat Logic relie votre activité de négoce sur IDEX à l’inventaire géré par votre équipe."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Que fait l’intégration IDEX ?",
+                    "Elle permet à votre équipe d’envoyer son stock vers IDEX et de recevoir les mises à jour de négoce dans Carat Logic."
+                ],
+                [
+                    "Qu’est-ce qu’IDEX ?",
+                    "IDEX Online est une plateforme de négoce de diamants où les professionnels du secteur peuvent consulter des annonces, publier des diamants et entrer en contact avec des vendeurs."
+                ],
+                [
+                    "Les mises à jour de négoce remontent-elles dans Carat Logic ?",
+                    "Oui. La connexion est conçue pour rapatrier les mises à jour de négoce dans votre processus d’inventaire Carat Logic."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus d’inventaire et confirmer la configuration de votre connexion IDEX."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "peppol": {
+        "meta": {
+            "title": "Intégration de facturation électronique Peppol | Carat Logic",
+            "description": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans Carat Logic. Gardez l’échange de factures lié aux processus financiers de votre équipe."
+        },
+        "doc": {
+            "key": "int-peppol-e-invoicing",
+            "title": "Envoyez et recevez des factures électroniques Peppol dans Carat Logic",
+            "intro": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans Carat Logic. Gardez l’échange de factures lié aux processus financiers de votre équipe.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Reliez factures électroniques sortantes et entrantes",
+                    "paragraphs": [
+                        "Envoyer et recevoir des factures dans des systèmes différents ajoute des étapes au travail d’une équipe de négoce. Grâce à la connexion Peppol, Carat Logic permet d’envoyer des factures électroniques à vos partenaires commerciaux européens et de recevoir les factures électroniques entrantes directement dans Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration Peppol vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Envoyer des factures électroniques à vos partenaires"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Envoyez des factures électroniques depuis Carat Logic à vos partenaires commerciaux européens via Peppol. Gardez l’échange de factures lié à vos processus existants."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir les factures électroniques entrantes dans Carat Logic"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Recevez les factures électroniques de vos partenaires commerciaux directement dans Carat Logic : votre équipe dispose d’un endroit clair pour traiter les factures entrantes."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Garder l’échange de factures lié à vos opérations"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Gérez vos factures dans votre processus Carat Logic pour les transactions de diamants et de pierres précieuses."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Préparez une facture électronique dans Carat Logic.",
+                                    "text": "Créez la facture destinée à votre partenaire commercial."
+                                },
+                                {
+                                    "strong": "Envoyez-la via Peppol.",
+                                    "text": "Échangez la facture électronique avec votre partenaire via le réseau connecté."
+                                },
+                                {
+                                    "strong": "Recevez les factures électroniques entrantes.",
+                                    "text": "Les factures adressées à votre entreprise via Peppol arrivent directement dans Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "peppol",
+                    "toc": "Qu’est-ce que Peppol ?",
+                    "title": "Qu’est-ce que Peppol ?",
+                    "paragraphs": [
+                        "Peppol est un cadre d’échange de documents commerciaux, dont les factures électroniques, entre organisations connectées. Les factures électroniques reposent sur des données structurées exploitables par les systèmes de gestion : elles sont bien plus qu’un PDF envoyé par e-mail."
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les entreprises du diamant et des pierres précieuses qui travaillent avec des partenaires européens",
+                    "paragraphs": [
+                        "Carat Logic relie la facturation électronique Peppol aux processus financiers des entreprises du diamant et des pierres précieuses. Envoyez vos factures à vos partenaires commerciaux et recevez leurs factures électroniques directement dans Carat Logic."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Qu’est-ce que la facturation électronique Peppol ?",
+                    "Peppol permet l’échange standardisé de documents commerciaux, dont les factures électroniques, entre organisations utilisant des systèmes compatibles."
+                ],
+                [
+                    "Puis-je envoyer des factures électroniques à mes partenaires européens via Carat Logic ?",
+                    "Oui. L’intégration Peppol vous permet d’envoyer des factures électroniques à vos partenaires commerciaux européens via Carat Logic."
+                ],
+                [
+                    "Les factures électroniques entrantes peuvent-elles être reçues dans Carat Logic ?",
+                    "Oui. Les factures électroniques entrantes peuvent être reçues directement dans Carat Logic."
+                ],
+                [
+                    "Un PDF envoyé par e-mail équivaut-il à une facture électronique Peppol ?",
+                    "Non. Une facture électronique Peppol repose sur des données structurées conçues pour un traitement électronique. Un PDF envoyé par e-mail ne permet pas, à lui seul, cet échange structuré."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus de facturation et de la configuration de votre connexion Peppol."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "ksef": {
+        "meta": {
+            "title": "Intégration de facturation électronique KSeF pour la Pologne | Carat Logic",
+            "description": "Émettez et recevez des factures électroniques structurées via le système national polonais de facturation électronique (KSeF). Gardez l’échange électronique de factures lié à votre processus de facturation dans Carat Logic."
+        },
+        "doc": {
+            "key": "int-ksef",
+            "title": "Connectez Carat Logic à KSeF",
+            "intro": "Émettez et recevez des factures électroniques structurées via le système national polonais de facturation électronique (KSeF). Gardez l’échange électronique de factures lié à votre processus de facturation dans Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Reliez vos factures au système national polonais",
+                    "paragraphs": [
+                        "KSeF est le système polonais d’émission, d’envoi, de réception et de conservation des factures structurées. Carat Logic connecte votre processus de facturation à KSeF : votre équipe échange des factures électroniques structurées via le système et les gère dans Carat Logic."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration KSeF vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Émettre des factures électroniques structurées"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Envoyez des factures électroniques structurées via KSeF depuis votre processus Carat Logic."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir les factures électroniques entrantes"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Recevez des factures structurées via KSeF et gérez-les dans Carat Logic."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Garder l’échange de factures lié à votre activité"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Traitez l’échange de factures à côté des processus financiers utilisés par votre équipe pour gérer ses transactions de diamants et de pierres précieuses."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Préparez une facture dans Carat Logic."
+                                },
+                                {
+                                    "strong": "Émettez-la via la connexion KSeF."
+                                },
+                                {
+                                    "strong": "Recevez les factures électroniques entrantes via KSeF."
+                                },
+                                {
+                                    "strong": "Gérez votre processus de facturation dans Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les entreprises qui échangent des factures électroniques en Pologne",
+                    "paragraphs": [
+                        "Connectez Carat Logic au système national polonais de facturation électronique pour émettre et recevoir des factures électroniques structurées dans le cadre de votre activité."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Qu’est-ce que KSeF ?",
+                    "KSeF signifie Krajowy System e-Faktur, le système national polonais de facturation électronique. Il permet l’émission, l’envoi, la réception et la conservation de factures structurées."
+                ],
+                [
+                    "Que fait l’intégration KSeF de Carat Logic ?",
+                    "Elle connecte Carat Logic à KSeF afin que votre entreprise puisse émettre et recevoir des factures électroniques structurées via le système."
+                ],
+                [
+                    "KSeF s’applique-t-il à toutes les entreprises ?",
+                    "Son application dépend de la réglementation polonaise en vigueur et de la situation de l’entreprise. Consultez la documentation officielle de KSeF ou un conseiller fiscal qualifié au sujet de vos obligations."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus de facturation et de la configuration de votre connexion KSeF."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    },
+    "gst": {
+        "meta": {
+            "title": "Intégration de facturation électronique GST pour l’Inde | Carat Logic",
+            "description": "Soumettez vos factures à l’enregistrement GST e-invoice et recevez les données d’enregistrement sur votre facture. Gardez l’étape d’enregistrement liée à votre processus de facturation dans Carat Logic."
+        },
+        "doc": {
+            "key": "int-gst-e-invoicing",
+            "title": "Enregistrez vos factures électroniques GST depuis Carat Logic",
+            "intro": "Soumettez vos factures à l’enregistrement GST e-invoice et recevez les données d’enregistrement sur votre facture. Gardez l’étape d’enregistrement liée à votre processus de facturation dans Carat Logic.",
+            "sections": [
+                {
+                    "id": "connected",
+                    "toc": "Vue d’ensemble",
+                    "title": "Reliez l’enregistrement des factures à votre processus",
+                    "paragraphs": [
+                        "Dans le système indien de facturation électronique GST, les données des factures concernées sont déclarées à un portail d’enregistrement des factures (Invoice Registration Portal, IRP). Le portail renvoie les données d’enregistrement, dont un numéro de référence de facture (Invoice Reference Number, IRN) et un code QR.",
+                        "Carat Logic relie cette étape d’enregistrement à votre processus de facturation. Soumettez une facture à l’enregistrement et recevez les données enregistrées directement sur la facture."
+                    ]
+                },
+                {
+                    "id": "what",
+                    "toc": "Ce que fait l’intégration",
+                    "title": "Ce que l’intégration de facturation électronique GST vous permet de faire",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "h3",
+                            "text": "Soumettre des factures à l’enregistrement"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Transmettez les données de vos factures depuis Carat Logic pour leur enregistrement GST e-invoice via le processus connecté."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Recevoir les données d’enregistrement"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Rapatriez la réponse d’enregistrement sur la facture dans Carat Logic. Elle peut inclure l’IRN et le code QR renvoyés par le processus de facturation électronique."
+                        },
+                        {
+                            "type": "h3",
+                            "text": "Garder les factures et leurs données ensemble"
+                        },
+                        {
+                            "type": "p",
+                            "text": "Conservez la facture et ses données d’enregistrement liées dans Carat Logic, pour que votre équipe puisse s’y référer dans son processus de facturation."
+                        }
+                    ]
+                },
+                {
+                    "id": "how",
+                    "toc": "Fonctionnement",
+                    "title": "Fonctionnement",
+                    "paragraphs": [],
+                    "blocks": [
+                        {
+                            "type": "steps",
+                            "items": [
+                                {
+                                    "strong": "Préparez la facture dans Carat Logic."
+                                },
+                                {
+                                    "strong": "Transmettez ses données pour l’enregistrement GST e-invoice."
+                                },
+                                {
+                                    "strong": "Recevez la réponse d’enregistrement.",
+                                    "text": "L’IRP renvoie les données enregistrées utiles, comme l’IRN et le code QR."
+                                },
+                                {
+                                    "strong": "Conservez ces données avec la facture dans Carat Logic."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "who",
+                    "toc": "Pour qui ?",
+                    "title": "Pour les entreprises soumises à la facturation électronique GST en Inde",
+                    "paragraphs": [
+                        "Cette intégration prend en charge le processus d’enregistrement GST e-invoice pour les utilisateurs de Carat Logic. La facturation électronique s’applique à certains contribuables et documents selon les règles GST en vigueur : vérifiez qu’elle concerne votre entreprise avant d’utiliser ce processus."
+                    ]
+                }
+            ],
+            "faq": [
+                [
+                    "Qu’est-ce que la facturation électronique GST ?",
+                    "La facturation électronique GST consiste à déclarer les données des documents GST concernés à un portail d’enregistrement des factures et à obtenir un IRN. La facture est établie dans le propre système de facturation ou de comptabilité de l’entreprise ; le portail enregistre les données déclarées."
+                ],
+                [
+                    "Quelles données sont renvoyées après l’enregistrement ?",
+                    "L’IRP renvoie un IRN et un code QR pour toute facture enregistrée avec succès. L’intégration Carat Logic reporte les données enregistrées sur la facture."
+                ],
+                [
+                    "L’intégration détermine-t-elle si mon entreprise est soumise à la facturation électronique ?",
+                    "Non. Son application dépend des règles GST en vigueur et de la situation de votre entreprise. Vérifiez vos obligations auprès d’un conseiller fiscal qualifié ou sur le portail GST."
+                ],
+                [
+                    "Comment démarrer ?",
+                    "Réservez une démo Carat Logic pour discuter de votre processus de facturation et de la configuration de la facturation électronique GST."
+                ]
+            ],
+            "cta": {
+                "title": "Découvrez Carat Logic en démo"
+            }
+        }
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "title": "Personnalisations | Carat Logic Inventory",
+        "description": "Définissez vos propres données de référence pour pierres précieuses et diamants, étiquettes code-barres, numérotation des documents, modèles de documents et d’e-mails, colonnes d’export et journal d’audit. Configurez une fois, et Carat Logic applique vos règles au quotidien."
+    },
+    "doc": {
+        "key": "customisations",
+        "title": "Adaptez Carat Logic à votre façon de travailler",
+        "intro": "Définissez vos propres données de référence pour pierres précieuses et diamants, étiquettes code-barres, numérotation des documents, modèles de documents et d’e-mails, colonnes d’export et journal d’audit. Configurez une fois, et Carat Logic applique vos règles au quotidien.",
+        "video": "customisations",
+        "sections": [
+            {
+                "id": "gems",
+                "toc": "Paramètres des pierres précieuses",
+                "title": "Définissez vos données de référence pour les pierres précieuses",
+                "paragraphs": [
+                    "Les paramètres des pierres précieuses (Gem Settings) contiennent les données de référence que votre équipe utilise chaque jour : préfixes d’identifiant de stock, types de pierres, couleurs, puretés, formes, laboratoires de certification, traitements et origines. Ajoutez les valeurs propres à votre activité pour que chaque fiche suive la même norme."
+                ]
+            },
+            {
+                "id": "diamonds",
+                "toc": "Paramètres des diamants",
+                "title": "Définissez chaque critère de classification des diamants",
+                "paragraphs": [
+                    "Les paramètres des diamants (Diamond Settings) font de même pour les diamants : préfixes d’identifiant de stock pour les pierres naturelles et de laboratoire, formes, échelles de couleur et de pureté, taille, poli et fluorescence."
+                ]
+            },
+            {
+                "id": "labels",
+                "toc": "Étiquettes code-barres",
+                "title": "Concevez vos étiquettes code-barres",
+                "paragraphs": [
+                    "Choisissez les champs qui figurent sur vos étiquettes code-barres, leur ordre et leur taille, avec des options comme les unités et les abréviations. Un aperçu en direct montre l’étiquette au fil de vos modifications, et l’impression se fait en un clic."
+                ]
+            },
+            {
+                "id": "numbering",
+                "toc": "Numérotation des documents",
+                "title": "Numérotez vos documents selon votre format",
+                "paragraphs": [
+                    "Définissez le format de numérotation des factures, notes de crédit, notes de débit, devis et mémos. Utilisez des variables pour l’année, le mois et le numéro séquentiel, et visualisez instantanément le prochain numéro."
+                ],
+                "callout": "Par exemple, composez vos numéros de facture à partir d’un préfixe, de l’année, du mois et d’un numéro séquentiel : chacun voit d’un coup d’œil quand une facture a été émise."
+            },
+            {
+                "id": "templates",
+                "toc": "Modèles de documents",
+                "title": "Un modèle de document par région ou par client",
+                "paragraphs": [
+                    "Les configurations de modèles (Template Configurations) définissent l’apparence de vos documents. Conservez un modèle distinct pour chaque région ou client, choisissez ce qui y figure et prévisualisez le résultat avant de l’utiliser.",
+                    "Par exemple, un modèle de facture néerlandais peut inclure vos coordonnées bancaires et un code QR, tandis que les autres modèles conservent leur propre mise en page. Il en va de même pour tous vos autres modèles de documents."
+                ]
+            },
+            {
+                "id": "exports",
+                "toc": "Colonnes d’export Excel",
+                "title": "Exportez exactement ce que vous choisissez",
+                "paragraphs": [
+                    "Les colonnes d’export Excel (Excel Export Columns) déterminent précisément quels champs sortent du système. Exportez un mémo : le tableur ne contient que les colonnes choisies, et les informations internes comme les prix de revient restent dans Carat Logic."
+                ]
+            },
+            {
+                "id": "emails",
+                "toc": "Modèles d’e-mails",
+                "title": "Rédigez vos e-mails à votre manière",
+                "paragraphs": [
+                    "Modifiez la formule d’appel, le message, les points clés et les notes des e-mails envoyés par Carat Logic, avec un aperçu en direct. L’e-mail reçu par votre client est identique à l’aperçu."
+                ]
+            },
+            {
+                "id": "audit",
+                "toc": "Journal d’audit",
+                "title": "Maîtrisez votre piste d’audit",
+                "paragraphs": [
+                    "La gestion des journaux (Log Management) vous permet d’activer ou de désactiver la journalisation pour chaque fonctionnalité, des factures et paiements à l’inventaire, aux mémos et aux données de référence : votre piste d’audit enregistre ce que votre entreprise doit conserver."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Exemple",
+            "title": "Configurez une fois, travaillez tous les jours",
+            "text": "Un négociant disposant de bureaux à Anvers et à Dubaï configure ses données de référence pour pierres précieuses et diamants, une mise en page d’étiquette pour ses imprimantes et un format de numérotation pour chaque type de document. Il conserve un modèle de facture distinct par région, choisit les colonnes des exports de mémos et rédige son propre e-mail de relance de paiement. Dès lors, chaque fiche, étiquette, document et e-mail suit les mêmes règles."
+        },
+        "faq": [
+            [
+                "Que puis-je personnaliser dans Carat Logic ?",
+                "Vous pouvez définir les données de référence pour pierres précieuses et diamants, la mise en page des étiquettes code-barres, les formats de numérotation, les modèles de documents, les colonnes d’export Excel, les modèles d’e-mails et les fonctionnalités enregistrées dans le journal d’audit."
+            ],
+            [
+                "Puis-je utiliser mes propres valeurs de classification et préfixes d’identifiant de stock ?",
+                "Oui. Les paramètres des pierres précieuses et des diamants vous permettent d’ajouter les préfixes d’identifiant de stock, types, formes, couleurs et puretés, laboratoires, traitements et origines que vous utilisez, avec des préfixes distincts pour les diamants naturels et de laboratoire."
+            ],
+            [
+                "Puis-je définir mes propres numéros de factures et de documents ?",
+                "Oui. Définissez un format de numérotation pour les factures, notes de crédit, notes de débit, devis et mémos, avec des variables pour l’année, le mois et le numéro séquentiel."
+            ],
+            [
+                "Puis-je utiliser des modèles de facture différents selon les pays ?",
+                "Oui. Conservez un modèle par région ou par client, par exemple une facture néerlandaise avec vos coordonnées bancaires et un code QR, et prévisualisez-le avant utilisation."
+            ],
+            [
+                "Puis-je contrôler le contenu d’un export Excel ?",
+                "Oui. Les colonnes d’export Excel déterminent les champs inclus : un mémo exporté ne contient que les colonnes que vous avez choisies."
+            ]
+        ]
+    }
+}

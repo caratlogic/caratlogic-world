@@ -1,0 +1,99 @@
+{
+    "meta": {
+        "title": "Layoutbeheer voor juwelen-, diamant- en edelsteencollecties | Carat Logic",
+        "description": "Stel stenen uit uw voorraad samen tot een halssnoer, een armband, een paar oorbellen of een selectie voor een klant. Carat Logic toont elke layout met afbeelding, stenen en totale waarde, en u deelt hem met één klik."
+    },
+    "doc": {
+        "key": "layouts",
+        "title": "Layoutbeheer voor juwelen-, diamant- en edelsteencollecties",
+        "intro": "Stel stenen uit uw voorraad samen tot een halssnoer, een armband, een paar oorbellen of een selectie voor een klant. Carat Logic toont elke layout met afbeelding, stenen en totale waarde, en u deelt hem met één klik.",
+        "video": "layouts",
+        "sections": [
+            {
+                "id": "collections",
+                "toc": "Uw collecties in één oogopslag",
+                "title": "Al uw collecties in één oogopslag",
+                "paragraphs": [
+                    "Elke layout verschijnt als kaart met afbeelding, naam en belangrijkste gegevens, zoals het aantal stenen, het totale karaatgewicht en de waarde. Schakel met één klik over naar een lijstweergave om snel veel layouts te overlopen."
+                ]
+            },
+            {
+                "id": "build",
+                "toc": "Een layout samenstellen",
+                "title": "Stel een layout samen uit uw voorraad",
+                "paragraphs": [
+                    "Geef de layout een naam, een beschrijving en een afbeelding van het stuk. Voeg daarna diamanten en edelstenen rechtstreeks uit uw voorraad toe, zonder steengegevens opnieuw in te voeren.",
+                    "Het layoutoverzicht telt tijdens het samenstellen de stenen, het karaatgewicht en de waarde op, zodat u weet wat het stuk waard is voordat u het aan iemand toont."
+                ]
+            },
+            {
+                "id": "reuse",
+                "toc": "Eén steen, meerdere layouts",
+                "title": "Eén steen, meerdere layouts",
+                "paragraphs": [
+                    "Layouts blokkeren uw voorraad nooit. Dezelfde steen kan tegelijk in een layout voor een halssnoer, een armband en een paar oorbellen zitten, zodat u een klant meerdere ideeën kunt tonen met de stenen die u al hebt."
+                ],
+                "callout": "Eén smaragd uit voorraad kan bijvoorbeeld in een layout voor een halssnoer, een armband en oorbellen verschijnen, en blijft de hele tijd gewoon in voorraad."
+            },
+            {
+                "id": "details",
+                "toc": "Het stuk en elke steen erin",
+                "title": "Bekijk het stuk en elke steen erin",
+                "paragraphs": [
+                    "Open een layout om het stuk zelf te zien, met de specificaties en de totale waarde. Daaronder staat elke steen uit de layout met zijn eigen gegevens, zodat het team vragen van klanten meteen kan beantwoorden."
+                ]
+            },
+            {
+                "id": "qr",
+                "toc": "Afdrukbare QR-codes",
+                "title": "Print een QR-code voor elke layout",
+                "paragraphs": [
+                    "Scrol in een layout naar beneden voor de afdrukbare QR-code. Wie de code scant, opent de layout."
+                ]
+            },
+            {
+                "id": "share",
+                "toc": "Delen met één klik",
+                "title": "Deel een layout met één klik",
+                "paragraphs": [
+                    "Deel een layout via een link, via WhatsApp of via andere apps op uw toestel, rechtstreeks vanuit het layoutscherm."
+                ]
+            },
+            {
+                "id": "public",
+                "toc": "Een publieke weergave voor klanten",
+                "title": "Een publieke weergave voor iedereen met wie u deelt",
+                "paragraphs": [
+                    "Wie u een layout stuurt, ziet een overzichtelijke publieke weergave met de afbeelding van het stuk en elke steen erin. Een Carat Logic-account is daarvoor niet nodig."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Voorbeeldwerkwijze",
+            "title": "Van voorraad tot presentatie bij de klant",
+            "text": "Een klant wil ideeën zien voor juwelen met smaragden. Het team stelt een layout voor een halssnoer en een voor een armband samen met smaragden die al in voorraad zijn, en gebruikt sommige stenen in beide. Elke layout toont het totale karaatgewicht en de waarde. Het team deelt beide layouts via WhatsApp met de klant, die in de publieke weergave elk stuk en elke steen erin kan bekijken."
+        },
+        "faq": [
+            [
+                "Wat is een layout in Carat Logic?",
+                "Een layout is een groep stenen uit uw voorraad, samengesteld als stuk of selectie, zoals een halssnoer, een armband, een paar oorbellen of een set die voor een klant is gekozen."
+            ],
+            [
+                "Wordt een steen in de voorraad geblokkeerd als ik hem aan een layout toevoeg?",
+                "Nee. Layouts blokkeren uw voorraad nooit, dus dezelfde steen kan tegelijk in meerdere layouts worden gebruikt."
+            ],
+            [
+                "Wat toont een layout?",
+                "Elke layout toont de afbeelding, specificaties en totale waarde, en somt elke steen erin op met zijn gegevens."
+            ],
+            [
+                "Hoe deel ik een layout met een klant?",
+                "Deel hem via een link, via WhatsApp of via andere apps op uw toestel. De klant ziet een publieke weergave met de afbeelding en elke steen in de layout."
+            ],
+            [
+                "Kan ik een layout afdrukken?",
+                "Elke layout heeft een afdrukbare QR-code die de layout opent wanneer hij wordt gescand."
+            ]
+        ]
+    }
+}

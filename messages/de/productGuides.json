@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Produktanleitungen | Carat Logic",
+        "description": "Schritt-für-Schritt-Anleitungen zur Einrichtung und Nutzung von Carat Logic Inventory und Carat Logic KYC – Bestand, Memos, Aufträge, Rechnungen, Benutzer und KYC-Prüfungen."
+    },
+    "title": "Produktanleitungen",
+    "guides": [
+        { "t": "Erste Schritte mit Carat Logic Inventory", "e": "Richten Sie Ihr Unternehmen, Ihre Benutzer und Ihre ersten Steine in wenigen Schritten ein.", "d": "Carat Logic Inventory", "r": "6 Min. Lesezeit" },
+        { "t": "Diamantbestand erfassen und importieren", "e": "Erfassen Sie Steine einzeln oder importieren Sie Ihren vorhandenen Bestand aus einer Tabelle.", "d": "Carat Logic Inventory", "r": "5 Min. Lesezeit" },
+        { "t": "Felder für den Edelsteinbestand einrichten", "e": "Erfassen Sie Art, Herkunft, Behandlung und Zertifikate für jeden Edelstein.", "d": "Carat Logic Inventory", "r": "4 Min. Lesezeit" },
+        { "t": "Memos erstellen und zurücknehmen", "e": "Stellen Sie einem Kunden ein Memo aus, verfolgen Sie es und schließen Sie es, wenn die Steine zurückkommen.", "d": "Carat Logic Inventory", "r": "4 Min. Lesezeit" },
+        { "t": "Aufträge und Rechnungen erstellen", "e": "Wandeln Sie ein Angebot in einen Auftrag um, stellen Sie die Rechnung aus und erfassen Sie die Zahlung.", "d": "Carat Logic Inventory", "r": "5 Min. Lesezeit" },
+        { "t": "Benutzer, Rollen und Berechtigungen verwalten", "e": "Laden Sie Ihr Team ein und legen Sie fest, was jede Person sehen und ändern darf.", "d": "Carat Logic Inventory", "r": "3 Min. Lesezeit" },
+        { "t": "Ein eigenes KYC-Formular erstellen", "e": "Wählen Sie die Felder und Dokumente, die Sie von Kunden und Lieferanten benötigen.", "d": "Carat Logic KYC", "r": "5 Min. Lesezeit" },
+        { "t": "Geschäftskontakt zur KYC-Prüfung einladen", "e": "Versenden Sie eine KYC-Einladung und begleiten Sie die Einreichung bis zur Prüfung.", "d": "Carat Logic KYC", "r": "4 Min. Lesezeit" },
+        { "t": "KYC-Einreichungen prüfen und Status festlegen", "e": "Prüfen Sie Angaben und Dokumente, fordern Sie weitere Informationen an und halten Sie das Ergebnis fest.", "d": "Carat Logic KYC", "r": "4 Min. Lesezeit" }
+    ]
+}

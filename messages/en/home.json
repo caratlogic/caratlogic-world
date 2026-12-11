@@ -1,0 +1,307 @@
+{
+    "meta": {
+        "title": "CaratLogic | Diamond ERP & Inventory Software for the Trade",
+        "description": "Cloud-based diamond ERP software for wholesalers, jewelry manufacturers & gemstone traders. Manage inventory, memos, sales & WhatsApp — all in one platform."
+    },
+    "hero": {
+        "pill": "Cloud-based diamond & gem inventory software",
+        "title": "Diamond and Gem Inventory, Sales & KYC.",
+        "titleMuted": "All in One Place.",
+        "lead": "Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with <dark>customizable KYC workflows.</dark>",
+        "getStartedFree": "Get started free",
+        "dashboardAlt": "Carat Logic Business Overview dashboard showing stock value, memo exposure, receivables and capital position",
+        "phoneAlt": "Carat Logic Business Overview on mobile, showing net worth, capital position and partner exposure",
+        "chips": {
+            "totalCost": "Total owned at cost",
+            "stockSummary": "{stock} stock · {carats} ct",
+            "outOnMemo": "Out on memo",
+            "memos": "{count} memos",
+            "invoicePaid": "Invoice paid",
+            "receivablesUpdated": "Receivables updated"
+        }
+    },
+    "logos": {
+        "title": "Trusted by diamond and gemstone businesses worldwide"
+    },
+    "platform": {
+        "pill": "The Carat Logic Platform",
+        "title": "More Control Over Every Stone, Sale and Payment.",
+        "lead": "Find available stock, manage transactions, stay connected with buyers and monitor your business—all within Carat Logic.",
+        "cards": [
+            {
+                "title": "Find the Right Stone Faster",
+                "desc": "Search diamond and gemstone inventory by specifications, certification and availability. Track stock across locations and keep pricing close at hand."
+            },
+            {
+                "title": "Keep Sales and Memos Moving",
+                "desc": "Create quotations, apply customer-specific pricing and manage memos through to invoicing. Stay on top of memo due dates with automated alerts."
+            },
+            {
+                "title": "Share Stock With Your Buyers",
+                "desc": "Share live inventory through WhatsApp and your client portal. Control pricing visibility and keep track of customer follow-ups."
+            },
+            {
+                "title": "Know What’s Owed. See What’s Profitable.",
+                "desc": "Review revenue, outstanding balances and inventory value from your dashboard. Track profitability per stone and export reports to support your next business decision."
+            },
+            {
+                "title": "Protect Your Data. Control Team Access.",
+                "desc": "Manage who can view and update your business records with roles and permissions. Keep your data protected with encrypted cloud storage and automatic backups."
+            }
+        ]
+    },
+    "section2": {
+        "title": "Stop Chasing Stock Updates, Memos and Payments.",
+        "lead": "Carat Logic brings your inventory, business contacts and transactions together—so you know what’s available, what’s out on memo and what’s owed.",
+        "steps": [
+            {
+                "title": "Organise Your Inventory",
+                "text": "Keep stone details, prices and availability organised so you can find what a buyer needs."
+            },
+            {
+                "title": "Onboard Your Customers & Suppliers",
+                "text": "Collect business details, KYC forms and supporting documents, then track review and approval."
+            },
+            {
+                "title": "Track Your Memos",
+                "text": "See which stones are out on memo and follow their status."
+            },
+            {
+                "title": "Manage Your Orders & Sales",
+                "text": "Keep orders and sales organised alongside your stock and business contacts."
+            },
+            {
+                "title": "See What’s Owed",
+                "text": "Monitor payments, outstanding invoices and key business figures from your dashboard."
+            }
+        ],
+        "cards": {
+            "inventory": "Inventory",
+            "available": "Available",
+            "kycReview": "KYC review",
+            "open": "{count} open",
+            "customer": "Customer",
+            "supplier": "Supplier",
+            "documents": "Documents",
+            "memos": "Memos",
+            "outOnMemo": "Out on memo",
+            "stones": "{count} stones · {carats} ct",
+            "out": "Out",
+            "dueSoon": "Due soon",
+            "orders": "Orders & sales",
+            "thisWeek": "This week",
+            "shipped": "Shipped",
+            "packed": "Packed",
+            "confirmed": "Confirmed",
+            "receivables": "Receivables",
+            "paid": "Paid",
+            "outstanding": "Outstanding",
+            "overdue": "Overdue"
+        },
+        "benefits": [
+            {
+                "title": "Be Ready When Buyers Ask",
+                "text": "Find available stones and their details when an enquiry comes in."
+            },
+            {
+                "title": "Keep Your Memos Under Control",
+                "text": "Know what’s out on memo and which transactions need your attention."
+            },
+            {
+                "title": "Keep Outstanding Payments Visible",
+                "text": "See what’s been paid and what’s still owed as you plan your next move."
+            }
+        ]
+    },
+    "products": {
+        "inventory": {
+            "title": "Manage Your Stock, Memos and Sales in One Place.",
+            "intro": "Keep diamond and gemstone records, business contacts and transactions organised, with a clear view of your stock and outstanding payments.",
+            "features": [
+                {
+                    "title": "Know What’s Available to Sell",
+                    "desc": "Keep stone details, pricing and stock status together. Check what’s available, out on memo or sold when a buyer enquires."
+                },
+                {
+                    "title": "Keep Memos and Orders Organised",
+                    "desc": "Track stones sent on memo, manage orders and sales, and keep customer and supplier records close at hand."
+                },
+                {
+                    "title": "See Where Your Money Stands",
+                    "desc": "Monitor invoices, payments and outstanding balances. Use the business dashboard to review stock value, receivables and payables."
+                }
+            ]
+        },
+        "kyc": {
+            "title": "Manage KYC From First Request to Approval.",
+            "intro": "Create forms, collect documents and track customer and supplier onboarding through review, approval and renewal.",
+            "features": [
+                {
+                    "title": "Build Forms Around Your Requirements",
+                    "desc": "Create custom, multi-page KYC forms with the fields and document requests your business needs. Manage published versions as your requirements change."
+                },
+                {
+                    "title": "Send Forms and Collect Documents",
+                    "desc": "Assign forms to business contacts and send email invitations. Contacts can verify access, complete their details, upload documents and return to finish saved progress."
+                },
+                {
+                    "title": "Keep Reviews and Renewals Moving",
+                    "desc": "Follow each submission through your review and approval workflow. Use reminders to follow up on incomplete forms and track renewal requests."
+                }
+            ]
+        },
+        "slides": {
+            "gem": "Gem Inventory",
+            "diamond": "Diamond Inventory"
+        }
+    },
+    "integrations": {
+        "title": "Your Marketplaces and E-Invoicing. Connected Both Ways.",
+        "lead": "Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.",
+        "extra": {
+            "moreMarketplaces": {
+                "label": "More marketplaces",
+                "labelShort": "More",
+                "title": "More Marketplaces",
+                "category": "Diamond Marketplace",
+                "desc": "Trade on another marketplace? Tell us which one and we’ll discuss the connection in your demo."
+            },
+            "requestConnection": {
+                "label": "Request a connection",
+                "labelShort": "Request",
+                "title": "Request a Connection",
+                "category": "E-Invoicing",
+                "desc": "Need another e-invoicing or billing system? Let us know which connections matter to your business."
+            }
+        },
+        "nodeAria": "{name} integration",
+        "nodeDetailsAria": "{name} integration details",
+        "popAriaRequest": "{title}: tell us what you need",
+        "popAriaDetails": "{title}: view details",
+        "ctaRequest": "Tell us what you need",
+        "ctaDetails": "View details",
+        "tapHint": "Tap a connection to see details"
+    },
+    "pricing": {
+        "title": "Simple Pricing.",
+        "titleMuted": "Choose What Your Business Needs.",
+        "lead": "Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.",
+        "perMonth": "/ month",
+        "users": "{count, plural, =1 {1 active user} other {Up to # active users}}",
+        "choosePackage": "Choose a package",
+        "plans": [
+            {
+                "name": "Standard Package",
+                "short": "Standard",
+                "desc": "For a single user managing diamond or gemstone inventory.",
+                "features": [
+                    "1 inventory module of your choice",
+                    "1 active user",
+                    "2 images and 1 video per stone (up to 50 MB)",
+                    "1 free API key",
+                    "All 17 platform features",
+                    "Custom roles and permissions",
+                    "Unlimited stones and documents"
+                ]
+            },
+            {
+                "name": "Premium Package",
+                "short": "Premium",
+                "desc": "For teams that need more users on one inventory module.",
+                "features": [
+                    "1 inventory module of your choice",
+                    "Up to 3 active users",
+                    "5 images and 2 videos per stone (up to 50 MB each)",
+                    "1 free API key",
+                    "All 17 platform features",
+                    "Custom roles and permissions",
+                    "Unlimited stones and documents"
+                ]
+            },
+            {
+                "name": "Enterprise Package",
+                "short": "Enterprise",
+                "tag": "Most users and media",
+                "desc": "For larger teams that need the most users and media per stone.",
+                "features": [
+                    "1 inventory module of your choice",
+                    "Up to 5 active users",
+                    "10 images and 5 videos per stone (up to 100 MB each)",
+                    "1 free API key",
+                    "All 17 platform features",
+                    "Unlimited stones and documents"
+                ]
+            }
+        ],
+        "addonsTitle": "Add-ons for any package",
+        "addons": [
+            {
+                "name": "Extra inventory module",
+                "desc": "Every package includes one inventory module. Add any of the other modules for €50 per module, per month."
+            },
+            {
+                "name": "Extra API key",
+                "desc": "Every package includes 1 free API key. Each additional API key is €25 per key, per month."
+            },
+            {
+                "name": "Extra user",
+                "desc": "Need more people than your package includes? Each additional active user is €25 per user, per month."
+            },
+            {
+                "name": "KYC application",
+                "desc": "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals."
+            }
+        ],
+        "modulesLabel": "Available inventory modules",
+        "modules": [
+            "Gem Inventory",
+            "Natural Diamond Inventory",
+            "Lab Grown Diamond Inventory"
+        ],
+        "unlimited": {
+            "title": "Unlimited Stones and Documents Across Every Package.",
+            "text": "Choose your package based on user capacity and onboarding tools, then add the inventory modules, API keys and users your business needs."
+        },
+        "help": {
+            "title": "Need Help Choosing?",
+            "text": "Tell us what you trade, how many users need access and whether you need KYC. Explore the right package for your business in a product demo."
+        }
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "lead": "Find answers about Carat Logic’s diamond inventory software, customer and supplier KYC, integrations and pricing.",
+        "helpTitle": "Have a Question About Your Business?",
+        "helpText": "See the workflows that matter to your team in a product demo.",
+        "items": [
+            [
+                "What is Carat Logic, and who is it for?",
+                "Carat Logic provides inventory management and KYC software for diamond and gemstone businesses. It helps dealers, wholesalers and trading teams organise stock, manage memos and sales, monitor payments, and handle customer and supplier onboarding."
+            ],
+            [
+                "What is the difference between Carat Logic Inventory and Carat Logic KYC?",
+                "Carat Logic Inventory manages stone records, pricing, availability, memos, orders and payments. Carat Logic KYC manages onboarding forms, document collection, reviews, approvals and renewals. KYC is a separate add-on available on any package for €50 per month."
+            ],
+            [
+                "Can I track stones out on memo and outstanding payments?",
+                "Yes. Carat Logic Inventory lets you track stones sent on memo, follow their status and manage related orders and invoices. You can also review payments and outstanding balances to see which transactions need attention."
+            ],
+            [
+                "Can I customise KYC forms for customers and suppliers?",
+                "Yes. Build multi-page KYC forms with the fields and document requests your business needs. Assign published forms to business contacts, send email invitations and track submissions through review and approval. Contacts can save their progress and return to complete the form."
+            ],
+            [
+                "Which marketplace and e-invoicing integrations does Carat Logic offer?",
+                "Carat Logic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."
+            ],
+            [
+                "How much does Carat Logic cost, and which package should I choose?",
+                "Every package includes one inventory module of your choice (Gem, Natural Diamond or Lab Grown Diamond), all 17 platform features, 1 free API key and unlimited stones and documents. Standard costs €150 per month for 1 active user, with 2 images and 1 video (up to 50 MB) per stone. Premium costs €200 per month for up to 3 active users, with 5 images and 2 videos (up to 50 MB each) per stone. Enterprise costs €250 per month for up to 5 active users, with 10 images and 5 videos (up to 100 MB each) per stone. The KYC application is a €50 per month add-on with one plan for every package. Extra inventory modules are €50 per month each and extra API keys and extra users are €25 per month each."
+            ],
+            [
+                "Can I see Carat Logic before choosing a package?",
+                "Yes. Book a demo to explore Inventory, KYC or both. Tell us what you trade, how many people need access and which integrations matter to your business, so the walkthrough focuses on your requirements."
+            ]
+        ]
+    }
+}

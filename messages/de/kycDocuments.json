@@ -1,0 +1,62 @@
+{
+    "meta": {
+        "title": "KYC-Dokumentenerfassung | Carat Logic",
+        "description": "Fordern Sie im KYC-Onboarding Geschäftsdokumente an, verfolgen Sie, was eingereicht wurde, und fassen Sie nach, wenn Angaben unvollständig sind oder Dokumente bald ablaufen. Carat Logic KYC unterstützt Schmuck-, Diamanten- und Edelsteinunternehmen in der Zusammenarbeit mit Kunden, Lieferanten, Maklern und Partnern."
+    },
+    "title": "KYC-Dokumente erfassen und nachverfolgen",
+    "intro": "Fordern Sie im KYC-Onboarding Geschäftsdokumente an, verfolgen Sie, was eingereicht wurde, und fassen Sie nach, wenn Angaben unvollständig sind oder Dokumente bald ablaufen. Carat Logic KYC unterstützt Schmuck-, Diamanten- und Edelsteinunternehmen in der Zusammenarbeit mit Kunden, Lieferanten, Maklern und Partnern.",
+    "sections": [
+        {
+            "toc": "Dokumente anfordern",
+            "title": "Die Dokumente anfordern, die jedes Onboarding braucht",
+            "body": "Fügen Sie Ihren KYC-Formularen Upload-Felder für Dokumente hinzu und legen Sie fest, ob ein Dokument Pflicht oder optional ist. Sie können auch die zulässigen Dateiformate bestimmen. Je nach Prozess gehören dazu etwa Handelsregisterauszüge, Gewerbeerlaubnisse oder Adressnachweise."
+        },
+        {
+            "toc": "Dokumente zur Einreichung",
+            "title": "Dokumente bei der Formulareinreichung aufbewahren",
+            "body": "Kontakte laden Dokumente zusammen mit ihren KYC-Antworten hoch. Da die Dateien bei der Einreichung bleiben, kann Ihr Team sie im Zusammenhang mit den Formularangaben prüfen."
+        },
+        {
+            "toc": "Details und Ablauf",
+            "title": "Dokumentdetails und Ablaufdaten verfolgen",
+            "body": "Erfassen Sie Ablaufdaten für Dokumente, die eines haben, etwa Lizenzen oder Zertifikate. So sieht Ihr Team, bei welchen Dokumenten im laufenden KYC-Prozess nachgefasst werden muss."
+        },
+        {
+            "toc": "Nachfassen und Erinnerungen",
+            "title": "Bei unvollständigen oder ablaufenden Dokumenten nachfassen",
+            "body": "Carat Logic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten. Fehlen Angaben oder ein bestimmtes Dokument, kann Ihr Team die zusätzlichen Angaben anfordern, die für die weitere Prüfung nötig sind."
+        },
+        {
+            "toc": "Prüfung vor dem Ergebnis",
+            "title": "Dokumente prüfen, bevor ein Ergebnis festgehalten wird",
+            "body": "Prüfen Sie eingereichte Angaben und Dokumente im Rahmen des KYC-Prozesses. Ihr Team kontrolliert, ob die angeforderten Unterlagen vorliegen und lesbar sind, und fordert bei Bedarf Ersatz oder weitere Informationen an. Ein Upload oder eine Erinnerung verifiziert ein Dokument nicht von selbst – die Prüfung bleibt in der Verantwortung Ihres Teams.",
+            "example": {
+                "label": "Beispiel:",
+                "text": "Beim Onboarding eines Lieferanten fordert Ihr Team eine Gewerbeerlaubnis an und erfasst deren Ablaufdatum. Ist das Formular unvollständig oder läuft die Erlaubnis bald ab, stößt eine Erinnerung das Nachfassen an. Ihr Team prüft jedes aktualisierte Dokument, bevor es das KYC-Ergebnis festhält."
+            }
+        }
+    ],
+    "faq": [
+        [
+            "Welche Dokumente können Kontakte über Carat Logic KYC hochladen?",
+            "Sie können KYC-Formularen Upload-Felder für Dokumente hinzufügen. Je nach Prozess etwa Handelsregisterauszüge, Gewerbeerlaubnisse und Adressnachweise."
+        ],
+        [
+            "Kann ich eine Dokumentanforderung als Pflicht oder optional festlegen?",
+            "Ja. Dokumentfelder lassen sich im Formular als Pflichtfeld oder optional konfigurieren."
+        ],
+        [
+            "Kann Carat Logic KYC Ablaufdaten von Dokumenten verfolgen?",
+            "Ja. Für eingereichte Dokumente lassen sich Ablaufdaten erfassen, damit Ihr Team erkennt, wann nachgefasst werden muss."
+        ],
+        [
+            "Erinnert Carat Logic KYC Teams an unvollständige Formulare oder ablaufende Dokumente?",
+            "Carat Logic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten."
+        ],
+        [
+            "Wird ein Dokument durch das Hochladen automatisch verifiziert?",
+            "Nein. Der Upload stellt das Dokument zur Prüfung bereit. Ihr Team prüft es und entscheidet, ob weitere Informationen oder ein Ersatz nötig sind."
+        ]
+    ],
+    "ctaTitle": "Sehen Sie, wie Carat Logic KYC Dokumentenerfassung und Prüfung unterstützt"
+}

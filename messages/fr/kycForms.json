@@ -1,0 +1,60 @@
+{
+    "meta": {
+        "title": "Formulaires KYC personnalisés | Carat Logic",
+        "description": "Créez des formulaires KYC de plusieurs pages avec les questions et demandes de documents dont votre processus a besoin. Carat Logic KYC aide les équipes B2B, B2C et de fabrication à adapter l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires."
+    },
+    "title": "Formulaires KYC personnalisés pour la bijouterie, le diamant et les pierres précieuses",
+    "intro": "Créez des formulaires KYC de plusieurs pages avec les questions et demandes de documents dont votre processus a besoin. Carat Logic KYC aide les équipes B2B, B2C et de fabrication à adapter l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
+    "sections": [
+        {
+            "toc": "Formulaires standard et personnalisés",
+            "title": "Partez du formulaire standard ou créez le vôtre",
+            "body": "Utilisez le formulaire standard comme point de départ, ou créez un nouveau formulaire pour un autre processus d’entrée en relation. Ajoutez un nom et une description, puis construisez son contenu autour des informations que votre équipe doit recueillir."
+        },
+        {
+            "toc": "Types de champs",
+            "title": "Ajoutez les champs requis par votre processus",
+            "body": "Construisez vos formulaires avec plus de 15 types de champs : texte, date, liste déroulante, case à cocher, interrupteur, téléversement de documents, etc. Vous recueillez ainsi informations commerciales, pièces justificatives et autres données utiles dans un seul formulaire."
+        },
+        {
+            "toc": "Paramètres des champs",
+            "title": "Définissez le fonctionnement de chaque champ",
+            "body": "Donnez à chaque champ un libellé clair, un texte indicatif et une description. Indiquez s’il est obligatoire, visible ou modifiable : vos contacts savent ce qu’ils doivent remplir, et votre équipe adapte le formulaire à son objectif."
+        },
+        {
+            "toc": "Formulaires multipages",
+            "title": "Répartissez les questions sur plusieurs pages",
+            "body": "Regroupez les questions liées en pages pour rendre les longs formulaires plus faciles à suivre. Un formulaire peut par exemple séparer les coordonnées de la société et du contact des documents de licence, des informations financières ou de paiement et des questions relatives à la chaîne d’approvisionnement.",
+            "note": "Un grossiste en diamants et un fournisseur de pierres précieuses n’ont pas toujours besoin des mêmes informations. Des formulaires distincts permettent à chaque équipe de demander les éléments propres à son processus d’entrée en relation."
+        },
+        {
+            "toc": "Publication et versions",
+            "title": "Enregistrez, publiez et gérez les versions",
+            "body": "Enregistrez vos modifications pendant la création du formulaire, puis publiez-le lorsqu’il est prêt. Au moment d’attribuer un formulaire à un contact professionnel, votre équipe choisit le formulaire publié et la version adaptés à la demande. Le formulaire standard reste disponible à côté de vos formulaires personnalisés.",
+            "note": "Créer ou soumettre un formulaire KYC n’approuve pas automatiquement une entreprise. Votre équipe examine les informations soumises et consigne la décision dans le processus KYC."
+        }
+    ],
+    "faq": [
+        [
+            "Que puis-je personnaliser dans un formulaire Carat Logic KYC ?",
+            "Vous pouvez répartir un formulaire sur plusieurs pages, choisir parmi plus de 15 types de champs et configurer pour chaque champ le libellé, le texte indicatif, la description, le caractère obligatoire, la visibilité et la possibilité de modification."
+        ],
+        [
+            "Puis-je créer des formulaires KYC différents selon les relations d’affaires ?",
+            "Oui. Vous pouvez créer des formulaires pour différents besoins d’entrée en relation et attribuer le formulaire publié et la version appropriés à un contact professionnel."
+        ],
+        [
+            "Les formulaires KYC personnalisés peuvent-ils recueillir des documents ?",
+            "Oui. Les formulaires peuvent inclure des champs de téléversement pour recueillir des pièces justificatives."
+        ],
+        [
+            "Puis-je utiliser le formulaire KYC standard plutôt que d’en créer un ?",
+            "Oui. Le formulaire standard est disponible à côté des formulaires créés par votre équipe."
+        ],
+        [
+            "Un formulaire complété vérifie-t-il ou approuve-t-il automatiquement une entreprise ?",
+            "Non. Le formulaire recueille des informations que votre équipe examine. C’est votre équipe qui prend et consigne la décision KYC."
+        ]
+    ],
+    "ctaTitle": "Découvrez comment Carat Logic KYC s’adapte à votre processus d’entrée en relation"
+}

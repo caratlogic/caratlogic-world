@@ -1,0 +1,238 @@
+{
+    "meta": {
+        "title": "Diamond and Gem Inventory Software | Carat Logic",
+        "description": "Manage diamond and gemstone stock, memos, and orders in one place."
+    },
+    "hero": {
+        "title": "Diamond and Gem Inventory",
+        "titleMuted": "Software",
+        "lead": "Manage diamond and gemstone stock, memos, and orders <dark>in one place.</dark>",
+        "audienceLabel": "Built for",
+        "audience": [
+            "Diamond Dealers",
+            "Gem Wholesalers",
+            "Manufacturers"
+        ]
+    },
+    "phone": {
+        "title": "Diamond Inventory",
+        "summary": "309 stones · 5,669.08 ct",
+        "search": "Search stock ID, shape, carat…",
+        "filters": [
+            "All",
+            "Natural",
+            "Lab-grown",
+            "On memo"
+        ],
+        "stones": [
+            {
+                "name": "Round · 1.02 ct",
+                "status": "In stock"
+            },
+            {
+                "name": "Oval · 1.50 ct",
+                "status": "On memo"
+            },
+            {
+                "name": "Emerald · 2.01 ct",
+                "status": "In stock"
+            },
+            {
+                "name": "Pear · 0.90 ct",
+                "status": "Reserved"
+            },
+            {
+                "name": "Cushion · 1.21 ct",
+                "status": "Sold"
+            }
+        ],
+        "stockByType": "Stock by type",
+        "diamonds": "Diamonds",
+        "gems": "Gems",
+        "memoReturned": "Memo returned",
+        "backToStock": "Back to stock"
+    },
+    "overview": {
+        "kicker": "Carat Logic Inventory",
+        "title": "More Control Over Every Stone, Sale and Payment",
+        "lead": "Manage diamond and gemstone inventory, track memos, and follow sales through invoices and payments—all in one workspace.",
+        "cards": [
+            {
+                "title": "Find the Right Stone Faster",
+                "desc": "Search diamond and gem stock by specifications, certificate, price and availability."
+            },
+            {
+                "title": "Keep Sales and Memos Moving",
+                "desc": "Move from quotation to memo or invoice, then record returns and payments."
+            },
+            {
+                "title": "Share Stock With Buyers",
+                "desc": "Share branded stone links while keeping internal costs and supplier details private."
+            },
+            {
+                "title": "Know What’s in Stock and Outstanding",
+                "desc": "Review stock value, memo exposure and outstanding receivables in one view."
+            },
+            {
+                "title": "Control Team Access",
+                "desc": "Set team roles and manage who can view or update inventory details."
+            }
+        ]
+    },
+    "blocks": {
+        "diamond": {
+            "tag": "Diamond Inventory",
+            "title": "Find and Manage Diamond Stock with Confidence",
+            "intro": "Keep natural and lab-grown diamond records, certificates, pricing and availability together, so your team can find the right stone faster.",
+            "bullets": [
+                {
+                    "title": "Search by Stone Details",
+                    "desc": "Record key diamond specifications and use them to find suitable stock."
+                },
+                {
+                    "title": "Keep Certificates with Each Stone",
+                    "desc": "Store report details and product media alongside the diamond record."
+                },
+                {
+                    "title": "Add Stock in Bulk",
+                    "desc": "Use CSV tools to bring diamond records into your inventory."
+                }
+            ]
+        },
+        "gem": {
+            "tag": "Gem Inventory",
+            "title": "Organise Gemstones, Parcels and Sets",
+            "intro": "Manage coloured gemstones with records suited to their variety, origin, treatment and dimensions.",
+            "bullets": [
+                {
+                    "title": "Record Gemstone Details",
+                    "desc": "Keep important gem characteristics, pricing and availability together."
+                },
+                {
+                    "title": "Attach Reports and Media",
+                    "desc": "Add certificate information, photos and videos to gemstone records."
+                },
+                {
+                    "title": "Build Matched Layouts",
+                    "desc": "Group stones into sets or suites and see their combined details."
+                }
+            ]
+        },
+        "control": {
+            "tag": "Inventory Control",
+            "title": "Know Where Your Stock Is",
+            "intro": "Track stock across warehouses and branches, and keep physical counts aligned with inventory records.",
+            "bullets": [
+                {
+                    "title": "Track Stock Locations",
+                    "desc": "See where items are held across your business."
+                },
+                {
+                    "title": "Check Physical Inventory",
+                    "desc": "Use barcode or RFID scanning to compare physical stock with system records."
+                },
+                {
+                    "title": "Follow Production Stock",
+                    "desc": "Move completed stones from rough-to-polished production into active inventory."
+                }
+            ]
+        }
+    },
+    "visuals": {
+        "certificate": "Certificate",
+        "certificateValue": "Attached to stone",
+        "csvImport": "CSV import",
+        "csvImportValue": "Diamond records added",
+        "matchedLayout": "Matched layout",
+        "matchedLayoutValue": "Earring pair",
+        "reportMedia": "Report & media",
+        "reportMediaValue": "Photos · video",
+        "production": "Production complete",
+        "productionValue": "Moved to inventory"
+    },
+    "memo": {
+        "tag": "Memo Management",
+        "title": "Out on Memo, In on Approval, On Hold",
+        "intro": "Not every stone that leaves your safe is sold. Carat Logic tracks stones sent to customers on consignment, stones received from suppliers on approval, and stones held for a client, from the moment they move until they come back or become a sale.",
+        "cards": [
+            {
+                "tag": "Memo Out",
+                "title": "Send stones out on consignment",
+                "desc": "Choose the customer, set the return date and any discount, and add stones, including just part of a parcel priced per carat. You can see which stones are already out on memo, and every item stays marked as not returned until it comes back."
+            },
+            {
+                "tag": "Memo Return",
+                "title": "Return all or part of a memo",
+                "desc": "Bring a whole memo back into inventory, or set the carats and pieces coming back and the memo keeps track of what is still out. Every return is logged, and approved stones can be converted straight into an invoice in one click."
+            },
+            {
+                "tag": "Memo In",
+                "title": "Receive stones on approval",
+                "desc": "Record stones a supplier sends you on approval, with the return due date, payment terms and any files they send. The memo page keeps the total, the due date and your uploads together, and goods go back to the supplier the same way."
+            },
+            {
+                "tag": "Hold",
+                "title": "Reserve stones for a client",
+                "desc": "Hold reserves gems and diamonds for a client without moving them. Set how long the hold lasts, and the held stones are ready to be converted into a sale when the client decides."
+            }
+        ]
+    },
+    "invoicing": {
+        "tag": "Invoicing & Transactions",
+        "title": "Turn approved stones into invoices",
+        "text": "Invoices, quotations, proforma invoices, credit notes and debit notes are connected to the same stock records.",
+        "textMore": "See how invoicing works, from adding memo items to tracking payments.",
+        "cta": "See invoicing & transactions",
+        "docs": [
+            "Invoice",
+            "Quotation",
+            "Proforma invoice",
+            "Credit note",
+            "Debit note",
+            "Payment record"
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Frequently Asked Questions",
+        "lead": "Answers about Carat Logic Inventory, the stock it manages and how it fits your workflows.",
+        "items": [
+            [
+                "What is Carat Logic Inventory?",
+                "Carat Logic Inventory is inventory and operations software for diamond and gemstone businesses. It connects stone records with stock control, memos, orders, invoices and physical stock checks."
+            ],
+            [
+                "What types of inventory can Carat Logic manage?",
+                "It can manage natural and lab-grown diamonds, coloured gemstones, loose stones, parcels, pairs, matched sets and layouts."
+            ],
+            [
+                "Can I track diamonds and gemstones sent on memo?",
+                "Yes. Track Memo Out items sent to customers and Memo In items received from suppliers, including due dates, returns and stones approved for sale."
+            ],
+            [
+                "Can my team manage stock across multiple locations?",
+                "Yes. Carat Logic supports stock tracking across warehouses and branches, with location details and stock transfer records."
+            ],
+            [
+                "Can I check physical inventory with barcode or RFID scanners?",
+                "Yes. Inventory Tally lets your team scan stock and compare physical counts with system records, helping identify items that are matched, pending or discrepant."
+            ],
+            [
+                "Can Carat Logic track rough-to-polished production?",
+                "Yes. Its manufacturing module tracks rough diamond and gemstone lots through production stages. Completed stones can then be added to active inventory."
+            ],
+            [
+                "Can I manage quotations, invoices and payments?",
+                "Yes. Create quotations and move accepted selections into a memo or invoice. Carat Logic also supports proforma invoices, credit notes, payment records and invoice allocation."
+            ],
+            [
+                "Can I share stone details with buyers without showing internal costs?",
+                "Yes. Create branded product links with selected stone details, certificates and media. Links can be password-protected, and client views can exclude internal costs and supplier details."
+            ],
+            [
+                "Is Carat Logic Inventory the same as Carat Logic KYC?",
+                "No. Carat Logic Inventory manages stock and trade workflows. Carat Logic KYC is a separate product for customer and supplier onboarding."
+            ]
+        ]
+    }
+}

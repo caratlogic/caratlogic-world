@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Producthandleidingen | Carat Logic",
+        "description": "Stapsgewijze handleidingen voor het instellen en gebruiken van Carat Logic Inventory en Carat Logic KYC: voorraad, memo's, orders, facturen, gebruikers en KYC-beoordelingen."
+    },
+    "title": "Producthandleidingen",
+    "guides": [
+        { "t": "Aan de slag met Carat Logic Inventory", "e": "Stel in een paar stappen uw bedrijf, gebruikers en eerste stenen in.", "d": "Carat Logic Inventory", "r": "6 min lezen" },
+        { "t": "Diamantvoorraad toevoegen en importeren", "e": "Voeg stenen één voor één toe of importeer uw bestaande voorraad vanuit een spreadsheet.", "d": "Carat Logic Inventory", "r": "5 min lezen" },
+        { "t": "Velden voor edelsteenvoorraad instellen", "e": "Leg per edelsteen de soort, herkomst, behandeling en certificaten vast.", "d": "Carat Logic Inventory", "r": "4 min lezen" },
+        { "t": "Memo's aanmaken en terugnemen", "e": "Geef een klant een memo, volg die op en sluit hem af wanneer de stenen terugkomen.", "d": "Carat Logic Inventory", "r": "4 min lezen" },
+        { "t": "Orders en facturen aanmaken", "e": "Zet een offerte om in een order, maak vervolgens de factuur op en registreer de betaling.", "d": "Carat Logic Inventory", "r": "5 min lezen" },
+        { "t": "Gebruikers, rollen en rechten beheren", "e": "Nodig uw team uit en bepaal wat iedereen kan zien en wijzigen.", "d": "Carat Logic Inventory", "r": "3 min lezen" },
+        { "t": "Een eigen KYC-formulier opstellen", "e": "Kies de velden en documenten die u nodig hebt voor klanten en leveranciers.", "d": "Carat Logic KYC", "r": "5 min lezen" },
+        { "t": "Een zakelijk contact uitnodigen voor KYC", "e": "Verstuur een KYC-uitnodiging en volg de indiening op tot en met de beoordeling.", "d": "Carat Logic KYC", "r": "4 min lezen" },
+        { "t": "KYC-indieningen beoordelen en de status bepalen", "e": "Controleer gegevens en documenten, vraag aanvullende informatie op en leg het resultaat vast.", "d": "Carat Logic KYC", "r": "4 min lezen" }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "title": "Fertigungsverfolgung für Diamanten und Edelsteine | Carat Logic",
+        "description": "Verwalten Sie jedes Produktionslos vom Rohsteineingang über Bearbeitung und Qualitätsprüfung bis zur Zertifizierung. Carat Logic hilft Diamant- und Edelsteinteams, laufende Arbeiten zu verfolgen, die Ausbeute zu überwachen und fertige Steine in den Bestand zu übernehmen."
+    },
+    "doc": {
+        "key": "mfg",
+        "title": "Diamant- und Edelsteinfertigung vom Rohstein bis zum Schliff verfolgen",
+        "intro": "Verwalten Sie jedes Produktionslos vom Rohsteineingang über Bearbeitung und Qualitätsprüfung bis zur Zertifizierung. Carat Logic hilft Diamant- und Edelsteinteams, laufende Arbeiten zu verfolgen, die Ausbeute zu überwachen und fertige Steine in den Bestand zu übernehmen.",
+        "sections": [
+            {
+                "id": "overview",
+                "toc": "Fertigung auf einen Blick",
+                "title": "Die gesamte Fertigung in einer Ansicht",
+                "paragraphs": [
+                    "Sehen Sie aktive Lose, Karat in der Pipeline, erfassten Karatverlust und Lose, die für den Bestand bereit sind, in einem Dashboard. Suchen Sie nach Rohsteinnummer, Lieferant oder Herkunft und filtern Sie nach Stufe, um die Arbeiten zu finden, die Ihr Team prüfen muss.",
+                    "Mit eigenen Feldern erfassen Sie die Losangaben, die für Ihren Ablauf wichtig sind. Rohsteindaten und Produktionsfortschritt bleiben zusammen, während jedes Los den Prozess durchläuft."
+                ]
+            },
+            {
+                "id": "lots",
+                "toc": "Jedes Los verfolgen",
+                "title": "Jedes Los vom Rohstein bis zum Schliff verfolgen",
+                "paragraphs": [
+                    "Verfolgen Sie den Fertigungsweg durch Rohsteineingang, Sortierung, Vorformen oder Sägen, Schleifen, Behandlung, Polieren, Graduierung und Qualitätsprüfung, Zertifizierung bis zum fertigen Bestand.",
+                    "Erfassen Sie die beteiligten Personen, Auftragnehmer oder Maschinen jeder Stufe sowie Durchlaufzeit, Bearbeitungskosten und relevante Produktionsnotizen. So sieht Ihr Team klarer, wo jedes Los steht und welche Arbeit noch aussteht."
+                ]
+            },
+            {
+                "id": "yield",
+                "toc": "Ausbeute, Verlust, Kosten",
+                "title": "Ausbeute, Verlust und Produktionskosten verstehen",
+                "paragraphs": [
+                    "Vergleichen Sie Roheinsatz und polierte Ausbeute, um Ausbeute und Gewichtsverlust eines Loses zu verstehen. Halten Sie Bearbeitungskosten im Produktionsdatensatz fest, damit Teams die Kosten fertiger Steine prüfen und die vollständigen Produktionskosten erhalten bleiben, wenn die Ware bestandsbereit ist."
+                ]
+            },
+            {
+                "id": "workflows",
+                "toc": "Diamanten und Edelsteine",
+                "title": "Abläufe für Diamanten und Edelsteine verwalten",
+                "paragraphs": [
+                    "Verfolgen Sie mit Carat Logic die Fertigung von Diamanten ebenso wie von Edelsteinen. Erfassen Sie die Angaben, die für jede Rohsteinart und ihren Bearbeitungsweg relevant sind, während der Losfortschritt in einem einheitlichen Ablauf geordnet bleibt."
+                ]
+            },
+            {
+                "id": "finished",
+                "toc": "Fertige Steine in den Bestand",
+                "title": "Fertige Steine in den Bestand übernehmen",
+                "paragraphs": [
+                    "Ist die Produktion abgeschlossen, übernehmen Sie die fertigen Steine mit ihren Produktionsdaten und Kosten in den aktiven Diamant- oder Edelsteinbestand. So bleiben Fertigungsdaten mit dem Bestand verknüpft, den Ihr Team anschließend verwaltet."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Beispiel",
+            "title": "Von der Rohsteinpartie zum fertigen Bestand",
+            "text": "Ein Team erhält eine Partie Roh-Edelsteine und erfasst Karatgewicht, Stückzahl, Herkunft und Einkaufsdaten. Während die Partie sortiert, geschliffen, poliert und geprüft wird, aktualisiert das Team Stufe und Produktionsangaben. Sind die Steine fertig, prüft das Team Ausbeute und erfassten Verlust, ergänzt bei Bedarf die Zertifizierungsangaben und übernimmt die fertigen Steine in den Edelsteinbestand."
+        },
+        "faq": [
+            [
+                "Was bedeutet Fertigungsverfolgung vom Rohstein bis zum Schliff?",
+                "Sie begleitet ein Diamant- oder Edelsteinlos vom Eingang über die Produktionsstufen und Qualitätsprüfungen bis zum fertigen Bestand. So sehen Teams Losfortschritt, Produktionsdaten und Ausbeute in einem Ablauf."
+            ],
+            [
+                "Welche Fertigungsstufen kann Carat Logic verfolgen?",
+                "Carat Logic verfolgt Rohsteineingang, Sortierung, Vorformen oder Sägen, Schleifen, Behandlung, Polieren, Graduierung und Qualitätsprüfung, Zertifizierung und fertigen Bestand."
+            ],
+            [
+                "Kann ich die Fertigung von Diamanten und Edelsteinen verfolgen?",
+                "Ja. Carat Logic unterstützt Fertigungsabläufe für Diamanten und Edelsteine, mit Feldern für die relevanten Los- und Produktionsangaben."
+            ],
+            [
+                "Wie überwache ich Ausbeute und Karatverlust?",
+                "Erfassen Sie Roheinsatz und polierte Ausbeute eines Loses, um Ausbeute und Gewichtsverlust zu prüfen. Das Fertigungs-Dashboard zeigt zudem den gesamten Karatverlust und die Karat in der Pipeline."
+            ],
+            [
+                "Können fertige Steine in den Bestand übernommen werden?",
+                "Ja. Fertige Steine lassen sich mit ihren Produktionsdaten und vollständigen Produktionskosten in den aktiven Diamant- oder Edelsteinbestand übernehmen."
+            ]
+        ]
+    }
+}

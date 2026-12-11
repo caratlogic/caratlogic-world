@@ -1,0 +1,107 @@
+{
+    "meta": {
+        "title": "Personalizzazioni | Carat Logic Inventory",
+        "description": "Definisca anagrafiche di gemme e diamanti, etichette con codice a barre, numerazione dei documenti, modelli di documenti ed e-mail, colonne di esportazione e registro di audit. Configuri tutto una volta e Carat Logic seguirà le Sue regole ogni giorno."
+    },
+    "doc": {
+        "key": "customisations",
+        "title": "Adatti Carat Logic al modo in cui lavora la Sua azienda",
+        "intro": "Definisca anagrafiche di gemme e diamanti, etichette con codice a barre, numerazione dei documenti, modelli di documenti ed e-mail, colonne di esportazione e registro di audit. Configuri tutto una volta e Carat Logic seguirà le Sue regole ogni giorno.",
+        "video": "customisations",
+        "sections": [
+            {
+                "id": "gems",
+                "toc": "Impostazioni gemme",
+                "title": "Definisca le anagrafiche delle gemme",
+                "paragraphs": [
+                    "Gem Settings contiene i dati di base che il team seleziona ogni giorno: prefissi dei codici stock, tipi di gemma, colori, gradi di purezza, forme, laboratori di certificazione, trattamenti e origini. Aggiunga i valori usati dalla Sua azienda, così ogni scheda gemma segue lo stesso standard."
+                ]
+            },
+            {
+                "id": "diamonds",
+                "toc": "Impostazioni diamanti",
+                "title": "Definisca ogni dettaglio della classificazione dei diamanti",
+                "paragraphs": [
+                    "Diamond Settings fa lo stesso per i diamanti: prefissi dei codici stock per pietre naturali e sintetiche (coltivate in laboratorio), forme, scale di colore e purezza, taglio, lucidatura e fluorescenza."
+                ]
+            },
+            {
+                "id": "labels",
+                "toc": "Etichette con codice a barre",
+                "title": "Progetti le Sue etichette con codice a barre",
+                "paragraphs": [
+                    "Scelga quali campi compaiono sulle etichette, in quale ordine e con quale dimensione, con opzioni come unità di misura e abbreviazioni. Un’anteprima in tempo reale mostra l’etichetta mentre la modifica, e può stamparla con un clic."
+                ]
+            },
+            {
+                "id": "numbering",
+                "toc": "Numerazione documenti",
+                "title": "Numeri i documenti nel Suo formato",
+                "paragraphs": [
+                    "Imposti il formato di numerazione per fatture, note di credito, note di debito, preventivi e memo. Usi segnaposto per anno, mese e numero progressivo, e veda subito l’anteprima del numero successivo."
+                ],
+                "callout": "Ad esempio, componga i numeri di fattura con un prefisso, l’anno, il mese e un numero progressivo, così chiunque capisce a colpo d’occhio quando è stata emessa una fattura."
+            },
+            {
+                "id": "templates",
+                "toc": "Modelli di documento",
+                "title": "Un modello di documento per ogni area o cliente",
+                "paragraphs": [
+                    "Template Configurations definisce l’aspetto dei Suoi documenti. Mantenga un modello distinto per ogni area geografica o cliente, scelga cosa deve comparire e visualizzi l’anteprima prima di usarlo.",
+                    "Ad esempio, un modello di fattura olandese può riportare le Sue coordinate bancarie e un codice QR, mentre gli altri modelli mantengono il proprio layout. Lo stesso vale per tutti gli altri modelli di documento."
+                ]
+            },
+            {
+                "id": "exports",
+                "toc": "Colonne di esportazione Excel",
+                "title": "Esporti esattamente ciò che sceglie",
+                "paragraphs": [
+                    "Excel Export Columns stabilisce esattamente quali campi escono dal sistema. Esporti un memo e il foglio di calcolo conterrà solo le colonne scelte, così i dati interni come i prezzi di costo possono restare in Carat Logic."
+                ]
+            },
+            {
+                "id": "emails",
+                "toc": "Modelli e-mail",
+                "title": "E-mail scritte con il Suo stile",
+                "paragraphs": [
+                    "Modifichi saluto, messaggio, punti salienti e note delle e-mail inviate da Carat Logic, con anteprima in tempo reale. L’e-mail che riceve il cliente è identica all’anteprima."
+                ]
+            },
+            {
+                "id": "audit",
+                "toc": "Registro di audit",
+                "title": "Controlli il Suo audit trail",
+                "paragraphs": [
+                    "Log Management Le permette di attivare o disattivare la registrazione per ogni funzionalità, da fatture e pagamenti a inventario, memo e anagrafiche, così l’audit trail registra ciò che la Sua azienda deve conservare."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Esempio",
+            "title": "Si configura una volta, funziona ogni giorno",
+            "text": "Un commerciante con uffici ad Anversa e Dubai configura le anagrafiche di gemme e diamanti, un layout delle etichette per le proprie stampanti e un formato di numerazione per ogni tipo di documento. Mantiene un modello di fattura distinto per ciascuna area, sceglie quali colonne includere nei fogli memo esportati e scrive la propria e-mail di sollecito di pagamento. Da quel momento, ogni scheda, etichetta, documento ed e-mail segue le stesse regole."
+        },
+        "faq": [
+            [
+                "Cosa posso personalizzare in Carat Logic?",
+                "Può definire le anagrafiche di gemme e diamanti, il layout delle etichette con codice a barre, i formati di numerazione dei documenti, i modelli di documento, le colonne di esportazione Excel, i modelli e-mail e quali funzionalità vengono registrate nel registro di audit."
+            ],
+            [
+                "Posso usare i miei valori di classificazione e i miei prefissi dei codici stock?",
+                "Sì. Gem Settings e Diamond Settings Le permettono di aggiungere i prefissi dei codici stock, i tipi, le forme, i gradi di colore e purezza, i laboratori, i trattamenti e le origini usati dalla Sua azienda, con prefissi distinti per diamanti naturali e sintetici."
+            ],
+            [
+                "Posso impostare la mia numerazione per fatture e documenti?",
+                "Sì. Imposti un formato di numerazione per fatture, note di credito, note di debito, preventivi e memo, usando segnaposto per anno, mese e numero progressivo."
+            ],
+            [
+                "Posso usare modelli di fattura diversi per Paesi diversi?",
+                "Sì. Mantenga un modello per ogni area o cliente, ad esempio una fattura olandese con le Sue coordinate bancarie e un codice QR, e ne visualizzi l’anteprima prima dell’uso."
+            ],
+            [
+                "Posso controllare cosa viene incluso in un’esportazione Excel?",
+                "Sì. Excel Export Columns stabilisce quali campi vengono inclusi, così un memo esportato contiene solo le colonne scelte."
+            ]
+        ]
+    }
+}

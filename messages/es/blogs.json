@@ -1,0 +1,17 @@
+{
+    "meta": {
+        "title": "Blog | Carat Logic",
+        "description": "Artículos sobre inventario de diamantes y gemas, gestión de memos, KYC, facturación y la gestión de un equipo comercial con Carat Logic."
+    },
+    "title": "Blog",
+    "search": "Buscar artículos",
+    "empty": "Ningún artículo coincide con “{query}”.",
+    "readTime": "{minutes} min de lectura",
+    "article": {
+        "breadcrumb": "Ruta de navegación",
+        "onThisPage": "En esta página",
+        "demoTitle": "Descubra cómo Carat Logic KYC organiza el alta de clientes y proveedores",
+        "more": "Más artículos",
+        "allBlogs": "Todos los artículos"
+    }
+}

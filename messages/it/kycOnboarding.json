@@ -1,0 +1,59 @@
+{
+    "meta": {
+        "title": "Onboarding dei contatti commerciali | Carat Logic",
+        "description": "Mantenga ordinati i dati di clienti, fornitori, broker e partner, quindi colleghi ogni contatto commerciale al modulo KYC giusto. Carat Logic KYC supporta l’onboarding per team B2B, B2C e di produzione."
+    },
+    "title": "Onboarding dei contatti commerciali per aziende di gioielleria, diamanti e gemme",
+    "intro": "Mantenga ordinati i dati di clienti, fornitori, broker e partner, quindi colleghi ogni contatto commerciale al modulo KYC giusto. Carat Logic KYC supporta l’onboarding per team B2B, B2C e di produzione.",
+    "sections": [
+        {
+            "toc": "Ricerca dei contatti esistenti",
+            "title": "Cerchi l’azienda prima di creare una nuova scheda",
+            "body": "Cerchi un contatto esistente per ragione sociale e, se utile, per referente o e-mail. Se l’azienda è già presente, prosegua con quella scheda. Se è nuova, scelga Add Business Contact. Verificare prima aiuta il team a evitare schede duplicate."
+        },
+        {
+            "toc": "Dati aziendali e di contatto",
+            "title": "Dati aziendali e di contatto, sempre insieme",
+            "body": "Crei una scheda con la ragione sociale e i dati della persona con cui lavora il team, inclusi nome, e-mail principale e numero di cellulare. Aggiunga indirizzo e sito web, se disponibili. Possono essere registrate anche informazioni aziendali o commerciali rilevanti, come partita IVA e valuta."
+        },
+        {
+            "toc": "Tipo di contatto e stato KYC",
+            "title": "Classifichi il rapporto e ne imposti lo stato KYC",
+            "body": "Scelga il tipo di contatto adatto al rapporto, ad esempio cliente, fornitore, broker o partner. Imposti lo stato KYC appropriato e aggiunga dati di segnalazione o note, se utile. Il team ha così il contesto del rapporto e dell’avanzamento dell’onboarding."
+        },
+        {
+            "toc": "Assegnazione del modulo KYC",
+            "title": "Colleghi il contatto al modulo KYC giusto",
+            "body": "Dopo aver salvato il contatto commerciale, assegni il modulo KYC pubblicato e la versione pertinenti. Confermi i dati del destinatario, quindi invii il modulo via e-mail quando necessario. La scheda del contatto è il luogo in cui il team gestisce il rapporto; il modulo KYC raccoglie le informazioni da esaminare."
+        },
+        {
+            "toc": "Invio e verifica",
+            "title": "Dall’invio alla verifica",
+            "body": "Quando il contatto invia il modulo, il team può esaminare le informazioni e dare seguito se serve altro.",
+            "note": "Salvare un contatto o inviare un modulo non completa il KYC: il team esamina l’invio prima di registrare un esito."
+        }
+    ],
+    "faq": [
+        [
+            "Che cos’è un contatto commerciale in Carat Logic KYC?",
+            "Un contatto commerciale è la scheda di un’azienda con cui lavora il Suo team, insieme ai dati della persona con cui comunica."
+        ],
+        [
+            "Quali rapporti commerciali posso registrare?",
+            "Carat Logic KYC supporta schede di contatto per clienti, fornitori, broker e partner."
+        ],
+        [
+            "Quali informazioni può contenere la scheda di un contatto commerciale?",
+            "Una scheda può contenere dati dell’azienda e del referente, tipo di contatto e stato KYC. A seconda del Suo flusso di lavoro, può includere anche indirizzo, sito web, partita IVA o valuta, recapiti aggiuntivi, dati di segnalazione e note."
+        ],
+        [
+            "Devo verificare se un contatto esiste già prima di aggiungerlo?",
+            "Sì. Cerchi per ragione sociale e, se utile, per referente o e-mail. Usi la scheda esistente quando trova l’azienda giusta."
+        ],
+        [
+            "Salvare un contatto commerciale completa il KYC?",
+            "No. Il salvataggio crea la scheda del contatto. Il KYC prosegue quando il contatto invia il modulo assegnato e il team esamina le informazioni."
+        ]
+    ],
+    "ctaTitle": "Scopra come Carat Logic KYC supporta l’onboarding commerciale"
+}

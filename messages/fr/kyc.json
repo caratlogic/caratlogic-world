@@ -1,0 +1,177 @@
+{
+    "meta": {
+        "title": "Logiciel de gestion KYC | Carat Logic",
+        "description": "Gérez formulaires, documents et revues pour les équipes B2B, B2C et de fabrication de la bijouterie, du diamant et des pierres précieuses."
+    },
+    "hero": {
+        "title": "Logiciel de gestion",
+        "titleMuted": "KYC",
+        "lead": "Gérez formulaires, documents et revues pour les équipes B2B, B2C et de fabrication <dark>de la bijouterie, du diamant et des pierres précieuses.</dark>",
+        "audienceLabel": "Conçu pour",
+        "audience": [
+            "B2B",
+            "B2C",
+            "Fabricants"
+        ]
+    },
+    "phone": {
+        "title": "Dossiers KYC",
+        "subtitle": "Clients et fournisseurs",
+        "assign": "+ Attribuer",
+        "filters": [
+            "Tous",
+            "En revue",
+            "Approuvés",
+            "Renouvellements"
+        ],
+        "rowTypes": [
+            "Client · B2B",
+            "Fournisseur · B2B",
+            "Client · B2C",
+            "Fournisseur · Fabricant"
+        ],
+        "upload": "Téléverser des documents",
+        "businessRegistration": "Immatriculation de la société",
+        "bankReference": "Référence bancaire",
+        "pending": "En attente",
+        "submission": "Dossier"
+    },
+    "overview": {
+        "kicker": "Carat Logic KYC",
+        "title": "Faites avancer chaque demande KYC",
+        "lead": "Gérez le KYC de vos processus B2B, B2C et de fabrication dans la bijouterie, le diamant et les pierres précieuses.",
+        "cards": [
+            {
+                "title": "Des formulaires adaptés à votre processus",
+                "desc": "Créez des formulaires multipages avec plus de 15 types de champs et choisissez les informations obligatoires."
+            },
+            {
+                "title": "Invitez les bons contacts",
+                "desc": "Attribuez des formulaires publiés à vos clients, fournisseurs, courtiers ou partenaires et envoyez une invitation par e-mail."
+            },
+            {
+                "title": "Collectez les documents et suivez leur expiration",
+                "desc": "Conservez les fichiers soumis avec chaque dossier KYC et voyez quand des documents doivent être renouvelés."
+            },
+            {
+                "title": "Examinez les dossiers étape par étape",
+                "desc": "Vérifiez les réponses champ par champ, demandez les informations manquantes et suivez l’état de la revue."
+            },
+            {
+                "title": "Une entrée en relation sans blocage",
+                "desc": "Rappels et enregistrement automatique page par page aident vos contacts à compléter les formulaires et votre équipe à assurer le suivi."
+            }
+        ]
+    },
+    "blocks": {
+        "forms": {
+            "tag": "Formulaires KYC",
+            "title": "Recueillez les informations dont vous avez besoin",
+            "intro": "Mettez en place un processus KYC clair pour vos clients, fournisseurs, courtiers et partenaires dans la bijouterie, le diamant et les pierres précieuses.",
+            "features": [
+                {
+                    "title": "Des formulaires adaptés à votre processus",
+                    "desc": "Choisissez les informations à demander à chaque contact."
+                },
+                {
+                    "title": "Invitez vos contacts à remplir les formulaires",
+                    "desc": "Partagez un lien pour que clients et partenaires transmettent leurs informations."
+                },
+                {
+                    "title": "Progression enregistrée au fil de l’eau",
+                    "desc": "Vos contacts reprennent leur formulaire sans tout recommencer."
+                }
+            ]
+        },
+        "review": {
+            "tag": "Revues KYC",
+            "title": "Faites avancer chaque revue KYC",
+            "intro": "Visualisez l’état de chaque dossier et offrez à votre équipe une méthode claire pour examiner les informations et relancer.",
+            "features": [
+                {
+                    "title": "Suivez chaque étape de revue",
+                    "desc": "Sachez quelles demandes KYC requièrent votre attention."
+                },
+                {
+                    "title": "Examinez tout au même endroit",
+                    "desc": "Consultez les informations soumises et les pièces justificatives dans leur contexte."
+                },
+                {
+                    "title": "Demandez les informations manquantes",
+                    "desc": "Relancez lorsqu’un dossier nécessite des précisions."
+                }
+            ]
+        },
+        "records": {
+            "tag": "Dossiers KYC",
+            "title": "Des documents et dossiers toujours à jour",
+            "intro": "Réunissez coordonnées et pièces justificatives, et surveillez plus facilement les dates d’expiration.",
+            "features": [
+                {
+                    "title": "Les documents avec chaque dossier",
+                    "desc": "Retrouvez les pièces justificatives à côté des coordonnées du contact."
+                },
+                {
+                    "title": "Surveillez l’expiration des documents",
+                    "desc": "Voyez quels documents doivent peut-être être renouvelés."
+                },
+                {
+                    "title": "Des fiches contacts bien organisées",
+                    "desc": "Centralisez les informations KYC de vos clients, fournisseurs, courtiers et partenaires."
+                }
+            ]
+        }
+    },
+    "status": {
+        "published": "Publié",
+        "checked": "✓ Vérifié",
+        "needsInfo": "Infos requises",
+        "valid": "Valide",
+        "expiringSoon": "Expire bientôt",
+        "expiring": "Expire",
+        "renew": "Renouveler"
+    },
+    "formsMock": {
+        "invitationSent": "Invitation envoyée",
+        "progressSaved": "Progression enregistrée",
+        "progressValue": "Page 2 sur 3"
+    },
+    "reviewMock": {
+        "requestSent": "Demande envoyée",
+        "requestValue": "Lettre de référence bancaire"
+    },
+    "recordsMock": {
+        "reminderSent": "Rappel envoyé",
+        "reminderValue": "Renouvellement de la licence"
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Questions fréquentes sur Carat Logic KYC",
+        "items": [
+            [
+                "À quoi sert le logiciel Carat Logic KYC ?",
+                "Carat Logic KYC aide les entreprises de la bijouterie, du diamant et des pierres précieuses à recueillir les informations et documents KYC, à examiner les dossiers et à tenir leurs fiches contacts à jour."
+            ],
+            [
+                "Carat Logic KYC prend-il en charge les processus B2B, B2C et de fabrication ?",
+                "Oui. Les équipes peuvent gérer les demandes KYC de leurs clients, fournisseurs, courtiers et partenaires, en B2B, en B2C comme dans la fabrication."
+            ],
+            [
+                "Puis-je personnaliser les formulaires KYC pour mon entreprise ?",
+                "Oui. Créez des formulaires autour des informations que votre entreprise doit recueillir auprès de ses différents contacts."
+            ],
+            [
+                "Les contacts peuvent-ils joindre des documents à leur formulaire KYC ?",
+                "Oui. Les contacts peuvent transmettre des pièces justificatives avec leur formulaire, et votre équipe peut les examiner en regard des informations soumises."
+            ],
+            [
+                "Puis-je suivre les dates d’expiration des documents ?",
+                "Oui. Suivez les dates d’expiration des documents pour voir quels dossiers doivent être mis à jour."
+            ],
+            [
+                "Mon équipe peut-elle demander des informations complémentaires après l’examen d’un dossier ?",
+                "Oui. Si des informations manquent ou doivent être précisées, votre équipe peut demander des compléments dans le cadre de la revue."
+            ]
+        ]
+    }
+}

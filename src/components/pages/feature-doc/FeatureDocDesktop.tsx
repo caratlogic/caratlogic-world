@@ -3,6 +3,9 @@
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useEffect, useState, type CSSProperties } from "react";
 import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion";
+import { useTranslations } from "next-intl";
+import { MotionLink } from "@/i18n/MotionLink";
+import { VideoSlot } from "@/components/site/VideoSlot";
 import { DocBlocks } from "./DocBlocks";
 import type { FeatureDocContent } from "./types";
 import "./feature-doc.css";
@@ -127,17 +130,18 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 }
 
 export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
-    const { key, title, intro, sections, example, faq, cta } = content;
+    const tc = useTranslations("common");
+    const { key, title, intro, video, sections, example, faq, cta } = content;
     const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
 
-    const toc: [string, string][] = [...sections.map((s) => [s.id, s.toc] as [string, string]), ...(example ? [["example", example.toc] as [string, string]] : []), ["faqs", "FAQs"]];
+    const toc: [string, string][] = [...sections.filter((s) => s.toc).map((s) => [s.id, s.toc] as [string, string]), ...(example ? [["example", example.toc] as [string, string]] : []), ["faqs", "FAQs"]];
     const [active, setActive] = useScrollSpy(toc.map(([id]) => id).join("|"));
 
     return (
         <div className="pg-fdoc" style={{ color: "#111114", background: "#ffffff" }}>
             {/* ============ PAGE HEADER ============ */}
-            <section style={{ padding: "96px 24px 96px" }}>
+            <section style={{ padding: "96px 24px 96px", overflowX: "clip" }}>
                 <div style={{ maxWidth: 920, margin: "0 auto", textAlign: "center" }}>
                     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
                         <Reveal as="div">
@@ -147,20 +151,25 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                             <p style={{ margin: 0, fontSize: 19, lineHeight: 1.6, color: "#5f6663" }}>{intro}</p>
                         </Reveal>
                         <Reveal delay={0.16} style={{ alignSelf: "center", marginTop: 8 }}>
-                            <motion.a
-                                href="/contact?tab=demo"
+                            <MotionLink
+                                href="/contact-us?tab=demo"
                                 className="cl-btn"
                                 whileHover={reduce ? undefined : "hover"}
                                 style={{ display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 26px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 17, fontWeight: 600, boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}
                             >
-                                <span style={{ color: "#ffffff" }}>Book a demo</span>
+                                <span style={{ color: "#ffffff" }}>{tc("cta.bookDemo")}</span>
                                 <motion.span variants={{ hover: { x: 3 } }} style={{ width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Arrow stroke="#245c3e" size={17} width={2.2} />
                                 </motion.span>
-                            </motion.a>
+                            </MotionLink>
                         </Reveal>
                     </div>
                 </div>
+                {video && (
+                    <Reveal delay={0.2} style={{ margin: "72px -24px 0" }}>
+                        <VideoSlot video={video} ambient />
+                    </Reveal>
+                )}
             </section>
 
             {/* ============ MAIN CONTENT ============ */}
@@ -168,8 +177,8 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                 <div className="cl-dbody" style={{ maxWidth: 1200, margin: "0 auto" }}>
                     <aside className="cl-tocwrap" style={{ position: "sticky", top: STICKY_TOP }}>
                         <Reveal y={12}>
-                            <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>On this page</span>
-                            <nav className="cl-toc" aria-label="On this page" style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                            <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>{tc("doc.onThisPage")}</span>
+                            <nav className="cl-toc" aria-label={tc("doc.onThisPage")} style={{ display: "flex", flexDirection: "column", gap: 2 }}>
                                 {toc.map(([id, label]) => {
                                     const on = id === active;
                                     return (
@@ -204,13 +213,14 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                                             <p style={{ fontSize: 16, color: "#2b302e" }}>{s.callout}</p>
                                         </div>
                                     )}
+                                    {s.video && <VideoSlot video={s.video} ambient style={{ borderRadius: 16 }} />}
                                 </Reveal>
                             </section>
                         ))}
                         {example && (
                             <section id="example" style={{ marginTop: 56 }}>
                                 <Reveal className="cl-sec" style={{ display: "flex", flexDirection: "column", gap: 16, padding: 32, borderRadius: 22, background: "#111827", color: "#ffffff" }}>
-                                    <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase" }}>Example</span>
+                                    <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase" }}>{tc("doc.example")}</span>
                                     <h2 style={{ color: "#ffffff", fontSize: 28 }}>{example.title}</h2>
                                     <p style={{ color: "rgba(255,255,255,0.8)" }}>{example.text}</p>
                                 </Reveal>
@@ -218,7 +228,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                         )}
                         <section id="faqs" className="cl-sec" style={{ marginTop: 56, paddingTop: 56, borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 22 }}>
                             <Reveal>
-                                <h2>Frequently asked questions</h2>
+                                <h2>{tc("doc.faqTitle")}</h2>
                             </Reveal>
                             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.06}>
                                 {faq.map(([q, a], i) => (
@@ -229,17 +239,17 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                         {cta && (
                             <Reveal as="section" className="cl-sec" style={{ marginTop: 56, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 28, padding: 32, borderRadius: 22, background: "#111827" }}>
                                 <h2 style={{ color: "#ffffff", fontSize: 26, maxWidth: 460 }}>{cta.title}</h2>
-                                <motion.a
-                                    href="/contact?tab=demo"
+                                <MotionLink
+                                    href="/contact-us?tab=demo"
                                     className="cl-btn"
                                     whileHover={reduce ? undefined : "hover"}
                                     style={{ flex: "none", display: "flex", alignItems: "center", gap: 14, padding: "7px 7px 7px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}
                                 >
-                                    <span style={{ color: "#111827" }}>Book a demo</span>
+                                    <span style={{ color: "#111827" }}>{tc("cta.bookDemo")}</span>
                                     <motion.span variants={{ hover: { x: 3 } }} style={{ width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                         <Arrow stroke="#ffffff" size={16} width={2.4} />
                                     </motion.span>
-                                </motion.a>
+                                </MotionLink>
                             </Reveal>
                         )}
                     </div>

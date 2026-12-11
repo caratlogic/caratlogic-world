@@ -1,6 +1,8 @@
 "use client";
 
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { useLinkText, type LinkItem } from "./Header";
 import { motion, useReducedMotion } from "motion/react";
 import { EASE } from "@/components/landing/motion";
 import "./not-found.css";
@@ -12,12 +14,12 @@ import "./not-found.css";
 
 const ACCENT = "#317A51";
 
-const QUICK_LINKS = [
-    { label: "Carat Logic Inventory", href: "/inventory" },
-    { label: "Carat Logic KYC", href: "/kyc" },
-    { label: "Integrations", href: "/integrations" },
-    { label: "Pricing", href: "/pricing" },
-    { label: "Blogs", href: "/blogs" },
+const QUICK_LINKS: LinkItem[] = [
+    { k: "inventory", href: "/inventory" },
+    { k: "kyc", href: "/kyc" },
+    { k: "integrations", href: "/integrations" },
+    { k: "pricing", href: "/pricing" },
+    { k: "blogs", href: "/blogs" },
 ];
 
 function Arrow({ stroke }: { stroke: string }) {
@@ -31,6 +33,8 @@ function Arrow({ stroke }: { stroke: string }) {
 
 export function NotFoundView() {
     const reduce = useReducedMotion();
+    const t = useTranslations("common.notFound");
+    const lt = useLinkText();
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0 }, animate: { opacity: 1 }, transition: { duration: 0.6, ease: EASE, delay: 0.05 + i * 0.08 } });
 
     return (
@@ -53,38 +57,38 @@ export function NotFoundView() {
                 </motion.div>
 
                 <motion.span {...rise(1)} className="site-404-pill">
-                    Error 404
+                    {t("pill")}
                 </motion.span>
 
                 <motion.h1 {...rise(2)} className="site-404-title">
-                    This Page Isn&rsquo;t in Our Inventory. <span style={{ color: "#6b6b75" }}>Let&rsquo;s Get You Back on Track.</span>
+                    {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
                 </motion.h1>
 
                 <motion.p {...rise(3)} className="site-404-lead">
-                    The page you&rsquo;re looking for may have moved, or the link may be out of date. Head back home or explore the rest of Carat Logic below.
+                    {t("lead")}
                 </motion.p>
 
                 <motion.div {...rise(4)} className="site-404-actions">
                     <Link href="/" className="site-404-btn site-404-btn-dark">
-                        <span style={{ color: "#ffffff" }}>Back to home</span>
+                        <span style={{ color: "#ffffff" }}>{t("home")}</span>
                         <span className="site-404-knob">
                             <Arrow stroke="#111827" />
                         </span>
                     </Link>
-                    <Link href="/contact" className="site-404-btn site-404-btn-green">
-                        <span style={{ color: "#ffffff" }}>Contact us</span>
+                    <Link href="/contact-us" className="site-404-btn site-404-btn-green">
+                        <span style={{ color: "#ffffff" }}>{t("contact")}</span>
                         <span className="site-404-knob">
                             <Arrow stroke="#245c3e" />
                         </span>
                     </Link>
                 </motion.div>
 
-                <motion.nav {...rise(5)} aria-label="Popular pages" className="site-404-links">
-                    <span className="site-404-links-label">Popular pages</span>
+                <motion.nav {...rise(5)} aria-label={t("popular")} className="site-404-links">
+                    <span className="site-404-links-label">{t("popular")}</span>
                     <span className="site-404-chips">
                         {QUICK_LINKS.map((l) => (
                             <Link key={l.href} href={l.href} className="site-404-chip">
-                                {l.label}
+                                {lt.label(l)}
                             </Link>
                         ))}
                     </span>

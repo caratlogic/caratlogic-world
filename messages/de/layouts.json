@@ -1,0 +1,99 @@
+{
+    "meta": {
+        "title": "Layout-Verwaltung für Schmuck-, Diamant- und Edelsteinkollektionen | Carat Logic",
+        "description": "Stellen Sie Steine aus Ihrem Bestand zu einem Collier, einem Armband, einem Paar Ohrringe oder einer Kundenauswahl zusammen. Carat Logic zeigt jedes Layout mit Bild, Steinen und Gesamtwert und lässt Sie es mit einem Klick mit jedem teilen."
+    },
+    "doc": {
+        "key": "layouts",
+        "title": "Layout-Verwaltung für Schmuck-, Diamant- und Edelsteinkollektionen",
+        "intro": "Stellen Sie Steine aus Ihrem Bestand zu einem Collier, einem Armband, einem Paar Ohrringe oder einer Kundenauswahl zusammen. Carat Logic zeigt jedes Layout mit Bild, Steinen und Gesamtwert und lässt Sie es mit einem Klick mit jedem teilen.",
+        "video": "layouts",
+        "sections": [
+            {
+                "id": "collections",
+                "toc": "Kollektionen auf einen Blick",
+                "title": "Jede Kollektion auf einen Blick",
+                "paragraphs": [
+                    "Jedes Layout erscheint als Karte mit Bild, Name und den wichtigsten Angaben wie Steinanzahl, Gesamtkaratgewicht und Wert. Wechseln Sie mit einem Klick in die Listenansicht, wenn Sie viele Layouts schnell durchsehen möchten."
+                ]
+            },
+            {
+                "id": "build",
+                "toc": "Layout erstellen",
+                "title": "Ein Layout aus Ihrem Bestand erstellen",
+                "paragraphs": [
+                    "Benennen und beschreiben Sie das Layout und fügen Sie ein Bild des Schmuckstücks hinzu. Übernehmen Sie dann Diamanten und Edelsteine direkt aus Ihrem Bestand, ohne Steindaten erneut einzugeben.",
+                    "Die Layout-Übersicht summiert Steine, Karatgewicht und Wert schon während der Erstellung – so kennen Sie den Wert des Stücks, bevor Sie es jemandem zeigen."
+                ]
+            },
+            {
+                "id": "reuse",
+                "toc": "Ein Stein, viele Layouts",
+                "title": "Ein Stein, viele Layouts",
+                "paragraphs": [
+                    "Layouts sperren Ihren Bestand nie. Derselbe Stein kann gleichzeitig in einem Collier-, einem Armband- und einem Ohrring-Layout stehen – so zeigen Sie einem Kunden mehrere Ideen aus den Steinen, die Sie bereits haben."
+                ],
+                "callout": "So kann etwa ein Smaragd aus dem Bestand in einem Collier-, einem Armband- und einem Ohrring-Layout erscheinen – und bleibt die ganze Zeit im Bestand."
+            },
+            {
+                "id": "details",
+                "toc": "Das Stück und jeder Stein",
+                "title": "Das Schmuckstück und jeden Stein darin sehen",
+                "paragraphs": [
+                    "Öffnen Sie ein Layout, um das Stück selbst mit Spezifikationen und Gesamtwert zu sehen. Darunter steht jeder Stein des Layouts mit seinen eigenen Angaben, damit Ihr Team Kundenfragen sofort beantworten kann."
+                ]
+            },
+            {
+                "id": "qr",
+                "toc": "QR-Codes zum Drucken",
+                "title": "Einen QR-Code für jedes Layout drucken",
+                "paragraphs": [
+                    "Scrollen Sie in einem Layout nach unten, um den druckbaren QR-Code zu finden. Ein Scan des Codes öffnet das Layout."
+                ]
+            },
+            {
+                "id": "share",
+                "toc": "Mit einem Klick teilen",
+                "title": "Ein Layout mit einem Klick teilen",
+                "paragraphs": [
+                    "Teilen Sie ein Layout per Link, über WhatsApp oder andere Apps auf Ihrem Gerät – direkt aus der Layout-Ansicht."
+                ]
+            },
+            {
+                "id": "public",
+                "toc": "Öffentliche Ansicht für Kunden",
+                "title": "Eine öffentliche Ansicht für alle, mit denen Sie teilen",
+                "paragraphs": [
+                    "Wer ein geteiltes Layout öffnet, sieht eine übersichtliche öffentliche Ansicht mit dem Bild des Stücks und jedem Stein darin. Ein Carat Logic Konto ist dafür nicht nötig."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Beispielablauf",
+            "title": "Vom Bestand zur Kundenpräsentation",
+            "text": "Ein Kunde möchte Ideen für Smaragdschmuck sehen. Das Team erstellt ein Collier- und ein Armband-Layout aus Smaragden, die bereits im Bestand sind, und verwendet einige Steine in beiden. Jedes Layout zeigt sein Gesamtkaratgewicht und seinen Wert. Das Team teilt beide Layouts per WhatsApp mit dem Kunden, der in der öffentlichen Ansicht jedes Stück und jeden Stein darin sieht."
+        },
+        "faq": [
+            [
+                "Was ist ein Layout in Carat Logic?",
+                "Ein Layout ist eine Gruppe von Steinen aus Ihrem Bestand, zusammengestellt als Schmuckstück oder Auswahl – etwa ein Collier, ein Armband, ein Paar Ohrringe oder ein Set für einen Kunden."
+            ],
+            [
+                "Wird ein Stein im Bestand gesperrt, wenn ich ihn einem Layout hinzufüge?",
+                "Nein. Layouts sperren Ihren Bestand nie, sodass derselbe Stein in mehreren Layouts gleichzeitig verwendet werden kann."
+            ],
+            [
+                "Was zeigt ein Layout?",
+                "Jedes Layout zeigt Bild, Spezifikationen und Gesamtwert und listet jeden enthaltenen Stein mit seinen Angaben auf."
+            ],
+            [
+                "Wie teile ich ein Layout mit einem Kunden?",
+                "Per Link, über WhatsApp oder andere Apps auf Ihrem Gerät. Der Kunde sieht eine öffentliche Ansicht mit dem Bild und jedem Stein des Layouts."
+            ],
+            [
+                "Kann ich ein Layout drucken?",
+                "Jedes Layout hat einen druckbaren QR-Code, der beim Scannen das Layout öffnet."
+            ]
+        ]
+    }
+}

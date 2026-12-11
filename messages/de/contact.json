@@ -1,0 +1,76 @@
+{
+    "meta": {
+        "title": "Kontakt | Carat Logic",
+        "description": "Buchen Sie eine Demo, um Carat Logic mit Ihren Abläufen zu sehen, oder stellen Sie uns eine Frage zu Inventory, KYC oder Preisen."
+    },
+    "title": "Kontakt",
+    "lead": "Buchen Sie eine Demo, um Carat Logic mit Ihren Abläufen zu sehen, oder stellen Sie uns eine Frage zu Inventory, KYC oder Preisen.",
+    "bullets": ["Eine Vorführung, abgestimmt auf Ihr Handelssortiment", "Inventory, KYC oder beides", "Hilfe bei der Wahl des passenden Pakets"],
+    "emailUs": "E-Mail senden",
+    "callUs": "Anrufen",
+    "tabsLabel": "Wobei können wir helfen?",
+    "tabs": {
+        "demo": "Demo buchen",
+        "query": "Anfrage senden"
+    },
+    "form": {
+        "demoTitle": "Demo buchen",
+        "queryTitle": "Anfrage senden",
+        "demoLead": "Erzählen Sie uns kurz von Ihrem Unternehmen – wir vereinbaren dann eine Vorführung.",
+        "queryLead": "Fragen Sie uns zu Funktionen, Preisen oder Support – unser Team antwortet per E-Mail."
+    },
+    "fields": {
+        "optional": "(optional)",
+        "name": "Vollständiger Name",
+        "namePlaceholder": "Ihr Name",
+        "email": "Geschäftliche E-Mail",
+        "emailPlaceholder": "sie@firma.de",
+        "company": "Unternehmen",
+        "companyPlaceholder": "Name des Unternehmens",
+        "phone": "Telefon",
+        "phonePlaceholder": "+32 ...",
+        "interested": "Ich interessiere mich für",
+        "businessType": "Art des Unternehmens",
+        "teamSize": "Teamgröße",
+        "notes": "Was möchten Sie sehen?",
+        "notesPlaceholder": "Erzählen Sie uns von Ihrem Bestand, Ihren Memos, Ihrem KYC-Prozess oder allem, was die Demo abdecken soll",
+        "topic": "Thema",
+        "message": "Ihre Nachricht",
+        "messagePlaceholder": "Wie können wir helfen?"
+    },
+    "interests": {
+        "inv": "Inventory",
+        "kyc": "KYC"
+    },
+    "options": {
+        "businessTypes": ["Diamantenhändler", "Edelsteinhändler", "Großhändler", "Hersteller", "Schmuckunternehmen", "Sonstiges"],
+        "teamSizes": ["1 Benutzer", "2–3 Benutzer", "4–5 Benutzer", "Mehr als 5 Benutzer"],
+        "topics": ["Allgemeine Frage", "Preise und Pakete", "Inventory", "KYC", "Integrationen", "Support"]
+    },
+    "privacy": "Wir verwenden Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage.",
+    "submit": {
+        "sending": "Wird gesendet…",
+        "demo": "Demo anfragen",
+        "query": "Nachricht senden"
+    },
+    "sent": {
+        "demoTitle": "Vielen Dank – Ihre Demo-Anfrage ist eingegangen.",
+        "queryTitle": "Vielen Dank – wir haben Ihre Nachricht erhalten.",
+        "demoText": "Wir melden uns bei Ihnen, um Ihre {which}-Demo zu vereinbaren.",
+        "queryText": "Unser Team antwortet Ihnen so schnell wie möglich per E-Mail.",
+        "which": {
+            "inv": "Inventory",
+            "kyc": "KYC",
+            "both": "Inventory- und KYC"
+        },
+        "another": "Weitere Anfrage senden"
+    },
+    "errors": {
+        "generic": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+        "invalid": "Ungültige Anfrage.",
+        "nameEmail": "Name und E-Mail-Adresse sind erforderlich.",
+        "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+        "nameEmailMessage": "Name, E-Mail-Adresse und Nachricht sind erforderlich.",
+        "failed": "Die Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es später erneut."
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "meta": {
+        "title": "Seguimiento de la fabricación de diamantes y gemas | Carat Logic",
+        "description": "Gestione cada lote de producción desde la recepción del bruto hasta el procesamiento, los controles de calidad y la certificación. Carat Logic ayuda a los equipos de diamantes y gemas a seguir el trabajo en curso, controlar el rendimiento y trasladar las piedras terminadas al inventario."
+    },
+    "doc": {
+        "key": "mfg",
+        "title": "Siga la fabricación de diamantes y gemas del bruto al pulido",
+        "intro": "Gestione cada lote de producción desde la recepción del bruto hasta el procesamiento, los controles de calidad y la certificación. Carat Logic ayuda a los equipos de diamantes y gemas a seguir el trabajo en curso, controlar el rendimiento y trasladar las piedras terminadas al inventario.",
+        "sections": [
+            {
+                "id": "overview",
+                "toc": "La fabricación, en una sola vista",
+                "title": "La fabricación, en una sola vista",
+                "paragraphs": [
+                    "Vea en un solo panel los lotes activos, los quilates en proceso, la pérdida de quilates registrada y los lotes listos para el inventario. Busque por número de bruto, proveedor u origen y, después, filtre por etapa para encontrar el trabajo que su equipo debe revisar.",
+                    "Los campos personalizados le permiten registrar la información del lote que importa en su flujo de trabajo. Mantenga juntos los datos del bruto y las actualizaciones de producción a medida que cada lote avanza en el proceso."
+                ]
+            },
+            {
+                "id": "lots",
+                "toc": "Siga cada lote",
+                "title": "Siga cada lote del bruto al pulido",
+                "paragraphs": [
+                    "Controle todo el proceso de fabricación: recepción del bruto, clasificación, preformado o aserrado, talla, tratamiento, pulido, gradación y controles de calidad, certificación e inventario de producto terminado.",
+                    "Registre las personas, subcontratistas o máquinas que intervienen en cada etapa, junto con los plazos, los costes de procesamiento y las notas de producción pertinentes. Así su equipo ve con más claridad en qué punto está cada lote y qué trabajo queda pendiente."
+                ]
+            },
+            {
+                "id": "yield",
+                "toc": "Rendimiento, pérdida y costes",
+                "title": "Conozca el rendimiento, la pérdida y los costes de producción",
+                "paragraphs": [
+                    "Compare la entrada en bruto con la salida pulida para conocer el rendimiento y la pérdida de peso de un lote. Mantenga los costes de procesamiento en el registro de producción para que los equipos puedan revisar los costes asociados a las piedras terminadas y conservar la información del coste total de producción cuando la mercancía esté lista para el inventario."
+                ]
+            },
+            {
+                "id": "workflows",
+                "toc": "Flujos de diamantes y gemas",
+                "title": "Gestione los flujos de trabajo de diamantes y gemas",
+                "paragraphs": [
+                    "Utilice Carat Logic para seguir la fabricación tanto de diamantes como de gemas. Registre los datos relevantes de cada tipo de bruto y de su proceso, manteniendo el avance de los lotes organizado en un flujo de trabajo coherente."
+                ]
+            },
+            {
+                "id": "finished",
+                "toc": "Del producto terminado al inventario",
+                "title": "Traslade las piedras terminadas al inventario",
+                "paragraphs": [
+                    "Cuando finalice la producción, traslade las piedras resultantes al inventario activo de diamantes o gemas con sus datos y costes de producción. Así se conectan los registros de fabricación con el stock que los equipos gestionan a continuación."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Ejemplo",
+            "title": "Del lote en bruto al stock terminado",
+            "text": "Un equipo recibe un lote de gemas en bruto y registra su peso en quilates, el número de piezas, el origen y los datos de compra. A medida que el lote se clasifica, se talla, se pule y se revisa, el equipo actualiza su etapa y la información de producción. Cuando las piedras están listas, el equipo puede revisar el resultado y la pérdida registrada, completar los datos de certificación cuando sea necesario y trasladar las piedras terminadas al inventario de gemas."
+        },
+        "faq": [
+            [
+                "¿Qué es el seguimiento de la fabricación del bruto al pulido?",
+                "El seguimiento del bruto al pulido acompaña a un lote de diamantes o gemas desde su recepción inicial, pasando por las etapas de producción y los controles de calidad, hasta el inventario de producto terminado. Ayuda a los equipos a ver el avance del lote, los datos de producción y el resultado en un solo flujo de trabajo."
+            ],
+            [
+                "¿Qué etapas de fabricación puede seguir Carat Logic?",
+                "Carat Logic puede seguir la recepción del bruto, la clasificación, el preformado o aserrado, la talla, el tratamiento, el pulido, la gradación y los controles de calidad, la certificación y el inventario de producto terminado."
+            ],
+            [
+                "¿Puedo seguir la fabricación de diamantes y de gemas?",
+                "Sí. Carat Logic admite flujos de fabricación tanto para diamantes como para gemas, con campos que los equipos pueden usar para registrar los datos relevantes del lote y de la producción."
+            ],
+            [
+                "¿Cómo puedo controlar el rendimiento y la pérdida de quilates?",
+                "Registre la entrada en bruto y la salida pulida de un lote para revisar su rendimiento y su pérdida de peso. Carat Logic también muestra la pérdida total de quilates y los quilates en proceso en el panel de fabricación."
+            ],
+            [
+                "¿Pueden pasar las piedras terminadas al inventario?",
+                "Sí. Las piedras terminadas pueden trasladarse al inventario activo de diamantes o gemas con sus datos de producción y la información del coste total de producción."
+            ]
+        ]
+    }
+}

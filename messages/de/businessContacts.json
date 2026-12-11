@@ -1,0 +1,106 @@
+{
+    "meta": {
+        "title": "Geschäftskontakte, Partner und gemeinsamer Bestand | Carat Logic",
+        "description": "Führen Sie Kunden, Lieferanten, Makler und Partner an einem Ort, teilen und vereinen Sie Steine, ohne ein Karat zu verlieren, und behalten Sie Steine im Blick, die Sie gemeinsam mit Partnern besitzen – inklusive Anteil und Kapitaleinlage jedes Partners."
+    },
+    "doc": {
+        "key": "contacts",
+        "title": "Geschäftskontakte, Partner und gemeinsamen Bestand verwalten",
+        "intro": "Führen Sie Kunden, Lieferanten, Makler und Partner an einem Ort, teilen und vereinen Sie Steine, ohne ein Karat zu verlieren, und behalten Sie Steine im Blick, die Sie gemeinsam mit Partnern besitzen – inklusive Anteil und Kapitaleinlage jedes Partners.",
+        "video": "splitMerge",
+        "sections": [
+            {
+                "id": "records",
+                "toc": "Geschäftskontakte",
+                "title": "Alle Geschäftskontakte an einem Ort",
+                "paragraphs": [
+                    "Carat Logic bietet Ihrem Team einen zentralen Ort für alle Geschäftskontakte. Ordnen Sie Datensätze nach Kontaktart und führen Sie die Firmendaten zusammen mit Name und Kontaktdaten Ihres Ansprechpartners. Ergänzen Sie relevante Geschäftsangaben, KYC-Status und kaufmännische Informationen, damit Ihr Team jede Geschäftsbeziehung versteht."
+                ]
+            },
+            {
+                "id": "split",
+                "toc": "Steine teilen",
+                "title": "Jeden Diamanten und Edelstein teilen",
+                "paragraphs": [
+                    "Teilen Sie einen Stein oder eine Partie in beliebig viele Teile – für Diamanten ebenso wie für Edelsteine. Jedes Teil erhält eine eigene Stock-ID, ein eigenes Karatgewicht, eigene Kosten und einen eigenen Verkaufspreis.",
+                    "Jedes Teil wird mit dem Original abgeglichen, sodass nichts verloren geht. Nach der Bestätigung erscheint jedes Teil als eigener Datensatz im Bestand."
+                ],
+                "callout": "Teilen Sie zum Beispiel eine Partie von 12 ct in 5 ct für einen Käufer und 7 ct für einen anderen, jeweils mit eigenem Preis – und die Karat ergeben weiterhin das Original."
+            },
+            {
+                "id": "merge",
+                "toc": "Steine vereinen",
+                "title": "Steine wieder zu einem vereinen",
+                "paragraphs": [
+                    "Das Vereinen funktioniert umgekehrt. Wählen Sie die zusammenzuführenden Steine oder Partien, legen Sie eine neue Stock-ID und den Preis pro Karat fest und prüfen Sie die Finanzübersicht, bevor Sie bestätigen."
+                ]
+            },
+            {
+                "id": "history",
+                "toc": "Verlauf",
+                "title": "Jedes Teilen und Vereinen protokolliert",
+                "paragraphs": [
+                    "Jedes Teilen und Vereinen wird im Verlauf festgehalten – mit Ausgangsstein, neuen Teilen und verbleibenden Karat. So kann Ihr Team jederzeit nachvollziehen, woher ein Stein stammt."
+                ]
+            },
+            {
+                "id": "shared",
+                "toc": "Partnerverwaltung",
+                "title": "Steine verwalten, die Sie mit Partnern teilen",
+                "paragraphs": [
+                    "Die Partnerverwaltung ist für Steine gedacht, die Sie gemeinsam besitzen. Fügen Sie einem Stein Partner hinzu, und seine Gesamtkosten werden automatisch übernommen. Legen Sie dann Anteil und Kapitaleinlage jedes Partners fest – die Aufteilung aktualisiert sich sofort: was Ihre Partner eingebracht haben und was bei Ihnen bleibt.",
+                    "Nach dem Speichern zeigt die Partnerseite des Steins das vollständige Bild: die Gesamtkosten, den Anteil jedes Partners und seine jeweilige Einlage."
+                ]
+            },
+            {
+                "id": "analytics",
+                "toc": "Partneranalysen",
+                "title": "Das Gesamtbild mit Partneranalysen",
+                "paragraphs": [
+                    "Das Dashboard Partneranalysen zeigt Ihren gesamten Partnerbestand, wie viel Kapital Ihr Unternehmen und Ihre Partner eingebracht haben und das Engagement jedes Partners. Außerdem sehen Sie, wo der Wert liegt – nach Sorte, Herkunft und Konzentration."
+                ]
+            },
+            {
+                "id": "locations",
+                "toc": "Lagerorte Partnerbestand",
+                "title": "Wissen, wo Partnerbestand lagert",
+                "paragraphs": [
+                    "Organisieren Sie Lagerorte als Tresore, Partnertresore oder Ausstellungen. Lagerdatensätze zeigen Unternehmen, Standort, Ansprechpartner und Status, damit Ihr Team sieht, wo Bestand lagert und wem er zugeordnet ist. Behalten Sie gemeinsamen Bestand zusammen mit der jeweiligen Partnerbeziehung im Blick."
+                ]
+            },
+            {
+                "id": "exhibitions",
+                "toc": "Messen",
+                "title": "Messen vorbereiten",
+                "paragraphs": [
+                    "Legen Sie Messen mit Name, Status, Ort, Zeitraum, Kategorien und Gesamtbestand an. Passen Sie die Spalten der Messeliste an, damit Ihr Team die benötigten Informationen schneller prüfen kann."
+                ]
+            }
+        ],
+        "faq": [
+            [
+                "Welche Geschäftskontakte kann ich in Carat Logic verwalten?",
+                "Sie können Datensätze für Kunden, Lieferanten, Makler und Partner führen – mit Firmendaten und Angaben zum Ansprechpartner."
+            ],
+            [
+                "Kann ich einen Stein oder eine Partie in mehrere Teile teilen?",
+                "Ja. Teilen Sie jeden Diamanten oder Edelstein in beliebig viele Teile, jeweils mit eigener Stock-ID, eigenem Karatgewicht, eigenen Kosten und eigenem Verkaufspreis. Die Teile werden mit dem Original abgeglichen, damit kein Karat verloren geht."
+            ],
+            [
+                "Kann ich Steine zu einem Datensatz vereinen?",
+                "Ja. Wählen Sie die zusammenzuführenden Steine, legen Sie eine neue Stock-ID und den Preis pro Karat fest und prüfen Sie die Finanzübersicht vor der Bestätigung."
+            ],
+            [
+                "Gibt es einen Verlauf aller Teilungen und Zusammenführungen?",
+                "Ja. Jedes Teilen und Vereinen wird mit Ausgangsstein, neuen Teilen und verbleibenden Karat protokolliert."
+            ],
+            [
+                "Wie geht Carat Logic mit Steinen um, die ich gemeinsam mit Partnern besitze?",
+                "Fügen Sie einem Stein Partner hinzu und legen Sie Anteil und Kapitaleinlage jedes Partners fest. Die Partnerseite des Steins zeigt die Gesamtkosten und den Anteil jedes Partners, das Dashboard Partneranalysen das Engagement jedes Partners über Ihren gesamten Bestand."
+            ]
+        ],
+        "cta": {
+            "title": "Sehen Sie, wie Carat Logic Ihre Geschäftsabläufe unterstützt"
+        }
+    }
+}

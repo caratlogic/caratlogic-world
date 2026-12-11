@@ -1,10 +1,12 @@
 "use client";
 
 import type { CSSProperties } from "react";
-import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { motion, useReducedMotion } from "motion/react";
 import { Reveal, Stagger, itemVariants } from "@/components/landing/motion";
-import { INTEGRATIONS, REQUEST_INTEGRATION_HREF, type Integration } from "@/components/site/integrations";
+import { INTEGRATIONS, REQUEST_INTEGRATION_HREF, useIntegrationText, type Integration } from "@/components/site/integrations";
+import { Link } from "@/i18n/navigation";
+import { MotionLink } from "@/i18n/MotionLink";
 import "./integrations-index.css";
 
 /*
@@ -13,10 +15,8 @@ import "./integrations-index.css";
  * integration hub's node tiles, category chips and two-way icon.
  */
 
-const GROUPS: { id: Integration["group"]; kicker: string; title: string; intro: string }[] = [
-    { id: "marketplace", kicker: "Diamond marketplaces", title: "Share stock where buyers search", intro: "Send stock out to the marketplaces you trade on and bring their updates back into your Carat Logic inventory." },
-    { id: "e-invoicing", kicker: "E-invoicing", title: "Exchange e-invoices with your trading partners", intro: "Send structured e-invoices through national and cross-border networks and receive incoming invoices straight into Carat Logic." },
-];
+/** Integration groups, in page order; copy in integrations.index.groups.<id>. */
+const GROUPS: Integration["group"][] = ["marketplace", "e-invoicing"];
 
 function Arrow({ stroke = "#111827", size = 14, width = 2.4 }: { stroke?: string; size?: number; width?: number }) {
     return (
@@ -38,11 +38,13 @@ function SyncIcon() {
 
 /** Card for one integration: monogram tile ⇄ Carat Logic tile (as in the hub's hover card), name, summary, link. */
 function IntegrationCard({ item }: { item: Integration }) {
+    const it = useIntegrationText();
+    const t = useTranslations("integrations.index");
     return (
         <motion.div variants={itemVariants} style={{ display: "flex" }}>
-            <Link href={item.href} className="cl-card" aria-label={`${item.name} integration`}>
+            <Link href={item.href} className="cl-card" aria-label={t("cardLabel", { name: item.name })}>
                 <span className="cl-card-art">
-                    <span className="cl-chip">{item.category}</span>
+                    <span className="cl-chip">{it.category(item.slug)}</span>
                     <span className="cl-tile cl-mono">{item.mono}</span>
                     <span aria-hidden="true" className="cl-dash" />
                     <span aria-hidden="true" className="cl-sync">
@@ -56,10 +58,10 @@ function IntegrationCard({ item }: { item: Integration }) {
                 </span>
                 <span className="cl-card-body">
                     <span className="cl-card-title">{item.name}</span>
-                    <span className="cl-card-desc">{item.desc}</span>
+                    <span className="cl-card-desc">{it.desc(item.slug)}</span>
                 </span>
                 <span className="cl-card-foot">
-                    <span>View integration</span>
+                    <span>{t("viewIntegration")}</span>
                     <span className="cl-go">
                         <Arrow />
                     </span>
@@ -71,27 +73,29 @@ function IntegrationCard({ item }: { item: Integration }) {
 
 export function IntegrationsIndex() {
     const reduce = useReducedMotion();
+    const t = useTranslations("integrations.index");
+    const tc = useTranslations("common.cta");
     return (
         <div className="pg-intidx" style={{ color: "#111114", background: "#ffffff" }}>
             {/* ============ PAGE HEADER (feature-page style) ============ */}
             <section className="cl-head">
                 <div style={{ maxWidth: 920, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
                     <Reveal>
-                        <span className="cl-kicker">Integrations</span>
+                        <span className="cl-kicker">{t("kicker")}</span>
                     </Reveal>
                     <Reveal delay={0.04}>
-                        <h1 className="cl-h1">Connect Carat Logic with Your Marketplaces and E-Invoicing</h1>
+                        <h1 className="cl-h1">{t("title")}</h1>
                     </Reveal>
                     <Reveal delay={0.08}>
-                        <p className="cl-lead">Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.</p>
+                        <p className="cl-lead">{t("lead")}</p>
                     </Reveal>
                     <Reveal delay={0.16} style={{ marginTop: 8 }}>
-                        <motion.a href="/contact?tab=demo" className="cl-btn cl-btn-green" whileHover={reduce ? undefined : "hover"}>
-                            <span style={{ color: "#ffffff" }}>Book a demo</span>
+                        <MotionLink href="/contact-us?tab=demo" className="cl-btn cl-btn-green" whileHover={reduce ? undefined : "hover"}>
+                            <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
                             <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob">
                                 <Arrow stroke="#245c3e" size={17} width={2.2} />
                             </motion.span>
-                        </motion.a>
+                        </MotionLink>
                     </Reveal>
                 </div>
             </section>
@@ -99,17 +103,17 @@ export function IntegrationsIndex() {
             {/* ============ INTEGRATION GROUPS ============ */}
             <div className="cl-wrap">
                 {GROUPS.map((g) => (
-                    <section key={g.id} className="cl-group" aria-labelledby={`intidx-${g.id}`}>
+                    <section key={g} className="cl-group" aria-labelledby={`intidx-${g}`}>
                         <Reveal className="cl-group-head">
-                            <span className="cl-kicker">{g.kicker}</span>
-                            <h2 id={`intidx-${g.id}`} className="cl-h2">
-                                {g.title}
+                            <span className="cl-kicker">{t(`groups.${g}.kicker`)}</span>
+                            <h2 id={`intidx-${g}`} className="cl-h2">
+                                {t(`groups.${g}.title`)}
                             </h2>
-                            <p className="cl-group-intro">{g.intro}</p>
+                            <p className="cl-group-intro">{t(`groups.${g}.intro`)}</p>
                         </Reveal>
                         {/* one row per group on desktop: the grid gets as many columns as the group has cards */}
-                        <Stagger className="cl-grid" stagger={0.06} style={{ "--cols": INTEGRATIONS.filter((i) => i.group === g.id).length } as CSSProperties}>
-                            {INTEGRATIONS.filter((i) => i.group === g.id).map((item) => (
+                        <Stagger className="cl-grid" stagger={0.06} style={{ "--cols": INTEGRATIONS.filter((i) => i.group === g).length } as CSSProperties}>
+                            {INTEGRATIONS.filter((i) => i.group === g).map((item) => (
                                 <IntegrationCard key={item.slug} item={item} />
                             ))}
                         </Stagger>
@@ -122,24 +126,24 @@ export function IntegrationsIndex() {
                         +
                     </span>
                     <span style={{ display: "flex", flexDirection: "column", gap: 6, flex: 1, minWidth: 220 }}>
-                        <span className="cl-card-title">Need another connection?</span>
-                        <span className="cl-card-desc">Trade on another marketplace or use a different e-invoicing or billing system? Tell us which connections matter to your business.</span>
+                        <span className="cl-card-title">{t("request.title")}</span>
+                        <span className="cl-card-desc">{t("request.desc")}</span>
                     </span>
                     <Link href={REQUEST_INTEGRATION_HREF} className="cl-btn cl-btn-outline">
-                        Request a connection
+                        {t("request.button")}
                         <Arrow stroke="#245c3e" />
                     </Link>
                 </Reveal>
 
                 {/* ============ DEMO CARD (feature-page style) ============ */}
                 <Reveal as="section" className="cl-cta">
-                    <h2 className="cl-cta-title">See how these integrations fit your workflow</h2>
-                    <motion.a href="/contact?tab=demo" className="cl-btn cl-btn-white" whileHover={reduce ? undefined : "hover"}>
-                        <span style={{ color: "#111827" }}>Book a demo</span>
+                    <h2 className="cl-cta-title">{t("ctaTitle")}</h2>
+                    <MotionLink href="/contact-us?tab=demo" className="cl-btn cl-btn-white" whileHover={reduce ? undefined : "hover"}>
+                        <span style={{ color: "#111827" }}>{tc("bookDemo")}</span>
                         <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob cl-btn-knob-green">
                             <Arrow stroke="#ffffff" size={16} />
                         </motion.span>
-                    </motion.a>
+                    </MotionLink>
                 </Reveal>
             </div>
         </div>

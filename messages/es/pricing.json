@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "title": "Precios | Carat Logic",
+        "description": "Compare los paquetes de Carat Logic para empresas de diamantes y gemas: Standard (€150), Premium (€200) y Enterprise (€250) al mes, con KYC opcional (€50), módulos de inventario, claves API y usuarios adicionales."
+    },
+    "title": "Precios claros para empresas de diamantes y gemas",
+    "choose": "Elija su paquete",
+    "perMonth": "/ mes",
+    "plans": [
+        {
+            "name": "Paquete Standard",
+            "desc": "Para un solo usuario que gestiona un módulo de inventario.",
+            "features": ["1 módulo de inventario a elegir", "1 usuario activo", "2 imágenes y 1 vídeo por piedra (hasta 50 MB)", "1 clave API gratuita", "Las 17 funciones de la plataforma", "Roles y permisos personalizados", "Piedras y documentos ilimitados"]
+        },
+        {
+            "name": "Paquete Premium",
+            "desc": "Para equipos que necesitan más usuarios en un módulo de inventario.",
+            "features": ["1 módulo de inventario a elegir", "Hasta 3 usuarios activos", "5 imágenes y 2 vídeos por piedra (hasta 50 MB cada uno)", "1 clave API gratuita", "Las 17 funciones de la plataforma", "Roles y permisos personalizados", "Piedras y documentos ilimitados"]
+        },
+        {
+            "name": "Paquete Enterprise",
+            "desc": "Para equipos más grandes que necesitan el máximo de usuarios y contenido multimedia por piedra.",
+            "features": ["1 módulo de inventario a elegir", "Hasta 5 usuarios activos", "10 imágenes y 5 vídeos por piedra (hasta 100 MB cada uno)", "1 clave API gratuita", "Las 17 funciones de la plataforma", "Roles y permisos personalizados", "Piedras y documentos ilimitados"]
+        }
+    ],
+    "addons": {
+        "title": "Complementos para cualquier paquete",
+        "modulesLabel": "Módulos de inventario disponibles",
+        "modules": ["Inventario de gemas", "Inventario de diamantes naturales", "Inventario de diamantes cultivados en laboratorio"],
+        "items": [
+            { "name": "Módulo de inventario adicional", "desc": "Todos los paquetes incluyen un módulo de inventario. Añada cualquiera de los demás módulos por €50 por módulo al mes." },
+            { "name": "Clave API adicional", "desc": "Todos los paquetes incluyen 1 clave API gratuita. Cada clave API adicional cuesta €25 por clave al mes." },
+            { "name": "Usuario adicional", "desc": "¿Necesita más usuarios de los que incluye su paquete? Cada usuario activo adicional cuesta €25 por usuario al mes." },
+            { "name": "Aplicación KYC", "desc": "El KYC de clientes y proveedores es un complemento independiente con un único plan para todos los paquetes: €50 al mes por formularios de alta, recopilación de documentos, revisiones, aprobaciones y renovaciones." }
+        ]
+    },
+    "priceNote": "Los precios de los paquetes y complementos de pago se indican al mes y en euros.",
+    "trusted": "Con la confianza de empresas de diamantes y gemas de todo el mundo",
+    "compare": {
+        "title": "Compare los paquetes de Carat Logic",
+        "caption": "Comparativa de paquetes de Carat Logic",
+        "feature": "Función",
+        "included": "Incluido",
+        "plans": ["Standard", "Premium", "Enterprise"],
+        "rows": [
+            { "label": "Precio mensual", "cells": ["€150", "€200", "€250"] },
+            { "label": "Módulos de inventario incluidos", "cells": ["1 a elegir", "1 a elegir", "1 a elegir"], "short": ["1 a elegir", "1 a elegir", "1 a elegir"] },
+            { "label": "Usuarios activos", "cells": ["1", "Hasta 3", "Hasta 5"] },
+            { "label": "Imágenes por piedra", "cells": ["2", "5", "10"] },
+            { "label": "Vídeos por piedra", "cells": ["1", "2", "5"] },
+            { "label": "Tamaño máx. de vídeo", "cells": ["50 MB", "50 MB", "100 MB"] },
+            { "label": "Claves API incluidas", "cells": ["1 gratuita", "1 gratuita", "1 gratuita"] },
+            { "label": "Clave API adicional", "cells": ["+€25 / mes", "+€25 / mes", "+€25 / mes"], "short": ["+€25 / mes", "+€25 / mes", "+€25 / mes"] },
+            { "label": "Usuario adicional", "cells": ["+€25 / mes", "+€25 / mes", "+€25 / mes"], "short": ["+€25 / mes", "+€25 / mes", "+€25 / mes"] },
+            { "label": "Funciones de la plataforma", "cells": ["Las 17 funciones", "Las 17 funciones", "Las 17 funciones"], "short": ["Las 17", "Las 17", "Las 17"] },
+            { "label": "KYC de clientes y proveedores", "cells": ["+€50 / mes", "+€50 / mes", "+€50 / mes"] },
+            { "label": "Roles y permisos personalizados", "cells": [], "included": true },
+            { "label": "Piedras y documentos", "cells": ["Ilimitados", "Ilimitados", "Ilimitados"] }
+        ]
+    },
+    "faq": {
+        "title": "Preguntas frecuentes",
+        "lead": "Preguntas sobre la prueba, los paquetes y lo que incluye cada uno.",
+        "items": [
+            ["¿Cómo accedo a la prueba de €0?", "Reserve primero una demo gratuita. Después de la demostración, el equipo de Carat Logic puede ayudarle a obtener acceso a la prueba."],
+            ["¿Qué incluyen todos los paquetes?", "Todos los paquetes incluyen un módulo de inventario a elegir (gemas, diamantes naturales o diamantes cultivados en laboratorio), además de las 17 funciones de la plataforma, 1 clave API gratuita, roles y permisos personalizados, y piedras y documentos ilimitados."],
+            ["¿Cómo se calcula el precio del paquete?", "Cada precio es la cuota del paquete más €50 por un módulo de inventario: Standard cuesta €100 + €50 = €150, Premium €150 + €50 = €200 y Enterprise €200 + €50 = €250 al mes."],
+            ["¿Puedo añadir KYC, más módulos de inventario, claves API o usuarios?", "Sí. En cualquier paquete, la aplicación KYC cuesta €50 al mes, cada módulo de inventario adicional €50 al mes, cada clave API adicional €25 al mes y cada usuario adicional €25 al mes. El KYC tiene un único plan, por lo que el precio es el mismo sea cual sea el paquete que elija."],
+            ["¿Están limitados por paquete las piedras, los documentos o el contenido multimedia?", "Las piedras y los documentos son ilimitados en todos los paquetes. El contenido multimedia por piedra depende del paquete: Standard permite 2 imágenes y 1 vídeo, Premium 5 imágenes y 2 vídeos, y Enterprise 10 imágenes y 5 vídeos. Cada vídeo puede tener hasta 50 MB en Standard y Premium, y hasta 100 MB en Enterprise."],
+            ["¿Qué paquete debo elegir?", "Elija Standard si es un solo usuario. Elija Premium si necesita hasta 3 usuarios o más contenido multimedia por piedra. Elija Enterprise si necesita hasta 5 usuarios y el máximo de contenido multimedia por piedra. Las 17 funciones de la plataforma están incluidas en todos los paquetes. Añada KYC, módulos de inventario, claves API o usuarios adicionales a cualquier paquete."]
+        ]
+    },
+    "closing": {
+        "title": "Vea Carat Logic en una demo",
+        "lead": "Reserve una demo gratuita para explorar la plataforma y encontrar el paquete que mejor se adapta a su equipo.",
+        "button": "Reservar una demo gratuita"
+    }
+}

@@ -1,0 +1,83 @@
+/* Product Walkthrough — desktop + mobile (ProductWalkthroughPage / ProductWalkthroughPageMobile .dc.html) */
+.pg-walk,
+.pg-walk-m {
+    font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+}
+.pg-walk a,
+.pg-walk-m a {
+    color: #111114;
+    text-decoration: none;
+}
+.pg-walk [id],
+.pg-walk-m [id] {
+    /* keep anchored chapters clear of the fixed site header */
+    scroll-margin-top: 112px;
+}
+.pg-walk-m [id] {
+    scroll-margin-top: 72px;
+}
+
+/* chapter cards (desktop) */
+.pg-walk .cl-chap {
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+@media (hover: hover) {
+    .pg-walk .cl-chap:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 24px 48px rgba(16, 24, 20, 0.1);
+        border-color: #d5dcd8;
+    }
+}
+.pg-walk .cl-chap:active {
+    transform: translateY(-1px) scale(0.99);
+}
+
+/* "Explore …" text links */
+.pg-walk .cl-tl,
+.pg-walk-m .cl-tl {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: #245c3e;
+    border-bottom: 1px solid rgba(36, 92, 62, 0.4);
+    padding-bottom: 3px;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+.pg-walk .cl-tl {
+    font-size: 16px;
+}
+.pg-walk-m .cl-tl {
+    font-size: 15px;
+}
+.pg-walk .cl-tl .cl-arr {
+    transition: transform 0.2s ease;
+}
+@media (hover: hover) {
+    .pg-walk .cl-tl:hover {
+        color: #163d29;
+        border-color: #163d29;
+    }
+    .pg-walk .cl-tl:hover .cl-arr {
+        transform: translateX(3px);
+    }
+}
+
+.pg-walk .cl-btn:focus-visible,
+.pg-walk .cl-chap:focus-visible,
+.pg-walk .cl-tl:focus-visible,
+.pg-walk-m a:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pg-walk .cl-chap,
+    .pg-walk .cl-tl .cl-arr {
+        transition: none;
+    }
+    .pg-walk .cl-chap:hover,
+    .pg-walk .cl-chap:active {
+        transform: none;
+    }
+}

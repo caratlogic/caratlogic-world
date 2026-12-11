@@ -1,0 +1,78 @@
+{
+    "meta": {
+        "title": "Prijzen | Carat Logic",
+        "description": "Vergelijk de pakketten van Carat Logic voor diamant- en edelsteenbedrijven: Standard (€150), Premium (€200) en Enterprise (€250) per maand, met optioneel KYC (€50), voorraadmodules, API-sleutels en extra gebruikers."
+    },
+    "title": "Heldere prijzen voor diamant- en edelsteenbedrijven",
+    "choose": "Kies uw pakket",
+    "perMonth": "/ maand",
+    "plans": [
+        {
+            "name": "Standard-pakket",
+            "desc": "Voor één gebruiker die één voorraadmodule beheert.",
+            "features": ["1 voorraadmodule naar keuze", "1 actieve gebruiker", "2 afbeeldingen en 1 video per steen (tot 50 MB)", "1 gratis API-sleutel", "Alle 17 platformfuncties", "Eigen rollen en rechten", "Onbeperkt stenen en documenten"]
+        },
+        {
+            "name": "Premium-pakket",
+            "desc": "Voor teams die meer gebruikers nodig hebben op één voorraadmodule.",
+            "features": ["1 voorraadmodule naar keuze", "Tot 3 actieve gebruikers", "5 afbeeldingen en 2 video's per steen (elk tot 50 MB)", "1 gratis API-sleutel", "Alle 17 platformfuncties", "Eigen rollen en rechten", "Onbeperkt stenen en documenten"]
+        },
+        {
+            "name": "Enterprise-pakket",
+            "desc": "Voor grotere teams die de meeste gebruikers en media per steen nodig hebben.",
+            "features": ["1 voorraadmodule naar keuze", "Tot 5 actieve gebruikers", "10 afbeeldingen en 5 video's per steen (elk tot 100 MB)", "1 gratis API-sleutel", "Alle 17 platformfuncties", "Eigen rollen en rechten", "Onbeperkt stenen en documenten"]
+        }
+    ],
+    "addons": {
+        "title": "Uitbreidingen voor elk pakket",
+        "modulesLabel": "Beschikbare voorraadmodules",
+        "modules": ["Edelsteenvoorraad", "Voorraad natuurlijke diamanten", "Voorraad labgekweekte diamanten"],
+        "items": [
+            { "name": "Extra voorraadmodule", "desc": "Elk pakket bevat één voorraadmodule. Voeg een van de andere modules toe voor €50 per module, per maand." },
+            { "name": "Extra API-sleutel", "desc": "Elk pakket bevat 1 gratis API-sleutel. Elke extra API-sleutel kost €25 per sleutel, per maand." },
+            { "name": "Extra gebruiker", "desc": "Meer mensen nodig dan uw pakket bevat? Elke extra actieve gebruiker kost €25 per gebruiker, per maand." },
+            { "name": "KYC-applicatie", "desc": "KYC voor klanten en leveranciers is een aparte uitbreiding met één abonnement voor elk pakket: €50 per maand voor onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen." }
+        ]
+    },
+    "priceNote": "Prijzen van betaalde pakketten en uitbreidingen worden per maand in euro getoond.",
+    "trusted": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd",
+    "compare": {
+        "title": "Vergelijk de pakketten van Carat Logic",
+        "caption": "Vergelijking van de pakketten van Carat Logic",
+        "feature": "Functie",
+        "included": "Inbegrepen",
+        "plans": ["Standard", "Premium", "Enterprise"],
+        "rows": [
+            { "label": "Maandprijs", "cells": ["€150", "€200", "€250"] },
+            { "label": "Inbegrepen voorraadmodules", "cells": ["1 naar keuze", "1 naar keuze", "1 naar keuze"], "short": ["1 naar keuze", "1 naar keuze", "1 naar keuze"] },
+            { "label": "Actieve gebruikers", "cells": ["1", "Tot 3", "Tot 5"] },
+            { "label": "Afbeeldingen per steen", "cells": ["2", "5", "10"] },
+            { "label": "Video's per steen", "cells": ["1", "2", "5"] },
+            { "label": "Max. videogrootte", "cells": ["50 MB", "50 MB", "100 MB"] },
+            { "label": "Inbegrepen API-sleutels", "cells": ["1 gratis", "1 gratis", "1 gratis"] },
+            { "label": "Extra API-sleutel", "cells": ["+€25 / maand", "+€25 / maand", "+€25 / maand"], "short": ["+€25 / mnd", "+€25 / mnd", "+€25 / mnd"] },
+            { "label": "Extra gebruiker", "cells": ["+€25 / maand", "+€25 / maand", "+€25 / maand"], "short": ["+€25 / mnd", "+€25 / mnd", "+€25 / mnd"] },
+            { "label": "Platformfuncties", "cells": ["Alle 17 functies", "Alle 17 functies", "Alle 17 functies"], "short": ["Alle 17", "Alle 17", "Alle 17"] },
+            { "label": "KYC voor klanten en leveranciers", "cells": ["+€50 / maand", "+€50 / maand", "+€50 / maand"] },
+            { "label": "Eigen rollen en rechten", "cells": [], "included": true },
+            { "label": "Stenen en documenten", "cells": ["Onbeperkt", "Onbeperkt", "Onbeperkt"] }
+        ]
+    },
+    "faq": {
+        "title": "Veelgestelde vragen",
+        "lead": "Vragen over de proefperiode, de pakketten en wat elk pakket bevat.",
+        "items": [
+            ["Hoe krijg ik toegang tot de proefperiode van €0?", "Plan eerst een gratis demo. Na de rondleiding kan het team van Carat Logic u helpen toegang tot de proefperiode te regelen."],
+            ["Wat zit er in elk pakket?", "Elk pakket bevat één voorraadmodule naar keuze (edelstenen, natuurlijke diamanten of labgekweekte diamanten), plus alle 17 platformfuncties, 1 gratis API-sleutel, eigen rollen en rechten, en onbeperkt stenen en documenten."],
+            ["Hoe wordt de pakketprijs berekend?", "Elke prijs bestaat uit de pakketprijs plus €50 voor één voorraadmodule: Standard is €100 + €50 = €150, Premium is €150 + €50 = €200 en Enterprise is €200 + €50 = €250 per maand."],
+            ["Kan ik KYC, meer voorraadmodules, API-sleutels of gebruikers toevoegen?", "Ja. Bij elk pakket kost de KYC-applicatie €50 per maand, elke extra voorraadmodule €50 per maand, elke extra API-sleutel €25 per maand en elke extra gebruiker €25 per maand. KYC heeft één abonnement, dus de prijs is dezelfde, welk pakket u ook kiest."],
+            ["Zijn stenen, documenten of media beperkt per pakket?", "Stenen en documenten zijn onbeperkt in elk pakket. Het aantal media per steen hangt af van het pakket: Standard biedt 2 afbeeldingen en 1 video, Premium 5 afbeeldingen en 2 video's, en Enterprise 10 afbeeldingen en 5 video's. Video's mogen elk tot 50 MB groot zijn bij Standard en Premium, en tot 100 MB bij Enterprise."],
+            ["Welk pakket moet ik kiezen?", "Kies Standard voor één gebruiker. Kies Premium als u tot 3 gebruikers of meer media per steen nodig hebt. Kies Enterprise als u tot 5 gebruikers en de meeste media per steen nodig hebt. Alle 17 platformfuncties zijn in elk pakket inbegrepen. Voeg KYC, extra voorraadmodules, API-sleutels of gebruikers toe aan elk pakket."]
+        ]
+    },
+    "closing": {
+        "title": "Bekijk Carat Logic in een demo",
+        "lead": "Plan een gratis demo om het platform te verkennen en het pakket te vinden dat bij uw team past.",
+        "button": "Plan een gratis demo"
+    }
+}

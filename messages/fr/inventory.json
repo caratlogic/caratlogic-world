@@ -1,0 +1,238 @@
+{
+    "meta": {
+        "title": "Logiciel d’inventaire de diamants et de pierres précieuses | Carat Logic",
+        "description": "Gérez votre stock de diamants et de pierres précieuses, vos mémos et vos commandes au même endroit."
+    },
+    "hero": {
+        "title": "Logiciel d’inventaire de diamants",
+        "titleMuted": "et de pierres précieuses",
+        "lead": "Gérez votre stock de diamants et de pierres précieuses, vos mémos et vos commandes <dark>au même endroit.</dark>",
+        "audienceLabel": "Conçu pour",
+        "audience": [
+            "Diamantaires",
+            "Grossistes en pierres",
+            "Fabricants"
+        ]
+    },
+    "phone": {
+        "title": "Inventaire de diamants",
+        "summary": "309 pierres · 5,669.08 ct",
+        "search": "ID de stock, forme, carat…",
+        "filters": [
+            "Tous",
+            "Naturels",
+            "Laboratoire",
+            "En mémo"
+        ],
+        "stones": [
+            {
+                "name": "Rond · 1.02 ct",
+                "status": "En stock"
+            },
+            {
+                "name": "Ovale · 1.50 ct",
+                "status": "En mémo"
+            },
+            {
+                "name": "Émeraude · 2.01 ct",
+                "status": "En stock"
+            },
+            {
+                "name": "Poire · 0.90 ct",
+                "status": "Réservé"
+            },
+            {
+                "name": "Coussin · 1.21 ct",
+                "status": "Vendu"
+            }
+        ],
+        "stockByType": "Stock par type",
+        "diamonds": "Diamants",
+        "gems": "Pierres",
+        "memoReturned": "Mémo retourné",
+        "backToStock": "Remis en stock"
+    },
+    "overview": {
+        "kicker": "Carat Logic Inventory",
+        "title": "Gardez la maîtrise de chaque pierre, vente et paiement",
+        "lead": "Gérez votre inventaire de diamants et de pierres précieuses, suivez vos mémos et accompagnez vos ventes jusqu’à la facture et au paiement, dans un seul espace de travail.",
+        "cards": [
+            {
+                "title": "Trouvez plus vite la bonne pierre",
+                "desc": "Recherchez dans votre stock de diamants et de pierres par caractéristiques, certificat, prix et disponibilité."
+            },
+            {
+                "title": "Des ventes et des mémos fluides",
+                "desc": "Passez du devis au mémo ou à la facture, puis enregistrez retours et paiements."
+            },
+            {
+                "title": "Partagez votre stock avec vos acheteurs",
+                "desc": "Partagez des liens de pierres à vos couleurs, sans dévoiler vos coûts internes ni vos fournisseurs."
+            },
+            {
+                "title": "Stock et encours, en un coup d’œil",
+                "desc": "Consultez la valeur du stock, l’exposition en mémo et les créances en cours dans une seule vue."
+            },
+            {
+                "title": "Contrôlez l’accès de votre équipe",
+                "desc": "Définissez les rôles et décidez qui peut consulter ou modifier les données d’inventaire."
+            }
+        ]
+    },
+    "blocks": {
+        "diamond": {
+            "tag": "Inventaire de diamants",
+            "title": "Trouvez et gérez votre stock de diamants en toute confiance",
+            "intro": "Réunissez les fiches de diamants naturels et de laboratoire, leurs certificats, prix et disponibilités, pour que votre équipe trouve plus vite la bonne pierre.",
+            "bullets": [
+                {
+                    "title": "Recherche par caractéristiques",
+                    "desc": "Enregistrez les caractéristiques clés de chaque diamant et retrouvez facilement le stock adapté."
+                },
+                {
+                    "title": "Certificats joints à chaque pierre",
+                    "desc": "Conservez les données du rapport et les médias avec la fiche du diamant."
+                },
+                {
+                    "title": "Ajout de stock en masse",
+                    "desc": "Importez vos fiches de diamants dans l’inventaire grâce aux outils CSV."
+                }
+            ]
+        },
+        "gem": {
+            "tag": "Inventaire de pierres précieuses",
+            "title": "Organisez pierres précieuses, lots et parures",
+            "intro": "Gérez vos pierres de couleur avec des fiches adaptées à leur variété, origine, traitement et dimensions.",
+            "bullets": [
+                {
+                    "title": "Caractéristiques des pierres",
+                    "desc": "Réunissez les caractéristiques importantes, les prix et la disponibilité de chaque pierre."
+                },
+                {
+                    "title": "Rapports et médias joints",
+                    "desc": "Ajoutez informations de certificat, photos et vidéos aux fiches de vos pierres."
+                },
+                {
+                    "title": "Compositions assorties",
+                    "desc": "Regroupez des pierres en ensembles ou parures et visualisez leurs données combinées."
+                }
+            ]
+        },
+        "control": {
+            "tag": "Contrôle des stocks",
+            "title": "Sachez où se trouve votre stock",
+            "intro": "Suivez votre stock entre entrepôts et succursales, et alignez les comptages physiques sur vos données d’inventaire.",
+            "bullets": [
+                {
+                    "title": "Emplacements de stock",
+                    "desc": "Voyez où chaque article est conservé dans votre entreprise."
+                },
+                {
+                    "title": "Inventaire physique",
+                    "desc": "Scannez codes-barres ou RFID pour comparer le stock physique aux données du système."
+                },
+                {
+                    "title": "Stock de production",
+                    "desc": "Transférez les pierres terminées de la production (du brut au poli) vers l’inventaire actif."
+                }
+            ]
+        }
+    },
+    "visuals": {
+        "certificate": "Certificat",
+        "certificateValue": "Joint à la pierre",
+        "csvImport": "Import CSV",
+        "csvImportValue": "Fiches diamants ajoutées",
+        "matchedLayout": "Composition assortie",
+        "matchedLayoutValue": "Paire de boucles d’oreilles",
+        "reportMedia": "Rapport et médias",
+        "reportMediaValue": "Photos · vidéo",
+        "production": "Production terminée",
+        "productionValue": "Transféré en inventaire"
+    },
+    "memo": {
+        "tag": "Gestion des mémos",
+        "title": "Confié en mémo, reçu en mémo, réservé",
+        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. Carat Logic suit les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, depuis leur sortie jusqu’à leur retour ou leur vente.",
+        "cards": [
+            {
+                "tag": "Mémo sortant",
+                "title": "Confiez des pierres en mémo",
+                "desc": "Choisissez le client, fixez la date de retour et une éventuelle remise, puis ajoutez des pierres, y compris une partie d’un lot au prix par carat. Vous voyez quelles pierres sont déjà en mémo, et chaque article reste marqué comme non retourné jusqu’à son retour."
+            },
+            {
+                "tag": "Retour de mémo",
+                "title": "Retour total ou partiel d’un mémo",
+                "desc": "Réintégrez un mémo entier dans l’inventaire, ou indiquez les carats et pièces qui reviennent : le mémo garde la trace de ce qui est encore dehors. Chaque retour est consigné, et les pierres acceptées peuvent être converties en facture en un clic."
+            },
+            {
+                "tag": "Mémo entrant",
+                "title": "Recevez des pierres en mémo",
+                "desc": "Enregistrez les pierres qu’un fournisseur vous confie en mémo, avec la date de retour, les conditions de paiement et les fichiers joints. La page du mémo réunit le total, l’échéance et vos documents, et la marchandise retourne au fournisseur de la même manière."
+            },
+            {
+                "tag": "Réservation",
+                "title": "Réservez des pierres pour un client",
+                "desc": "La réservation bloque des pierres précieuses et des diamants pour un client sans les déplacer. Définissez sa durée : les pierres réservées sont prêtes à être converties en vente dès que le client se décide."
+            }
+        ]
+    },
+    "invoicing": {
+        "tag": "Facturation et transactions",
+        "title": "Transformez les pierres acceptées en factures",
+        "text": "Factures, devis, factures pro forma, notes de crédit et notes de débit sont liés aux mêmes fiches de stock.",
+        "textMore": "Découvrez le fonctionnement de la facturation, de l’ajout d’articles en mémo au suivi des paiements.",
+        "cta": "Voir facturation et transactions",
+        "docs": [
+            "Facture",
+            "Devis",
+            "Facture pro forma",
+            "Note de crédit",
+            "Note de débit",
+            "Paiement"
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Questions fréquentes",
+        "lead": "Réponses sur Carat Logic Inventory, le stock qu’il gère et la façon dont il s’intègre à vos processus.",
+        "items": [
+            [
+                "Qu’est-ce que Carat Logic Inventory ?",
+                "Carat Logic Inventory est un logiciel de gestion des stocks et des opérations pour les entreprises du diamant et des pierres précieuses. Il relie les fiches de pierres au contrôle des stocks, aux mémos, aux commandes, aux factures et aux inventaires physiques."
+            ],
+            [
+                "Quels types de stock Carat Logic peut-il gérer ?",
+                "Il gère les diamants naturels et de laboratoire, les pierres de couleur, les pierres non montées, les lots, les paires, les parures assorties et les compositions."
+            ],
+            [
+                "Puis-je suivre les diamants et pierres précieuses confiés en mémo ?",
+                "Oui. Suivez les mémos sortants confiés à vos clients et les mémos entrants reçus de vos fournisseurs, avec échéances, retours et pierres acceptées pour la vente."
+            ],
+            [
+                "Mon équipe peut-elle gérer le stock sur plusieurs sites ?",
+                "Oui. Carat Logic permet de suivre le stock entre entrepôts et succursales, avec le détail des emplacements et l’historique des transferts."
+            ],
+            [
+                "Puis-je contrôler l’inventaire physique avec des scanners code-barres ou RFID ?",
+                "Oui. Le comptage d’inventaire (Inventory Tally) permet à votre équipe de scanner le stock et de comparer les comptages physiques aux données du système, pour repérer les articles concordants, en attente ou en écart."
+            ],
+            [
+                "Carat Logic peut-il suivre la production du brut au poli ?",
+                "Oui. Son module de fabrication suit les lots de diamants et de pierres précieuses bruts à travers les étapes de production. Les pierres terminées peuvent ensuite être ajoutées à l’inventaire actif."
+            ],
+            [
+                "Puis-je gérer devis, factures et paiements ?",
+                "Oui. Créez des devis et transférez les sélections acceptées dans un mémo ou une facture. Carat Logic prend aussi en charge les factures pro forma, les notes de crédit, l’enregistrement des paiements et leur imputation aux factures."
+            ],
+            [
+                "Puis-je partager les détails d’une pierre avec un acheteur sans montrer mes coûts internes ?",
+                "Oui. Créez des liens produit à vos couleurs avec une sélection de caractéristiques, certificats et médias. Les liens peuvent être protégés par mot de passe, et la vue client peut exclure les coûts internes et les informations fournisseurs."
+            ],
+            [
+                "Carat Logic Inventory est-il identique à Carat Logic KYC ?",
+                "Non. Carat Logic Inventory gère le stock et les processus de négoce. Carat Logic KYC est un produit distinct dédié à l’entrée en relation avec les clients et fournisseurs."
+            ]
+        ]
+    }
+}

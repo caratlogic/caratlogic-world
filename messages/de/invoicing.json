@@ -1,0 +1,176 @@
+{
+    "meta": {
+        "title": "Software für Rechnungen und Transaktionen | Carat Logic",
+        "description": "Erstellen Sie Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen. Carat Logic berechnet Summen laufend, verknüpft jedes Dokument mit seiner Rechnung und zeigt, was bezahlt und was noch offen ist."
+    },
+    "doc": {
+        "key": "invoicing",
+        "title": "Software für Rechnungen und Transaktionen im Diamanten- und Edelsteinhandel",
+        "intro": "Erstellen Sie Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen. Carat Logic berechnet Summen laufend, verknüpft jedes Dokument mit seiner Rechnung und zeigt, was bezahlt und was noch offen ist.",
+        "video": "invoicing",
+        "sections": [
+            {
+                "id": "invoices",
+                "toc": "Rechnungen erstellen",
+                "title": "Rechnungen ohne Tabellenkalkulation erstellen",
+                "paragraphs": [
+                    "Beginnen Sie eine neue Rechnung und wählen Sie den Kunden – oder legen Sie direkt in derselben Ansicht einen neuen an. Legen Sie Rechnungswährung und Wechselkurs fest, damit Verkäufe in anderen Währungen zum vereinbarten Kurs abgerechnet werden.",
+                    "Rechnungen stehen in einer gemeinsamen Transaktionsliste mit Angeboten, Proformarechnungen, Gutschriften und Lastschriften, sodass Ihr Team jeden Verkaufsbeleg an einem Ort findet."
+                ]
+            },
+            {
+                "id": "items",
+                "toc": "Steine flexibel hinzufügen",
+                "title": "Steine so zur Rechnung hinzufügen, wie es Ihnen passt",
+                "paragraphs": [
+                    "Fügen Sie Positionen hinzu, indem Sie eine Bestandsliste hochladen, Steine übernehmen, die bereits in Memo sind, oder Barcodes scannen. Diamanten, Edelsteine und andere Produkte können auf derselben Rechnung stehen."
+                ],
+                "callout": "Genehmigt ein Käufer zum Beispiel Steine, die er in Memo hatte, übernehmen Sie diese Memo-Positionen direkt in die Rechnung, statt jeden Stein erneut einzugeben."
+            },
+            {
+                "id": "parcels",
+                "toc": "Teil einer Partie verkaufen",
+                "title": "Einen Teil einer Partie verkaufen",
+                "paragraphs": [
+                    "Nimmt ein Käufer nur einen Teil einer Partie, geben Sie den verkauften Anteil ein – Carat Logic berechnet den Preis für Sie."
+                ]
+            },
+            {
+                "id": "totals",
+                "toc": "Summen, Steuern und Rabatte",
+                "title": "Summen in Echtzeit berechnet",
+                "paragraphs": [
+                    "Fügen Sie Steuern und Rabatte hinzu, und die Rechnungsübersicht aktualisiert sich laufend. Zwischensumme, Rabatt, Steuer und Gesamtbetrag werden für Sie berechnet – ohne Rechnen von Hand und ohne Rechenfehler."
+                ]
+            },
+            {
+                "id": "review",
+                "toc": "Prüfen und bestätigen",
+                "title": "Erst prüfen, dann bestätigen",
+                "paragraphs": [
+                    "Bevor die Rechnung erstellt wird, prüfen Sie alles auf einer Seite: Kunde, Positionen, Summen und die Bankverbindung, die auf der Rechnung erscheint. Bearbeiten Sie jeden Abschnitt direkt aus der Prüfansicht und bestätigen Sie dann."
+                ]
+            },
+            {
+                "id": "track",
+                "toc": "Jede Rechnung verfolgen",
+                "title": "Jede Rechnung im Blick",
+                "paragraphs": [
+                    "Öffnen Sie eine Rechnung, um offenen Betrag und Status, Kunde, Positionen und die erfassten Zahlungen zu sehen."
+                ]
+            },
+            {
+                "id": "pdf",
+                "toc": "PDFs im eigenen Branding",
+                "title": "Ein professionelles PDF in Ihrem Branding senden",
+                "paragraphs": [
+                    "Laden Sie die Rechnung als PDF mit Firmenname, Adresse, Logo und Steuerangaben herunter – bereit zum Versand an den Kunden. Kunden können Rechnungen außerdem über einen Online-Link ansehen und herunterladen."
+                ]
+            },
+            {
+                "id": "transactions",
+                "toc": "Angebote, Proforma, Gutschriften, Lastschriften",
+                "title": "Vor und nach der Rechnung – alles an einem Ort",
+                "paragraphs": [
+                    "Angebote und Proformarechnungen kommen vor dem Verkauf, Gutschriften und Lastschriften danach. Alle stehen in derselben Transaktionsliste und bleiben mit der zugehörigen Rechnung verknüpft."
+                ],
+                "video": "transactions"
+            },
+            {
+                "id": "quotations",
+                "title": "Angebote vor dem Verkauf senden",
+                "paragraphs": [
+                    "Erstellen Sie ein Angebot mit den vorgeschlagenen Steinen und ihren Preisen und senden Sie es per E-Mail an den Kunden. Nimmt der Kunde an, wandeln Sie es ohne erneute Eingabe in ein Memo oder eine Rechnung um."
+                ]
+            },
+            {
+                "id": "proforma",
+                "title": "Das Geschäft mit einer Proformarechnung bestätigen",
+                "paragraphs": [
+                    "Sobald der Kunde zustimmt, senden Sie eine Proformarechnung als vorläufige Rechnung. Fügen Sie Positionen, Ihre Bankverbindung und eine PDF-Vorlage hinzu. Kommt der Verkauf zustande, wandeln Sie die Proformarechnung in die endgültige Rechnung um."
+                ]
+            },
+            {
+                "id": "credit",
+                "title": "Zurückgegebene Steine per Gutschrift erstatten",
+                "paragraphs": [
+                    "Gibt ein Kunde einen Stein zurück, erstellen Sie eine Gutschrift zur ursprünglichen Rechnung. Wählen Sie die gutzuschreibenden Positionen und Mengen – die Beträge werden für Sie neu berechnet. Prüfen, erstellen und als PDF teilen."
+                ]
+            },
+            {
+                "id": "debit",
+                "title": "Maklerprovisionen per Lastschrift abrechnen",
+                "paragraphs": [
+                    "Vermittelt Ihnen ein Makler ein Geschäft, erstellen Sie eine Lastschrift für seine Provision. Wählen Sie die Rechnung, und der verknüpfte Makler wird übernommen; legen Sie den Provisionssatz fest, und der Betrag wird berechnet.",
+                    "Jede Provision bleibt mit der Rechnung verknüpft, für die sie verdient wurde – so kann Ihr Team nachvollziehen, was an welchen Makler gezahlt wurde und warum."
+                ]
+            },
+            {
+                "id": "payments",
+                "toc": "Zahlungen und Zuordnung",
+                "title": "Zahlungen erfassen und Rechnungen zuordnen",
+                "paragraphs": [
+                    "Erfassen Sie eingehende Kundenzahlungen und ausgehende Lieferantenzahlungen – per Überweisung, bar, Karte, Scheck oder mit anderen Zahlungsarten. Deckt eine Kundenzahlung mehrere Rechnungen ab, verteilen Sie sie auf die betreffenden offenen Beträge.",
+                    "Erstellen Sie Zahlungsquittungen in Ihrem Branding und halten Sie die Zuordnung mit den beglichenen Rechnungen verknüpft. So sehen Vertrieb und Buchhaltung klarer, was bezahlt ist und was noch offen ist."
+                ]
+            },
+            {
+                "id": "wallets",
+                "toc": "Kundenguthaben",
+                "title": "Kundenanzahlungen und Guthaben verwalten",
+                "paragraphs": [
+                    "Kundenguthaben (Wallets) bündeln Anzahlungen, Gutschriften und Erstattungen zu einem Kundenkonto. Verrechnen Sie verfügbares Guthaben mit Rechnungen und prüfen Sie den Soll- und Haben-Verlauf, um nachzuvollziehen, wie sich das Guthaben verändert hat."
+                ],
+                "callout": "So kann etwa eine Kundenanzahlung erfasst werden, bevor ein Auftrag abgeschlossen ist, und bei Abschluss des Verkaufs mit der Rechnung verrechnet werden."
+            },
+            {
+                "id": "purchases",
+                "toc": "Einkaufsverwaltung",
+                "title": "Einkäufe mit dem Wareneingang verbinden",
+                "paragraphs": [
+                    "Erstellen Sie Bestellungen für Diamanten, Edelsteine oder Rohsteinpartien. Beim Wareneingang legen Sie die Bestandsdatensätze direkt aus der Bestellung an, statt die Bestandsdaten erneut einzugeben.",
+                    "Berücksichtigen Sie Einstandskosten wie Zoll, Fracht und Versicherung im Einkaufspreis. So erhält Ihr Unternehmen eine vollständigere Kostenbasis für die erworbene Ware."
+                ]
+            },
+            {
+                "id": "expenses",
+                "toc": "Kostenverwaltung",
+                "title": "Kosten Steinen und Partien zuordnen",
+                "paragraphs": [
+                    "Ordnen Sie direkte Kosten dem jeweiligen Stein oder der Partie zu, etwa für Zertifizierung, Nachschleifen oder Polieren und Versand. Carat Logic rechnet diese Kosten in die Kostenbasis der Position ein – so kann Ihr Team die Investition prüfen und beim Verkauf den Rohgewinn berechnen."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Beispielablauf",
+            "title": "Vom Angebot zur Zahlung",
+            "text": "Ein Käufer fragt nach einer Auswahl von Steinen, also sendet das Verkaufsteam ein Angebot. Der Käufer stimmt zu und erhält eine Proformarechnung mit Bankverbindung, die anschließend in die endgültige Rechnung umgewandelt wird. Die Zahlung des Käufers wird dieser Rechnung zugeordnet. Später gibt der Käufer einen Stein zurück, also stellt das Team eine Gutschrift zur selben Rechnung aus, und eine Lastschrift erfasst die Provision für den Makler, der das Geschäft vermittelt hat."
+        },
+        "faq": [
+            [
+                "Was kann ich mit der Rechnungsstellung von Carat Logic erstellen?",
+                "Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen – jeweils als PDF in Ihrem Branding herunterladbar."
+            ],
+            [
+                "Kann ich in verschiedenen Währungen abrechnen?",
+                "Ja. Legen Sie beim Erstellen einer Rechnung Währung und Wechselkurs fest."
+            ],
+            [
+                "Kann ich Memo-Positionen zu einer Rechnung hinzufügen?",
+                "Ja. Steine, die bereits in Memo sind, lassen sich direkt in eine Rechnung übernehmen – zusammen mit Positionen aus einer hochgeladenen Liste oder gescannten Barcodes."
+            ],
+            [
+                "Kann ich einen Teil einer Partie verkaufen?",
+                "Ja. Geben Sie den verkauften Anteil der Partie ein, und Carat Logic berechnet den Preis."
+            ],
+            [
+                "Wie werden Rückgaben und Maklerprovisionen abgewickelt?",
+                "Rückgaben werden per Gutschrift zur ursprünglichen Rechnung erstattet. Maklerprovisionen werden mit einer Lastschrift erfasst, die mit der Rechnung verknüpft bleibt, für die die Provision verdient wurde."
+            ],
+            [
+                "Kann eine Zahlung auf mehrere Rechnungen verteilt werden?",
+                "Ja. Eine Kundenzahlung lässt sich auf mehrere offene Rechnungen aufteilen und den damit beglichenen Beträgen zuordnen."
+            ]
+        ]
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "title": "Revisión KYC y seguimiento del estado | Carat Logic",
+        "description": "Vea en qué punto está cada solicitud KYC, revise la información y los documentos aportados y haga el seguimiento cuando falte algo. Carat Logic KYC ayuda a empresas de joyería, diamantes y gemas a gestionar el alta de clientes, proveedores, brókeres y socios."
+    },
+    "title": "Revise las solicitudes KYC y siga su estado",
+    "intro": "Vea en qué punto está cada solicitud KYC, revise la información y los documentos aportados y haga el seguimiento cuando falte algo. Carat Logic KYC ayuda a empresas de joyería, diamantes y gemas a gestionar el alta de clientes, proveedores, brókeres y socios.",
+    "sections": [
+        {
+            "toc": "Estado de la solicitud",
+            "title": "Vea el estado de cada solicitud",
+            "body": "Siga el avance del KYC mediante estados como En curso, Enviada, En revisión, Aprobada, Rechazada y Caducada. Su equipo puede ver qué solicitudes requieren atención y cuáles ya tienen una decisión."
+        },
+        {
+            "toc": "Revisar información y documentos",
+            "title": "Revise la información y los documentos",
+            "body": "Cuando un contacto envía un formulario KYC, su equipo puede revisar la información presentada y los documentos justificativos. Registre el resultado de la revisión y las notas de seguimiento junto con la solicitud para que el siguiente paso quede claro."
+        },
+        {
+            "toc": "Solicitar información pendiente",
+            "title": "Solicite la información que falta",
+            "body": "Si una solicitud está incompleta o necesita aclaraciones, pida al contacto la información o el documento concreto que se requiere. Así tiene claro el siguiente paso y su equipo puede continuar la revisión cuando llegue la respuesta."
+        },
+        {
+            "toc": "Notificaciones por correo",
+            "title": "Mantenga la coherencia de las notificaciones por correo",
+            "body": "Utilice plantillas de correo KYC para los pasos clave, como invitaciones, actualizaciones de la solicitud, peticiones de información adicional y decisiones. Las plantillas se pueden editar y previsualizar para que los mensajes reflejen su estilo de comunicación."
+        },
+        {
+            "toc": "Su equipo decide",
+            "title": "La decisión es de su equipo",
+            "body": "Carat Logic KYC organiza las solicitudes, las actualizaciones de estado y el seguimiento. Su equipo revisa la información y registra el resultado; enviar un formulario no aprueba automáticamente a una empresa."
+        }
+    ],
+    "faq": [
+        [
+            "¿Qué estados KYC puede seguir mi equipo?",
+            "Los estados incluyen En curso, Enviada, En revisión, Aprobada, Rechazada y Caducada."
+        ],
+        [
+            "¿Podemos solicitar más información después de revisar una solicitud?",
+            "Sí. Su equipo puede pedir al contacto la información o los documentos concretos que faltan y continuar la revisión cuando responda."
+        ],
+        [
+            "¿Pueden los contactos recibir notificaciones por correo sobre su solicitud KYC?",
+            "Carat Logic KYC incluye plantillas de correo para invitaciones, actualizaciones de la solicitud, peticiones de información adicional y decisiones. El contenido de los mensajes se puede editar y previsualizar."
+        ],
+        [
+            "¿Aprueba Carat Logic KYC automáticamente una solicitud?",
+            "No. Su equipo revisa la información presentada y registra el resultado KYC."
+        ]
+    ],
+    "ctaTitle": "Descubra cómo Carat Logic KYC facilita la revisión y el seguimiento"
+}

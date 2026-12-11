@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "title": "Revue KYC et suivi des statuts | Carat Logic",
+        "description": "Visualisez l’état de chaque dossier KYC, examinez les informations et documents fournis et relancez lorsqu’il manque un élément. Carat Logic KYC aide les entreprises de la bijouterie, du diamant et des pierres précieuses à gérer l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires."
+    },
+    "title": "Examinez les dossiers KYC et suivez leur statut",
+    "intro": "Visualisez l’état de chaque dossier KYC, examinez les informations et documents fournis et relancez lorsqu’il manque un élément. Carat Logic KYC aide les entreprises de la bijouterie, du diamant et des pierres précieuses à gérer l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
+    "sections": [
+        {
+            "toc": "Statut des dossiers",
+            "title": "Visualisez le statut de chaque dossier",
+            "body": "Suivez l’avancement du KYC grâce à des statuts tels que En cours, Soumis, En revue, Approuvé, Refusé et Expiré. Votre équipe voit quels dossiers requièrent son attention et lesquels ont fait l’objet d’une décision."
+        },
+        {
+            "toc": "Examen des informations et documents",
+            "title": "Examinez les informations et les documents",
+            "body": "Lorsqu’un contact soumet un formulaire KYC, votre équipe peut examiner les informations transmises et les pièces justificatives. Consignez le résultat de la revue et les éventuelles notes de suivi avec le dossier, pour que la prochaine action soit claire."
+        },
+        {
+            "toc": "Demander les informations manquantes",
+            "title": "Demandez les informations manquantes",
+            "body": "Si un dossier est incomplet ou demande des précisions, demandez au contact l’information ou le document précis requis. Il sait ainsi clairement ce qu’il doit faire, et votre équipe peut reprendre la revue dès réception de la réponse."
+        },
+        {
+            "toc": "Notifications par e-mail",
+            "title": "Des e-mails cohérents à chaque étape",
+            "body": "Utilisez les modèles d’e-mails KYC pour les étapes clés : invitations, suivi des dossiers, demandes d’informations complémentaires et décisions. Les modèles sont modifiables et prévisualisables pour refléter votre style de communication."
+        },
+        {
+            "toc": "Votre équipe décide",
+            "title": "La décision reste entre les mains de votre équipe",
+            "body": "Carat Logic KYC organise les dossiers, les mises à jour de statut et les relances. Votre équipe examine les informations et consigne la décision ; la soumission d’un formulaire n’approuve pas automatiquement une entreprise."
+        }
+    ],
+    "faq": [
+        [
+            "Quels statuts KYC mon équipe peut-elle suivre ?",
+            "Les statuts comprennent En cours, Soumis, En revue, Approuvé, Refusé et Expiré."
+        ],
+        [
+            "Pouvons-nous demander des informations complémentaires après l’examen d’un dossier ?",
+            "Oui. Votre équipe peut demander au contact les informations ou documents manquants précis, puis reprendre la revue après sa réponse."
+        ],
+        [
+            "Les contacts peuvent-ils recevoir des e-mails sur l’avancement de leur dossier KYC ?",
+            "Carat Logic KYC inclut des modèles d’e-mails pour les invitations, le suivi des dossiers, les demandes d’informations complémentaires et les décisions. Le contenu des messages est modifiable et prévisualisable."
+        ],
+        [
+            "Carat Logic KYC approuve-t-il automatiquement un dossier ?",
+            "Non. Votre équipe examine les informations soumises et consigne la décision KYC."
+        ]
+    ],
+    "ctaTitle": "Découvrez comment Carat Logic KYC facilite la revue et le suivi"
+}

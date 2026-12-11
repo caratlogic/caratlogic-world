@@ -1,0 +1,238 @@
+{
+    "meta": {
+        "title": "Software di inventario per diamanti e gemme | Carat Logic",
+        "description": "Gestisca stock di diamanti e gemme, memo e ordini in un unico posto."
+    },
+    "hero": {
+        "title": "Software di inventario",
+        "titleMuted": "per diamanti e gemme",
+        "lead": "Gestisca stock di diamanti e gemme, memo e ordini <dark>in un unico posto.</dark>",
+        "audienceLabel": "Pensato per",
+        "audience": [
+            "Commercianti di diamanti",
+            "Grossisti di gemme",
+            "Produttori"
+        ]
+    },
+    "phone": {
+        "title": "Inventario diamanti",
+        "summary": "309 pietre · 5,669.08 ct",
+        "search": "Cerca codice stock, forma, carati…",
+        "filters": [
+            "Tutti",
+            "Naturali",
+            "Sintetici",
+            "In memo"
+        ],
+        "stones": [
+            {
+                "name": "Rotondo · 1.02 ct",
+                "status": "Disponibile"
+            },
+            {
+                "name": "Ovale · 1.50 ct",
+                "status": "In memo"
+            },
+            {
+                "name": "Smeraldo · 2.01 ct",
+                "status": "Disponibile"
+            },
+            {
+                "name": "Goccia · 0.90 ct",
+                "status": "Riservato"
+            },
+            {
+                "name": "Cuscino · 1.21 ct",
+                "status": "Venduto"
+            }
+        ],
+        "stockByType": "Stock per tipo",
+        "diamonds": "Diamanti",
+        "gems": "Gemme",
+        "memoReturned": "Memo rientrato",
+        "backToStock": "Rientrato a magazzino"
+    },
+    "overview": {
+        "kicker": "Carat Logic Inventory",
+        "title": "Più controllo su ogni pietra, vendita e pagamento",
+        "lead": "Gestisca l’inventario di diamanti e gemme, segua i memo e accompagni le vendite fino a fatture e pagamenti, tutto in un unico spazio di lavoro.",
+        "cards": [
+            {
+                "title": "Trovi prima la pietra giusta",
+                "desc": "Cerchi nello stock di diamanti e gemme per specifiche, certificato, prezzo e disponibilità."
+            },
+            {
+                "title": "Vendite e memo sempre in movimento",
+                "desc": "Passi dal preventivo al memo o alla fattura, poi registri rientri e pagamenti."
+            },
+            {
+                "title": "Condivida lo stock con gli acquirenti",
+                "desc": "Condivida link alle pietre con il Suo marchio, mantenendo riservati costi interni e dati dei fornitori."
+            },
+            {
+                "title": "Sappia cosa è disponibile e cosa è in sospeso",
+                "desc": "Controlli valore dello stock, esposizione in memo e crediti aperti in un’unica vista."
+            },
+            {
+                "title": "Controlli gli accessi del team",
+                "desc": "Definisca i ruoli del team e stabilisca chi può vedere o modificare i dati di inventario."
+            }
+        ]
+    },
+    "blocks": {
+        "diamond": {
+            "tag": "Inventario diamanti",
+            "title": "Trovi e gestisca lo stock di diamanti con sicurezza",
+            "intro": "Tenga insieme schede, certificati, prezzi e disponibilità dei diamanti naturali e sintetici, così il team trova prima la pietra giusta.",
+            "bullets": [
+                {
+                    "title": "Ricerca per caratteristiche",
+                    "desc": "Registri le specifiche principali dei diamanti e le usi per trovare lo stock adatto."
+                },
+                {
+                    "title": "Certificati con ogni pietra",
+                    "desc": "Conservi dati del certificato e contenuti multimediali insieme alla scheda del diamante."
+                },
+                {
+                    "title": "Caricamento massivo dello stock",
+                    "desc": "Usi gli strumenti CSV per importare le schede dei diamanti nell’inventario."
+                }
+            ]
+        },
+        "gem": {
+            "tag": "Inventario gemme",
+            "title": "Organizzi gemme, lotti e set",
+            "intro": "Gestisca le gemme colorate con schede adatte a varietà, origine, trattamento e dimensioni.",
+            "bullets": [
+                {
+                    "title": "Registri i dati delle gemme",
+                    "desc": "Tenga insieme caratteristiche principali, prezzi e disponibilità."
+                },
+                {
+                    "title": "Alleghi certificati e media",
+                    "desc": "Aggiunga dati del certificato, foto e video alle schede delle gemme."
+                },
+                {
+                    "title": "Crei layout abbinati",
+                    "desc": "Raggruppi le pietre in set o parure e ne veda i dati complessivi."
+                }
+            ]
+        },
+        "control": {
+            "tag": "Controllo dell’inventario",
+            "title": "Sappia dove si trova il Suo stock",
+            "intro": "Segua lo stock tra magazzini e filiali e mantenga i conteggi fisici allineati con l’inventario.",
+            "bullets": [
+                {
+                    "title": "Ubicazioni dello stock",
+                    "desc": "Veda dove si trovano gli articoli in tutta l’azienda."
+                },
+                {
+                    "title": "Inventario fisico",
+                    "desc": "Usi la scansione con codice a barre o RFID per confrontare lo stock fisico con i dati a sistema."
+                },
+                {
+                    "title": "Stock in produzione",
+                    "desc": "Sposti le pietre finite dalla produzione (dal grezzo al lucidato) all’inventario attivo."
+                }
+            ]
+        }
+    },
+    "visuals": {
+        "certificate": "Certificato",
+        "certificateValue": "Associato alla pietra",
+        "csvImport": "Importazione CSV",
+        "csvImportValue": "Schede diamanti aggiunte",
+        "matchedLayout": "Layout abbinato",
+        "matchedLayoutValue": "Coppia per orecchini",
+        "reportMedia": "Certificato e media",
+        "reportMediaValue": "Foto · video",
+        "production": "Produzione completata",
+        "productionValue": "Spostato in inventario"
+    },
+    "memo": {
+        "tag": "Gestione memo",
+        "title": "In memo, in conto visione, in riserva",
+        "intro": "Non ogni pietra che esce dalla cassaforte è venduta. Carat Logic segue le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si muovono fino al rientro o alla vendita.",
+        "cards": [
+            {
+                "tag": "Memo in uscita",
+                "title": "Affidi pietre in conto visione",
+                "desc": "Scelga il cliente, imposti la data di rientro ed eventuali sconti e aggiunga le pietre, anche solo una parte di un lotto con prezzo per carato. Vede quali pietre sono già in memo, e ogni articolo resta contrassegnato come non rientrato finché non torna."
+            },
+            {
+                "tag": "Rientro memo",
+                "title": "Rientro totale o parziale di un memo",
+                "desc": "Riporti in inventario un memo completo, oppure indichi carati e pezzi che rientrano e il memo tiene traccia di ciò che è ancora fuori. Ogni rientro viene registrato e le pietre approvate possono essere convertite in fattura con un clic."
+            },
+            {
+                "tag": "Memo in entrata",
+                "title": "Riceva pietre in conto visione",
+                "desc": "Registri le pietre che un fornitore Le invia in visione, con data di restituzione, condizioni di pagamento ed eventuali file allegati. La pagina del memo riunisce totale, scadenza e caricamenti, e la merce torna al fornitore allo stesso modo."
+            },
+            {
+                "tag": "Riserva",
+                "title": "Riservi pietre per un cliente",
+                "desc": "La riserva blocca gemme e diamanti per un cliente senza spostarli. Imposti la durata della riserva: le pietre riservate sono pronte per essere convertite in vendita quando il cliente decide."
+            }
+        ]
+    },
+    "invoicing": {
+        "tag": "Fatturazione e transazioni",
+        "title": "Trasformi le pietre approvate in fatture",
+        "text": "Fatture, preventivi, fatture proforma, note di credito e note di debito sono collegati alle stesse schede di stock.",
+        "textMore": "Scopra come funziona la fatturazione, dall’aggiunta degli articoli in memo al monitoraggio dei pagamenti.",
+        "cta": "Fatturazione e transazioni",
+        "docs": [
+            "Fattura",
+            "Preventivo",
+            "Fattura proforma",
+            "Nota di credito",
+            "Nota di debito",
+            "Registrazione pagamento"
+        ]
+    },
+    "faq": {
+        "kicker": "FAQ",
+        "title": "Domande frequenti",
+        "lead": "Risposte su Carat Logic Inventory, sullo stock che gestisce e su come si integra nei Suoi processi.",
+        "items": [
+            [
+                "Che cos’è Carat Logic Inventory?",
+                "Carat Logic Inventory è un software di inventario e gestione operativa per aziende di diamanti e gemme. Collega le schede delle pietre a controllo dello stock, memo, ordini, fatture e inventari fisici."
+            ],
+            [
+                "Quali tipi di inventario può gestire Carat Logic?",
+                "Può gestire diamanti naturali e sintetici, gemme colorate, pietre sciolte, lotti, coppie, set abbinati e layout."
+            ],
+            [
+                "Posso seguire diamanti e gemme inviati in memo?",
+                "Sì. Segua gli articoli in Memo in uscita inviati ai clienti e in Memo in entrata ricevuti dai fornitori, con scadenze, rientri e pietre approvate per la vendita."
+            ],
+            [
+                "Il mio team può gestire lo stock su più sedi?",
+                "Sì. Carat Logic gestisce lo stock tra magazzini e filiali, con dettagli sulle ubicazioni e registrazione dei trasferimenti."
+            ],
+            [
+                "Posso fare l’inventario fisico con scanner per codici a barre o RFID?",
+                "Sì. Inventory Tally permette al team di scansionare lo stock e confrontare i conteggi fisici con i dati a sistema, individuando gli articoli riscontrati, in sospeso o con discrepanze."
+            ],
+            [
+                "Carat Logic può seguire la produzione dal grezzo al lucidato?",
+                "Sì. Il modulo di produzione segue le partite di diamanti e gemme grezzi lungo le fasi di lavorazione. Le pietre finite possono poi essere aggiunte all’inventario attivo."
+            ],
+            [
+                "Posso gestire preventivi, fatture e pagamenti?",
+                "Sì. Crei preventivi e trasformi le selezioni accettate in memo o fattura. Carat Logic gestisce anche fatture proforma, note di credito, registrazioni di pagamento e abbinamento dei pagamenti alle fatture."
+            ],
+            [
+                "Posso condividere i dati delle pietre con gli acquirenti senza mostrare i costi interni?",
+                "Sì. Crei link ai prodotti con il Suo marchio, con dati delle pietre, certificati e media selezionati. I link possono essere protetti da password e la vista cliente può escludere costi interni e dati dei fornitori."
+            ],
+            [
+                "Carat Logic Inventory e Carat Logic KYC sono la stessa cosa?",
+                "No. Carat Logic Inventory gestisce lo stock e i processi commerciali. Carat Logic KYC è un prodotto separato per l’onboarding di clienti e fornitori."
+            ]
+        ]
+    }
+}

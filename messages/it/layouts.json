@@ -1,0 +1,99 @@
+{
+    "meta": {
+        "title": "Gestione dei layout per collezioni di gioielli, diamanti e gemme | Carat Logic",
+        "description": "Componga le pietre del Suo inventario in una collana, un bracciale, un paio di orecchini o una selezione per un cliente. Carat Logic mostra ogni layout con immagine, pietre e valore totale, e Le permette di condividerlo con chiunque in un clic."
+    },
+    "doc": {
+        "key": "layouts",
+        "title": "Gestione dei layout per collezioni di gioielli, diamanti e gemme",
+        "intro": "Componga le pietre del Suo inventario in una collana, un bracciale, un paio di orecchini o una selezione per un cliente. Carat Logic mostra ogni layout con immagine, pietre e valore totale, e Le permette di condividerlo con chiunque in un clic.",
+        "video": "layouts",
+        "sections": [
+            {
+                "id": "collections",
+                "toc": "Le collezioni a colpo d’occhio",
+                "title": "Tutte le collezioni a colpo d’occhio",
+                "paragraphs": [
+                    "Ogni layout compare come scheda con immagine, nome e dati principali, come numero di pietre, peso totale in carati e valore. Passi alla vista elenco con un clic quando vuole scorrere rapidamente molti layout."
+                ]
+            },
+            {
+                "id": "build",
+                "toc": "Creazione di un layout",
+                "title": "Crei un layout dal Suo inventario",
+                "paragraphs": [
+                    "Dia un nome al layout, lo descriva e aggiunga un’immagine del pezzo. Poi aggiunga diamanti e gemme direttamente dall’inventario, senza reinserire i dati delle pietre.",
+                    "Il riepilogo del layout somma pietre, peso in carati e valore man mano che lo compone, così conosce il valore del pezzo prima di mostrarlo a chiunque."
+                ]
+            },
+            {
+                "id": "reuse",
+                "toc": "Una pietra, più layout",
+                "title": "Una pietra, più layout",
+                "paragraphs": [
+                    "I layout non bloccano mai l’inventario. La stessa pietra può far parte contemporaneamente di un layout di collana, di uno di bracciale e di un paio di orecchini, così può mostrare a un cliente più idee realizzate con le pietre che ha già."
+                ],
+                "callout": "Ad esempio, uno smeraldo in magazzino può comparire in un layout di collana, uno di bracciale e uno di orecchini, restando sempre disponibile in stock."
+            },
+            {
+                "id": "details",
+                "toc": "Il pezzo e ogni sua pietra",
+                "title": "Veda il pezzo e ogni pietra che lo compone",
+                "paragraphs": [
+                    "Apra un layout per vedere il pezzo, con le sue specifiche e il valore totale. Sotto, ogni pietra del layout è elencata con i propri dati, così il team può rispondere subito alle domande del cliente."
+                ]
+            },
+            {
+                "id": "qr",
+                "toc": "Codici QR stampabili",
+                "title": "Stampi un codice QR per ogni layout",
+                "paragraphs": [
+                    "Scorra in fondo a qualsiasi layout per trovare il codice QR stampabile. Scansionando il codice si apre il layout."
+                ]
+            },
+            {
+                "id": "share",
+                "toc": "Condivisione in un clic",
+                "title": "Condivida un layout in un clic",
+                "paragraphs": [
+                    "Condivida un layout tramite link, su WhatsApp o con altre app del Suo dispositivo, direttamente dalla schermata del layout."
+                ]
+            },
+            {
+                "id": "public",
+                "toc": "Una vista pubblica per i clienti",
+                "title": "Una vista pubblica per chi riceve il layout",
+                "paragraphs": [
+                    "Le persone con cui condivide un layout vedono una vista pubblica pulita, con l’immagine del pezzo e ogni pietra che lo compone. Per consultarla non serve un account Carat Logic."
+                ]
+            }
+        ],
+        "example": {
+            "toc": "Esempio di flusso",
+            "title": "Dall’inventario alla presentazione al cliente",
+            "text": "Un cliente chiede di vedere proposte di gioielli con smeraldi. Il team crea un layout di collana e uno di bracciale con smeraldi già in magazzino, usando alcune pietre in entrambi. Ogni layout mostra il peso totale in carati e il valore. Il team condivide entrambi i layout con il cliente su WhatsApp e il cliente apre la vista pubblica per vedere ogni pezzo e ogni pietra che lo compone."
+        },
+        "faq": [
+            [
+                "Che cos’è un layout in Carat Logic?",
+                "Un layout è un gruppo di pietre del Suo inventario composto come pezzo o selezione, ad esempio una collana, un bracciale, un paio di orecchini o un set scelto per un cliente."
+            ],
+            [
+                "Aggiungere una pietra a un layout la blocca in inventario?",
+                "No. I layout non bloccano mai l’inventario, quindi la stessa pietra può essere usata in più layout contemporaneamente."
+            ],
+            [
+                "Cosa mostra un layout?",
+                "Ogni layout mostra immagine, specifiche e valore totale, ed elenca ogni pietra che lo compone con i relativi dati."
+            ],
+            [
+                "Come posso condividere un layout con un cliente?",
+                "Lo condivida tramite link, su WhatsApp o con altre app del Suo dispositivo. Il cliente vede una vista pubblica con l’immagine e tutte le pietre del layout."
+            ],
+            [
+                "Posso stampare un layout?",
+                "Ogni layout ha un codice QR stampabile che, scansionato, apre il layout."
+            ]
+        ]
+    }
+}

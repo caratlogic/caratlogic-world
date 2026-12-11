@@ -1,28 +1,43 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import Link from "next/link";
 import { AnimatePresence, motion, useAnimationFrame, useInView, useReducedMotion, type Variants } from "motion/react";
+import { useTranslations } from "next-intl";
+import { MotionLink } from "@/i18n/MotionLink";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
-import { integrationHref } from "@/components/site/integrations";
+import { integrationHref, useIntegrationText } from "@/components/site/integrations";
 import "./integrations.css";
 
 type NodeOpts = { size?: number; color?: string; dashed?: boolean };
-type NodeData = { x: number; y: number; mono: string; label: string; slug: string; category: string; title: string; desc: string; opts: NodeOpts };
+/** Partner nodes carry their (untranslated) brand label and title; the two enquiry nodes name their text in home.integrations.extra. */
+type NodeData = { x: number; y: number; mono: string; label?: string; slug: string; title?: string; extra?: Extra; opts: NodeOpts };
 
 /* Each node links to its integration page; "More marketplaces" / "Request a connection" go to the enquiry form. */
 
 const NODES: NodeData[] = [
-    { x: 90, y: 70, mono: "RN", label: "Rapaport / RapNet", slug: "rapnet", category: "Diamond Marketplace", title: "Rapaport Trade / RapNet", desc: "Send stock to Rapaport Trade / RapNet and bring marketplace updates back into Carat Logic.", opts: { size: 6.6 } },
-    { x: 270, y: 70, mono: "VDB", label: "VDB", slug: "vdb", category: "Diamond Marketplace", title: "VDB", desc: "Share stock with VDB and receive marketplace activity back into your inventory.", opts: {} },
-    { x: 140, y: 190, mono: "NV", label: "Nivoda", slug: "nivoda", category: "Diamond Marketplace", title: "Nivoda", desc: "List stock on Nivoda and keep updates flowing back into your Carat Logic inventory.", opts: { size: 6.6 } },
-    { x: 90, y: 310, mono: "IDX", label: "IDEX", slug: "idex", category: "Diamond Marketplace", title: "IDEX", desc: "Send stock to IDEX and receive trading updates back into Carat Logic.", opts: { size: 6.6 } },
-    { x: 270, y: 310, mono: "+", label: "More marketplaces", slug: "request", category: "Diamond Marketplace", title: "More Marketplaces", desc: "Trade on another marketplace? Tell us which one and we’ll discuss the connection in your demo.", opts: { color: "#317a51", dashed: true } },
-    { x: 730, y: 70, mono: "PP", label: "Peppol", slug: "peppol", category: "E-Invoicing · Europe", title: "Peppol", desc: "Send e-invoices to European trading partners and receive their incoming e-invoices directly in Carat Logic.", opts: {} },
-    { x: 910, y: 70, mono: "KSeF", label: "KSeF", slug: "ksef", category: "E-Invoicing · Poland", title: "KSeF", desc: "Send e-invoices through Poland’s National e-Invoicing System (KSeF) and receive incoming invoices from your Polish trading partners.", opts: { size: 6.6 } },
-    { x: 860, y: 190, mono: "GST", label: "GST E-Invoicing", slug: "gst-e-invoicing", category: "E-Invoicing · India", title: "GST E-Invoicing", desc: "Send invoices for GST e-invoice registration and receive the registered details back on your invoice.", opts: { size: 6.6 } },
-    { x: 730, y: 310, mono: "+", label: "Request a connection", slug: "request", category: "E-Invoicing", title: "Request a Connection", desc: "Need another e-invoicing or billing system? Let us know which connections matter to your business.", opts: { color: "#317a51", dashed: true } },
+    { x: 90, y: 70, mono: "RN", label: "Rapaport / RapNet", slug: "rapnet", title: "Rapaport Trade / RapNet", opts: { size: 6.6 } },
+    { x: 270, y: 70, mono: "VDB", label: "VDB", slug: "vdb", title: "VDB", opts: {} },
+    { x: 140, y: 190, mono: "NV", label: "Nivoda", slug: "nivoda", title: "Nivoda", opts: { size: 6.6 } },
+    { x: 90, y: 310, mono: "IDX", label: "IDEX", slug: "idex", title: "IDEX", opts: { size: 6.6 } },
+    { x: 270, y: 310, mono: "+", slug: "request", extra: "moreMarketplaces", opts: { color: "#317a51", dashed: true } },
+    { x: 730, y: 70, mono: "PP", label: "Peppol", slug: "peppol", title: "Peppol", opts: {} },
+    { x: 910, y: 70, mono: "KSeF", label: "KSeF", slug: "ksef", title: "KSeF", opts: { size: 6.6 } },
+    { x: 860, y: 190, mono: "GST", label: "GST E-Invoicing", slug: "gst-e-invoicing", title: "GST E-Invoicing", opts: { size: 6.6 } },
+    { x: 730, y: 310, mono: "+", slug: "request", extra: "requestConnection", opts: { color: "#317a51", dashed: true } },
 ];
+
+type Extra = "moreMarketplaces" | "requestConnection";
+
+/** Node text in the current language: partner names stay as is; category / description come from common.integrations, the two enquiry nodes from home.integrations.extra. */
+function useNodes() {
+    const t = useTranslations("home.integrations");
+    const it = useIntegrationText();
+    return NODES.map((n) =>
+        n.extra
+            ? { ...n, label: t(`extra.${n.extra}.label`), title: t(`extra.${n.extra}.title`), category: t(`extra.${n.extra}.category`), desc: t(`extra.${n.extra}.desc`) }
+            : { ...n, label: n.label ?? "", title: n.title ?? "", category: it.category(n.slug), desc: it.desc(n.slug) },
+    );
+}
 
 const PATHS = [
     { id: "lpintL1", d: "M 90 70 L 270 70" },
@@ -89,10 +104,10 @@ function SyncIcon({ size, strokeWidth }: { size: number; strokeWidth: number }) 
     );
 }
 
-const MotionLink = motion.create(Link);
-
 export function Integrations() {
     const reduce = useReducedMotion();
+    const t = useTranslations("home.integrations");
+    const nodes = useNodes();
     const [hov, setHov] = useState(-1);
     // Hover card: opens on node hover/focus and stays open while the pointer is on the card. Closing waits
     // briefly so the pointer can travel from the node into the card without it disappearing.
@@ -133,7 +148,7 @@ export function Integrations() {
 
     const stageState = reduce || entered ? "show" : "hidden";
 
-    const pop = hov >= 0 ? NODES[hov] : null;
+    const pop = hov >= 0 ? nodes[hov] : null;
     let popWrap: CSSProperties = {};
     let below = true;
     if (pop) {
@@ -149,8 +164,8 @@ export function Integrations() {
             <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", gap: 56 }}>
                 {/* heading */}
                 <Reveal style={{ maxWidth: 780, textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
-                    <h2 style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 56px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>Your Marketplaces and E-Invoicing. Connected Both Ways.</h2>
-                    <p style={{ margin: 0, maxWidth: 600, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.</p>
+                    <h2 style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 56px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                    <p style={{ margin: 0, maxWidth: 600, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                 </Reveal>
 
                 {/* hub diagram */}
@@ -198,16 +213,16 @@ export function Integrations() {
                     </motion.div>
 
                     {/* nodes */}
-                    {NODES.map((n, i) => {
+                    {nodes.map((n, i) => {
                         const on = i === hov;
                         const size = n.opts.size || 6.2;
                         const border = n.opts.dashed ? "1px dashed #c9d6cf" : `1px solid ${on ? "#317a51" : "#e6e9e8"}`;
                         return (
-                            <motion.a
+                            <MotionLink
                                 key={`${n.slug}-${i}`}
                                 className="cl-node"
                                 href={integrationHref(n.slug)}
-                                aria-label={`${n.label} integration`}
+                                aria-label={t("nodeAria", { name: n.label })}
                                 onMouseEnter={() => open(i)}
                                 onMouseLeave={leave}
                                 onFocus={() => open(i)}
@@ -233,7 +248,7 @@ export function Integrations() {
                             >
                                 <span style={{ fontSize: 15, fontWeight: 700, letterSpacing: "-0.02em", color: n.opts.color || "#111827" }}>{n.mono}</span>
                                 <span style={{ position: "absolute", top: "calc(100% + 10px)", left: "50%", transform: "translateX(-50%)", whiteSpace: "nowrap", fontSize: 13, fontWeight: 600, color: "#3a403d" }}>{n.label}</span>
-                            </motion.a>
+                            </MotionLink>
                         );
                     })}
 
@@ -243,7 +258,7 @@ export function Integrations() {
                             <div key={hov} style={popWrap} onMouseEnter={() => open(hov)} onMouseLeave={leave} onFocus={() => open(hov)} onBlur={leave}>
                                 <MotionLink
                                     href={integrationHref(pop.slug)}
-                                    aria-label={`${pop.title}: ${pop.slug === "request" ? "tell us what you need" : "view details"}`}
+                                    aria-label={pop.slug === "request" ? t("popAriaRequest", { title: pop.title }) : t("popAriaDetails", { title: pop.title })}
                                     initial={reduce ? { opacity: 0 } : { opacity: 0, y: below ? -8 : 8, scale: 0.97 }}
                                     animate={{ opacity: 1, y: 0, scale: 1 }}
                                     exit={reduce ? { opacity: 0 } : { opacity: 0, y: below ? -4 : 4, scale: 0.98 }}
@@ -268,7 +283,7 @@ export function Integrations() {
                                         <span style={{ fontSize: 14, lineHeight: 1.55, color: "#5f6663" }}>{pop.desc}</span>
                                     </div>
                                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "12px 20px 18px" }}>
-                                        <span style={{ fontSize: 13, fontWeight: 600, color: "#111827" }}>{pop.slug === "request" ? "Tell us what you need" : "View details"}</span>
+                                        <span style={{ fontSize: 13, fontWeight: 600, color: "#111827" }}>{pop.slug === "request" ? t("ctaRequest") : t("ctaDetails")}</span>
                                         <span style={{ width: 32, height: 32, borderRadius: 999, background: "#f1f3f2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#111827" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                                 <path d="M5 12h14" />
@@ -285,11 +300,11 @@ export function Integrations() {
 
                 {/* mobile fallback (below 760px) */}
                 <Stagger className="cl-chips" style={{ flexWrap: "wrap", justifyContent: "center", gap: 10 }} stagger={0.05}>
-                    {NODES.map((n, i) => (
-                        <motion.a key={`${n.slug}-${i}`} href={integrationHref(n.slug)} variants={itemVariants} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 14px", borderRadius: 14, background: "#ffffff", border: "1px solid #e6e9e8", fontSize: 14, fontWeight: 600, color: "#111114" }}>
+                    {nodes.map((n, i) => (
+                        <MotionLink key={`${n.slug}-${i}`} href={integrationHref(n.slug)} variants={itemVariants} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 14px", borderRadius: 14, background: "#ffffff", border: "1px solid #e6e9e8", fontSize: 14, fontWeight: 600, color: "#111114" }}>
                             <span style={{ fontSize: 12, fontWeight: 700, color: "#245c3e" }}>{n.mono}</span>
                             {n.label}
-                        </motion.a>
+                        </MotionLink>
                     ))}
                 </Stagger>
             </div>

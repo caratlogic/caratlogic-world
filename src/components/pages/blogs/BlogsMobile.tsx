@@ -2,8 +2,11 @@
 
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "motion/react";
 import { useId, useState } from "react";
+import { useFormatter, useTranslations } from "next-intl";
+import { MotionLink } from "@/i18n/MotionLink";
 import { EASE, REVEAL_VIEWPORT } from "@/components/landing/motion";
-import { BLOG_POSTS, filterPosts } from "./posts";
+import { Link } from "@/i18n/navigation";
+import { BLOG_DATE_FORMAT, BLOG_POSTS, blogDate, filterPosts } from "./posts";
 import "./blogs-mobile.css";
 
 const listVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
@@ -24,6 +27,9 @@ function Arrow({ stroke }: { stroke: string }) {
 
 export function BlogsMobile() {
     const reduce = useReducedMotion();
+    const t = useTranslations("blogs");
+    const format = useFormatter();
+    const tc = useTranslations("common");
     const [query, setQuery] = useState("");
     const posts = filterPosts(BLOG_POSTS, query);
     const searchId = `m-${useId()}`;
@@ -38,7 +44,7 @@ export function BlogsMobile() {
                     transition={{ duration: 0.7, ease: EASE }}
                     style={{ margin: 0, fontSize: 40, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
                 >
-                    Blogs
+                    {t("title")}
                 </motion.h1>
 
                 {/* search (not in the artboard): filters the posts below by title / excerpt */}
@@ -51,13 +57,13 @@ export function BlogsMobile() {
                     style={{ position: "relative", marginTop: 24, textAlign: "left" }}
                 >
                     <label htmlFor={searchId} className="cl-sr">
-                        Search blogs
+                        {t("search")}
                     </label>
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6b736f" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ position: "absolute", left: 16, top: "50%", transform: "translateY(-50%)", pointerEvents: "none" }}>
                         <circle cx="11" cy="11" r="7" />
                         <path d="m20 20-3.5-3.5" />
                     </svg>
-                    <input id={searchId} type="search" className="cl-in" placeholder="Search blogs" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
+                    <input id={searchId} type="search" className="cl-in" placeholder={t("search")} value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
                 </motion.form>
                 <div style={{ height: 110 }} />
             </section>
@@ -69,18 +75,18 @@ export function BlogsMobile() {
                 transition={{ duration: 0.6, ease: EASE, delay: 0.35 }}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
-                <a href="/contact" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Get started</span>
+                <Link href="/contact-us" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#111827" />
                     </span>
-                </a>
-                <a href="/contact?tab=demo" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
-                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>Book a demo</span>
+                </Link>
+                <Link href="/contact-us?tab=demo" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
+                    <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.bookDemo")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow stroke="#245c3e" />
                     </span>
-                </a>
+                </Link>
             </motion.div>
 
             {/* posts */}
@@ -93,7 +99,7 @@ export function BlogsMobile() {
             >
                 <AnimatePresence mode="popLayout">
                     {posts.map((p) => (
-                        <motion.a
+                        <MotionLink
                             key={p.t}
                             href={p.href}
                             className="cl-post"
@@ -109,12 +115,12 @@ export function BlogsMobile() {
                             </span>
                             <span style={{ display: "flex", flexDirection: "column", gap: 8, padding: "0 2px" }}>
                                 <span style={{ fontSize: 13, color: "#6b736f" }}>
-                                    {p.d} · {p.r}
+                                    {format.dateTime(blogDate(p.d), BLOG_DATE_FORMAT)} · {t("readTime", { minutes: p.r })}
                                 </span>
                                 <span style={{ fontSize: 19, lineHeight: 1.3, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{p.t}</span>
                                 <span style={{ fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{p.e}</span>
                             </span>
-                        </motion.a>
+                        </MotionLink>
                     ))}
                     {posts.length === 0 && (
                         <motion.p
@@ -126,7 +132,7 @@ export function BlogsMobile() {
                             transition={{ duration: 0.3, ease: EASE }}
                             style={{ margin: 0, padding: "24px 4px", textAlign: "center", fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}
                         >
-                            No posts match “{query.trim()}”.
+                            {t("empty", { query: query.trim() })}
                         </motion.p>
                     )}
                 </AnimatePresence>

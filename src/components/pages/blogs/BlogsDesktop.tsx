@@ -2,8 +2,10 @@
 
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "motion/react";
 import { useId, useState } from "react";
+import { useFormatter, useTranslations } from "next-intl";
+import { MotionLink } from "@/i18n/MotionLink";
 import { EASE, REVEAL_VIEWPORT } from "@/components/landing/motion";
-import { BLOG_POSTS, filterPosts } from "./posts";
+import { BLOG_DATE_FORMAT, BLOG_POSTS, blogDate, filterPosts } from "./posts";
 import "./blogs.css";
 
 const gridVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
@@ -15,6 +17,8 @@ const cardVariants: Variants = {
 
 export function BlogsDesktop() {
     const reduce = useReducedMotion();
+    const t = useTranslations("blogs");
+    const format = useFormatter();
     const [query, setQuery] = useState("");
     const posts = filterPosts(BLOG_POSTS, query);
     const searchId = useId();
@@ -29,7 +33,7 @@ export function BlogsDesktop() {
                     transition={{ duration: 0.8, ease: EASE }}
                     style={{ margin: 0, fontSize: 68, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}
                 >
-                    Blogs
+                    {t("title")}
                 </motion.h1>
 
                 {/* search (not in the artboard): filters the posts below by title / excerpt */}
@@ -42,13 +46,13 @@ export function BlogsDesktop() {
                     style={{ position: "relative", maxWidth: 480, margin: "32px auto 0" }}
                 >
                     <label htmlFor={searchId} className="cl-sr">
-                        Search blogs
+                        {t("search")}
                     </label>
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6b736f" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ position: "absolute", left: 16, top: "50%", transform: "translateY(-50%)", pointerEvents: "none" }}>
                         <circle cx="11" cy="11" r="7" />
                         <path d="m20 20-3.5-3.5" />
                     </svg>
-                    <input id={searchId} type="search" className="cl-in" placeholder="Search blogs" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
+                    <input id={searchId} type="search" className="cl-in" placeholder={t("search")} value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
                 </motion.form>
             </section>
 
@@ -64,7 +68,7 @@ export function BlogsDesktop() {
                 >
                     <AnimatePresence mode="popLayout">
                         {posts.map((p) => (
-                            <motion.a
+                            <MotionLink
                                 key={p.t}
                                 href={p.href}
                                 className="cl-post"
@@ -80,14 +84,14 @@ export function BlogsDesktop() {
                                 </span>
                                 <span style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                                     <span style={{ fontSize: 14, color: "#6b736f" }}>
-                                        {p.d} · {p.r}
+                                        {format.dateTime(blogDate(p.d), BLOG_DATE_FORMAT)} · {t("readTime", { minutes: p.r })}
                                     </span>
                                     <span className="cl-pt" style={{ fontSize: 22, lineHeight: 1.3, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>
                                         {p.t}
                                     </span>
                                     <span style={{ fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{p.e}</span>
                                 </span>
-                            </motion.a>
+                            </MotionLink>
                         ))}
                     </AnimatePresence>
                 </motion.div>
@@ -102,7 +106,7 @@ export function BlogsDesktop() {
                             transition={{ duration: 0.3, ease: EASE }}
                             style={{ margin: "0 auto", maxWidth: 1200, textAlign: "center", fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}
                         >
-                            No posts match “{query.trim()}”.
+                            {t("empty", { query: query.trim() })}
                         </motion.p>
                     )}
                 </AnimatePresence>

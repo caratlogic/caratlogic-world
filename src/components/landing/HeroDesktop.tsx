@@ -2,6 +2,9 @@
 
 import { useRef, type CSSProperties } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { MotionLink } from "@/i18n/MotionLink";
 import { EASE } from "./motion";
 import "./hero.css";
 
@@ -13,7 +16,20 @@ const ACCENT = "#317A51";
  * the available width (viewport minus the section's 12px margins and 24px padding), capped at 68px.
  * The space above the title and above the screenshot shrinks on shorter screens (design values at ≥900px tall).
  */
+/** The English title line ("Diamond and Gem Inventory, Sales & KYC.") fits one row at this size. */
 const TITLE_SIZE = "min(68px, calc((100vw - 72px) / 18.8))";
+const EN_TITLE_CHARS = 39;
+
+/**
+ * Translated titles differ in length: up to ~30% longer still fits one row at a proportionally smaller
+ * size; anything longer (e.g. French) wraps into balanced rows at the design size instead of shrinking.
+ */
+function titleLayout(title: string): { fontSize: string; whiteSpace: "nowrap" | "normal" } {
+    const ratio = title.length / EN_TITLE_CHARS;
+    if (ratio <= 1) return { fontSize: TITLE_SIZE, whiteSpace: "nowrap" };
+    if (ratio <= 1.3) return { fontSize: `min(${Math.floor(68 / ratio)}px, calc((100vw - 72px) / ${(18.8 * ratio).toFixed(1)}))`, whiteSpace: "nowrap" };
+    return { fontSize: "min(60px, 4.4vw)", whiteSpace: "normal" };
+}
 const HERO_TOP_SPACE = "clamp(16px, calc(100vh - 804px), 96px)";
 const FRAME_GAP = "clamp(24px, calc(100vh - 828px), 72px)";
 
@@ -53,6 +69,9 @@ function useFrameScale() {
 export function HeroDesktop() {
     const { ref: frameRef, scale } = useFrameScale();
     const reduce = useReducedMotion();
+    const t = useTranslations("home.hero");
+    const title = titleLayout(t("title"));
+    const tc = useTranslations("common.cta");
     // Load-in: copy rises in sequence; chips fade/unblur only (their transform holds the tilt + bob).
     const rise = (i: number) =>
         reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, ease: EASE, delay: 0.1 + i * 0.1 } };
@@ -71,7 +90,7 @@ export function HeroDesktop() {
                 <div aria-hidden="true" style={{ position: "absolute", top: 0, bottom: 0, left: "50%", width: "100%", maxWidth: 1416, transform: "translateX(-50%)", pointerEvents: "none", zIndex: 3 }}>
                     <motion.div {...fade(0)} className="cl-float cl-bob" aria-hidden="true" style={{ ...chipBase, left: "3%", top: 360, width: 220, padding: 16, flexDirection: "column", gap: 12, transform: "rotate(-4deg)" }}>
                         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                            <span style={{ fontSize: 13, fontWeight: 500, color: "#5b6360" }}>Total owned at cost</span>
+                            <span style={{ fontSize: 13, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
                             <span style={{ width: 28, height: 28, borderRadius: 8, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={ACCENT} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                     <path d="M6 3h12l4 6-10 12L2 9z" />
@@ -93,7 +112,7 @@ export function HeroDesktop() {
                                 <span key={c} style={{ flex: 1, height: h, borderRadius: 4, background: c }} />
                             ))}
                         </div>
-                        <div style={{ fontSize: 12, color: "#6b736f" }}>309 stock · 5,669.08 ct</div>
+                        <div style={{ fontSize: 12, color: "#6b736f" }}>{t("chips.stockSummary", { stock: "309", carats: "5,669.08" })}</div>
                     </motion.div>
 
                     <motion.div {...fade(1)} className="cl-float cl-bob2" aria-hidden="true" style={{ ...chipBase, right: "3%", top: 340, width: 230, padding: "14px 16px", flexDirection: "column", gap: 10, transform: "rotate(4deg)" }}>
@@ -105,7 +124,7 @@ export function HeroDesktop() {
                                 </svg>
                             </span>
                             <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                                <span style={{ fontSize: 13, fontWeight: 500, color: "#5b6360" }}>Out on memo</span>
+                                <span style={{ fontSize: 13, fontWeight: 500, color: "#5b6360" }}>{t("chips.outOnMemo")}</span>
                                 <span style={{ fontSize: 20, fontWeight: 700, color: "#0c0c10", letterSpacing: "-0.02em" }}>$1.2M</span>
                             </div>
                         </div>
@@ -113,7 +132,7 @@ export function HeroDesktop() {
                             <span style={{ width: "64%", background: ACCENT, borderRadius: 999 }} />
                         </div>
                         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#6b736f" }}>
-                            <span>64 memos</span>
+                            <span>{t("chips.memos", { count: "64" })}</span>
                             <span>1,489.70 ct</span>
                         </div>
                     </motion.div>
@@ -137,41 +156,40 @@ export function HeroDesktop() {
                             </svg>
                         </span>
                         <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#0c0c10" }}>Invoice paid</span>
-                            <span style={{ fontSize: 12, color: "#6b736f" }}>Receivables updated</span>
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#0c0c10" }}>{t("chips.invoicePaid")}</span>
+                            <span style={{ fontSize: 12, color: "#6b736f" }}>{t("chips.receivablesUpdated")}</span>
                         </div>
                     </motion.div>
                 </div>
 
                 {/* copy */}
                 <div style={{ position: "relative", maxWidth: 1280, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 24 }}>
-                    <motion.a {...rise(0)} href="/inventory" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "9px 18px", borderRadius: 999, fontSize: 15, fontWeight: 600, color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
-                        Cloud-based diamond &amp; gem inventory software
+                    <MotionLink {...rise(0)} href="/inventory" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "9px 18px", borderRadius: 999, fontSize: 15, fontWeight: 600, color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
+                        {t("pill")}
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
-                    </motion.a>
-                    <motion.h1 {...rise(1)} style={{ margin: "8px 0 0", fontSize: TITLE_SIZE, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>
-                        <span style={{ display: "block", whiteSpace: "nowrap" }}>Diamond and Gem Inventory, Sales &amp; KYC.</span>{" "}
-                        <span style={{ display: "block", whiteSpace: "nowrap", color: "#6b6b75" }}>All in One Place.</span>
+                    </MotionLink>
+                    <motion.h1 {...rise(1)} style={{ margin: "8px 0 0", maxWidth: 1180, fontSize: title.fontSize, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10", textWrap: "balance" }}>
+                        <span style={{ display: "block", whiteSpace: title.whiteSpace }}>{t("title")}</span>{" "}
+                        <span style={{ display: "block", whiteSpace: "nowrap", color: "#6b6b75" }}>{t("titleMuted")}</span>
                     </motion.h1>
                     <motion.p {...rise(2)} style={{ margin: 0, maxWidth: 860, fontSize: "clamp(18px, 1.9vw, 28px)", lineHeight: 1.45, color: "#6b6b75", letterSpacing: "-0.01em" }}>
-                        Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with{" "}
-                        <span style={{ color: "#111114" }}>customizable KYC workflows.</span>
+                        {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                     </motion.p>
                     <motion.div {...rise(3)} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
-                        <a href="/contact" style={{ display: "flex", alignItems: "center", gap: 16, background: "#111827", padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
-                            <span style={{ color: "#ffffff" }}>Get started free</span>
+                        <Link href="/contact-us" style={{ display: "flex", alignItems: "center", gap: 16, background: "#111827", padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
+                            <span style={{ color: "#ffffff" }}>{t("getStartedFree")}</span>
                             <span style={{ width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <ArrowRight size={18} stroke="#111827" />
                             </span>
-                        </a>
-                        <a href="/contact?tab=demo" style={{ display: "flex", alignItems: "center", gap: 16, background: `linear-gradient(90deg, #245c3e 0%, ${ACCENT} 55%, #3f9463 100%)`, padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
-                            <span style={{ color: "#ffffff" }}>Book a demo</span>
+                        </Link>
+                        <Link href="/contact-us?tab=demo" style={{ display: "flex", alignItems: "center", gap: 16, background: `linear-gradient(90deg, #245c3e 0%, ${ACCENT} 55%, #3f9463 100%)`, padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
+                            <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
                             <span style={{ width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <ArrowRight size={18} stroke="#245c3e" />
                             </span>
-                        </a>
+                        </Link>
                     </motion.div>
                 </div>
 
@@ -185,7 +203,7 @@ export function HeroDesktop() {
                                 <span style={{ width: 11, height: 11, borderRadius: 999, background: "#28c840" }} />
                             </div>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src="/design/dashboard.png" alt="Carat Logic Business Overview dashboard showing stock value, memo exposure, receivables and capital position" style={{ display: "block", width: "100%", height: "auto" }} />
+                            <img src="/design/dashboard.png" alt={t("dashboardAlt")} style={{ display: "block", width: "100%", height: "auto" }} />
                         </div>
                     </motion.div>
                 </motion.div>

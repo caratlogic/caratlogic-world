@@ -1,0 +1,54 @@
+{
+    "meta": {
+        "title": "KYC Review & Status Tracking | Carat Logic",
+        "description": "See where each KYC submission stands, review the information and documents provided, and follow up when something is missing. Carat Logic KYC helps jewellery, diamond and gemstone businesses manage onboarding for customers, suppliers, brokers and partners."
+    },
+    "title": "Review KYC Submissions and Track Their Status",
+    "intro": "See where each KYC submission stands, review the information and documents provided, and follow up when something is missing. Carat Logic KYC helps jewellery, diamond and gemstone businesses manage onboarding for customers, suppliers, brokers and partners.",
+    "sections": [
+        {
+            "toc": "Submission status",
+            "title": "See the status of each submission",
+            "body": "Track KYC progress through statuses such as In Progress, Submitted, Under Review, Approved, Rejected and Expired. Your team can see which submissions need attention and which have reached a decision."
+        },
+        {
+            "toc": "Review information and documents",
+            "title": "Review information and documents",
+            "body": "When a contact submits a KYC form, your team can review the submitted information and supporting documents. Record the review outcome and any follow-up notes with the submission so the next action is clear."
+        },
+        {
+            "toc": "Request missing information",
+            "title": "Request missing information",
+            "body": "If a submission is incomplete or needs clarification, ask the contact for the specific information or document required. This gives them a clear next step and helps your team continue the review when the response arrives."
+        },
+        {
+            "toc": "Email updates",
+            "title": "Keep email updates consistent",
+            "body": "Use KYC email templates for key steps, including invitations, submission updates, requests for additional information and decisions. The templates can be edited and previewed so messages reflect your communication style."
+        },
+        {
+            "toc": "Your team decides",
+            "title": "Keep the decision with your team",
+            "body": "Carat Logic KYC organizes submissions, status updates and follow-up. Your team reviews the information and records the outcome; submitting a form does not automatically approve a business."
+        }
+    ],
+    "faq": [
+        [
+            "Which KYC statuses can my team track?",
+            "Statuses include In Progress, Submitted, Under Review, Approved, Rejected and Expired."
+        ],
+        [
+            "Can we request more information after reviewing a submission?",
+            "Yes. Your team can ask the contact for specific missing information or documents and continue the review after they respond."
+        ],
+        [
+            "Can contacts receive email updates about their KYC submission?",
+            "Carat Logic KYC includes email templates for invitations, submission updates, requests for additional information and decisions. The message content can be edited and previewed."
+        ],
+        [
+            "Does Carat Logic KYC automatically approve a submission?",
+            "No. Your team reviews submitted information and records the KYC outcome."
+        ]
+    ],
+    "ctaTitle": "See how Carat Logic KYC supports review and follow-up"
+}
