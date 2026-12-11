@@ -139,8 +139,6 @@
         }
     },
     "visuals": {
-        "diamondAlt": "Schermata dell’inventario diamanti di Carat Logic",
-        "gemAlt": "Schermata dell’inventario gemme di Carat Logic",
         "certificate": "Certificato",
         "certificateValue": "Associato alla pietra",
         "csvImport": "Importazione CSV",
@@ -151,40 +149,6 @@
         "reportMediaValue": "Foto · video",
         "production": "Produzione completata",
         "productionValue": "Spostato in inventario"
-    },
-    "tally": {
-        "title": "Inventario fisico",
-        "subtitle": "Magazzino principale · in corso",
-        "scanner": "Codice a barre / RFID",
-        "stats": [
-            "Scansionate",
-            "Da trovare",
-            "Discrepanze"
-        ],
-        "progress": "Avanzamento scansione",
-        "rows": [
-            {
-                "loc": "Magazzino principale",
-                "status": "Riscontrato"
-            },
-            {
-                "loc": "Filiale",
-                "status": "In sospeso"
-            },
-            {
-                "loc": "Magazzino principale",
-                "status": "Discrepanza"
-            },
-            {
-                "loc": "In trasferimento",
-                "status": "Trasferimento"
-            }
-        ],
-        "actions": [
-            "⇄ Trasferisci",
-            "Unisci lotti",
-            "Dividi lotto"
-        ]
     },
     "memo": {
         "tag": "Gestione memo",

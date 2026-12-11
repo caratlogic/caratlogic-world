@@ -192,5 +192,15 @@
         "onThisPage": "Sur cette page",
         "example": "Exemple",
         "faqTitle": "Questions fréquentes"
+    },
+    "screens": {
+        "diamondInventory": "Écran Inventaire des diamants de Carat Logic listant les diamants avec image, forme, carats disponibles et statut en stock ou sorti en mémo",
+        "gemInventory": "Écran Inventaire des pierres de couleur de Carat Logic listant les pierres avec forme, image, type de pierre et prix de revient par carat",
+        "layoutDetails": "Écran Détails de la composition de Carat Logic montrant une paire de boucles d’oreilles en saphirs et diamants, ses spécifications et sa valeur",
+        "inventoryTally": "Écran Inventaire physique de Carat Logic avec un champ de lecture de code-barres, l’avancement du comptage et la liste des pierres en attente par référence, type de stock et forme",
+        "kycDashboard": "Tableau de bord KYC de Carat Logic avec le nombre de contacts par statut et la liste des contacts professionnels avec leur type",
+        "kycForms": "Écran Gestion des formulaires de Carat Logic listant les formulaires KYC avec leur dernière version, l’historique des versions, l’auteur et la dernière mise à jour",
+        "kycActivityLog": "Journal d’activité KYC de Carat Logic montrant la chronologie d’un contact professionnel : invitation envoyée, OTP demandé et vérifié, formulaire KYC soumis",
+        "kycReview": "Écran Examen KYC de Carat Logic montrant un formulaire KYC client soumis, par section, avec une pièce d’identité téléversée et les actions d’examen"
     }
 }

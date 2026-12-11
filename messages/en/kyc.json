@@ -8,14 +8,28 @@
         "titleMuted": "Software",
         "lead": "Manage forms, documents and reviews for B2B, B2C and manufacturing teams <dark>across the jewellery, diamond and gemstone industries.</dark>",
         "audienceLabel": "Built for",
-        "audience": ["B2B", "B2C", "Manufacturers"]
+        "audience": [
+            "B2B",
+            "B2C",
+            "Manufacturers"
+        ]
     },
     "phone": {
         "title": "KYC Submissions",
         "subtitle": "Customers and suppliers",
         "assign": "+ Assign",
-        "filters": ["All", "In review", "Approved", "Renewals"],
-        "rowTypes": ["Customer · B2B", "Supplier · B2B", "Customer · B2C", "Supplier · Manufacturer"],
+        "filters": [
+            "All",
+            "In review",
+            "Approved",
+            "Renewals"
+        ],
+        "rowTypes": [
+            "Customer · B2B",
+            "Supplier · B2B",
+            "Customer · B2C",
+            "Supplier · Manufacturer"
+        ],
         "upload": "Upload documents",
         "businessRegistration": "Business registration",
         "bankReference": "Bank reference",
@@ -27,11 +41,26 @@
         "title": "Keep Every KYC Request Moving",
         "lead": "Manage KYC for B2B, B2C and manufacturing workflows across jewellery, diamond and gemstone businesses.",
         "cards": [
-            { "title": "Build Forms Around Your Process", "desc": "Create multi-page forms with 15+ field types and choose which details are required." },
-            { "title": "Invite the Right Contacts", "desc": "Assign published forms to customers, suppliers, brokers or partners and send an email invitation." },
-            { "title": "Collect Documents and Track Expiry", "desc": "Keep submitted files with each KYC record and see when documents need renewal." },
-            { "title": "Review Submissions Step by Step", "desc": "Check responses field by field, request missing information and monitor review status." },
-            { "title": "Keep Onboarding Moving", "desc": "Use reminders and page-by-page auto-save to help contacts complete forms and your team follow up." }
+            {
+                "title": "Build Forms Around Your Process",
+                "desc": "Create multi-page forms with 15+ field types and choose which details are required."
+            },
+            {
+                "title": "Invite the Right Contacts",
+                "desc": "Assign published forms to customers, suppliers, brokers or partners and send an email invitation."
+            },
+            {
+                "title": "Collect Documents and Track Expiry",
+                "desc": "Keep submitted files with each KYC record and see when documents need renewal."
+            },
+            {
+                "title": "Review Submissions Step by Step",
+                "desc": "Check responses field by field, request missing information and monitor review status."
+            },
+            {
+                "title": "Keep Onboarding Moving",
+                "desc": "Use reminders and page-by-page auto-save to help contacts complete forms and your team follow up."
+            }
         ]
     },
     "blocks": {
@@ -40,9 +69,18 @@
             "title": "Collect the Details Your Business Needs",
             "intro": "Create a clear KYC process for customers, suppliers, brokers and partners across jewellery, diamond and gemstone businesses.",
             "features": [
-                { "title": "Build forms around your process", "desc": "Choose the information you need from each contact." },
-                { "title": "Invite contacts to complete forms", "desc": "Share a link so customers and partners can submit their details." },
-                { "title": "Save progress as they go", "desc": "Let contacts return to their form without starting again." }
+                {
+                    "title": "Build forms around your process",
+                    "desc": "Choose the information you need from each contact."
+                },
+                {
+                    "title": "Invite contacts to complete forms",
+                    "desc": "Share a link so customers and partners can submit their details."
+                },
+                {
+                    "title": "Save progress as they go",
+                    "desc": "Let contacts return to their form without starting again."
+                }
             ]
         },
         "review": {
@@ -50,9 +88,18 @@
             "title": "Keep Every KYC Review Moving",
             "intro": "See where each submission stands and give your team a clear way to review details and follow up.",
             "features": [
-                { "title": "Track each review stage", "desc": "Know which KYC requests need attention." },
-                { "title": "Review details together", "desc": "See submitted information and supporting documents in context." },
-                { "title": "Request missing information", "desc": "Follow up when a submission needs clarification." }
+                {
+                    "title": "Track each review stage",
+                    "desc": "Know which KYC requests need attention."
+                },
+                {
+                    "title": "Review details together",
+                    "desc": "See submitted information and supporting documents in context."
+                },
+                {
+                    "title": "Request missing information",
+                    "desc": "Follow up when a submission needs clarification."
+                }
             ]
         },
         "records": {
@@ -60,9 +107,18 @@
             "title": "Keep Documents and Records Up to Date",
             "intro": "Keep contact details and supporting documents together, with expiry dates easier to monitor.",
             "features": [
-                { "title": "Keep documents with each record", "desc": "Find supporting files alongside the relevant contact details." },
-                { "title": "Monitor document expiry", "desc": "See which documents may need renewing." },
-                { "title": "Maintain organised contact records", "desc": "Keep KYC information for customers, suppliers, brokers and partners in one place." }
+                {
+                    "title": "Keep documents with each record",
+                    "desc": "Find supporting files alongside the relevant contact details."
+                },
+                {
+                    "title": "Monitor document expiry",
+                    "desc": "See which documents may need renewing."
+                },
+                {
+                    "title": "Maintain organised contact records",
+                    "desc": "Keep KYC information for customers, suppliers, brokers and partners in one place."
+                }
             ]
         }
     },
@@ -78,60 +134,44 @@
     "formsMock": {
         "invitationSent": "Invitation sent",
         "progressSaved": "Progress saved",
-        "progressValue": "Page 2 of 3",
-        "title": "Supplier KYC form",
-        "sub": "Form builder · 3 pages",
-        "steps": ["Company", "Documents", "Declaration"],
-        "pageHead": "Page 2 · Documents",
-        "required": "Required",
-        "fields": [
-            { "name": "Company name", "type": "Short text" },
-            { "name": "Registration number", "type": "Short text" },
-            { "name": "Country of incorporation", "type": "Dropdown" },
-            { "name": "Business licence", "type": "File upload" },
-            { "name": "Bank reference letter", "type": "File upload" }
-        ],
-        "addField": "+ Add field"
+        "progressValue": "Page 2 of 3"
     },
     "reviewMock": {
         "requestSent": "Request sent",
-        "requestValue": "Bank reference letter",
-        "sub": "Supplier · KYC v3",
-        "stages": ["Submitted", "In review", "Approved"],
-        "head": "Field review",
-        "fields": ["Company name", "Registration certificate", "Owner ID proof", "Bank reference letter"],
-        "notProvided": "Not provided",
-        "requestMissing": "Request missing information",
-        "requestMissingShort": "Request missing info",
-        "approve": "Approve"
+        "requestValue": "Bank reference letter"
     },
     "recordsMock": {
         "reminderSent": "Reminder sent",
-        "reminderValue": "Trade licence renewal",
-        "sub": "Supplier · KYC approved",
-        "stats": [
-            { "k": "Contact type", "v": "Supplier" },
-            { "k": "Documents", "v": "4 on file" },
-            { "k": "Next expiry", "v": "21 days" }
-        ],
-        "head": "Supporting documents",
-        "docs": [
-            { "name": "Business registration", "note": "Valid until Mar 2028" },
-            { "name": "Owner ID proof", "note": "Expires in 21 days" },
-            { "name": "Trade licence", "note": "Expired 2 weeks ago" },
-            { "name": "Bank reference letter", "note": "Valid until Jan 2027" }
-        ]
+        "reminderValue": "Trade licence renewal"
     },
     "faq": {
         "kicker": "FAQ",
         "title": "FAQs About Carat Logic KYC",
         "items": [
-            ["What does Carat Logic KYC software do?", "Carat Logic KYC helps jewellery, diamond and gemstone businesses collect KYC information and documents, review submissions, and keep contact records organised."],
-            ["Can Carat Logic KYC support B2B, B2C and manufacturing workflows?", "Yes. Teams can manage KYC requests for customers, suppliers, brokers and partners across B2B, B2C and manufacturing workflows."],
-            ["Can I customise KYC forms for my business?", "Yes. Create forms around the information your business needs to collect from different contacts."],
-            ["Can contacts upload documents with their KYC forms?", "Yes. Contacts can submit supporting documents with their forms, and your team can review them alongside the submitted information."],
-            ["Can I track document expiry dates?", "Yes. Track document expiry dates to see which records may need updating."],
-            ["Can my team request more information after reviewing a submission?", "Yes. If details are missing or need clarification, your team can request additional information as part of the review process."]
+            [
+                "What does Carat Logic KYC software do?",
+                "Carat Logic KYC helps jewellery, diamond and gemstone businesses collect KYC information and documents, review submissions, and keep contact records organised."
+            ],
+            [
+                "Can Carat Logic KYC support B2B, B2C and manufacturing workflows?",
+                "Yes. Teams can manage KYC requests for customers, suppliers, brokers and partners across B2B, B2C and manufacturing workflows."
+            ],
+            [
+                "Can I customise KYC forms for my business?",
+                "Yes. Create forms around the information your business needs to collect from different contacts."
+            ],
+            [
+                "Can contacts upload documents with their KYC forms?",
+                "Yes. Contacts can submit supporting documents with their forms, and your team can review them alongside the submitted information."
+            ],
+            [
+                "Can I track document expiry dates?",
+                "Yes. Track document expiry dates to see which records may need updating."
+            ],
+            [
+                "Can my team request more information after reviewing a submission?",
+                "Yes. If details are missing or need clarification, your team can request additional information as part of the review process."
+            ]
         ]
     }
 }

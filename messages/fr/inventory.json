@@ -139,8 +139,6 @@
         }
     },
     "visuals": {
-        "diamondAlt": "Écran d’inventaire de diamants Carat Logic",
-        "gemAlt": "Écran d’inventaire de pierres précieuses Carat Logic",
         "certificate": "Certificat",
         "certificateValue": "Joint à la pierre",
         "csvImport": "Import CSV",
@@ -151,40 +149,6 @@
         "reportMediaValue": "Photos · vidéo",
         "production": "Production terminée",
         "productionValue": "Transféré en inventaire"
-    },
-    "tally": {
-        "title": "Comptage d’inventaire",
-        "subtitle": "Entrepôt principal · en cours",
-        "scanner": "Code-barres / RFID",
-        "stats": [
-            "Scannés",
-            "À trouver",
-            "Écarts"
-        ],
-        "progress": "Progression du scan",
-        "rows": [
-            {
-                "loc": "Entrepôt principal",
-                "status": "Concordant"
-            },
-            {
-                "loc": "Succursale",
-                "status": "En attente"
-            },
-            {
-                "loc": "Entrepôt principal",
-                "status": "Écart"
-            },
-            {
-                "loc": "En transfert",
-                "status": "Transfert"
-            }
-        ],
-        "actions": [
-            "⇄ Transférer",
-            "Fusionner des lots",
-            "Diviser un lot"
-        ]
     },
     "memo": {
         "tag": "Gestion des mémos",

@@ -1,12 +1,13 @@
 "use client";
 
-import { useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
+import { useId, useState, type CSSProperties, type ReactNode } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
-import { BLOCKS, DIAMOND_SHOT, GEM_SHOT, INVOICING_HREF, MEMO_ICONS, TALLY, TALLY_ROWS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TallyRowCopy, type TextCard } from "./data";
+import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
+import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./inventory-mobile.css";
 
 function Icon({ size, stroke, width, children }: { size: number; stroke: string; width: number; children: ReactNode }) {
@@ -239,91 +240,10 @@ function Control() {
 
 /* ---------- feature blocks ---------- */
 
-const visCard: CSSProperties = { borderRadius: 16, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.12)", padding: 16, display: "flex", flexDirection: "column", gap: 14 };
-
-function Shot({ src, alt }: { src: string; alt: string }) {
-    return (
-        <div style={{ borderRadius: 16, padding: 6, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.12)" }}>
-            <div style={{ height: 270, borderRadius: 11, overflow: "hidden" }}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt={alt} style={{ display: "block", width: "175%", maxWidth: "none", height: "auto", marginLeft: "-24%" }} />
-            </div>
-        </div>
-    );
-}
-
-function GrowBar({ pct }: { pct: number }) {
-    const ref = useRef<HTMLSpanElement>(null);
-    const inView = useInView(ref, { once: true, amount: 0.8 });
-    const reduce = useReducedMotion();
-    return (
-        <span ref={ref} style={{ height: 7, borderRadius: 999, background: "#e7ece9", overflow: "hidden", display: "flex" }}>
-            <motion.span
-                style={{ background: "#317a51", borderRadius: 999 }}
-                initial={reduce ? false : { width: "0%" }}
-                animate={reduce || inView ? { width: `${pct}%` } : { width: "0%" }}
-                transition={{ duration: 1.2, ease: EASE, delay: 0.2 }}
-            />
-        </span>
-    );
-}
-
-function TallyCard() {
-    const t = useTranslations("inventory.tally");
-    const stats = t.raw("stats") as string[];
-    const rows = t.raw("rows") as TallyRowCopy[];
-    return (
-        <div style={visCard}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}>
-                <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                    <span style={{ fontSize: 15, fontWeight: 600, color: "#0c0c10" }}>{t("title")}</span>
-                    <span style={{ fontSize: 11, color: "#6b736f" }}>{t("subtitle")}</span>
-                </span>
-                <span style={{ flex: "none", display: "flex", alignItems: "center", gap: 5, padding: "5px 10px", borderRadius: 999, background: "#eef6f0", color: "#245c3e", fontSize: 11, fontWeight: 600 }}>
-                    <Icon size={13} stroke="#245c3e" width={2}>
-                        <path d="M4 7V5a1 1 0 0 1 1-1h2" />
-                        <path d="M17 4h2a1 1 0 0 1 1 1v2" />
-                        <path d="M20 17v2a1 1 0 0 1-1 1h-2" />
-                        <path d="M7 20H5a1 1 0 0 1-1-1v-2" />
-                        <path d="M8 8v8M12 8v8M16 8v8" />
-                    </Icon>
-                    RFID
-                </span>
-            </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 8 }}>
-                {TALLY.map((s, i) => (
-                    <div key={i} style={{ padding: 10, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
-                        <span style={{ fontSize: 11, color: "#5f6663" }}>{stats[i]}</span>
-                        <span style={s.numStyle}>{s.value}</span>
-                    </div>
-                ))}
-            </div>
-            <GrowBar pct={94} />
-            <div style={{ border: "1px solid #eceeed", borderRadius: 12, overflow: "hidden", fontSize: 12 }}>
-                {TALLY_ROWS.map((r, i) => (
-                    <div key={r.id + i} style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "center", padding: "10px 12px", borderTop: "1px solid #f0f2f1" }}>
-                        <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontWeight: 600, color: "#1d2320" }}>{r.id}</span>
-                            <span style={{ fontSize: 11, color: "#6b736f" }}>{rows[i].loc}</span>
-                        </span>
-                        <span style={r.style}>{rows[i].status}</span>
-                    </div>
-                ))}
-            </div>
-        </div>
-    );
-}
+const SHOTS: Record<BlockKey, ScreenKey> = { diamond: "diamondInventory", gem: "layoutDetails", control: "inventoryTally" };
 
 function Visual({ k }: { k: BlockKey }) {
-    const t = useTranslations("inventory.visuals");
-    switch (k) {
-        case "diamond":
-            return <Shot src={DIAMOND_SHOT} alt={t("diamondAlt")} />;
-        case "gem":
-            return <Shot src={GEM_SHOT} alt={t("gemAlt")} />;
-        case "control":
-            return <TallyCard />;
-    }
+    return <ScreenShot k={SHOTS[k]} compact />;
 }
 
 function BlockM({ block }: { block: Block }) {
@@ -343,7 +263,7 @@ function BlockM({ block }: { block: Block }) {
             <Reveal delay={0.1}>
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{copy.intro}</p>
             </Reveal>
-            <Reveal y={32} style={{ marginTop: 6, padding: 12, borderRadius: 22, background: "#f4f5f5", border: "1px solid #e7e9e8" }}>
+            <Reveal y={32} style={{ marginTop: 6, position: "relative" }}>
                 <Visual k={block.key} />
             </Reveal>
             <Stagger style={{ display: "flex", flexDirection: "column", marginTop: 6 }} stagger={0.1}>

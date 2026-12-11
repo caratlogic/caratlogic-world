@@ -134,98 +134,15 @@
     "formsMock": {
         "invitationSent": "Invito inviato",
         "progressSaved": "Progressi salvati",
-        "progressValue": "Pagina 2 di 3",
-        "title": "Modulo KYC fornitore",
-        "sub": "Editor moduli · 3 pagine",
-        "steps": [
-            "Azienda",
-            "Documenti",
-            "Dichiarazione"
-        ],
-        "pageHead": "Pagina 2 · Documenti",
-        "required": "Obbligatorio",
-        "fields": [
-            {
-                "name": "Ragione sociale",
-                "type": "Testo breve"
-            },
-            {
-                "name": "Numero di registrazione",
-                "type": "Testo breve"
-            },
-            {
-                "name": "Paese di costituzione",
-                "type": "Menu a tendina"
-            },
-            {
-                "name": "Licenza commerciale",
-                "type": "Caricamento file"
-            },
-            {
-                "name": "Lettera di referenza bancaria",
-                "type": "Caricamento file"
-            }
-        ],
-        "addField": "+ Aggiungi campo"
+        "progressValue": "Pagina 2 di 3"
     },
     "reviewMock": {
         "requestSent": "Richiesta inviata",
-        "requestValue": "Lettera di referenza bancaria",
-        "sub": "Fornitore · KYC v3",
-        "stages": [
-            "Inviato",
-            "In verifica",
-            "Approvato"
-        ],
-        "head": "Verifica dei campi",
-        "fields": [
-            "Ragione sociale",
-            "Certificato di registrazione",
-            "Documento d’identità del titolare",
-            "Lettera di referenza bancaria"
-        ],
-        "notProvided": "Non fornito",
-        "requestMissing": "Richiedi le informazioni mancanti",
-        "requestMissingShort": "Richiedi info mancanti",
-        "approve": "Approva"
+        "requestValue": "Lettera di referenza bancaria"
     },
     "recordsMock": {
         "reminderSent": "Promemoria inviato",
-        "reminderValue": "Rinnovo licenza commerciale",
-        "sub": "Fornitore · KYC approvato",
-        "stats": [
-            {
-                "k": "Tipo di contatto",
-                "v": "Fornitore"
-            },
-            {
-                "k": "Documenti",
-                "v": "4 in archivio"
-            },
-            {
-                "k": "Prossima scadenza",
-                "v": "21 giorni"
-            }
-        ],
-        "head": "Documenti a supporto",
-        "docs": [
-            {
-                "name": "Iscrizione al registro delle imprese",
-                "note": "Valido fino a mar 2028"
-            },
-            {
-                "name": "Documento d’identità del titolare",
-                "note": "Scade tra 21 giorni"
-            },
-            {
-                "name": "Licenza commerciale",
-                "note": "Scaduto 2 settimane fa"
-            },
-            {
-                "name": "Lettera di referenza bancaria",
-                "note": "Valido fino a gen 2027"
-            }
-        ]
+        "reminderValue": "Rinnovo licenza commerciale"
     },
     "faq": {
         "kicker": "FAQ",

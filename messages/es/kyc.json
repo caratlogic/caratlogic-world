@@ -8,14 +8,28 @@
         "titleMuted": "KYC",
         "lead": "Gestione formularios, documentos y revisiones para equipos B2B, B2C y de fabricación <dark>de los sectores de la joyería, los diamantes y las gemas.</dark>",
         "audienceLabel": "Diseñado para",
-        "audience": ["B2B", "B2C", "Fabricantes"]
+        "audience": [
+            "B2B",
+            "B2C",
+            "Fabricantes"
+        ]
     },
     "phone": {
         "title": "Solicitudes KYC",
         "subtitle": "Clientes y proveedores",
         "assign": "+ Asignar",
-        "filters": ["Todas", "En revisión", "Aprobadas", "Renovaciones"],
-        "rowTypes": ["Cliente · B2B", "Proveedor · B2B", "Cliente · B2C", "Proveedor · Fabricante"],
+        "filters": [
+            "Todas",
+            "En revisión",
+            "Aprobadas",
+            "Renovaciones"
+        ],
+        "rowTypes": [
+            "Cliente · B2B",
+            "Proveedor · B2B",
+            "Cliente · B2C",
+            "Proveedor · Fabricante"
+        ],
         "upload": "Subir documentos",
         "businessRegistration": "Registro mercantil",
         "bankReference": "Referencia bancaria",
@@ -27,11 +41,26 @@
         "title": "Que ninguna solicitud KYC se quede parada",
         "lead": "Gestione el KYC de flujos B2B, B2C y de fabricación en empresas de joyería, diamantes y gemas.",
         "cards": [
-            { "title": "Formularios adaptados a su proceso", "desc": "Cree formularios de varias páginas con más de 15 tipos de campo y elija qué datos son obligatorios." },
-            { "title": "Invite a los contactos adecuados", "desc": "Asigne formularios publicados a clientes, proveedores, brókeres o socios y envíe una invitación por correo electrónico." },
-            { "title": "Recopile documentos y controle su caducidad", "desc": "Guarde los archivos presentados en cada registro KYC y vea cuándo hay que renovar los documentos." },
-            { "title": "Revise las solicitudes paso a paso", "desc": "Compruebe las respuestas campo por campo, solicite la información que falta y siga el estado de la revisión." },
-            { "title": "Mantenga el alta en marcha", "desc": "Use recordatorios y el guardado automático por página para que los contactos completen los formularios y su equipo haga el seguimiento." }
+            {
+                "title": "Formularios adaptados a su proceso",
+                "desc": "Cree formularios de varias páginas con más de 15 tipos de campo y elija qué datos son obligatorios."
+            },
+            {
+                "title": "Invite a los contactos adecuados",
+                "desc": "Asigne formularios publicados a clientes, proveedores, brókeres o socios y envíe una invitación por correo electrónico."
+            },
+            {
+                "title": "Recopile documentos y controle su caducidad",
+                "desc": "Guarde los archivos presentados en cada registro KYC y vea cuándo hay que renovar los documentos."
+            },
+            {
+                "title": "Revise las solicitudes paso a paso",
+                "desc": "Compruebe las respuestas campo por campo, solicite la información que falta y siga el estado de la revisión."
+            },
+            {
+                "title": "Mantenga el alta en marcha",
+                "desc": "Use recordatorios y el guardado automático por página para que los contactos completen los formularios y su equipo haga el seguimiento."
+            }
         ]
     },
     "blocks": {
@@ -40,9 +69,18 @@
             "title": "Recopile los datos que necesita su negocio",
             "intro": "Establezca un proceso KYC claro para clientes, proveedores, brókeres y socios en empresas de joyería, diamantes y gemas.",
             "features": [
-                { "title": "Formularios adaptados a su proceso", "desc": "Elija la información que necesita de cada contacto." },
-                { "title": "Invite a los contactos a completar formularios", "desc": "Comparta un enlace para que clientes y socios envíen sus datos." },
-                { "title": "El progreso se guarda sobre la marcha", "desc": "Los contactos pueden volver a su formulario sin empezar de nuevo." }
+                {
+                    "title": "Formularios adaptados a su proceso",
+                    "desc": "Elija la información que necesita de cada contacto."
+                },
+                {
+                    "title": "Invite a los contactos a completar formularios",
+                    "desc": "Comparta un enlace para que clientes y socios envíen sus datos."
+                },
+                {
+                    "title": "El progreso se guarda sobre la marcha",
+                    "desc": "Los contactos pueden volver a su formulario sin empezar de nuevo."
+                }
             ]
         },
         "review": {
@@ -50,9 +88,18 @@
             "title": "Que ninguna revisión KYC se quede parada",
             "intro": "Vea en qué punto está cada solicitud y ofrezca a su equipo una forma clara de revisar los datos y hacer el seguimiento.",
             "features": [
-                { "title": "Siga cada fase de la revisión", "desc": "Sepa qué solicitudes KYC requieren atención." },
-                { "title": "Revise los datos en contexto", "desc": "Vea la información presentada y los documentos justificativos en contexto." },
-                { "title": "Solicite la información que falta", "desc": "Haga un seguimiento cuando una solicitud necesite aclaraciones." }
+                {
+                    "title": "Siga cada fase de la revisión",
+                    "desc": "Sepa qué solicitudes KYC requieren atención."
+                },
+                {
+                    "title": "Revise los datos en contexto",
+                    "desc": "Vea la información presentada y los documentos justificativos en contexto."
+                },
+                {
+                    "title": "Solicite la información que falta",
+                    "desc": "Haga un seguimiento cuando una solicitud necesite aclaraciones."
+                }
             ]
         },
         "records": {
@@ -60,9 +107,18 @@
             "title": "Mantenga documentos y registros al día",
             "intro": "Reúna los datos de contacto y los documentos justificativos, con fechas de caducidad más fáciles de controlar.",
             "features": [
-                { "title": "Documentos en cada registro", "desc": "Encuentre los archivos justificativos junto a los datos del contacto correspondiente." },
-                { "title": "Controle la caducidad de los documentos", "desc": "Vea qué documentos pueden necesitar una renovación." },
-                { "title": "Registros de contactos organizados", "desc": "Reúna en un solo lugar la información KYC de clientes, proveedores, brókeres y socios." }
+                {
+                    "title": "Documentos en cada registro",
+                    "desc": "Encuentre los archivos justificativos junto a los datos del contacto correspondiente."
+                },
+                {
+                    "title": "Controle la caducidad de los documentos",
+                    "desc": "Vea qué documentos pueden necesitar una renovación."
+                },
+                {
+                    "title": "Registros de contactos organizados",
+                    "desc": "Reúna en un solo lugar la información KYC de clientes, proveedores, brókeres y socios."
+                }
             ]
         }
     },
@@ -78,60 +134,44 @@
     "formsMock": {
         "invitationSent": "Invitación enviada",
         "progressSaved": "Progreso guardado",
-        "progressValue": "Página 2 de 3",
-        "title": "Formulario KYC de proveedor",
-        "sub": "Editor de formularios · 3 páginas",
-        "steps": ["Empresa", "Documentos", "Declaración"],
-        "pageHead": "Página 2 · Documentos",
-        "required": "Obligatorio",
-        "fields": [
-            { "name": "Nombre de la empresa", "type": "Texto corto" },
-            { "name": "Número de registro", "type": "Texto corto" },
-            { "name": "País de constitución", "type": "Desplegable" },
-            { "name": "Licencia comercial", "type": "Carga de archivo" },
-            { "name": "Carta de referencia bancaria", "type": "Carga de archivo" }
-        ],
-        "addField": "+ Añadir campo"
+        "progressValue": "Página 2 de 3"
     },
     "reviewMock": {
         "requestSent": "Solicitud enviada",
-        "requestValue": "Carta de referencia bancaria",
-        "sub": "Proveedor · KYC v3",
-        "stages": ["Enviada", "En revisión", "Aprobada"],
-        "head": "Revisión de campos",
-        "fields": ["Nombre de la empresa", "Certificado de registro", "Documento de identidad del titular", "Carta de referencia bancaria"],
-        "notProvided": "No aportado",
-        "requestMissing": "Solicitar la información que falta",
-        "requestMissingShort": "Pedir info. pendiente",
-        "approve": "Aprobar"
+        "requestValue": "Carta de referencia bancaria"
     },
     "recordsMock": {
         "reminderSent": "Recordatorio enviado",
-        "reminderValue": "Renovación de licencia comercial",
-        "sub": "Proveedor · KYC aprobado",
-        "stats": [
-            { "k": "Tipo de contacto", "v": "Proveedor" },
-            { "k": "Documentos", "v": "4 archivados" },
-            { "k": "Próxima caducidad", "v": "21 días" }
-        ],
-        "head": "Documentos justificativos",
-        "docs": [
-            { "name": "Registro mercantil", "note": "Válido hasta mar. 2028" },
-            { "name": "Documento de identidad del titular", "note": "Caduca en 21 días" },
-            { "name": "Licencia comercial", "note": "Caducó hace 2 semanas" },
-            { "name": "Carta de referencia bancaria", "note": "Válida hasta ene. 2027" }
-        ]
+        "reminderValue": "Renovación de licencia comercial"
     },
     "faq": {
         "kicker": "Preguntas frecuentes",
         "title": "Preguntas frecuentes sobre Carat Logic KYC",
         "items": [
-            ["¿Qué hace el software Carat Logic KYC?", "Carat Logic KYC ayuda a las empresas de joyería, diamantes y gemas a recopilar información y documentos KYC, revisar solicitudes y mantener organizados los registros de sus contactos."],
-            ["¿Admite Carat Logic KYC flujos de trabajo B2B, B2C y de fabricación?", "Sí. Los equipos pueden gestionar solicitudes KYC de clientes, proveedores, brókeres y socios en flujos de trabajo B2B, B2C y de fabricación."],
-            ["¿Puedo personalizar los formularios KYC para mi negocio?", "Sí. Cree formularios en torno a la información que su negocio necesita recopilar de los distintos contactos."],
-            ["¿Pueden los contactos subir documentos con sus formularios KYC?", "Sí. Los contactos pueden presentar documentos justificativos con sus formularios, y su equipo puede revisarlos junto con la información enviada."],
-            ["¿Puedo controlar la fecha de caducidad de los documentos?", "Sí. Controle las fechas de caducidad de los documentos para ver qué registros pueden necesitar una actualización."],
-            ["¿Puede mi equipo solicitar más información después de revisar una solicitud?", "Sí. Si faltan datos o hace falta alguna aclaración, su equipo puede solicitar información adicional como parte del proceso de revisión."]
+            [
+                "¿Qué hace el software Carat Logic KYC?",
+                "Carat Logic KYC ayuda a las empresas de joyería, diamantes y gemas a recopilar información y documentos KYC, revisar solicitudes y mantener organizados los registros de sus contactos."
+            ],
+            [
+                "¿Admite Carat Logic KYC flujos de trabajo B2B, B2C y de fabricación?",
+                "Sí. Los equipos pueden gestionar solicitudes KYC de clientes, proveedores, brókeres y socios en flujos de trabajo B2B, B2C y de fabricación."
+            ],
+            [
+                "¿Puedo personalizar los formularios KYC para mi negocio?",
+                "Sí. Cree formularios en torno a la información que su negocio necesita recopilar de los distintos contactos."
+            ],
+            [
+                "¿Pueden los contactos subir documentos con sus formularios KYC?",
+                "Sí. Los contactos pueden presentar documentos justificativos con sus formularios, y su equipo puede revisarlos junto con la información enviada."
+            ],
+            [
+                "¿Puedo controlar la fecha de caducidad de los documentos?",
+                "Sí. Controle las fechas de caducidad de los documentos para ver qué registros pueden necesitar una actualización."
+            ],
+            [
+                "¿Puede mi equipo solicitar más información después de revisar una solicitud?",
+                "Sí. Si faltan datos o hace falta alguna aclaración, su equipo puede solicitar información adicional como parte del proceso de revisión."
+            ]
         ]
     }
 }

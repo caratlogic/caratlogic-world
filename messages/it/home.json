@@ -150,42 +150,9 @@
                 }
             ]
         },
-        "screensLabel": "Schermate dell’inventario",
         "slides": {
-            "overview": "Panoramica aziendale",
-            "overviewShort": "Panoramica",
-            "overviewAlt": "Dashboard Business Overview di Carat Logic",
             "gem": "Inventario gemme",
-            "gemShort": "Gemme",
-            "gemAlt": "Schermata dell’inventario gemme di Carat Logic con elenco delle gemme per forma, tipo, carati e tipo di stock",
-            "diamond": "Inventario diamanti",
-            "diamondShort": "Diamanti",
-            "diamondAlt": "Schermata dell’inventario diamanti di Carat Logic con elenco dei diamanti naturali per forma, colore, tipo di stock e stato"
-        },
-        "callouts": {
-            "stockValue": "Valore dello stock al costo",
-            "stockOnMemo": "Stock in memo",
-            "outstanding": "Saldi aperti"
-        },
-        "kycScreen": {
-            "newForm": "+ Nuovo modulo",
-            "newShort": "+ Nuovo",
-            "renewals": "Rinnovi",
-            "contactsCount": "{count} contatti commerciali",
-            "colContact": "Contatto commerciale",
-            "colType": "Tipo",
-            "colForm": "Modulo",
-            "colStatus": "Stato",
-            "customer": "Cliente",
-            "supplier": "Fornitore",
-            "invited": "Invitato",
-            "reminderSent": "Promemoria inviato",
-            "uploadDocs": "Carica documenti",
-            "pageOf": "Pagina {page} di {total}",
-            "businessRegistration": "Iscrizione al registro delle imprese",
-            "ownerId": "Documento d’identità del titolare",
-            "bankLetter": "Lettera di referenza bancaria",
-            "pending": "In attesa"
+            "diamond": "Inventario diamanti"
         }
     },
     "integrations": {

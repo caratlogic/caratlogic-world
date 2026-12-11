@@ -192,5 +192,15 @@
         "onThisPage": "Op deze pagina",
         "example": "Voorbeeld",
         "faqTitle": "Veelgestelde vragen"
+    },
+    "screens": {
+        "diamondInventory": "Scherm Diamantvoorraad van Carat Logic met diamanten, afbeelding, vorm, beschikbare karaat en status op voorraad of in memo uit",
+        "gemInventory": "Scherm Edelsteenvoorraad van Carat Logic met edelstenen, vorm, afbeelding, edelsteensoort en kostprijs per karaat",
+        "layoutDetails": "Scherm Layoutdetails van Carat Logic met een oorbellenlayout met saffieren en diamanten, de specificaties en de waarde",
+        "inventoryTally": "Scherm Voorraadtelling van Carat Logic met een barcodescanveld, de voortgang van de telling en een lijst van openstaande stenen per stock-ID, voorraadtype en vorm",
+        "kycDashboard": "KYC-dashboard van Carat Logic met het aantal contacten per status en een lijst van zakelijke contacten met hun contacttype",
+        "kycForms": "Scherm Formulierbeheer van Carat Logic met KYC-formulieren, hun laatste versie, versiegeschiedenis, maker en laatste wijziging",
+        "kycActivityLog": "KYC-activiteitenlogboek van Carat Logic met een tijdlijn van gebeurtenissen voor een zakelijk contact: uitnodiging verstuurd, OTP aangevraagd en geverifieerd, KYC-formulier ingediend",
+        "kycReview": "Scherm KYC beoordelen van Carat Logic met een ingediend KYC-formulier van een klant per sectie, een geüpload identiteitsdocument en beoordelingsacties"
     }
 }

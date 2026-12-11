@@ -192,5 +192,15 @@
         "onThisPage": "On this page",
         "example": "Example",
         "faqTitle": "Frequently asked questions"
+    },
+    "screens": {
+        "diamondInventory": "Carat Logic Diamond Inventory screen listing diamonds with image, shape, available carat and in stock or memo out status",
+        "gemInventory": "Carat Logic Gem Inventory screen listing gemstones with shape, image, gem type and cost price per carat",
+        "layoutDetails": "Carat Logic Layout Details screen showing an earring layout with sapphires and diamonds, its specifications and value",
+        "inventoryTally": "Carat Logic Inventory Tally screen with a barcode scan field, tally progress and a list of pending stones by stock ID, stock type and shape",
+        "kycDashboard": "Carat Logic KYC dashboard with contact counts by status and a list of business contacts with their contact types",
+        "kycForms": "Carat Logic KYC Forms Management screen listing KYC forms with their latest version, version history, creator and last update",
+        "kycActivityLog": "Carat Logic KYC Activity Log showing a timeline of events for a business contact: invite sent, OTP requested and verified, and KYC form submitted",
+        "kycReview": "Carat Logic Review KYC screen showing a submitted customer KYC form by section, with an uploaded identity document and Review Actions"
     }
 }

@@ -6,17 +6,10 @@ import { EASE, Reveal, Stagger, StaggerItem, itemVariants, REVEAL_VIEWPORT } fro
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
-import { STATUS_COLORS, useStatusLabel, type KycStatus } from "./status";
+import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./kyc.css";
 
 /* ---------- shared bits ---------- */
-
-/** Status pill. `big` = the table variant (4px 10px / 12px), otherwise 3px 9px / 11px. */
-function Chip({ s, big = false }: { s: KycStatus; big?: boolean }) {
-    const label = useStatusLabel()(s);
-    const [bg, fg] = STATUS_COLORS[s];
-    return <span style={{ display: "inline-block", padding: big ? "4px 10px" : "3px 9px", borderRadius: 999, background: bg, color: fg, fontSize: big ? 12 : 11, fontWeight: 600, whiteSpace: "nowrap" }}>{label}</span>;
-}
 
 function Svg({ size, stroke, width, children, hidden = true }: { size: number; stroke: string; width: number; children: ReactNode; hidden?: boolean }) {
     return (
@@ -297,11 +290,7 @@ function TextColumn({ k, icons, href }: { k: BlockKey; icons: ReactNode[]; href:
     );
 }
 
-const vPanel: CSSProperties = { position: "relative", padding: 28, borderRadius: 28, background: "#f4f5f5", border: "1px solid #e7e9e8", boxSizing: "border-box" };
-const vCard: CSSProperties = { borderRadius: 18, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 50px rgba(16,24,20,0.12)", padding: 22, display: "flex", flexDirection: "column", gap: 18 };
-const vTable: CSSProperties = { border: "1px solid #eceeed", borderRadius: 12, overflow: "hidden" };
-const vTableHead: CSSProperties = { padding: "9px 14px", background: "#f4f6f5", fontSize: 12, fontWeight: 600, color: "#4a514e" };
-const vRow: CSSProperties = { display: "flex", alignItems: "center", gap: 12, padding: "11px 14px", borderTop: "1px solid #f0f2f1" };
+const vPanel: CSSProperties = { position: "relative", boxSizing: "border-box" };
 const callout: CSSProperties = { position: "absolute", zIndex: 3, display: "flex", alignItems: "center", gap: 10, padding: "10px 14px", borderRadius: 14, background: "#ffffff", border: "1px solid #e3e9e5", boxShadow: "0 16px 36px rgba(16,40,28,0.18)" };
 
 function Callout({ pos, bg, icon, label, value }: { pos: CSSProperties; bg: string; icon: ReactNode; label: string; value: string }) {
@@ -321,7 +310,7 @@ function Callout({ pos, bg, icon, label, value }: { pos: CSSProperties; bg: stri
 }
 
 /** The visual panel: reveals as a unit; callouts pop in after it. */
-function Visual({ children, callouts }: { children: ReactNode; callouts: ReactNode }) {
+function Visual({ shot, callouts }: { shot: ScreenKey; callouts: ReactNode }) {
     const reduce = useReducedMotion();
     return (
         <motion.div
@@ -332,7 +321,7 @@ function Visual({ children, callouts }: { children: ReactNode; callouts: ReactNo
             viewport={REVEAL_VIEWPORT}
             transition={{ duration: 0.8, ease: EASE, delay: 0.1 }}
         >
-            <div style={vCard}>{children}</div>
+            <ScreenShot k={shot} />
             {/* positioned overlay with the panel's box, so the callouts keep their design offsets while the wrapper animates */}
             <motion.div style={{ position: "absolute", inset: 0, pointerEvents: "none" }} initial={reduce ? false : { opacity: 0, scale: 0.94 }} whileInView={{ opacity: 1, scale: 1 }} viewport={REVEAL_VIEWPORT} transition={{ duration: 0.5, ease: EASE, delay: 0.55 }}>
                 {callouts}
@@ -341,181 +330,35 @@ function Visual({ children, callouts }: { children: ReactNode; callouts: ReactNo
     );
 }
 
-function CardHead({ title, sub, chip }: { title: string; sub: string; chip: KycStatus }) {
-    return (
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                <span style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>{title}</span>
-                <span style={{ fontSize: 12, color: "#6b736f" }}>{sub}</span>
-            </span>
-            <Chip s={chip} />
-        </div>
-    );
-}
-
-function Toggle({ on }: { on: boolean }) {
-    return (
-        <span style={{ width: 28, height: 16, borderRadius: 999, background: on ? "#317a51" : "#d6dcd9", position: "relative" }}>
-            <span style={{ position: "absolute", top: 2, ...(on ? { right: 2 } : { left: 2 }), width: 12, height: 12, borderRadius: 999, background: "#fff" }} />
-        </span>
-    );
-}
-
 /* block 1 */
 const FORMS_ICONS: ReactNode[] = [P.form, P.send, P.save];
-const STEPS: [string, "done" | "current" | "todo"][] = [
-    ["✓", "done"],
-    ["2", "current"],
-    ["3", "todo"],
-];
-/** Required toggles; field name / type are `kyc.formsMock.fields` (same order). */
-const FIELDS: boolean[] = [true, true, true, true, false];
-
 function FormsVisual() {
     const t = useTranslations("kyc.formsMock");
-    const steps = t.raw("steps") as string[];
-    const fields = t.raw("fields") as { name: string; type: string }[];
     return (
         <Visual
+            shot="kycForms"
             callouts={
                 <>
                     <Callout pos={{ right: -24, top: 70 }} bg="#111827" icon={P.send} label={t("invitationSent")} value="Orion Jewellers" />
                     <Callout pos={{ left: -28, bottom: 40 }} bg="#317a51" icon={P.save} label={t("progressSaved")} value={t("progressValue")} />
                 </>
             }
-        >
-            <CardHead title={t("title")} sub={t("sub")} chip="published" />
-            <div style={{ display: "flex", gap: 8 }}>
-                {STEPS.map(([n, st], i) => (
-                    <span key={i} style={{ flex: 1, display: "flex", alignItems: "center", gap: 8, padding: "9px 10px", borderRadius: 10, background: st === "current" ? "#eef6f0" : "#f6f7f7", color: st === "current" ? "#245c3e" : "#5f6663", fontSize: 12, fontWeight: 600 }}>
-                        <span style={{ width: 20, height: 20, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, ...(st === "todo" ? { background: "#fff", border: "1px solid #d6dfda", color: "#8a908d" } : { background: "#317a51", color: "#fff" }) }}>{n}</span>
-                        {steps[i]}
-                    </span>
-                ))}
-            </div>
-            <div style={vTable}>
-                <div style={vTableHead}>{t("pageHead")}</div>
-                {FIELDS.map((on, i) => (
-                    <div key={i} style={vRow}>
-                        <span style={{ color: "#b7beba", fontSize: 14 }}>⋮⋮</span>
-                        <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{fields[i].name}</span>
-                            <span style={{ fontSize: 11, color: "#7a827e" }}>{fields[i].type}</span>
-                        </span>
-                        <span style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "#5f6663" }}>
-                            {t("required")}
-                            <Toggle on={on} />
-                        </span>
-                    </div>
-                ))}
-            </div>
-            <span style={{ alignSelf: "flex-start", padding: "8px 12px", borderRadius: 10, border: "1px dashed #c9d6cf", fontSize: 12, fontWeight: 600, color: "#245c3e" }}>{t("addField")}</span>
-        </Visual>
+        />
     );
 }
 
 /* block 2 */
 const REVIEW_ICONS: ReactNode[] = [P.stages, P.eye, P.chatAlert];
-/** Demo values (null = "not provided"); field labels are `kyc.reviewMock.fields` (same order). */
-const REVIEW_FIELDS: [string | null, string, KycStatus][] = [
-    ["Gemline LLP", "#1d2320", "checked"],
-    ["registration.pdf", "#1f4fa8", "checked"],
-    ["owner-id.jpg", "#1f4fa8", "checked"],
-    [null, "#1d2320", "needsInfo"],
-];
-const stepDot: CSSProperties = { width: 22, height: 22, borderRadius: 999, boxSizing: "border-box", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 700 };
-
 function ReviewVisual() {
     const t = useTranslations("kyc.reviewMock");
-    const stages = t.raw("stages") as string[];
-    const labels = t.raw("fields") as string[];
-    return (
-        <Visual callouts={<Callout pos={{ left: -28, top: 90 }} bg="#111827" icon={P.chatAlert} label={t("requestSent")} value={t("requestValue")} />}>
-            <CardHead title="Gemline LLP" sub={t("sub")} chip="inReview" />
-            <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ ...stepDot, background: "#317a51", color: "#fff" }}>✓</span>
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>{stages[0]}</span>
-                </span>
-                <span aria-hidden="true" style={{ flex: 1, height: 2, background: "#dfe5e1" }} />
-                <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ ...stepDot, background: "#fff", border: "3px solid #317a51" }} />
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#0c0c10" }}>{stages[1]}</span>
-                </span>
-                <span aria-hidden="true" style={{ flex: 1, height: 2, background: "#dfe5e1" }} />
-                <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ ...stepDot, background: "#fff", border: "2px solid #d6dfda" }} />
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#8a908d" }}>{stages[2]}</span>
-                </span>
-            </div>
-            <div style={vTable}>
-                <div style={vTableHead}>{t("head")}</div>
-                {REVIEW_FIELDS.map(([value, color, chip], i) => (
-                    <div key={i} style={{ ...vRow, justifyContent: "space-between" }}>
-                        <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 12, color: "#6b736f" }}>{labels[i]}</span>
-                            <span style={{ fontSize: 13, fontWeight: 600, color }}>{value ?? t("notProvided")}</span>
-                        </span>
-                        <Chip s={chip} />
-                    </div>
-                ))}
-            </div>
-            <div style={{ display: "flex", gap: 8, justifyContent: "flex-end" }}>
-                <span style={{ padding: "8px 12px", borderRadius: 10, border: "1px solid #e3e6e5", fontSize: 12, fontWeight: 600, color: "#3a403d" }}>{t("requestMissing")}</span>
-                <span style={{ padding: "8px 12px", borderRadius: 10, background: "#2f7a50", fontSize: 12, fontWeight: 600, color: "#ffffff" }}>{t("approve")}</span>
-            </div>
-        </Visual>
-    );
+    return <Visual shot="kycActivityLog" callouts={<Callout pos={{ left: -28, top: 90 }} bg="#111827" icon={P.chatAlert} label={t("requestSent")} value={t("requestValue")} />} />;
 }
 
 /* block 3 */
 const RECORD_ICONS: ReactNode[] = [P.doc, P.clock, P.users];
-/** Value colours; stat label / value are `kyc.recordsMock.stats` (same order). */
-const STATS: string[] = ["#0c0c10", "#0c0c10", "#8a5300"];
-/** Document statuses; name / note are `kyc.recordsMock.docs` (same order). */
-const DOCS: KycStatus[] = ["valid", "expiringSoon", "renewalDue", "valid"];
-
 function RecordsVisual() {
     const t = useTranslations("kyc.recordsMock");
-    const stats = t.raw("stats") as { k: string; v: string }[];
-    const docs = t.raw("docs") as { name: string; note: string }[];
-    return (
-        <Visual callouts={<Callout pos={{ right: -24, bottom: 40 }} bg="#317a51" icon={P.clock} label={t("reminderSent")} value={t("reminderValue")} />}>
-            <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-                <span style={{ width: 46, height: 46, borderRadius: 999, background: "#e3f1e7", color: "#245c3e", fontWeight: 700, fontSize: 18, display: "flex", alignItems: "center", justifyContent: "center" }}>N</span>
-                <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 2 }}>
-                    <span style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>Navkar Gems</span>
-                    <span style={{ fontSize: 12, color: "#6b736f" }}>{t("sub")}</span>
-                </span>
-                <Chip s="renewalDue" />
-            </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 10 }}>
-                {STATS.map((c, i) => (
-                    <span key={i} style={{ padding: 12, borderRadius: 12, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 2 }}>
-                        <span style={{ fontSize: 11, color: "#5f6663" }}>{stats[i].k}</span>
-                        <span style={{ fontSize: 14, fontWeight: 600, color: c }}>{stats[i].v}</span>
-                    </span>
-                ))}
-            </div>
-            <div style={vTable}>
-                <div style={vTableHead}>{t("head")}</div>
-                {DOCS.map((chip, i) => (
-                    <div key={i} style={vRow}>
-                        <span style={{ flex: "none", width: 30, height: 30, borderRadius: 8, background: "#eef6f0", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <Svg size={15} stroke="#317a51" width={2.2}>
-                                {P.doc}
-                            </Svg>
-                        </span>
-                        <span style={{ flex: 1, display: "flex", flexDirection: "column", gap: 1 }}>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#1d2320" }}>{docs[i].name}</span>
-                            <span style={{ fontSize: 11, color: "#7a827e" }}>{docs[i].note}</span>
-                        </span>
-                        <Chip s={chip} />
-                    </div>
-                ))}
-            </div>
-        </Visual>
-    );
+    return <Visual shot="kycReview" callouts={<Callout pos={{ right: -24, bottom: 40 }} bg="#317a51" icon={P.clock} label={t("reminderSent")} value={t("reminderValue")} />} />;
 }
 
 function FeatureRows() {

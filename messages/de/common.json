@@ -192,5 +192,15 @@
         "onThisPage": "Auf dieser Seite",
         "example": "Beispiel",
         "faqTitle": "Häufig gestellte Fragen"
+    },
+    "screens": {
+        "diamondInventory": "Carat Logic Diamantbestand mit Diamanten, Bild, Form, verfügbarem Karat und Status auf Lager oder in Kommission",
+        "gemInventory": "Carat Logic Edelsteinbestand mit Edelsteinen, Form, Bild, Edelsteinart und Einkaufspreis pro Karat",
+        "layoutDetails": "Carat Logic Layout-Details mit einem Ohrring-Layout aus Saphiren und Diamanten, seinen Spezifikationen und seinem Wert",
+        "inventoryTally": "Carat Logic Inventur-Bildschirm mit Barcode-Scanfeld, Fortschritt der Zählung und einer Liste offener Steine nach Stock-ID, Bestandsart und Form",
+        "kycDashboard": "Carat Logic KYC-Dashboard mit der Anzahl der Kontakte pro Status und einer Liste von Geschäftskontakten mit ihrer Kontaktart",
+        "kycForms": "Carat Logic Formularverwaltung mit KYC-Formularen, ihrer neuesten Version, Versionsverlauf, Ersteller und letzter Änderung",
+        "kycActivityLog": "Carat Logic KYC-Aktivitätsprotokoll mit einer Zeitleiste für einen Geschäftskontakt: Einladung gesendet, OTP angefordert und bestätigt, KYC-Formular eingereicht",
+        "kycReview": "Carat Logic KYC-Prüfung mit einem eingereichten KYC-Formular eines Kunden nach Abschnitten, einem hochgeladenen Ausweisdokument und Prüfaktionen"
     }
 }

@@ -150,42 +150,9 @@
                 }
             ]
         },
-        "screensLabel": "Inventory screens",
         "slides": {
-            "overview": "Business Overview",
-            "overviewShort": "Overview",
-            "overviewAlt": "Carat Logic Business Overview dashboard",
             "gem": "Gem Inventory",
-            "gemShort": "Gems",
-            "gemAlt": "Carat Logic Gem Inventory screen listing gemstones with shape, gem type, carat and stock type",
-            "diamond": "Diamond Inventory",
-            "diamondShort": "Diamonds",
-            "diamondAlt": "Carat Logic Diamond Inventory screen listing natural diamonds with shape, colour, stock type and status"
-        },
-        "callouts": {
-            "stockValue": "Stock value at cost",
-            "stockOnMemo": "Stock on memo",
-            "outstanding": "Outstanding balances"
-        },
-        "kycScreen": {
-            "newForm": "+ New Form",
-            "newShort": "+ New",
-            "renewals": "Renewals",
-            "contactsCount": "{count} business contacts",
-            "colContact": "Business contact",
-            "colType": "Type",
-            "colForm": "Form",
-            "colStatus": "Status",
-            "customer": "Customer",
-            "supplier": "Supplier",
-            "invited": "Invited",
-            "reminderSent": "Reminder sent",
-            "uploadDocs": "Upload documents",
-            "pageOf": "Page {page} of {total}",
-            "businessRegistration": "Business registration",
-            "ownerId": "Owner ID proof",
-            "bankLetter": "Bank reference letter",
-            "pending": "Pending"
+            "diamond": "Diamond Inventory"
         }
     },
     "integrations": {

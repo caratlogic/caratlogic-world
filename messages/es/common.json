@@ -192,5 +192,15 @@
         "onThisPage": "En esta página",
         "example": "Ejemplo",
         "faqTitle": "Preguntas frecuentes"
+    },
+    "screens": {
+        "diamondInventory": "Pantalla Inventario de diamantes de Carat Logic con diamantes, imagen, forma, quilates disponibles y estado en stock o en memo",
+        "gemInventory": "Pantalla Inventario de gemas de Carat Logic con gemas, forma, imagen, tipo de gema y precio de coste por quilate",
+        "layoutDetails": "Pantalla Detalles de la composición de Carat Logic con unos pendientes de zafiros y diamantes, sus especificaciones y su valor",
+        "inventoryTally": "Pantalla Recuento de inventario de Carat Logic con campo de escaneo de código de barras, progreso del recuento y lista de piedras pendientes por ID de stock, tipo de stock y forma",
+        "kycDashboard": "Panel KYC de Carat Logic con el número de contactos por estado y una lista de contactos comerciales con su tipo de contacto",
+        "kycForms": "Pantalla Gestión de formularios de Carat Logic con los formularios KYC, su última versión, historial de versiones, autor y última actualización",
+        "kycActivityLog": "Registro de actividad KYC de Carat Logic con la cronología de un contacto comercial: invitación enviada, OTP solicitado y verificado, formulario KYC enviado",
+        "kycReview": "Pantalla Revisión KYC de Carat Logic con un formulario KYC de cliente enviado, por secciones, con un documento de identidad subido y las acciones de revisión"
     }
 }

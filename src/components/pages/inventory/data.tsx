@@ -1,27 +1,6 @@
-import type { CSSProperties, ReactNode } from "react";
+import type { ReactNode } from "react";
 
 /* Shared content for the Carat Logic Inventory product page (InventoryPage.dc.html / InventoryPageMobile.dc.html). */
-
-const chip = (bg: string, fg: string): CSSProperties => ({ display: "inline-block", padding: "3px 9px", borderRadius: 999, fontSize: 11, fontWeight: 600, whiteSpace: "nowrap", background: bg, color: fg });
-const G = chip("#e3f1e7", "#245c3e");
-const A = chip("#fdf0d8", "#8a5300");
-const R = chip("#fde7e7", "#a12c2c");
-const B = chip("#e6eefc", "#1f4fa8");
-
-/** Tally stats; labels are `inventory.tally.stats` (same order). */
-export const TALLY: { value: string; numStyle: CSSProperties }[] = [
-    { value: "248", numStyle: { fontSize: 24, fontWeight: 700, color: "#245c3e" } },
-    { value: "12", numStyle: { fontSize: 24, fontWeight: 700, color: "#8a5300" } },
-    { value: "3", numStyle: { fontSize: 24, fontWeight: 700, color: "#a12c2c" } },
-];
-
-/** Tally rows; location and status text are `inventory.tally.rows` (same order). */
-export const TALLY_ROWS: { id: string; style: CSSProperties }[] = [
-    { id: "DM-1042", style: G },
-    { id: "GM-0381", style: A },
-    { id: "PR-0117", style: R },
-    { id: "DM-1088", style: B },
-];
 
 /* ---------- memo management (design block 4: memo video + four cards) ---------- */
 
@@ -41,7 +20,6 @@ export const INVOICING_HREF = "/features/invoicing-transactions";
 
 export type TextCard = { title: string; desc: string };
 export type MemoCardCopy = { tag: string; title: string; desc: string };
-export type TallyRowCopy = { loc: string; status: string };
 
 /* ---------- feature blocks ---------- */
 
@@ -80,5 +58,3 @@ export const BLOCKS: Block[] = [
     },
 ];
 
-export const DIAMOND_SHOT = "/design/4ab4f19bef96cbb04e1be7acf468e253.png";
-export const GEM_SHOT = "/design/e5a1514f91ab1fcbfab688c2326f4ede.png";

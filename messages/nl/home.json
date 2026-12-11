@@ -150,42 +150,9 @@
                 }
             ]
         },
-        "screensLabel": "Voorraadschermen",
         "slides": {
-            "overview": "Bedrijfsoverzicht",
-            "overviewShort": "Overzicht",
-            "overviewAlt": "Carat Logic-dashboard Bedrijfsoverzicht",
             "gem": "Edelsteenvoorraad",
-            "gemShort": "Edelstenen",
-            "gemAlt": "Scherm Edelsteenvoorraad in Carat Logic met edelstenen per vorm, soort, karaat en voorraadtype",
-            "diamond": "Diamantvoorraad",
-            "diamondShort": "Diamanten",
-            "diamondAlt": "Scherm Diamantvoorraad in Carat Logic met natuurlijke diamanten per vorm, kleur, voorraadtype en status"
-        },
-        "callouts": {
-            "stockValue": "Voorraadwaarde tegen kostprijs",
-            "stockOnMemo": "Voorraad in memo",
-            "outstanding": "Openstaande saldi"
-        },
-        "kycScreen": {
-            "newForm": "+ Nieuw formulier",
-            "newShort": "+ Nieuw",
-            "renewals": "Verlengingen",
-            "contactsCount": "{count} zakelijke contacten",
-            "colContact": "Zakelijk contact",
-            "colType": "Type",
-            "colForm": "Formulier",
-            "colStatus": "Status",
-            "customer": "Klant",
-            "supplier": "Leverancier",
-            "invited": "Uitgenodigd",
-            "reminderSent": "Herinnering verstuurd",
-            "uploadDocs": "Documenten uploaden",
-            "pageOf": "Pagina {page} van {total}",
-            "businessRegistration": "Handelsregister",
-            "ownerId": "Identiteitsbewijs eigenaar",
-            "bankLetter": "Bankreferentiebrief",
-            "pending": "In afwachting"
+            "diamond": "Diamantvoorraad"
         }
     },
     "integrations": {

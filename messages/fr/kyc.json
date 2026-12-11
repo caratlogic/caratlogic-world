@@ -134,98 +134,15 @@
     "formsMock": {
         "invitationSent": "Invitation envoyée",
         "progressSaved": "Progression enregistrée",
-        "progressValue": "Page 2 sur 3",
-        "title": "Formulaire KYC fournisseur",
-        "sub": "Éditeur de formulaires · 3 pages",
-        "steps": [
-            "Société",
-            "Documents",
-            "Déclaration"
-        ],
-        "pageHead": "Page 2 · Documents",
-        "required": "Obligatoire",
-        "fields": [
-            {
-                "name": "Nom de la société",
-                "type": "Texte court"
-            },
-            {
-                "name": "Numéro d’entreprise",
-                "type": "Texte court"
-            },
-            {
-                "name": "Pays de constitution",
-                "type": "Liste déroulante"
-            },
-            {
-                "name": "Licence commerciale",
-                "type": "Fichier"
-            },
-            {
-                "name": "Lettre de référence bancaire",
-                "type": "Fichier"
-            }
-        ],
-        "addField": "+ Ajouter un champ"
+        "progressValue": "Page 2 sur 3"
     },
     "reviewMock": {
         "requestSent": "Demande envoyée",
-        "requestValue": "Lettre de référence bancaire",
-        "sub": "Fournisseur · KYC v3",
-        "stages": [
-            "Soumis",
-            "En revue",
-            "Approuvé"
-        ],
-        "head": "Revue des champs",
-        "fields": [
-            "Nom de la société",
-            "Certificat d’immatriculation",
-            "Pièce d’identité du dirigeant",
-            "Lettre de référence bancaire"
-        ],
-        "notProvided": "Non fourni",
-        "requestMissing": "Demander les informations manquantes",
-        "requestMissingShort": "Demander les infos",
-        "approve": "Approuver"
+        "requestValue": "Lettre de référence bancaire"
     },
     "recordsMock": {
         "reminderSent": "Rappel envoyé",
-        "reminderValue": "Renouvellement de la licence",
-        "sub": "Fournisseur · KYC approuvé",
-        "stats": [
-            {
-                "k": "Type de contact",
-                "v": "Fournisseur"
-            },
-            {
-                "k": "Documents",
-                "v": "4 au dossier"
-            },
-            {
-                "k": "Prochaine expiration",
-                "v": "21 jours"
-            }
-        ],
-        "head": "Pièces justificatives",
-        "docs": [
-            {
-                "name": "Immatriculation de la société",
-                "note": "Valide jusqu’en mars 2028"
-            },
-            {
-                "name": "Pièce d’identité du dirigeant",
-                "note": "Expire dans 21 jours"
-            },
-            {
-                "name": "Licence commerciale",
-                "note": "Expirée il y a 2 semaines"
-            },
-            {
-                "name": "Lettre de référence bancaire",
-                "note": "Valide jusqu’en janvier 2027"
-            }
-        ]
+        "reminderValue": "Renouvellement de la licence"
     },
     "faq": {
         "kicker": "FAQ",

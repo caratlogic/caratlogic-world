@@ -192,5 +192,15 @@
         "onThisPage": "In questa pagina",
         "example": "Esempio",
         "faqTitle": "Domande frequenti"
+    },
+    "screens": {
+        "diamondInventory": "Schermata Inventario diamanti di Carat Logic con diamanti, immagine, forma, carati disponibili e stato in magazzino o in memo",
+        "gemInventory": "Schermata Inventario gemme di Carat Logic con gemme, forma, immagine, tipo di gemma e prezzo di costo per carato",
+        "layoutDetails": "Schermata Dettagli layout di Carat Logic con un layout di orecchini con zaffiri e diamanti, le specifiche e il valore",
+        "inventoryTally": "Schermata Conta inventario di Carat Logic con campo di scansione del codice a barre, avanzamento della conta ed elenco delle pietre in attesa per ID stock, tipo di stock e forma",
+        "kycDashboard": "Dashboard KYC di Carat Logic con il numero di contatti per stato e l’elenco dei contatti aziendali con il loro tipo",
+        "kycForms": "Schermata Gestione moduli di Carat Logic con i moduli KYC, l’ultima versione, la cronologia delle versioni, l’autore e l’ultimo aggiornamento",
+        "kycActivityLog": "Registro attività KYC di Carat Logic con la cronologia degli eventi di un contatto aziendale: invito inviato, OTP richiesto e verificato, modulo KYC inviato",
+        "kycReview": "Schermata Revisione KYC di Carat Logic con un modulo KYC cliente inviato, suddiviso per sezioni, un documento d’identità caricato e le azioni di revisione"
     }
 }

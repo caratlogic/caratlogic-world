@@ -1,13 +1,14 @@
 "use client";
 
-import { useId, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
+import { useId, useState, type CSSProperties, type ReactNode } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
 import { VideoSlot } from "@/components/site/VideoSlot";
-import { BLOCKS, DIAMOND_SHOT, GEM_SHOT, INVOICING_HREF, MEMO_ICONS, TALLY, TALLY_ROWS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TallyRowCopy, type TextCard } from "./data";
+import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
+import { ScreenShot } from "@/components/site/ScreenShot";
 import "./inventory.css";
 
 /* ---------- shared bits ---------- */
@@ -30,8 +31,7 @@ function Icon({ size, stroke, width, children }: { size: number; stroke: string;
 }
 
 const callout: CSSProperties = { position: "absolute", zIndex: 3, display: "flex", alignItems: "center", gap: 10, padding: "10px 14px", borderRadius: 14, background: "#ffffff", border: "1px solid #e3e9e5", boxShadow: "0 16px 36px rgba(16,40,28,0.18)" };
-const visPanel: CSSProperties = { position: "relative", padding: 28, borderRadius: 28, background: "#f4f5f5", border: "1px solid #e7e9e8", boxSizing: "border-box" };
-const visCard: CSSProperties = { borderRadius: 18, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 50px rgba(16,24,20,0.12)", display: "flex", flexDirection: "column" };
+const visPanel: CSSProperties = { position: "relative", boxSizing: "border-box" };
 
 function Callout({ pos, bg, label, value, children }: { pos: CSSProperties; bg: string; label: string; value: string; children: ReactNode }) {
     return (
@@ -50,22 +50,6 @@ function Callout({ pos, bg, label, value, children }: { pos: CSSProperties; bg: 
 }
 
 /** Progress bar that fills once its track scrolls into view (observe the track, not the zero-width fill). */
-function GrowBar({ pct, track, fill }: { pct: number; track: CSSProperties; fill: CSSProperties }) {
-    const ref = useRef<HTMLSpanElement>(null);
-    const inView = useInView(ref, { once: true, amount: 0.8 });
-    const reduce = useReducedMotion();
-    return (
-        <span ref={ref} style={track}>
-            <motion.span
-                style={fill}
-                initial={reduce ? false : { width: "0%" }}
-                animate={reduce || inView ? { width: `${pct}%` } : { width: "0%" }}
-                transition={{ duration: 1.2, ease: EASE, delay: 0.2 }}
-            />
-        </span>
-    );
-}
-
 /* ---------- hero ---------- */
 
 function Hero() {
@@ -234,81 +218,13 @@ function TextColumn({ block }: { block: Block }) {
     );
 }
 
-function ScreenFrame({ src, alt }: { src: string; alt: string }) {
-    return (
-        <div style={{ borderRadius: 18, padding: 8, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 50px rgba(16,24,20,0.14)" }}>
-            <div style={{ height: 440, borderRadius: 12, overflow: "hidden" }}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={src} alt={alt} style={{ display: "block", width: "100%", height: "100%", objectFit: "cover", objectPosition: "left top" }} />
-            </div>
-        </div>
-    );
-}
-
-function TallyCard() {
-    const t = useTranslations("inventory.tally");
-    const stats = t.raw("stats") as string[];
-    const rows = t.raw("rows") as TallyRowCopy[];
-    return (
-        <div style={{ ...visCard, padding: 22, gap: 18 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
-                    <span style={{ fontSize: 17, fontWeight: 600, color: "#0c0c10" }}>{t("title")}</span>
-                    <span style={{ fontSize: 13, color: "#6b736f" }}>{t("subtitle")}</span>
-                </span>
-                <span style={{ display: "flex", alignItems: "center", gap: 6, padding: "6px 12px", borderRadius: 999, background: "#eef6f0", color: "#245c3e", fontSize: 12, fontWeight: 600 }}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
-                        <path d="M4 7V5a1 1 0 0 1 1-1h2" />
-                        <path d="M17 4h2a1 1 0 0 1 1 1v2" />
-                        <path d="M20 17v2a1 1 0 0 1-1 1h-2" />
-                        <path d="M7 20H5a1 1 0 0 1-1-1v-2" />
-                        <path d="M8 8v8M11 8v8M14 8v8M17 8v8" />
-                    </svg>
-                    {t("scanner")}
-                </span>
-            </div>
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0,1fr))", gap: 10 }}>
-                {TALLY.map((s, i) => (
-                    <div key={i} style={{ padding: 14, borderRadius: 14, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 4 }}>
-                        <span style={{ fontSize: 12, color: "#5f6663" }}>{stats[i]}</span>
-                        <span style={s.numStyle}>{s.value}</span>
-                    </div>
-                ))}
-            </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                <span style={{ display: "flex", justifyContent: "space-between", fontSize: 12, color: "#5f6663" }}>
-                    <span>{t("progress")}</span>
-                    <span style={{ fontWeight: 600, color: "#0c0c10" }}>94%</span>
-                </span>
-                <GrowBar pct={94} track={{ height: 8, borderRadius: 999, background: "#e7ece9", overflow: "hidden", display: "flex" }} fill={{ background: "#317a51", borderRadius: 999 }} />
-            </div>
-            <div style={{ border: "1px solid #eceeed", borderRadius: 12, overflow: "hidden", fontSize: 13 }}>
-                {TALLY_ROWS.map((r, i) => (
-                    <div key={r.id + i} style={{ display: "grid", gridTemplateColumns: "1fr 1fr auto", gap: 10, alignItems: "center", padding: "11px 14px", borderTop: "1px solid #f0f2f1" }}>
-                        <span style={{ fontWeight: 600, color: "#1d2320" }}>{r.id}</span>
-                        <span style={{ color: "#5f6663" }}>{rows[i].loc}</span>
-                        <span style={r.style}>{rows[i].status}</span>
-                    </div>
-                ))}
-            </div>
-            <div style={{ display: "flex", gap: 8 }}>
-                {(t.raw("actions") as string[]).map((l) => (
-                    <span key={l} style={{ padding: "7px 12px", borderRadius: 10, border: "1px solid #e3e6e5", fontSize: 12, fontWeight: 600, color: "#3a403d" }}>
-                        {l}
-                    </span>
-                ))}
-            </div>
-        </div>
-    );
-}
-
 function Visual({ k }: { k: BlockKey }) {
     const t = useTranslations("inventory.visuals");
     switch (k) {
         case "diamond":
             return (
                 <>
-                    <ScreenFrame src={DIAMOND_SHOT} alt={t("diamondAlt")} />
+                    <ScreenShot k="diamondInventory" />
                     <Callout pos={{ left: -28, bottom: 56 }} bg="#317a51" label={t("certificate")} value={t("certificateValue")}>
                         <circle cx="12" cy="9" r="5" />
                         <path d="m9 13-2 8 5-3 5 3-2-8" />
@@ -323,7 +239,7 @@ function Visual({ k }: { k: BlockKey }) {
         case "gem":
             return (
                 <>
-                    <ScreenFrame src={GEM_SHOT} alt={t("gemAlt")} />
+                    <ScreenShot k="layoutDetails" />
                     <Callout pos={{ right: -24, bottom: 60 }} bg="#317a51" label={t("matchedLayout")} value={t("matchedLayoutValue")}>
                         <path d="M12 2 2 7l10 5 10-5z" />
                         <path d="m2 12 10 5 10-5" />
@@ -339,7 +255,7 @@ function Visual({ k }: { k: BlockKey }) {
         case "control":
             return (
                 <>
-                    <TallyCard />
+                    <ScreenShot k="inventoryTally" />
                     <Callout pos={{ left: -28, bottom: -18 }} bg="#317a51" label={t("production")} value={t("productionValue")}>
                         <path d="M3 21V10l6 4V10l6 4V6l6 4v11z" />
                         <path d="M3 21h18" />

@@ -150,42 +150,9 @@
                 }
             ]
         },
-        "screensLabel": "Bestandsansichten",
         "slides": {
-            "overview": "Geschäftsübersicht",
-            "overviewShort": "Übersicht",
-            "overviewAlt": "Carat Logic Dashboard Geschäftsübersicht",
             "gem": "Edelsteinbestand",
-            "gemShort": "Edelsteine",
-            "gemAlt": "Carat Logic Ansicht Edelsteinbestand mit Edelsteinen nach Form, Edelsteinart, Karat und Bestandsart",
-            "diamond": "Diamantbestand",
-            "diamondShort": "Diamanten",
-            "diamondAlt": "Carat Logic Ansicht Diamantbestand mit natürlichen Diamanten nach Form, Farbe, Bestandsart und Status"
-        },
-        "callouts": {
-            "stockValue": "Bestandswert zu Kosten",
-            "stockOnMemo": "Bestand in Memo",
-            "outstanding": "Offene Posten"
-        },
-        "kycScreen": {
-            "newForm": "+ Neues Formular",
-            "newShort": "+ Neu",
-            "renewals": "Erneuerungen",
-            "contactsCount": "{count} Geschäftskontakte",
-            "colContact": "Geschäftskontakt",
-            "colType": "Art",
-            "colForm": "Formular",
-            "colStatus": "Status",
-            "customer": "Kunde",
-            "supplier": "Lieferant",
-            "invited": "Eingeladen",
-            "reminderSent": "Erinnert",
-            "uploadDocs": "Dokumente hochladen",
-            "pageOf": "Seite {page} von {total}",
-            "businessRegistration": "Handelsregisterauszug",
-            "ownerId": "Ausweis des Inhabers",
-            "bankLetter": "Bankreferenzschreiben",
-            "pending": "Ausstehend"
+            "diamond": "Diamantbestand"
         }
     },
     "integrations": {

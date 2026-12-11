@@ -150,42 +150,9 @@
                 }
             ]
         },
-        "screensLabel": "Écrans Inventory",
         "slides": {
-            "overview": "Synthèse de l’activité",
-            "overviewShort": "Synthèse",
-            "overviewAlt": "Tableau de bord de synthèse de l’activité Carat Logic",
             "gem": "Inventaire de pierres précieuses",
-            "gemShort": "Pierres",
-            "gemAlt": "Écran d’inventaire de pierres précieuses Carat Logic listant les pierres avec forme, type, carat et type de stock",
-            "diamond": "Inventaire de diamants",
-            "diamondShort": "Diamants",
-            "diamondAlt": "Écran d’inventaire de diamants Carat Logic listant des diamants naturels avec forme, couleur, type de stock et statut"
-        },
-        "callouts": {
-            "stockValue": "Valeur du stock au coût",
-            "stockOnMemo": "Stock en mémo",
-            "outstanding": "Soldes impayés"
-        },
-        "kycScreen": {
-            "newForm": "+ Nouveau formulaire",
-            "newShort": "+ Nouveau",
-            "renewals": "Renouvellements",
-            "contactsCount": "{count} contacts professionnels",
-            "colContact": "Contact professionnel",
-            "colType": "Type",
-            "colForm": "Formulaire",
-            "colStatus": "Statut",
-            "customer": "Client",
-            "supplier": "Fournisseur",
-            "invited": "Invité",
-            "reminderSent": "Rappel envoyé",
-            "uploadDocs": "Téléverser des documents",
-            "pageOf": "Page {page} sur {total}",
-            "businessRegistration": "Immatriculation de la société",
-            "ownerId": "Pièce d’identité du dirigeant",
-            "bankLetter": "Lettre de référence bancaire",
-            "pending": "En attente"
+            "diamond": "Inventaire de diamants"
         }
     },
     "integrations": {
