@@ -20,6 +20,8 @@ export type SiteVideo = {
     langs: VideoLang[];
     /** Poster frame from the design. */
     poster: string;
+    /** File names (without .mp4) that differ from the language name, e.g. a capitalised "Dutch". */
+    files?: Partial<Record<VideoLang, string>>;
 };
 
 export const VIDEOS = {
@@ -31,8 +33,8 @@ export const VIDEOS = {
     invoicing: { folder: "invoicing", langs: ALL_LANGS, poster: "/design/0a67826e12b6b784e9ae5b83c8651cd1.jpg" },
     transactions: { folder: "transaction", langs: ALL_LANGS, poster: "/design/98c03d5629b5429c0b3af89105238247.jpg" },
     customisations: { folder: "settings", langs: ALL_LANGS, poster: "/design/f855b7bc0f96e49d6aeefb69935aa2cd.jpg" },
-    // Not in the delivered list yet: poster only.
-    kyc: { folder: null, langs: [], poster: "/design/b7acc1da72223aad86c57e683bba1438.jpg" },
+    // Delivered separately; the Dutch file name is capitalised on R2.
+    kyc: { folder: "KYC", langs: ALL_LANGS, files: { dutch: "Dutch" }, poster: "/design/b7acc1da72223aad86c57e683bba1438.jpg" },
 } satisfies Record<string, SiteVideo>;
 
 export type VideoKey = keyof typeof VIDEOS;
@@ -42,5 +44,5 @@ export function videoSrc(key: VideoKey, lang: VideoLang = "english"): string {
     const v: SiteVideo = VIDEOS[key];
     if (!v.folder) return "";
     const use = v.langs.includes(lang) ? lang : "english";
-    return `${VIDEO_BASE}/${v.folder}/${use}.mp4`;
+    return `${VIDEO_BASE}/${v.folder}/${v.files?.[use] ?? use}.mp4`;
 }
