@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "CaratLogic | Diamond ERP & Inventory Software for the Trade",
-        "description": "Cloud-based diamond ERP software for wholesalers, jewelry manufacturers & gemstone traders. Manage inventory, memos, sales & WhatsApp — all in one platform."
+        "description": "Cloud-based diamond ERP for wholesalers, jewellery manufacturers and gemstone traders. Manage inventory, memos, sales and KYC in one platform."
     },
     "brand": {
         "home": "Carat Logic home"
@@ -39,6 +39,8 @@
         "allIntegrations": "All integrations",
         "terms": "Terms and Conditions",
         "privacy": "Privacy Policy",
+        "sitemap": "Sitemap",
+        "home": "Home",
         "diamond": "Diamond Inventory",
         "gem": "Gem Inventory",
         "memo": "Memo Management",
@@ -157,6 +159,10 @@
         "transactions": "Quotations, proforma invoices, credit notes and debit notes walkthrough video",
         "customisations": "Settings and customisations walkthrough video",
         "kyc": "Carat Logic KYC walkthrough video"
+    },
+    "video": {
+        "mute": "Mute video",
+        "unmute": "Unmute video"
     },
     "integrations": {
         "rapnet": {

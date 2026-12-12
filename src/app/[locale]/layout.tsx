@@ -8,6 +8,8 @@ import { cn } from "@/lib/utils";
 import { routing, type Locale } from "@/i18n/routing";
 import { Header, HeaderSpacer } from "@/components/site/Header";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { GoogleTagManager } from "@/components/site/GoogleTagManager";
+import { SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -33,8 +35,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     const { locale } = await params;
     const { common } = await getMessages({ locale: locale as Locale });
     return {
-        // Absolute URLs for canonical / hreflang links; set SITE_URL to the production domain.
-        metadataBase: process.env.SITE_URL ? new URL(process.env.SITE_URL) : undefined,
+        // Absolute URLs for canonical / hreflang / Open Graph links (SITE_URL overrides the production domain).
+        metadataBase: new URL(SITE_URL),
         title: common.meta.title,
         description: common.meta.description,
     };
@@ -49,6 +51,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
     return (
         <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
             <body className={`${geistSans.variable} ${geistMono.variable} ${plusJakartaSans.variable} antialiased`}>
+                <GoogleTagManager />
                 {/* The header and footer only need the shared strings; each page adds its own namespace (see PageMessages). */}
                 <NextIntlClientProvider messages={{ common }}>
                     <Header />

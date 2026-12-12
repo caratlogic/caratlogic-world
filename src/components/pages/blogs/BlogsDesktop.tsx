@@ -5,7 +5,7 @@ import { useId, useState } from "react";
 import { useFormatter, useTranslations } from "next-intl";
 import { MotionLink } from "@/i18n/MotionLink";
 import { EASE, REVEAL_VIEWPORT } from "@/components/landing/motion";
-import { BLOG_DATE_FORMAT, BLOG_POSTS, blogDate, filterPosts } from "./posts";
+import { BLOG_DATE_FORMAT, PAGE_SIZE, blogDate, filterPosts, type BlogPost } from "./posts";
 import "./blogs.css";
 
 const gridVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
@@ -15,12 +15,17 @@ const cardVariants: Variants = {
     exit: { opacity: 0, scale: 0.96, transition: { duration: 0.2, ease: EASE } },
 };
 
-export function BlogsDesktop() {
+export function BlogsDesktop({ posts: all }: { posts: BlogPost[] }) {
     const reduce = useReducedMotion();
     const t = useTranslations("blogs");
     const format = useFormatter();
     const [query, setQuery] = useState("");
-    const posts = filterPosts(BLOG_POSTS, query);
+    const [shown, setShown] = useState(PAGE_SIZE);
+    const searching = query.trim() !== "";
+    const matches = filterPosts(all, query);
+    // a search covers every post; otherwise the list grows PAGE_SIZE at a time
+    const posts = searching ? matches : matches.slice(0, shown);
+    const hasMore = !searching && matches.length > shown;
     const searchId = useId();
 
     return (
@@ -69,7 +74,7 @@ export function BlogsDesktop() {
                     <AnimatePresence mode="popLayout">
                         {posts.map((p) => (
                             <MotionLink
-                                key={p.t}
+                                key={p.href}
                                 href={p.href}
                                 className="cl-post"
                                 layout={!reduce}
@@ -95,6 +100,14 @@ export function BlogsDesktop() {
                         ))}
                     </AnimatePresence>
                 </motion.div>
+                {hasMore && (
+                    <div style={{ display: "flex", justifyContent: "center", marginTop: 48, padding: "0" }}>
+                        <button type="button" className="cl-more" onClick={() => setShown((n) => n + PAGE_SIZE)} style={{ display: "flex", alignItems: "center", gap: 10, minHeight: 48, padding: "12px 26px", borderRadius: 999, border: "1px solid #dfe3e1", background: "#ffffff", color: "#111827", fontFamily: "inherit", fontSize: 16, fontWeight: 600, cursor: "pointer" }}>
+                            {t("showMore")}
+                            <span style={{ fontSize: 14, fontWeight: 500, color: "#6b736f" }}>{t("shownOf", { shown: posts.length, total: matches.length })}</span>
+                        </button>
+                    </div>
+                )}
                 <AnimatePresence>
                     {posts.length === 0 && (
                         <motion.p

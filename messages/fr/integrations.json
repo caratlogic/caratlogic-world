@@ -1,8 +1,8 @@
 {
     "index": {
         "meta": {
-            "title": "Intégrations : places de marché diamants et facturation électronique | Carat Logic",
-            "description": "Connectez Carat Logic Inventory à Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF et à la facturation électronique GST. Envoyez stock et factures, et rapatriez les mises à jour."
+            "title": "Intégrations marketplaces et e-facturation | Carat Logic",
+            "description": "Connectez Carat Logic à RapNet, VDB, Nivoda, IDEX, Peppol, KSeF et à la facturation électronique GST. Envoyez stock et factures, recevez les mises à jour."
         },
         "kicker": "Intégrations",
         "title": "Connectez Carat Logic à vos places de marché et à la facturation électronique",
@@ -31,7 +31,7 @@
     "rapnet": {
         "meta": {
             "title": "Intégration Rapaport Trade (RapNet) | Carat Logic",
-            "description": "Gérez votre inventaire de diamants naturels dans Carat Logic et connectez-le à votre activité sur la place de marché Rapaport Trade (anciennement RapNet). Envoyez votre stock vers la place de marché et rapatriez ses mises à jour dans Carat Logic."
+            "description": "Connectez votre inventaire de diamants naturels à Rapaport Trade (ex-RapNet) : envoyez votre stock sur la place de marché et rapatriez ses mises à jour."
         },
         "doc": {
             "key": "int-rapaport-trade-rapnet",
@@ -146,8 +146,8 @@
     },
     "vdb": {
         "meta": {
-            "title": "Intégration de la place de marché VDB à votre inventaire | Carat Logic",
-            "description": "Partagez votre stock avec VDB et recevez l’activité de la place de marché dans votre inventaire Carat Logic. Gardez stock et activité de place de marché connectés pendant que votre équipe publie et gère l’inventaire."
+            "title": "Intégration VDB pour inventaire diamants | Carat Logic",
+            "description": "Partagez votre stock avec VDB et recevez l’activité de la place de marché dans Carat Logic : annonces et inventaire restent liés pendant vos ventes."
         },
         "doc": {
             "key": "int-vdb",
@@ -254,8 +254,8 @@
     },
     "nivoda": {
         "meta": {
-            "title": "Intégration Nivoda pour votre inventaire de diamants | Carat Logic",
-            "description": "Publiez votre stock sur Nivoda et recevez en continu les mises à jour de la place de marché dans votre inventaire Carat Logic. Reliez votre processus d’inventaire à l’activité de place de marché que votre équipe doit gérer."
+            "title": "Intégration Nivoda pour inventaire diamants | Carat Logic",
+            "description": "Publiez vos diamants sur Nivoda et rapatriez les mises à jour de la place de marché dans Carat Logic, pour garder inventaire et annonces connectés."
         },
         "doc": {
             "key": "int-nivoda",
@@ -365,8 +365,8 @@
     },
     "idex": {
         "meta": {
-            "title": "Intégration IDEX Online pour votre inventaire de diamants | Carat Logic",
-            "description": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic. Gardez votre processus d’inventaire lié à l’activité de place de marché gérée par votre équipe."
+            "title": "Intégration IDEX Online | Carat Logic",
+            "description": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic. Votre inventaire reste lié à l’activité de place de marché."
         },
         "doc": {
             "key": "int-idex",
@@ -477,8 +477,8 @@
     },
     "peppol": {
         "meta": {
-            "title": "Intégration de facturation électronique Peppol | Carat Logic",
-            "description": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans Carat Logic. Gardez l’échange de factures lié aux processus financiers de votre équipe."
+            "title": "Facturation électronique Peppol | Carat Logic",
+            "description": "Envoyez des factures électroniques à vos partenaires européens via Peppol et recevez les leurs directement dans Carat Logic, liées à votre facturation."
         },
         "doc": {
             "key": "int-peppol-e-invoicing",
@@ -596,8 +596,8 @@
     },
     "ksef": {
         "meta": {
-            "title": "Intégration de facturation électronique KSeF pour la Pologne | Carat Logic",
-            "description": "Émettez et recevez des factures électroniques structurées via le système national polonais de facturation électronique (KSeF). Gardez l’échange électronique de factures lié à votre processus de facturation dans Carat Logic."
+            "title": "Facturation électronique KSeF (Pologne) | Carat Logic",
+            "description": "Émettez et recevez des factures électroniques structurées via le système polonais KSeF, reliées à votre facturation diamants et pierres dans Carat Logic."
         },
         "doc": {
             "key": "int-ksef",
@@ -703,8 +703,8 @@
     },
     "gst": {
         "meta": {
-            "title": "Intégration de facturation électronique GST pour l’Inde | Carat Logic",
-            "description": "Soumettez vos factures à l’enregistrement GST e-invoice et recevez les données d’enregistrement sur votre facture. Gardez l’étape d’enregistrement liée à votre processus de facturation dans Carat Logic."
+            "title": "Facturation électronique GST (Inde) | Carat Logic",
+            "description": "Enregistrez vos factures pour la facturation électronique GST en Inde et récupérez les données d’enregistrement sur la facture, dans Carat Logic."
         },
         "doc": {
             "key": "int-gst-e-invoicing",

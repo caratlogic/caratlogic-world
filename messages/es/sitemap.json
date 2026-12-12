@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Mapa del sitio | Carat Logic",
+        "description": "Todas las páginas del sitio web de Carat Logic en un solo lugar: productos, funciones de Inventory y KYC, integraciones, recursos y empresa."
+    },
+    "kicker": "Mapa del sitio",
+    "title": "Encuentre cualquier página de Carat Logic",
+    "intro": "Todas las páginas del sitio web de Carat Logic en un solo lugar, agrupadas por producto, función y recurso.",
+    "groups": {
+        "main": "Páginas principales",
+        "inventoryFeatures": "Funciones de inventario",
+        "kycFeatures": "Funciones KYC",
+        "integrations": "Integraciones",
+        "resources": "Recursos",
+        "company": "Empresa"
+    },
+    "pages": "{count, plural, one {# página} other {# páginas}}"
+}

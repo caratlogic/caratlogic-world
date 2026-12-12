@@ -1,0 +1,58 @@
+# CaratLogic
+
+> CaratLogic (Carat Logic) provides cloud-based diamond and gemstone inventory management software for dealers, wholesalers, and manufacturers. Teams can check where a stone is, what it costs, and whether it is available, on hold, out on memo, or sold.
+
+Carat Logic Inventory offers separate modules for natural diamonds, lab-grown diamonds, and colored gemstones. Each package includes one module. Businesses that trade more than one type of stock can add modules.
+
+Teams can track transfers between branches and scan barcodes or RFID tags during stock checks. They can identify missing stones and compare the actual carat weight of a parcel with the weight on record.
+
+The website is available in English, Dutch, French, German, Italian and Spanish. English pages have no prefix (https://caratlogic.com/inventory); the other languages use /nl, /fr, /de, /it and /es (for example https://caratlogic.com/de/inventory). Contact: hello@caratlogic.com.
+
+## Inventory software
+
+- [Diamond inventory management software](https://caratlogic.com/features/diamond-inventory): Import stock from CSV and filter natural and lab-grown diamonds by shape, carat weight, color, clarity, and cut. Review GIA, IGI, or HRD report details alongside each stone.
+- [Gem inventory management software](https://caratlogic.com/features/gem-inventory): Catalog loose gemstones, parcels, matched pairs, and sets. Record variety, origin, treatment, dimensions, certificates, photos, and cost per carat for rubies, sapphires, emeralds, and other colored stones.
+- [Combined diamond and gem inventory](https://caratlogic.com/inventory): Share selected stones with buyers while keeping costs and supplier details private. Review stock value, outstanding memos, and receivables across the business.
+
+## Stock control and sales
+
+- [Memo and consignment tracking](https://caratlogic.com/features/memo-management): Track goods received from suppliers on approval (Memo In) and goods sent to buyers (Memo Out). Set return dates, record partial returns, and invoice the stones a buyer keeps.
+- [Parcel splitting, merging, and shared ownership](https://caratlogic.com/features/business-contacts): Trace new stock IDs to their source parcels and track each partner's share and capital contribution for jointly owned stones.
+- [Gemstone and diamond layouts](https://caratlogic.com/features/layouts): Group stones for earrings, necklaces, or client selections. Share an image, individual stone details, total carat weight, and value through a link or QR code.
+- [Rough-to-polished manufacturing](https://caratlogic.com/features/manufacturing): Follow rough lots through cutting, polishing, and grading. Compare yield, weight loss, and processing costs before adding finished stones to inventory.
+- [Invoicing and transactions](https://caratlogic.com/features/invoicing-transactions): Quote a buyer, invoice part of a parcel, credit returned stones, allocate payments, and assign expenses to stock.
+- [Inventory settings and barcode labels](https://caratlogic.com/features/customisations): Configure grading fields, label contents, document templates, and Excel export columns.
+
+## Diamond marketplace integrations
+
+- [Rapaport Trade (RapNet)](https://caratlogic.com/integrations/rapaport-trade-rapnet): List natural diamonds, receive marketplace updates, and calculate each stone's discount or premium to the Rap price.
+- [Nivoda](https://caratlogic.com/integrations/nivoda): List diamonds on Nivoda and bring marketplace updates into Carat Logic.
+- [IDEX Online](https://caratlogic.com/integrations/idex): Send diamond listings to IDEX and receive trading updates.
+- [VDB](https://caratlogic.com/integrations/vdb): Share inventory with VDB and receive marketplace activity in Carat Logic.
+
+## Product evaluation
+
+- [CaratLogic overview](https://caratlogic.com/): Explore inventory, sales, reporting, and customer and supplier onboarding.
+- [Product walkthrough](https://caratlogic.com/product-walkthrough): See how a team handles stock, memos, holds, layouts, and invoices.
+- [Pricing and modules](https://caratlogic.com/pricing): Compare current monthly prices in euros, included users, media limits, additional inventory modules, API keys, and KYC options.
+- [Book a demo](https://caratlogic.com/contact-us?tab=demo): Request a demonstration for a diamond or gemstone business.
+
+## KYC and onboarding
+
+- [Carat Logic KYC](https://caratlogic.com/kyc): Manage customer and supplier onboarding for jewellery, diamond and gemstone businesses, from the first request to approval and renewal.
+- [Custom KYC forms](https://caratlogic.com/features/kyc-forms): Build multi-page KYC forms with the questions and document requests each type of business contact needs.
+- [Business contact onboarding](https://caratlogic.com/features/kyc-onboarding): Keep customer, supplier, broker and partner details together and send each contact the right form.
+- [Document collection](https://caratlogic.com/features/kyc-documents): Request business documents, see what has been submitted and follow up on missing or expiring documents.
+- [Review and status tracking](https://caratlogic.com/features/kyc-review): See where each KYC submission stands, review it and record the decision.
+
+## Resources
+
+- [Blog](https://caratlogic.com/blogs): Practical guides on diamond and gemstone inventory, memos, pricing, invoicing, e-invoicing and KYC for the trade.
+- [Product guides](https://caratlogic.com/product-guides): Step-by-step guides for setting up and using Carat Logic Inventory and Carat Logic KYC.
+- [Integrations overview](https://caratlogic.com/integrations): All marketplace and e-invoicing connections in one place.
+
+## Optional
+
+- [Peppol e-invoicing](https://caratlogic.com/integrations/peppol-e-invoicing): Exchange invoices with European trading partners.
+- [KSeF in Poland](https://caratlogic.com/integrations/ksef): Send and receive structured invoices through KSeF.
+- [GST e-invoicing in India](https://caratlogic.com/integrations/gst-e-invoicing): Register invoices and store the returned invoice reference number and QR code.

@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestión de composiciones (layouts) para colecciones de joyería, diamantes y gemas | Carat Logic",
-        "description": "Agrupe piedras de su inventario en un collar, una pulsera, unos pendientes o una selección para un cliente. Carat Logic muestra cada composición con su imagen, sus piedras y su valor total, y le permite compartirla con quien quiera en un clic."
+        "title": "Gestión de composiciones de joyería y gemas | Carat Logic",
+        "description": "Agrupe piedras de su stock en collares, pulseras, pendientes o selecciones para clientes, vea el valor total de cada composición y compártala en un clic."
     },
     "doc": {
         "key": "layouts",

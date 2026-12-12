@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Aanpassingen | Carat Logic Inventory",
-        "description": "Stel uw eigen stamgegevens voor edelstenen en diamanten, barcodelabels, documentnummering, document- en e-mailsjablonen, exportkolommen en auditlogging in. Eén keer instellen, en Carat Logic volgt elke dag uw regels."
+        "description": "Stel uw eigen stamgegevens, barcodelabels, documentnummering, sjablonen en exportkolommen in. Eén keer instellen, en Carat Logic volgt elke dag uw regels."
     },
     "doc": {
         "key": "customisations",

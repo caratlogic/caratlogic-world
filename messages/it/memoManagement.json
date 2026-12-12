@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestione memo per aziende di diamanti e gemme | Carat Logic",
-        "description": "Segua le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si spostano fino al rientro o alla vendita."
+        "title": "Gestione memo per commercianti di diamanti | Carat Logic",
+        "description": "Segua le pietre in conto visione, quelle ricevute in visione dai fornitori o riservate a un cliente, dal primo movimento fino al rientro o alla vendita."
     },
     "doc": {
         "key": "memo",

@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Suivi de la fabrication de diamants et de pierres précieuses | Carat Logic",
-        "description": "Gérez chaque lot de production, de la réception du brut à la certification, en passant par la transformation et les contrôles qualité. Carat Logic aide les équipes à suivre les travaux en cours, à surveiller le rendement et à transférer les pierres finies en inventaire."
+        "title": "Suivi de fabrication diamantaire | Carat Logic",
+        "description": "Suivez chaque lot de production, du brut à la certification via la taille et les contrôles qualité, mesurez le rendement et passez les pierres en stock."
     },
     "doc": {
         "key": "mfg",

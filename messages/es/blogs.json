@@ -7,11 +7,14 @@
     "search": "Buscar artículos",
     "empty": "Ningún artículo coincide con “{query}”.",
     "readTime": "{minutes} min de lectura",
+    "showMore": "Mostrar más",
+    "shownOf": "{shown} de {total}",
     "article": {
         "breadcrumb": "Ruta de navegación",
         "onThisPage": "En esta página",
         "demoTitle": "Descubra cómo Carat Logic KYC organiza el alta de clientes y proveedores",
         "more": "Más artículos",
-        "allBlogs": "Todos los artículos"
+        "allBlogs": "Todos los artículos",
+        "demoTitleInventory": "Descubra cómo Carat Logic Inventory reúne sus piedras, memos y facturas en un solo lugar"
     }
 }

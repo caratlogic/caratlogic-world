@@ -141,7 +141,7 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
 
             {video && (
                 <Reveal style={{ marginTop: 22 }}>
-                    <VideoSlot video={video} ambient />
+                    <VideoSlot video={video} />
                 </Reveal>
             )}
 
@@ -161,7 +161,7 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
                                     <p style={{ fontSize: 15, color: "#2b302e" }}>{s.callout}</p>
                                 </div>
                             )}
-                            {s.video && <VideoSlot video={s.video} ambient style={{ borderRadius: 14 }} />}
+                            {s.video && <VideoSlot video={s.video} style={{ borderRadius: 14 }} />}
                         </Reveal>
                     </section>
                 ))}

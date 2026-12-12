@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Contactos comerciales, socios y stock compartido | Carat Logic",
-        "description": "Reúna en un solo lugar los registros de clientes, proveedores, brókeres y socios, divida y fusione piedras sin perder ni un quilate y controle las piedras que comparte con sus socios, incluida la participación y la aportación de capital de cada uno."
+        "title": "Contactos comerciales y stock compartido | Carat Logic",
+        "description": "Reúna clientes, proveedores y socios en un solo lugar, divida y fusione piedras sin perder ni un quilate y controle la parte de cada socio en el stock."
     },
     "doc": {
         "key": "contacts",

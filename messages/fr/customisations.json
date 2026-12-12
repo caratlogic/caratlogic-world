@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Personnalisations | Carat Logic Inventory",
-        "description": "Définissez vos propres données de référence pour pierres précieuses et diamants, étiquettes code-barres, numérotation des documents, modèles de documents et d’e-mails, colonnes d’export et journal d’audit. Configurez une fois, et Carat Logic applique vos règles au quotidien."
+        "description": "Définissez données de référence, étiquettes code-barres, numérotation, modèles et colonnes d’export. Configurez Carat Logic une fois, il suit vos règles."
     },
     "doc": {
         "key": "customisations",

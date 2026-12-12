@@ -25,6 +25,7 @@ export const NAMESPACES = [
     "productGuides",
     "blogs",
     "walkthrough",
+    "sitemap",
     "legal",
 ] as const;
 

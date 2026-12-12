@@ -7,11 +7,14 @@
     "search": "Blogs doorzoeken",
     "empty": "Geen artikelen gevonden voor “{query}”.",
     "readTime": "{minutes} min lezen",
+    "showMore": "Meer tonen",
+    "shownOf": "{shown} van {total}",
     "article": {
         "breadcrumb": "Kruimelpad",
         "onThisPage": "Op deze pagina",
         "demoTitle": "Ontdek hoe Carat Logic KYC de onboarding van klanten en leveranciers organiseert",
         "more": "Meer artikelen",
-        "allBlogs": "Alle blogs"
+        "allBlogs": "Alle blogs",
+        "demoTitleInventory": "Ontdek hoe Carat Logic Inventory uw stenen, memo’s en facturen op één plek bijhoudt"
     }
 }

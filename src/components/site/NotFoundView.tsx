@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { useLinkText, type LinkItem } from "./Header";
@@ -35,6 +36,11 @@ export function NotFoundView() {
     const reduce = useReducedMotion();
     const t = useTranslations("common.notFound");
     const lt = useLinkText();
+    // the tab title (see app/[locale]/not-found.tsx for why it isn't set through metadata)
+    const title = t("meta.title");
+    useEffect(() => {
+        document.title = title;
+    }, [title]);
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0 }, animate: { opacity: 1 }, transition: { duration: 0.6, ease: EASE, delay: 0.05 + i * 0.08 } });
 
     return (

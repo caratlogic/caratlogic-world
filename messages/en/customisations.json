@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Customisations | Carat Logic Inventory",
-        "description": "Set your own gem and diamond master data, barcode labels, document numbering, document and email templates, export columns and audit logging. Set it up once, and Carat Logic follows your rules every day."
+        "description": "Set your own master data, barcode labels, document numbering, templates and export columns. Configure Carat Logic once and it follows your rules daily."
     },
     "doc": {
         "key": "customisations",

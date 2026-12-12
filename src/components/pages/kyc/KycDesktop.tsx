@@ -174,7 +174,7 @@ function Hero() {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <VideoSlot video="kyc" ambient />
+                <VideoSlot video="kyc" />
             </motion.div>
         </section>
     );

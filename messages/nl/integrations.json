@@ -1,8 +1,8 @@
 {
     "index": {
         "meta": {
-            "title": "Integraties: diamantmarktplaatsen en e-facturatie | Carat Logic",
-            "description": "Koppel Carat Logic Inventory aan Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF en GST-e-facturatie. Stuur voorraad en facturen naar buiten en haal updates weer binnen."
+            "title": "Integraties: marktplaatsen en e-facturatie | Carat Logic",
+            "description": "Koppel Carat Logic aan RapNet, VDB, Nivoda, IDEX, Peppol, KSeF en GST-e-facturatie. Stuur voorraad en facturen naar buiten en haal updates weer binnen."
         },
         "kicker": "Integraties",
         "title": "Koppel Carat Logic aan uw marktplaatsen en e-facturatie",
@@ -31,7 +31,7 @@
     "rapnet": {
         "meta": {
             "title": "Integratie met Rapaport Trade (RapNet) | Carat Logic",
-            "description": "Beheer uw voorraad natuurlijke diamanten in Carat Logic en koppel die aan uw werkproces op de marktplaats Rapaport Trade (voorheen RapNet). Stuur voorraad naar de marktplaats en haal updates van de marktplaats terug in Carat Logic."
+            "description": "Koppel uw voorraad natuurlijke diamanten aan Rapaport Trade (voorheen RapNet): stuur voorraad naar de marktplaats en haal updates terug in Carat Logic."
         },
         "doc": {
             "key": "int-rapaport-trade-rapnet",
@@ -146,8 +146,8 @@
     },
     "vdb": {
         "meta": {
-            "title": "Integratie met de VDB-marktplaats voor uw voorraad | Carat Logic",
-            "description": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in uw Carat Logic-voorraad. Houd uw voorraad en marktplaatsproces gekoppeld terwijl uw team voorraad aanbiedt en beheert."
+            "title": "VDB-integratie voor uw diamantvoorraad | Carat Logic",
+            "description": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in Carat Logic, zodat uw aanbod en voorraad gekoppeld blijven terwijl uw team verkoopt."
         },
         "doc": {
             "key": "int-vdb",
@@ -255,7 +255,7 @@
     "nivoda": {
         "meta": {
             "title": "Nivoda-integratie voor uw diamantvoorraad | Carat Logic",
-            "description": "Plaats voorraad op Nivoda en ontvang updates van de marktplaats automatisch terug in uw Carat Logic-voorraad. Koppel uw voorraadproces aan de marktplaatsactiviteit die uw team moet beheren."
+            "description": "Plaats diamanten op Nivoda en haal updates van de marktplaats terug in Carat Logic, zodat uw voorraad en uw aanbod op de marktplaats gekoppeld blijven."
         },
         "doc": {
             "key": "int-nivoda",
@@ -365,8 +365,8 @@
     },
     "idex": {
         "meta": {
-            "title": "IDEX Online-integratie voor uw diamantvoorraad | Carat Logic",
-            "description": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit die uw team beheert."
+            "title": "IDEX Online-integratie voor diamantvoorraad | Carat Logic",
+            "description": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit van uw team."
         },
         "doc": {
             "key": "int-idex",
@@ -478,7 +478,7 @@
     "peppol": {
         "meta": {
             "title": "Integratie voor e-facturatie via Peppol | Carat Logic",
-            "description": "Verstuur e-facturen naar uw Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in Carat Logic. Houd de uitwisseling van facturen gekoppeld aan het financiële proces van uw team."
+            "description": "Verstuur e-facturen via Peppol naar Europese handelspartners en ontvang inkomende e-facturen rechtstreeks in Carat Logic, gekoppeld aan uw facturatie."
         },
         "doc": {
             "key": "int-peppol-e-invoicing",
@@ -596,8 +596,8 @@
     },
     "ksef": {
         "meta": {
-            "title": "Integratie voor e-facturatie via KSeF in Polen | Carat Logic",
-            "description": "Verstuur en ontvang gestructureerde e-facturen via het Poolse nationale e-facturatiesysteem (KSeF). Houd de elektronische uitwisseling van facturen gekoppeld aan uw facturatieproces in Carat Logic."
+            "title": "KSeF-integratie voor e-facturatie in Polen | Carat Logic",
+            "description": "Verstuur en ontvang gestructureerde e-facturen via het Poolse KSeF-systeem, gekoppeld aan uw facturatie van diamanten en edelstenen in Carat Logic."
         },
         "doc": {
             "key": "int-ksef",
@@ -704,7 +704,7 @@
     "gst": {
         "meta": {
             "title": "Integratie voor GST-e-facturatie in India | Carat Logic",
-            "description": "Verstuur facturen voor registratie als GST-e-factuur en ontvang de geregistreerde gegevens terug op uw factuur. Houd de registratiestap gekoppeld aan uw facturatieproces in Carat Logic."
+            "description": "Registreer facturen voor GST-e-facturatie in India en ontvang de geregistreerde gegevens terug op de factuur, gekoppeld aan uw facturatie in Carat Logic."
         },
         "doc": {
             "key": "int-gst-e-invoicing",

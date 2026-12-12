@@ -1,0 +1,30 @@
+import { INTEGRATIONS_INDEX_HREF } from "./integrations";
+
+/** Site routes the header and footer link to (also used by the sitemap, so keep it free of client code). */
+export const ROUTES = {
+    inventory: "/inventory",
+    kyc: "/kyc",
+    pricing: "/pricing",
+    contact: "/contact-us",
+    demo: "/contact-us?tab=demo",
+    blogs: "/blogs",
+    guides: "/product-guides",
+    faq: "/#faq",
+    diamond: "/features/diamond-inventory",
+    gem: "/features/gem-inventory",
+    finance: "/features/invoicing-transactions",
+    layouts: "/features/layouts",
+    memo: "/features/memo-management",
+    customisations: "/features/customisations",
+    walkthrough: "/product-walkthrough",
+    manufacturing: "/features/manufacturing",
+    contacts: "/features/business-contacts",
+    kycForms: "/features/kyc-forms",
+    kycOnboarding: "/features/kyc-onboarding",
+    kycDocuments: "/features/kyc-documents",
+    kycReview: "/features/kyc-review",
+    integrations: INTEGRATIONS_INDEX_HREF,
+    terms: "/terms",
+    privacy: "/privacy-policy",
+    sitemap: "/sitemap",
+} as const;

@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestión de memos para empresas de diamantes y gemas | Carat Logic",
-        "description": "Controle las piedras enviadas a clientes en consignación, las recibidas de proveedores a prueba y las reservadas para un cliente, desde que se mueven hasta que vuelven o se convierten en una venta."
+        "title": "Gestión de memos para empresas de diamantes | Carat Logic",
+        "description": "Controle las piedras en memo de salida, las recibidas en memo de entrada y las reservadas para un cliente, hasta que vuelvan o se conviertan en una venta."
     },
     "doc": {
         "key": "memo",

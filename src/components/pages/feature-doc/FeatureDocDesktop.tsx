@@ -167,7 +167,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                 </div>
                 {video && (
                     <Reveal delay={0.2} style={{ margin: "72px -24px 0" }}>
-                        <VideoSlot video={video} ambient />
+                        <VideoSlot video={video} />
                     </Reveal>
                 )}
             </section>
@@ -213,7 +213,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                                             <p style={{ fontSize: 16, color: "#2b302e" }}>{s.callout}</p>
                                         </div>
                                     )}
-                                    {s.video && <VideoSlot video={s.video} ambient style={{ borderRadius: 16 }} />}
+                                    {s.video && <VideoSlot video={s.video} style={{ borderRadius: 16 }} />}
                                 </Reveal>
                             </section>
                         ))}

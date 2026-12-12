@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Software voor facturatie en transacties | Carat Logic",
-        "description": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor de verkoop van diamanten en edelstenen. Carat Logic berekent de totalen terwijl u werkt, houdt elk document gekoppeld aan de factuur en toont wat betaald is en wat nog openstaat."
+        "description": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor diamanten en edelstenen, met berekende totalen en opgevolgde betalingen."
     },
     "doc": {
         "key": "invoicing",

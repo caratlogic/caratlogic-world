@@ -36,6 +36,7 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
             { k: "demo", href: ROUTES.demo },
             { k: "terms", href: ROUTES.terms },
             { k: "privacy", href: ROUTES.privacy },
+            { k: "sitemap", href: ROUTES.sitemap },
         ],
     },
 ];

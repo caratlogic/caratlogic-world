@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Invoicing and Transaction Software | Carat Logic",
-        "description": "Create invoices, quotations, proforma invoices, credit notes and debit notes for diamond and gemstone sales. Carat Logic calculates totals as you go, keeps every document linked to its invoice, and shows what has been paid and what is still due."
+        "description": "Create invoices, quotations, proformas, credit and debit notes for diamond and gemstone sales, with totals calculated and payments tracked."
     },
     "doc": {
         "key": "invoicing",

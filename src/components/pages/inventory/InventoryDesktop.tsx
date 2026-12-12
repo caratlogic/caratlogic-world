@@ -106,7 +106,7 @@ function Hero() {
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <VideoSlot video="inventory" ambient />
+                <VideoSlot video="inventory" />
             </motion.div>
         </section>
     );
@@ -284,7 +284,7 @@ function MemoBlock() {
                 </Reveal>
             </div>
             <Reveal delay={0.1} style={{ width: "100vw", marginLeft: "calc(50% - 50vw)" }}>
-                <VideoSlot video="memo" ambient />
+                <VideoSlot video="memo" />
             </Reveal>
             <Stagger stagger={0.08} style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
                 {cards.map((c, i) => (

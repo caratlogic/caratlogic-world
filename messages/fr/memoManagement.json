@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestion des mémos pour les négociants en diamants et pierres de couleur | Carat Logic",
-        "description": "Suivez les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, dès qu’elles quittent votre coffre jusqu’à leur retour ou leur vente."
+        "title": "Gestion des mémos pour diamantaires | Carat Logic",
+        "description": "Suivez les pierres en mémo sortant, en mémo entrant ou en réservation pour un client, dès qu’elles bougent jusqu’à leur retour ou leur vente."
     },
     "doc": {
         "key": "memo",

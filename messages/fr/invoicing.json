@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Logiciel de facturation et de transactions | Carat Logic",
-        "description": "Créez factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses. Carat Logic calcule les totaux au fil de la saisie, lie chaque document à sa facture et indique ce qui a été payé et ce qui reste dû."
+        "title": "Logiciel de facturation et transactions | Carat Logic",
+        "description": "Créez factures, devis, factures pro forma, notes de crédit et de débit pour vos ventes de diamants et de pierres, avec totaux calculés et paiements suivis."
     },
     "doc": {
         "key": "invoicing",

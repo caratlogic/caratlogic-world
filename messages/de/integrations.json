@@ -1,8 +1,8 @@
 {
     "index": {
         "meta": {
-            "title": "Integrationen: Diamantmarktplätze und E-Rechnung | Carat Logic",
-            "description": "Verbinden Sie Carat Logic Inventory mit Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF und GST-E-Rechnung. Senden Sie Bestand und Rechnungen hinaus und übernehmen Sie Updates zurück."
+            "title": "Marktplatz- und E-Rechnungs-Integrationen | Carat Logic",
+            "description": "Verbinden Sie Carat Logic mit RapNet, VDB, Nivoda, IDEX, Peppol, KSeF und GST-E-Rechnung. Senden Sie Bestand und Rechnungen und übernehmen Sie Updates."
         },
         "kicker": "Integrationen",
         "title": "Carat Logic mit Ihren Marktplätzen und der E-Rechnung verbinden",
@@ -31,7 +31,7 @@
     "rapnet": {
         "meta": {
             "title": "Integration Rapaport Trade (RapNet) | Carat Logic",
-            "description": "Verwalten Sie Ihren Bestand an natürlichen Diamanten in Carat Logic und verbinden Sie ihn mit Ihrem Marktplatz-Ablauf bei Rapaport Trade (ehemals RapNet). Senden Sie Bestand an den Marktplatz und übernehmen Sie Marktplatz-Updates zurück in Carat Logic."
+            "description": "Verbinden Sie Ihren Bestand an natürlichen Diamanten mit Rapaport Trade (ehemals RapNet): Bestand senden und Updates zurück in Carat Logic holen."
         },
         "doc": {
             "key": "int-rapaport-trade-rapnet",
@@ -146,8 +146,8 @@
     },
     "vdb": {
         "meta": {
-            "title": "VDB-Marktplatzintegration für Ihren Bestand | Carat Logic",
-            "description": "Teilen Sie Bestand mit VDB und erhalten Sie Marktplatzaktivitäten zurück in Ihren Carat Logic Bestand. Halten Sie Bestand und Marktplatz-Ablauf verbunden, während Ihr Team Bestand listet und verwaltet."
+            "title": "VDB-Integration für Ihren Diamantbestand | Carat Logic",
+            "description": "Teilen Sie Bestand mit VDB und erhalten Sie Marktplatzaktivitäten zurück in Carat Logic – so bleiben Listings und Bestand beim Verkauf verbunden."
         },
         "doc": {
             "key": "int-vdb",
@@ -255,7 +255,7 @@
     "nivoda": {
         "meta": {
             "title": "Nivoda-Integration für Ihren Diamantbestand | Carat Logic",
-            "description": "Listen Sie Bestand auf Nivoda und lassen Sie Marktplatz-Updates laufend in Ihren Carat Logic Bestand zurückfließen. Verbinden Sie Ihren Bestandsablauf mit der Marktplatzaktivität, die Ihr Team verwalten muss."
+            "description": "Listen Sie Diamanten auf Nivoda und holen Sie Marktplatz-Updates zurück in Carat Logic, damit Bestand und Listings stets verbunden bleiben."
         },
         "doc": {
             "key": "int-nivoda",
@@ -365,8 +365,8 @@
     },
     "idex": {
         "meta": {
-            "title": "IDEX Online Integration für Ihren Diamantbestand | Carat Logic",
-            "description": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic. Halten Sie Ihren Bestandsablauf mit der Marktplatzaktivität verbunden, die Ihr Team verwaltet."
+            "title": "IDEX-Online-Integration für Diamantbestand | Carat Logic",
+            "description": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic. So bleibt Ihr Bestand mit der Marktplatzaktivität Ihres Teams verbunden."
         },
         "doc": {
             "key": "int-idex",
@@ -478,7 +478,7 @@
     "peppol": {
         "meta": {
             "title": "Peppol-Integration für die E-Rechnung | Carat Logic",
-            "description": "Senden Sie E-Rechnungen an Ihre europäischen Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic. Halten Sie den Rechnungsaustausch mit den Finanzabläufen Ihres Teams verbunden."
+            "description": "Senden Sie E-Rechnungen über Peppol an europäische Handelspartner und empfangen Sie E-Rechnungen direkt in Carat Logic – mit Ihren Rechnungen verknüpft."
         },
         "doc": {
             "key": "int-peppol-e-invoicing",
@@ -597,7 +597,7 @@
     "ksef": {
         "meta": {
             "title": "KSeF-Integration für die E-Rechnung in Polen | Carat Logic",
-            "description": "Stellen Sie strukturierte E-Rechnungen über das polnische Nationale E-Rechnungssystem (KSeF) aus und empfangen Sie sie dort. Halten Sie den elektronischen Rechnungsaustausch mit Ihrem Rechnungsablauf in Carat Logic verbunden."
+            "description": "Stellen Sie strukturierte E-Rechnungen über das polnische KSeF aus und empfangen Sie sie – verbunden mit Ihrer Fakturierung in Carat Logic."
         },
         "doc": {
             "key": "int-ksef",
@@ -704,7 +704,7 @@
     "gst": {
         "meta": {
             "title": "GST-Integration für die E-Rechnung in Indien | Carat Logic",
-            "description": "Senden Sie Rechnungen zur GST-E-Rechnungsregistrierung und erhalten Sie die registrierten Angaben zurück auf Ihre Rechnung. Halten Sie den Registrierungsschritt mit Ihrem Rechnungsablauf in Carat Logic verbunden."
+            "description": "Registrieren Sie Rechnungen für die GST-E-Rechnung in Indien und erhalten Sie die registrierten Angaben zurück auf die Rechnung in Carat Logic."
         },
         "doc": {
             "key": "int-gst-e-invoicing",
