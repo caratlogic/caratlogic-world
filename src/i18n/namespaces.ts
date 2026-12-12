@@ -27,6 +27,7 @@ export const NAMESPACES = [
     "walkthrough",
     "sitemap",
     "legal",
+    "chat",
 ] as const;
 
 export type Namespace = (typeof NAMESPACES)[number];

@@ -1,0 +1,120 @@
+{
+    "launcher": "Demandez à Carat Logic",
+    "open": "Ouvrir l'assistant Carat Logic",
+    "close": "Fermer l'assistant",
+    "title": "Assistant Carat Logic",
+    "subtitle": "Assistant IA",
+    "greeting": "Des questions sur l'inventaire, le KYC ou les tarifs ?",
+    "greetingClose": "Fermer",
+    "back": "Retour",
+    "menu": "Options de la conversation",
+    "newChat": "Nouvelle conversation",
+    "deleteChat": "Supprimer cette conversation",
+    "tabs": {
+        "home": "Accueil",
+        "chats": "Conversations",
+        "explore": "Explorer"
+    },
+    "home": {
+        "hello": "Bonjour. Comment pouvons-nous vous aider ?",
+        "placeholder": "Inventaire, KYC, tarifs…",
+        "quick": {
+            "findPackage": "Trouver ma formule",
+            "demo": "Réserver une démo",
+            "inventory": "Découvrir Inventory",
+            "kyc": "Découvrir KYC",
+            "integrations": "Intégrations",
+            "team": "Contacter l'équipe"
+        },
+        "findPackageQuestion": "Quelle formule convient à mon entreprise ?",
+        "continueLabel": "Reprendre votre dernière conversation",
+        "popularLabel": "Questions fréquentes",
+        "popular": ["Quelles places de marché puis-je connecter ?", "Que comprend chaque formule ?", "Peut-on utiliser KYC sans Inventory ?"]
+    },
+    "chats": {
+        "title": "Conversations",
+        "new": "Nouveau",
+        "emptyTitle": "Aucune conversation",
+        "emptyText": "Vos conversations apparaissent ici. Elles sont enregistrées uniquement dans ce navigateur.",
+        "emptyButton": "Poser une question",
+        "deleteConfirm": "Supprimer définitivement cette conversation ?",
+        "delete": "Supprimer",
+        "cancel": "Annuler"
+    },
+    "explore": {
+        "title": "Explorer",
+        "search": "Rechercher une question",
+        "noResults": "Aucune question correspondante",
+        "askInstead": "Demander à l'assistant",
+        "topics": {
+            "inventory": {
+                "label": "Inventaire",
+                "questions": ["Comment fonctionne le suivi des memos ?", "Puis-je diviser un lot en pierres individuelles ?", "Puis-je partager un layout avec un acheteur ?", "Quels documents de vente puis-je créer ?"]
+            },
+            "kyc": {
+                "label": "KYC",
+                "questions": ["Comment fonctionne l'onboarding KYC ?", "Puis-je créer mes propres formulaires KYC ?", "Comment fonctionne le renouvellement des documents ?", "Les contacts invités ont-ils besoin d'un utilisateur payant ?"]
+            },
+            "pricing": {
+                "label": "Tarifs",
+                "questions": ["Que comprend chaque formule ?", "Combien coûte un module d'inventaire supplémentaire ?", "Puis-je ajouter KYC à n'importe quelle formule ?", "Y a-t-il un essai gratuit ?"]
+            },
+            "integrations": {
+                "label": "Intégrations",
+                "questions": ["Quelles places de marché puis-je connecter ?", "Comment fonctionne la connexion RapNet ?", "Comment fonctionne la facturation électronique Peppol ?", "Puis-je demander une nouvelle intégration ?"]
+            },
+            "start": {
+                "label": "Premiers pas",
+                "questions": ["Que fait Carat Logic ?", "Est-ce adapté à une petite entreprise ?", "Comment se déroule une démo ?", "Puis-je changer de formule plus tard ?"]
+            }
+        }
+    },
+    "placeholder": "Posez une autre question…",
+    "inputLabel": "Votre question",
+    "send": "Envoyer",
+    "typing": "L'assistant rédige…",
+    "disclaimer": "Les réponses de l'IA peuvent contenir des erreurs.",
+    "readMore": "En savoir plus",
+    "readArticle": "Lire l'article",
+    "readMoreOn": "En savoir plus : {page}",
+    "conversation": "Conversation",
+    "actions": {
+        "demo": "Réserver une démo",
+        "query": "Contacter l'équipe",
+        "pricing": "Voir les tarifs",
+        "email": "Nous écrire",
+        "phone": "Nous appeler"
+    },
+    "quote": {
+        "label": "Détail du prix",
+        "plan": "Formule {plan}",
+        "modules": "{count, plural, one {# module d'inventaire supplémentaire} other {# modules d'inventaire supplémentaires}}",
+        "apiKeys": "{count, plural, one {# clé API supplémentaire} other {# clés API supplémentaires}}",
+        "users": "{count, plural, one {# utilisateur supplémentaire} other {# utilisateurs supplémentaires}}",
+        "kyc": "Application KYC",
+        "total": "Total par mois",
+        "note": "Prix catalogue mensuels de notre page tarifs. Notre équipe confirme votre devis définitif."
+    },
+    "compare": {
+        "label": "Comparaison des formules",
+        "best": "Prix le plus bas pour cette configuration",
+        "users": "{count, plural, one {# utilisateur} other {Jusqu''à # utilisateurs}}",
+        "price": "{price}/mois"
+    },
+    "integrations": {
+        "label": "Intégrations",
+        "all": "Voir toutes les intégrations"
+    },
+    "notice": {
+        "unavailableTitle": "Assistant indisponible",
+        "unavailableText": "L'assistant est momentanément hors ligne. Vous pouvez toujours contacter notre équipe directement.",
+        "limitTitle": "Limite du jour atteinte",
+        "limitText": "Vous avez atteint la limite de questions du jour. Réservez une démo ou écrivez à notre équipe pour continuer.",
+        "tooFastTitle": "Un instant, s'il vous plaît",
+        "tooFastText": "Vous envoyez des messages trop rapidement. Patientez une minute, puis réessayez.",
+        "errorTitle": "Erreur de connexion",
+        "errorText": "Nous n'avons pas pu envoyer votre message. Vérifiez votre connexion et réessayez.",
+        "retry": "Réessayer"
+    },
+    "tooLong": "Merci de limiter votre question à {max} caractères."
+}

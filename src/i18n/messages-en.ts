@@ -23,7 +23,8 @@ import blogs from "../../messages/en/blogs.json";
 import walkthrough from "../../messages/en/walkthrough.json";
 import sitemap from "../../messages/en/sitemap.json";
 import legal from "../../messages/en/legal.json";
+import chat from "../../messages/en/chat.json";
 
-export const enMessages = { common, home, inventory, kyc, diamondInventory, gemInventory, invoicing, businessContacts, manufacturing, layouts, memoManagement, customisations, kycForms, kycOnboarding, kycDocuments, kycReview, integrations, pricing, contact, productGuides, blogs, walkthrough, sitemap, legal };
+export const enMessages = { common, home, inventory, kyc, diamondInventory, gemInventory, invoicing, businessContacts, manufacturing, layouts, memoManagement, customisations, kycForms, kycOnboarding, kycDocuments, kycReview, integrations, pricing, contact, productGuides, blogs, walkthrough, sitemap, legal, chat };
 
 export type Messages = typeof enMessages;

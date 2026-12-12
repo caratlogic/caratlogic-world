@@ -11,7 +11,7 @@
             "description": "How Carat Logic collects, uses and protects personal data when you visit our website, contact us or use the software, and the rights you have over it."
         },
         "title": "Privacy Policy of Carat Logic",
-        "updated": "November 30, 2026",
+        "updated": "December 12, 2026",
         "lead": "This policy explains how Carat Logic collects and uses personal data when you visit our website, contact us or use the Carat Logic software, and what rights you have over that data.",
         "contactTopic": "this policy or your personal data",
         "sections": {
@@ -37,6 +37,7 @@
                         "<b>Accounts and users.</b> For each user of the software, we process their name, email address, phone number where provided, role and permissions, login details and technical records of their use of the software. We use them to give access to the software, keep it secure and provide support. Legal basis: performance of our contract with the client, and our legitimate interest in keeping the service secure.",
                         "<b>Billing.</b> We process the company name, billing address, VAT number and the contact person for invoices to bill the subscription. If you pay by card, the payment is handled by our payment service provider and we do not store your full card details. Legal basis: performance of the contract and our accounting and tax obligations.",
                         "<b>Support and communication.</b> We keep the emails, calls and messages you exchange with us to help you, keep track of requests and improve the service. Legal basis: performance of the contract and our legitimate interest in providing good support.",
+                        "<b>Website assistant.</b> When you ask our website assistant a question, we process your question, the recent messages of that conversation and the page you are on to answer you. They are sent to OpenAI, whose AI service writes the answer and may keep them for a limited time under its own terms. Your conversations are saved only in your own browser, where you can delete them; we do not store them. We use your IP address for a short time to limit misuse. Please do not enter confidential or personal information. Legal basis: our legitimate interest in answering questions about our product.",
                         "<b>Technical data.</b> When you visit the website or use the software, our servers automatically record technical data such as your IP address, browser, device and the date and time of requests. We use it to deliver the pages, keep the website and software secure and fix problems. Legal basis: our legitimate interest in running a secure service.",
                         "<b>Product news.</b> We may email clients and people who asked for a demo about new features and updates of Carat Logic. You can unsubscribe at any time with the link in each email or by writing to us. Legal basis: our legitimate interest, or your consent where the law requires it."
                     ],
