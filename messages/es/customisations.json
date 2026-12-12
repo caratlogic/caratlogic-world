@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Personalización | Carat Logic Inventory",
-        "description": "Defina sus propios datos maestros de gemas y diamantes, etiquetas de código de barras, numeración de documentos, plantillas de documentos y correos, columnas de exportación y registro de auditoría. Configúrelo una vez y Carat Logic aplicará sus reglas cada día."
+        "description": "Defina datos maestros, etiquetas de código de barras, numeración, plantillas y columnas de exportación. Configure una vez y Carat Logic seguirá sus reglas."
     },
     "doc": {
         "key": "customisations",

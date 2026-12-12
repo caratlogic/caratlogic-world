@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Memo-Verwaltung für Diamant- und Edelsteinhändler | Carat Logic",
-        "description": "Verfolgen Sie Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment, in dem sie bewegt werden, bis sie zurückkommen oder verkauft sind."
+        "title": "Memo-Verwaltung für Diamanthändler | Carat Logic",
+        "description": "Verfolgen Sie Steine in Kommission, zur Ansicht erhaltene oder für Kunden reservierte Steine – vom Ausgang bis zur Rückgabe oder zum Verkauf."
     },
     "doc": {
         "key": "memo",

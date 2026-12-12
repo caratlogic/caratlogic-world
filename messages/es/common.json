@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "CaratLogic | ERP y software de inventario de diamantes para el sector",
-        "description": "Software ERP de diamantes en la nube para mayoristas, fabricantes de joyería y comerciantes de gemas. Gestione inventario, memos, ventas y WhatsApp en una sola plataforma."
+        "title": "CaratLogic | ERP e inventario de diamantes para el sector",
+        "description": "ERP de diamantes en la nube para mayoristas, fabricantes de joyería y comerciantes de gemas. Gestione inventario, memos, ventas y KYC en una plataforma."
     },
     "brand": {
         "home": "Inicio de Carat Logic"
@@ -39,6 +39,8 @@
         "allIntegrations": "Todas las integraciones",
         "terms": "Términos y condiciones",
         "privacy": "Política de privacidad",
+        "sitemap": "Mapa del sitio",
+        "home": "Inicio",
         "diamond": "Inventario de diamantes",
         "gem": "Inventario de gemas",
         "memo": "Gestión de memos",

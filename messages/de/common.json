@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "CaratLogic | Diamant-ERP und Bestandssoftware für den Handel",
-        "description": "Cloudbasierte Diamant-ERP-Software für Großhändler, Schmuckhersteller und Edelsteinhändler. Verwalten Sie Bestand, Memos, Verkäufe und WhatsApp – alles auf einer Plattform."
+        "description": "Cloudbasiertes Diamant-ERP für Großhändler, Schmuckhersteller und Edelsteinhändler. Bestand, Memos, Verkäufe und KYC auf einer Plattform verwalten."
     },
     "brand": {
         "home": "Carat Logic Startseite"
@@ -39,6 +39,8 @@
         "allIntegrations": "Alle Integrationen",
         "terms": "Allgemeine Geschäftsbedingungen",
         "privacy": "Datenschutzerklärung",
+        "sitemap": "Sitemap",
+        "home": "Startseite",
         "diamond": "Diamantbestand",
         "gem": "Edelsteinbestand",
         "memo": "Memo-Verwaltung",

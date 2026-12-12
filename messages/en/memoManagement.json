@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Memo Management for Diamond and Gem Businesses | Carat Logic",
-        "description": "Track stones sent to customers on memo, stones received from suppliers on approval and stones held for a client, from the moment they move until they come back or become a sale."
+        "title": "Memo Management for Diamond Dealers | Carat Logic",
+        "description": "Track stones out on memo, received on approval or held for a client, from the moment they move until they come back or become a sale."
     },
     "doc": {
         "key": "memo",

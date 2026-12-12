@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestion des compositions pour bijoux, diamants et pierres précieuses | Carat Logic",
-        "description": "Assemblez les pierres de votre inventaire en collier, bracelet, paire de boucles d’oreilles ou sélection pour un client. Carat Logic affiche chaque composition avec son image, ses pierres et sa valeur totale, et vous permet de la partager en un clic."
+        "title": "Compositions de bijoux et de pierres | Carat Logic",
+        "description": "Assemblez les pierres de votre inventaire en colliers, bracelets, boucles d’oreilles ou sélections client, voyez leur valeur totale et partagez en un clic."
     },
     "doc": {
         "key": "layouts",

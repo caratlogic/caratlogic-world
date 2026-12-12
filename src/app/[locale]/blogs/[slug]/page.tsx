@@ -7,6 +7,7 @@ import { getPathname } from "@/i18n/navigation";
 import { PageMessages } from "@/i18n/PageMessages";
 import { routing, type Locale } from "@/i18n/routing";
 import { pageLocale } from "@/i18n/server";
+import { socialMetadata } from "@/i18n/metadata";
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
@@ -35,11 +36,22 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     const found = findPost(locale, slug);
     if (!found) return {};
     const { entry, meta } = found;
+    const alt = alternates(entry, locale);
+    // the writers' meta titles are sized for search results; add the brand only while it still fits (~60 chars)
+    const branded = `${meta.metaTitle} | Carat Logic`;
     return {
-        title: `${meta.metaTitle} | Carat Logic`,
+        title: branded.length <= 60 ? branded : meta.metaTitle,
         description: meta.description,
-        alternates: alternates(entry, locale),
-        openGraph: { type: "article", title: meta.metaTitle, description: meta.description, publishedTime: meta.date, locale },
+        alternates: alt,
+        ...socialMetadata({
+            locale,
+            title: meta.metaTitle,
+            description: meta.description,
+            url: String(alt?.canonical),
+            type: "article",
+            publishedTime: meta.date,
+            locales: routing.locales.filter((l) => entry.locales[l]),
+        }),
     };
 }
 

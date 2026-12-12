@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "CaratLogic | Diamant-ERP en voorraadsoftware voor de handel",
-        "description": "Cloudgebaseerde diamant-ERP voor groothandels, juweliersateliers en edelsteenhandelaars. Beheer voorraad, memo's, verkoop en WhatsApp in één platform."
+        "description": "Cloudgebaseerde diamant-ERP voor groothandels, juweliersateliers en edelsteenhandelaars. Beheer voorraad, memo's, verkoop en KYC in één platform."
     },
     "brand": {
         "home": "Carat Logic startpagina"
@@ -39,6 +39,8 @@
         "allIntegrations": "Alle integraties",
         "terms": "Algemene voorwaarden",
         "privacy": "Privacybeleid",
+        "sitemap": "Sitemap",
+        "home": "Home",
         "diamond": "Diamantvoorraad",
         "gem": "Edelsteenvoorraad",
         "memo": "Memobeheer",

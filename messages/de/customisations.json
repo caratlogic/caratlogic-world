@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Anpassungen | Carat Logic Inventory",
-        "description": "Legen Sie eigene Stammdaten für Edelsteine und Diamanten, Barcode-Etiketten, Belegnummern, Dokument- und E-Mail-Vorlagen, Exportspalten und Audit-Protokollierung fest. Einmal eingerichtet, folgt Carat Logic jeden Tag Ihren Regeln."
+        "description": "Legen Sie Stammdaten, Barcode-Etiketten, Belegnummern, Vorlagen und Exportspalten fest. Einmal eingerichtet, folgt Carat Logic täglich Ihren Regeln."
     },
     "doc": {
         "key": "customisations",

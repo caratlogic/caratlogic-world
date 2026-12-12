@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Sitemap | Carat Logic",
+        "description": "Alle Seiten der Carat Logic Website an einem Ort: Produkte, Inventory- und KYC-Funktionen, Integrationen, Ressourcen und Unternehmensseiten."
+    },
+    "kicker": "Sitemap",
+    "title": "Jede Seite von Carat Logic auf einen Blick",
+    "intro": "Alle Seiten der Carat Logic Website an einem Ort, sortiert nach Produkt, Funktion und Ressource.",
+    "groups": {
+        "main": "Hauptseiten",
+        "inventoryFeatures": "Bestandsfunktionen",
+        "kycFeatures": "KYC-Funktionen",
+        "integrations": "Integrationen",
+        "resources": "Ressourcen",
+        "company": "Unternehmen"
+    },
+    "pages": "{count, plural, one {# Seite} other {# Seiten}}"
+}

@@ -8,7 +8,7 @@ import type { Messages } from "@/i18n/messages-en";
 import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from "motion/react";
 import { EASE } from "@/components/landing/motion";
 import { MobileCtas } from "@/components/landing/HeroMobile";
-import { INTEGRATIONS, INTEGRATIONS_INDEX_HREF } from "./integrations";
+import { INTEGRATIONS } from "./integrations";
 import LATEST_POSTS from "@/content/blogs/latest.json";
 import type { BlogCategory } from "@/content/blogs";
 import type { Locale } from "@/i18n/routing";
@@ -19,33 +19,9 @@ const GEM = "/design/e5a1514f91ab1fcbfab688c2326f4ede.png";
 const DIA = "/design/4ab4f19bef96cbb04e1be7acf468e253.png";
 const OVR = "/design/c6a0c46d2279b4f4a50c7f3c24e7654e.png";
 
-/** Site routes the header links to. */
-export const ROUTES = {
-    inventory: "/inventory",
-    kyc: "/kyc",
-    pricing: "/pricing",
-    contact: "/contact-us",
-    demo: "/contact-us?tab=demo",
-    blogs: "/blogs",
-    guides: "/product-guides",
-    faq: "/#faq",
-    diamond: "/features/diamond-inventory",
-    gem: "/features/gem-inventory",
-    finance: "/features/invoicing-transactions",
-    layouts: "/features/layouts",
-    memo: "/features/memo-management",
-    customisations: "/features/customisations",
-    walkthrough: "/product-walkthrough",
-    manufacturing: "/features/manufacturing",
-    contacts: "/features/business-contacts",
-    kycForms: "/features/kyc-forms",
-    kycOnboarding: "/features/kyc-onboarding",
-    kycDocuments: "/features/kyc-documents",
-    kycReview: "/features/kyc-review",
-    integrations: INTEGRATIONS_INDEX_HREF,
-    terms: "/terms",
-    privacy: "/privacy-policy",
-} as const;
+import { ROUTES } from "./routes";
+
+export { ROUTES };
 
 /** Translation key of a site link label (messages/<locale>/common.json → links). */
 export type LinkKey = keyof Messages["common"]["links"];

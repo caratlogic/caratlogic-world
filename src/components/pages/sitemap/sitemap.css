@@ -1,0 +1,37 @@
+/* Sitemap page cards (SitemapPage.dc.html): 3 columns, 2 below 1040px, 1 below 700px. */
+.cl-smap {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+}
+@media (max-width: 1040px) {
+    .cl-smap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 700px) {
+    .cl-smap {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* mobile artboard: one column */
+.cl-smap-m {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.cl-sl2 {
+    transition: background-color 150ms ease;
+}
+.cl-sl2:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: -3px;
+}
+@media (hover: hover) and (pointer: fine) {
+    .cl-sl2:hover {
+        background-color: #f6f7f7;
+    }
+}

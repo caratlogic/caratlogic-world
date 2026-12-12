@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Gestione dei layout per collezioni di gioielli, diamanti e gemme | Carat Logic",
-        "description": "Componga le pietre del Suo inventario in una collana, un bracciale, un paio di orecchini o una selezione per un cliente. Carat Logic mostra ogni layout con immagine, pietre e valore totale, e Le permette di condividerlo con chiunque in un clic."
+        "title": "Gestione dei layout per gioielli e gemme | Carat Logic",
+        "description": "Componga le pietre dell’inventario in collane, bracciali, orecchini o selezioni per i clienti, veda il valore di ogni layout e lo condivida in un clic."
     },
     "doc": {
         "key": "layouts",

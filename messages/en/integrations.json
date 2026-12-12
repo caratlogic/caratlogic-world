@@ -1,8 +1,8 @@
 {
     "index": {
         "meta": {
-            "title": "Integrations: Diamond Marketplaces and E-Invoicing | Carat Logic",
-            "description": "Connect Carat Logic Inventory with Rapaport Trade / RapNet, VDB, Nivoda, IDEX, Peppol, KSeF and GST e-invoicing. Send stock and invoices out and bring updates back in."
+            "title": "Marketplace and E-Invoicing Integrations | Carat Logic",
+            "description": "Connect Carat Logic with RapNet, VDB, Nivoda, IDEX, Peppol, KSeF and GST e-invoicing. Send stock and invoices out and bring updates back in."
         },
         "kicker": "Integrations",
         "title": "Connect Carat Logic with Your Marketplaces and E-Invoicing",
@@ -31,7 +31,7 @@
     "rapnet": {
         "meta": {
             "title": "Rapaport Trade (RapNet) Integration | Carat Logic",
-            "description": "Manage your natural diamond inventory in Carat Logic and connect it with your Rapaport Trade (formerly RapNet) marketplace workflow. Send stock to the marketplace and bring marketplace updates back into Carat Logic."
+            "description": "Connect your natural diamond inventory to Rapaport Trade (formerly RapNet): send stock to the marketplace and bring updates back into Carat Logic."
         },
         "doc": {
             "key": "int-rapaport-trade-rapnet",
@@ -146,8 +146,8 @@
     },
     "vdb": {
         "meta": {
-            "title": "VDB Marketplace Integration for Inventory | Carat Logic",
-            "description": "Share stock with VDB and receive marketplace activity back in your Carat Logic inventory. Keep your stock and marketplace workflow connected as your team lists and manages inventory."
+            "title": "VDB Integration for Diamond Inventory | Carat Logic",
+            "description": "Share stock with VDB and receive marketplace activity back in Carat Logic, so your listings and inventory stay connected as your team sells."
         },
         "doc": {
             "key": "int-vdb",
@@ -255,7 +255,7 @@
     "nivoda": {
         "meta": {
             "title": "Nivoda Integration for Diamond Inventory | Carat Logic",
-            "description": "List stock on Nivoda and keep marketplace updates flowing back into your Carat Logic inventory. Connect your inventory workflow with the marketplace activity your team needs to manage."
+            "description": "List diamonds on Nivoda and bring marketplace updates back into Carat Logic, keeping your inventory and listings connected."
         },
         "doc": {
             "key": "int-nivoda",
@@ -478,7 +478,7 @@
     "peppol": {
         "meta": {
             "title": "Peppol E-Invoicing Integration | Carat Logic",
-            "description": "Send e-invoices to your European trading partners and receive their incoming e-invoices directly in Carat Logic. Keep invoice exchange connected to your team’s financial workflow."
+            "description": "Send e-invoices to European trading partners over Peppol and receive incoming e-invoices directly in Carat Logic, linked to your invoicing."
         },
         "doc": {
             "key": "int-peppol-e-invoicing",
@@ -597,7 +597,7 @@
     "ksef": {
         "meta": {
             "title": "KSeF E-Invoicing Integration for Poland | Carat Logic",
-            "description": "Issue and receive structured e-invoices through Poland’s National e-Invoicing System (KSeF). Keep electronic invoice exchange connected to your invoicing workflow in Carat Logic."
+            "description": "Issue and receive structured e-invoices through Poland’s KSeF system, connected to your diamond and gemstone invoicing in Carat Logic."
         },
         "doc": {
             "key": "int-ksef",
@@ -704,7 +704,7 @@
     "gst": {
         "meta": {
             "title": "GST E-Invoicing Integration for India | Carat Logic",
-            "description": "Send invoices for GST e-invoice registration and receive the registered details back on your invoice. Keep the registration step connected to your invoicing workflow in Carat Logic."
+            "description": "Register invoices for GST e-invoicing in India and get the registered details back on the invoice, connected to your invoicing in Carat Logic."
         },
         "doc": {
             "key": "int-gst-e-invoicing",

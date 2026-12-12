@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Layout Management for Jewellery, Diamond and Gem Collections | Carat Logic",
-        "description": "Arrange stones from your inventory into a necklace, a bracelet, a pair of earrings or a client’s selection. Carat Logic shows each layout with its image, stones and total value, and lets you share it with anyone in one click."
+        "title": "Jewellery and Gemstone Layout Management | Carat Logic",
+        "description": "Arrange stones from inventory into necklaces, bracelets, earrings or client selections, see each layout’s total value and share it in one click."
     },
     "doc": {
         "key": "layouts",

@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Business Contacts, Partners and Shared Stock | Carat Logic",
-        "description": "Keep customer, supplier, broker and partner records together, split and merge stones without losing a carat, and track the stones you co-own with partners, including each partner’s share and capital contribution."
+        "title": "Business Contacts and Shared Stock | Carat Logic",
+        "description": "Keep customer, supplier and partner records together, split and merge stones without losing a carat, and track each partner’s share of co-owned stock."
     },
     "doc": {
         "key": "contacts",

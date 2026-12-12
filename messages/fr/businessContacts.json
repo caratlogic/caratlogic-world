@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Contacts professionnels, partenaires et stock partagé | Carat Logic",
-        "description": "Centralisez les fiches de vos clients, fournisseurs, courtiers et partenaires, divisez et fusionnez des pierres sans perdre un carat, et suivez les pierres détenues en copropriété avec vos partenaires, y compris la part et l’apport en capital de chacun."
+        "title": "Contacts professionnels et stock partagé | Carat Logic",
+        "description": "Centralisez clients, fournisseurs et partenaires, divisez et fusionnez des pierres sans perdre un carat et suivez la part de chacun dans le stock partagé."
     },
     "doc": {
         "key": "contacts",

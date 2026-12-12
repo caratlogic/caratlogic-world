@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Seguimiento de la fabricación de diamantes y gemas | Carat Logic",
-        "description": "Gestione cada lote de producción desde la recepción del bruto hasta el procesamiento, los controles de calidad y la certificación. Carat Logic ayuda a los equipos de diamantes y gemas a seguir el trabajo en curso, controlar el rendimiento y trasladar las piedras terminadas al inventario."
+        "title": "Seguimiento de la fabricación de diamantes | Carat Logic",
+        "description": "Siga cada lote de producción desde el bruto hasta el procesado, el control de calidad y la certificación, mida el rendimiento y pase las piedras al stock."
     },
     "doc": {
         "key": "mfg",

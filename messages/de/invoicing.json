@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Software für Rechnungen und Transaktionen | Carat Logic",
-        "description": "Erstellen Sie Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen. Carat Logic berechnet Summen laufend, verknüpft jedes Dokument mit seiner Rechnung und zeigt, was bezahlt und was noch offen ist."
+        "description": "Rechnungen, Angebote, Proformas, Gutschriften und Lastschriften für Diamanten und Edelsteine erstellen – mit berechneten Summen und Zahlungsstatus."
     },
     "doc": {
         "key": "invoicing",

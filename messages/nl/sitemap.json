@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "title": "Sitemap | Carat Logic",
+        "description": "Alle pagina’s van de Carat Logic-website op één plek: producten, Inventory- en KYC-functies, integraties, hulpbronnen en bedrijfspagina’s."
+    },
+    "kicker": "Sitemap",
+    "title": "Vind elke pagina van Carat Logic",
+    "intro": "Alle pagina’s van de Carat Logic-website op één plek, gegroepeerd per product, functie en hulpbron.",
+    "groups": {
+        "main": "Hoofdpagina’s",
+        "inventoryFeatures": "Voorraadfuncties",
+        "kycFeatures": "KYC-functies",
+        "integrations": "Integraties",
+        "resources": "Kennisbank",
+        "company": "Bedrijf"
+    },
+    "pages": "{count, plural, one {# pagina} other {# pagina’s}}"
+}

@@ -1,7 +1,7 @@
 {
     "meta": {
         "title": "Software di fatturazione e transazioni | Carat Logic",
-        "description": "Crei fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme. Carat Logic calcola i totali in tempo reale, collega ogni documento alla relativa fattura e mostra cosa è stato pagato e cosa resta da incassare."
+        "description": "Crei fatture, preventivi, fatture proforma, note di credito e di debito per diamanti e gemme, con totali calcolati e pagamenti sempre sotto controllo."
     },
     "doc": {
         "key": "invoicing",
