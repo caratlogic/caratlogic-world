@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useFormatter, useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { LOCALE_LABELS, routing } from "@/i18n/routing";
 import type { Messages } from "@/i18n/messages-en";
@@ -9,7 +9,9 @@ import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScro
 import { EASE } from "@/components/landing/motion";
 import { MobileCtas } from "@/components/landing/HeroMobile";
 import { INTEGRATIONS, INTEGRATIONS_INDEX_HREF } from "./integrations";
-import { BLOGS, blogHref, formatBlogDate } from "@/content/blogs";
+import LATEST_POSTS from "@/content/blogs/latest.json";
+import type { BlogCategory } from "@/content/blogs";
+import type { Locale } from "@/i18n/routing";
 import "./header.css";
 
 const LOGO = "/design/a0624d387c799bef34880b03ced88e69.webp";
@@ -328,14 +330,27 @@ const LEARN = [
 
 // The latest blog posts (src/content/blogs); thumbnails reuse the design's product screenshots.
 const ARTICLE_IMGS = [{ img: DIA, pos: "25% top" }, { img: GEM, pos: "35% top" }, { img: OVR, pos: "60% top" }];
-// Blog posts are English-only for now, so their titles and categories stay untranslated.
-const ARTICLES = BLOGS.slice(0, 3).map((b, i) => ({ tag: b.category, title: b.title, date: formatBlogDate(b.date), minutes: b.readMinutes, href: blogHref(b.slug), ...ARTICLE_IMGS[i] }));
+// The newest posts in the page's language (src/content/blogs/latest.json, written by scripts/import-blogs.py).
+type LatestPost = { slug: string; title: string; category: BlogCategory; date: string; readMinutes: number };
+function useArticles() {
+    const locale = useLocale() as Locale;
+    const format = useFormatter();
+    return ((LATEST_POSTS as Record<string, LatestPost[]>)[locale] ?? []).map((b, i) => ({
+        tag: b.category,
+        title: b.title,
+        date: format.dateTime(new Date(`${b.date}T00:00:00Z`), { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }),
+        minutes: b.readMinutes,
+        href: `/blogs/${b.slug}`,
+        ...ARTICLE_IMGS[i % ARTICLE_IMGS.length],
+    }));
+}
 
 const CHIPS: LinkKey[] = ["inventoryGuides", "kycCompliance", "industryInsights", "productUpdates"];
 
 function ResourcesPanel() {
     const t = useTranslations("common.menu.resources");
     const tl = useTranslations("common.links");
+    const ARTICLES = useArticles();
     return (
         <div className="cl-res" style={{ maxWidth: 1280, margin: "0 auto", padding: "44px 24px 48px", boxSizing: "border-box" }}>
             {/* col 1: learn */}
@@ -367,7 +382,7 @@ function ResourcesPanel() {
                                 <img src={a.img} alt="" style={cropStyle(a.pos)} />
                             </span>
                             <span style={{ display: "flex", flexDirection: "column", gap: 5 }}>
-                                <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#2c6f4b" }}>{a.tag}</span>
+                                <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: "#2c6f4b" }}>{tl(a.tag)}</span>
                                 <span className="cl-at" style={{ fontSize: 15, fontWeight: 600, lineHeight: 1.35, color: "#0c0c10", transition: "color .15s ease" }}>{a.title}</span>
                                 <span style={{ fontSize: 12, color: "#7a827e" }}>{`${a.date} · ${t("minRead", { minutes: a.minutes })}`}</span>
                             </span>

@@ -7,11 +7,14 @@
     "search": "Blog durchsuchen",
     "empty": "Keine Beiträge zu „{query}“ gefunden.",
     "readTime": "{minutes} Min. Lesezeit",
+    "showMore": "Mehr anzeigen",
+    "shownOf": "{shown} von {total}",
     "article": {
         "breadcrumb": "Brotkrumennavigation",
         "onThisPage": "Auf dieser Seite",
         "demoTitle": "Sehen Sie, wie Carat Logic KYC das Onboarding von Kunden und Lieferanten organisiert",
         "more": "Weitere Artikel",
-        "allBlogs": "Alle Beiträge"
+        "allBlogs": "Alle Beiträge",
+        "demoTitleInventory": "So hält Carat Logic Inventory Ihre Steine, Memos und Rechnungen an einem Ort zusammen"
     }
 }

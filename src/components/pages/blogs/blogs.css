@@ -79,3 +79,29 @@
         transform: none;
     }
 }
+
+/* "Show more" button under the post list */
+.cl-more {
+    transition:
+        border-color 160ms ease,
+        background-color 160ms ease,
+        transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.cl-more:active {
+    transform: scale(0.97);
+}
+.cl-more:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+    .cl-more:hover {
+        border-color: #b9c9c0;
+        background-color: #f6f8f7;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cl-more:active {
+        transform: none;
+    }
+}

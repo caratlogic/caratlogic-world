@@ -1,6 +1,6 @@
 import { useFormatter, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { BLOGS, blogHref, type BlogMeta } from "@/content/blogs";
+import { blogHref, type BlogMeta } from "@/content/blogs";
 import { BLOG_DATE_FORMAT, blogDate } from "@/components/pages/blogs/posts";
 import { headingsOf, renderInline, type MdBlock } from "@/lib/markdown";
 import { Reveal } from "@/components/landing/motion";
@@ -55,14 +55,41 @@ function Block({ block }: { block: MdBlock }) {
                     ))}
                 </ol>
             );
+        case "table":
+            return (
+                // wide comparison tables scroll sideways on phones instead of squeezing the columns
+                <div className="mt-7 overflow-x-auto rounded-[14px] border border-[#e3e6e5] [h2+&]:mt-5 [h3+&]:mt-4">
+                    <table className="w-full min-w-[520px] border-collapse text-left text-[15px] leading-[1.55] text-[#3a403d]">
+                        <thead className="bg-[#f6f7f7]">
+                            <tr>
+                                {block.head.map((c, i) => (
+                                    <th key={i} scope="col" className="border-b border-[#e3e6e5] px-4 py-3 align-bottom text-[13px] font-semibold text-[#0c0c10]">
+                                        {renderInline(c, LINK)}
+                                    </th>
+                                ))}
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {block.rows.map((r, i) => (
+                                <tr key={i} className="border-t border-[#eceeed] first:border-t-0">
+                                    {r.map((c, j) => (
+                                        <td key={j} className="px-4 py-3 align-top">
+                                            {renderInline(c, LINK)}
+                                        </td>
+                                    ))}
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+            );
         default:
             return <p className="mt-5 text-[17px] leading-[1.75] text-[#3a403d] [h2+&]:mt-4 [h3+&]:mt-3">{renderInline(block.text, LINK)}</p>;
     }
 }
 
-export function BlogArticle({ post, blocks }: { post: BlogMeta; blocks: MdBlock[] }) {
+export function BlogArticle({ post, blocks, more }: { post: BlogMeta; blocks: MdBlock[]; more: BlogMeta[] }) {
     const toc = headingsOf(blocks).filter((h) => h.level === 2);
-    const more = BLOGS.filter((b) => b.slug !== post.slug).slice(0, 3);
     const t = useTranslations("blogs");
     const tc = useTranslations("common");
     const format = useFormatter();
@@ -78,7 +105,7 @@ export function BlogArticle({ post, blocks }: { post: BlogMeta; blocks: MdBlock[
                             {t("title")}
                         </Link>
                         <span aria-hidden="true">/</span>
-                        <span className="text-[#245c3e]">{post.category}</span>
+                        <span className="text-[#245c3e]">{tc(`links.${post.category}`)}</span>
                     </nav>
                     <h1 className="text-[34px] font-semibold leading-[1.08] tracking-[-0.035em] text-[#0c0c10] md:text-[52px]">{post.title}</h1>
                     <p className="max-w-[720px] text-[17px] leading-[1.6] text-[#5f6663] md:text-[19px]">{post.description}</p>
@@ -112,7 +139,7 @@ export function BlogArticle({ post, blocks }: { post: BlogMeta; blocks: MdBlock[
 
                     {/* demo card (feature-page style) */}
                     <section className="mt-16 flex flex-col items-start gap-6 rounded-[22px] bg-[#111827] p-7 md:flex-row md:items-center md:justify-between md:p-8">
-                        <h2 className="max-w-[420px] text-[22px] font-semibold leading-[1.25] tracking-[-0.02em] text-white md:text-[24px]">{t("article.demoTitle")}</h2>
+                        <h2 className="max-w-[420px] text-[22px] font-semibold leading-[1.25] tracking-[-0.02em] text-white md:text-[24px]">{t(post.category === "kycCompliance" ? "article.demoTitle" : "article.demoTitleInventory")}</h2>
                         <Link href="/contact-us?tab=demo" className="group flex flex-none items-center gap-3.5 rounded-full bg-white py-[7px] pl-6 pr-[7px] text-[16px] font-semibold text-[#111827] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#317a51]">
                             {tc("cta.bookDemo")}
                             <span className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-[#317a51] text-white transition-transform group-hover:translate-x-0.5">
@@ -139,7 +166,7 @@ export function BlogArticle({ post, blocks }: { post: BlogMeta; blocks: MdBlock[
                                 href={blogHref(b.slug)}
                                 className="group flex flex-col gap-3 rounded-[20px] border border-[#e6e9e8] bg-white p-6 shadow-[0_1px_2px_rgba(16,24,20,0.04),0_14px_32px_rgba(16,24,20,0.06)] transition hover:-translate-y-0.5 hover:border-[#cfe0d6] hover:shadow-[0_24px_48px_rgba(16,24,20,0.1)] motion-reduce:transition-none motion-reduce:hover:translate-y-0"
                             >
-                                <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#2c6f4b]">{b.category}</span>
+                                <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#2c6f4b]">{tc(`links.${b.category}`)}</span>
                                 <span className="text-[18px] font-semibold leading-[1.35] tracking-[-0.01em] text-[#0c0c10] transition-colors group-hover:text-[#245c3e]">{b.title}</span>
                                 <span className="line-clamp-3 text-[14.5px] leading-[1.55] text-[#5f6663]">{b.description}</span>
                                 <span className="mt-auto pt-2 text-[13px] text-[#6b736f]">

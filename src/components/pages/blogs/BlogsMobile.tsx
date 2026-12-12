@@ -6,7 +6,7 @@ import { useFormatter, useTranslations } from "next-intl";
 import { MotionLink } from "@/i18n/MotionLink";
 import { EASE, REVEAL_VIEWPORT } from "@/components/landing/motion";
 import { Link } from "@/i18n/navigation";
-import { BLOG_DATE_FORMAT, BLOG_POSTS, blogDate, filterPosts } from "./posts";
+import { BLOG_DATE_FORMAT, PAGE_SIZE, blogDate, filterPosts, type BlogPost } from "./posts";
 import "./blogs-mobile.css";
 
 const listVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
@@ -25,13 +25,18 @@ function Arrow({ stroke }: { stroke: string }) {
     );
 }
 
-export function BlogsMobile() {
+export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
     const reduce = useReducedMotion();
     const t = useTranslations("blogs");
     const format = useFormatter();
     const tc = useTranslations("common");
     const [query, setQuery] = useState("");
-    const posts = filterPosts(BLOG_POSTS, query);
+    const [shown, setShown] = useState(PAGE_SIZE);
+    const searching = query.trim() !== "";
+    const matches = filterPosts(all, query);
+    // a search covers every post; otherwise the list grows PAGE_SIZE at a time
+    const posts = searching ? matches : matches.slice(0, shown);
+    const hasMore = !searching && matches.length > shown;
     const searchId = `m-${useId()}`;
 
     return (
@@ -95,12 +100,12 @@ export function BlogsMobile() {
                 initial={reduce ? false : "hidden"}
                 whileInView="show"
                 viewport={REVEAL_VIEWPORT}
-                style={{ position: "relative", padding: "8px 16px 64px", display: "flex", flexDirection: "column", gap: 36 }}
+                style={{ position: "relative", padding: hasMore ? "8px 16px 32px" : "8px 16px 64px", display: "flex", flexDirection: "column", gap: 36 }}
             >
                 <AnimatePresence mode="popLayout">
                     {posts.map((p) => (
                         <MotionLink
-                            key={p.t}
+                            key={p.href}
                             href={p.href}
                             className="cl-post"
                             layout={!reduce}
@@ -137,6 +142,14 @@ export function BlogsMobile() {
                     )}
                 </AnimatePresence>
             </motion.section>
+            {hasMore && (
+                <div style={{ display: "flex", justifyContent: "center", marginTop: 0, padding: "0 16px 64px" }}>
+                    <button type="button" className="cl-more" onClick={() => setShown((n) => n + PAGE_SIZE)} style={{ display: "flex", alignItems: "center", gap: 10, minHeight: 48, padding: "12px 26px", borderRadius: 999, border: "1px solid #dfe3e1", background: "#ffffff", color: "#111827", fontFamily: "inherit", fontSize: 16, fontWeight: 600, cursor: "pointer" }}>
+                        {t("showMore")}
+                        <span style={{ fontSize: 14, fontWeight: 500, color: "#6b736f" }}>{t("shownOf", { shown: posts.length, total: matches.length })}</span>
+                    </button>
+                </div>
+            )}
         </div>
     );
 }

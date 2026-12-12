@@ -7,11 +7,14 @@
     "search": "Rechercher un article",
     "empty": "Aucun article ne correspond à « {query} ».",
     "readTime": "{minutes} min de lecture",
+    "showMore": "Afficher plus",
+    "shownOf": "{shown} sur {total}",
     "article": {
         "breadcrumb": "Fil d’Ariane",
         "onThisPage": "Sur cette page",
         "demoTitle": "Découvrez comment Carat Logic KYC organise l’entrée en relation avec vos clients et fournisseurs",
         "more": "Autres articles",
-        "allBlogs": "Tous les articles"
+        "allBlogs": "Tous les articles",
+        "demoTitleInventory": "Découvrez comment Carat Logic Inventory réunit vos pierres, mémos et factures au même endroit"
     }
 }

@@ -2,7 +2,8 @@ import type { ReactNode } from "react";
 
 /*
  * Minimal Markdown renderer for the blog posts (no dependency). Supports exactly what the posts use:
- *   ## / ### headings, paragraphs, "- " bullet lists, "1. " numbered lists, **bold**, *italic*, [text](url).
+ *   ## / ### headings, paragraphs, "- " bullet lists, "1. " numbered lists, | tables |, **bold**, *italic*, [text](url),
+ *   and backslash escapes (\[, \], \|, \*) for literal characters.
  * Anything else renders as plain paragraph text.
  */
 
@@ -11,10 +12,13 @@ export type MdHeading = { id: string; text: string; level: 2 | 3 };
 export type MdBlock =
     | { type: "h2" | "h3"; id: string; text: string }
     | { type: "p"; text: string }
-    | { type: "ul" | "ol"; items: string[] };
+    | { type: "ul" | "ol"; items: string[] }
+    | { type: "table"; head: string[]; rows: string[][] };
 
 export function slugify(text: string): string {
     return text
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
         .toLowerCase()
         .replace(/[’']/g, "")
         .replace(/[^a-z0-9]+/g, "-")
@@ -23,7 +27,10 @@ export function slugify(text: string): string {
 
 /** Strip inline markers, e.g. for heading anchors and the table of contents. */
 export function plainText(md: string): string {
-    return md.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*|\*/g, "");
+    return md
+        .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+        .replace(/(?<!\\)\*\*|(?<!\\)\*/g, "")
+        .replace(/\\([\\*[\]|])/g, "$1");
 }
 
 export function parseMarkdown(src: string): MdBlock[] {
@@ -46,9 +53,29 @@ export function parseMarkdown(src: string): MdBlock[] {
         if (list) blocks.push(list);
         list = null;
     };
+    let table: string[][] | null = null;
+    const flushTable = () => {
+        if (table?.length) blocks.push({ type: "table", head: table[0], rows: table.slice(1) });
+        table = null;
+    };
+    /** "| a | b \\| c |" → ["a", "b \\| c"] (escaped pipes stay inside the cell). */
+    const cells = (line: string) =>
+        line
+            .replace(/^\|/, "")
+            .replace(/(?<!\\)\|$/, "")
+            .split(/(?<!\\)\|/)
+            .map((c) => c.trim());
 
     for (const raw of src.split(/\r?\n/)) {
         const line = raw.trim();
+        if (line.startsWith("|")) {
+            flushPara();
+            flushList();
+            // skip the |---|---| separator row
+            if (!/^\|(\s*:?-+:?\s*\|)+$/.test(line)) (table ??= []).push(cells(line));
+            continue;
+        }
+        flushTable();
         if (!line) {
             flushPara();
             flushList();
@@ -83,6 +110,7 @@ export function parseMarkdown(src: string): MdBlock[] {
     }
     flushPara();
     flushList();
+    flushTable();
     return blocks;
 }
 
@@ -93,24 +121,26 @@ export function headingsOf(blocks: MdBlock[]): MdHeading[] {
 /** Inline formatting: [text](url), **bold**, *italic*. External links open in a new tab. */
 export function renderInline(text: string, linkClass?: string): ReactNode[] {
     const out: ReactNode[] = [];
-    const re = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+    const re = /\\([\\*[\]|])|\[((?:\\.|[^\]])+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
     let last = 0;
     let m: RegExpExecArray | null;
     let k = 0;
     while ((m = re.exec(text))) {
         if (m.index > last) out.push(text.slice(last, m.index));
         if (m[1] !== undefined) {
-            const href = m[2];
+            out.push(m[1]);
+        } else if (m[2] !== undefined) {
+            const href = m[3];
             const external = /^https?:\/\//.test(href);
             out.push(
                 <a key={k++} href={href} className={linkClass} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
-                    {renderInline(m[1], linkClass)}
+                    {renderInline(m[2], linkClass)}
                 </a>,
             );
-        } else if (m[3] !== undefined) {
-            out.push(<strong key={k++}>{renderInline(m[3], linkClass)}</strong>);
+        } else if (m[4] !== undefined) {
+            out.push(<strong key={k++}>{renderInline(m[4], linkClass)}</strong>);
         } else {
-            out.push(<em key={k++}>{m[4]}</em>);
+            out.push(<em key={k++}>{renderInline(m[5], linkClass)}</em>);
         }
         last = re.lastIndex;
     }

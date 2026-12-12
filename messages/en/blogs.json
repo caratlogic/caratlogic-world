@@ -7,11 +7,14 @@
     "search": "Search blogs",
     "empty": "No posts match “{query}”.",
     "readTime": "{minutes} min read",
+    "showMore": "Show more",
+    "shownOf": "{shown} of {total}",
     "article": {
         "breadcrumb": "Breadcrumb",
         "onThisPage": "On this page",
         "demoTitle": "See how Carat Logic KYC organises customer and supplier onboarding",
         "more": "More articles",
-        "allBlogs": "All blogs"
+        "allBlogs": "All blogs",
+        "demoTitleInventory": "See how Carat Logic Inventory keeps your stones, memos and invoices in one place"
     }
 }

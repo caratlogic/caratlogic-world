@@ -1,24 +1,38 @@
-import { BLOGS, blogHref } from "@/content/blogs";
+import type { BlogCategory, BlogMeta } from "@/content/blogs";
 
 /**
- * Blog listing cards (BlogPage.dc.html / BlogPageMobile.dc.html), built from the real posts in
- * src/content/blogs. Card thumbnails reuse the design's product screenshots; the articles are text only.
+ * Blog listing cards (BlogPage.dc.html / BlogPageMobile.dc.html). The page builds them on the server from
+ * the posts of its own language (`toCards`) and hands them to the client listing, so the browser never loads
+ * the whole six-language library. Card thumbnails reuse product screenshots that match the post's category;
+ * the articles themselves are text only.
  * `d` is the ISO publish date and `r` the reading time in minutes; both are formatted in the page's language.
  */
 export type BlogPost = { t: string; e: string; d: string; r: number; img: string; href: string };
 
-const IMGS = ["/design/4ab4f19bef96cbb04e1be7acf468e253.png", "/design/e5a1514f91ab1fcbfab688c2326f4ede.png", "/design/c6a0c46d2279b4f4a50c7f3c24e7654e.png"];
+/** Posts shown before "Show more" (and added per click). */
+export const PAGE_SIZE = 12;
 
-export const BLOG_POSTS: BlogPost[] = BLOGS.map((b, i) => ({
-    t: b.title,
-    e: b.description,
-    d: b.date,
-    r: b.readMinutes,
-    img: IMGS[i % IMGS.length],
-    href: blogHref(b.slug),
-}));
+const IMGS: Record<BlogCategory, string[]> = {
+    inventoryGuides: [
+        "/design/4a2c20ea435fac9fccea05c52ec15e1e.png",
+        "/design/53464c62fee255616ceb69ae6f876e16.png",
+        "/design/03dc911a55a0c9b8553aed50a5086edb.png",
+        "/design/425ef567e9a26565c6849ca38cf48c2d.png",
+    ],
+    kycCompliance: ["/design/760db38331262dcfe97c85a7a421720c.png", "/design/6f01e7b3f9bd3b67d3d2329f9f1e65b4.png", "/design/85e399bf8f74355ec121e67fe98f18d5.png", "/design/260a6220e9f0f4224579a7a82e987fd3.png"],
+    industryInsights: ["/design/4a2c20ea435fac9fccea05c52ec15e1e.png", "/design/760db38331262dcfe97c85a7a421720c.png", "/design/53464c62fee255616ceb69ae6f876e16.png"],
+};
 
-/** Same output as formatBlogDate ("Oct 26, 2026" in English), in the given formatter's language. */
+export function toCards(posts: BlogMeta[]): BlogPost[] {
+    const seen: Partial<Record<BlogCategory, number>> = {};
+    return posts.map((b) => {
+        const n = (seen[b.category] = (seen[b.category] ?? -1) + 1);
+        const imgs = IMGS[b.category];
+        return { t: b.title, e: b.description, d: b.date, r: b.readMinutes, img: imgs[n % imgs.length], href: `/blogs/${b.slug}` };
+    });
+}
+
+/** Card dates: "Dec 12, 2026" in English, formatted in the page's language. */
 export const BLOG_DATE_FORMAT = { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" } as const;
 
 /** ISO yyyy-mm-dd → Date at UTC midnight (format it with BLOG_DATE_FORMAT). */
@@ -26,9 +40,10 @@ export function blogDate(iso: string): Date {
     return new Date(`${iso}T00:00:00Z`);
 }
 
-/** Case-insensitive match on title or excerpt. */
+/** Case- and accent-insensitive match on title or excerpt. */
 export function filterPosts(posts: BlogPost[], query: string): BlogPost[] {
-    const q = query.trim().toLowerCase();
+    const fold = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    const q = fold(query.trim());
     if (!q) return posts;
-    return posts.filter((p) => p.t.toLowerCase().includes(q) || p.e.toLowerCase().includes(q));
+    return posts.filter((p) => fold(p.t).includes(q) || fold(p.e).includes(q));
 }

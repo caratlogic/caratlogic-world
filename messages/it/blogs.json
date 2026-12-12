@@ -7,11 +7,14 @@
     "search": "Cerca nel blog",
     "empty": "Nessun articolo corrisponde a “{query}”.",
     "readTime": "{minutes} min di lettura",
+    "showMore": "Mostra altri",
+    "shownOf": "{shown} di {total}",
     "article": {
         "breadcrumb": "Percorso di navigazione",
         "onThisPage": "In questa pagina",
         "demoTitle": "Scopra come Carat Logic KYC organizza l’onboarding di clienti e fornitori",
         "more": "Altri articoli",
-        "allBlogs": "Tutti gli articoli"
+        "allBlogs": "Tutti gli articoli",
+        "demoTitleInventory": "Scopra come Carat Logic Inventory riunisce pietre, memo e fatture in un unico posto"
     }
 }

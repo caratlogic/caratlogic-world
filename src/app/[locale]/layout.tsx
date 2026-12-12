@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 import { routing, type Locale } from "@/i18n/routing";
 import { Header, HeaderSpacer } from "@/components/site/Header";
 import { SiteFooter } from "@/components/site/SiteFooter";
+import { GoogleTagManager } from "@/components/site/GoogleTagManager";
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -49,6 +50,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
     return (
         <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
             <body className={`${geistSans.variable} ${geistMono.variable} ${plusJakartaSans.variable} antialiased`}>
+                <GoogleTagManager />
                 {/* The header and footer only need the shared strings; each page adds its own namespace (see PageMessages). */}
                 <NextIntlClientProvider messages={{ common }}>
                     <Header />
