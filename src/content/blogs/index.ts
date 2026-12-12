@@ -86,8 +86,15 @@ const LEGACY_EN: (BlogLocaleMeta & { date: string })[] = [
     },
 ];
 
+/**
+ * How many of the library's posts (in id order: 01, 02, …) are live. Posts past this number are left out of the
+ * blog list, sitemap.xml, related posts and the article route (their URLs show the 404 page) until it is raised.
+ * Posts 31–90 go live on 2026-12-13: set this to `library.posts.length` then.
+ */
+const LIVE_POSTS = 30;
+
 export const BLOG_ENTRIES: BlogEntry[] = [
-    ...(library.posts as BlogEntry[]),
+    ...(library.posts as BlogEntry[]).slice(0, LIVE_POSTS),
     ...LEGACY_EN.map(({ date, ...meta }) => ({ id: `legacy-${meta.slug}`, category: "kycCompliance" as const, date, locales: { en: meta } })),
 ];
 
