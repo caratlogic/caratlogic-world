@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound, permanentRedirect } from "next/navigation";
-import { BLOG_ENTRIES, blogHref, findAnyLocale, findPost, postsFor, type BlogEntry } from "@/content/blogs";
+import { blogHref, findAnyLocale, findPost, postsFor, type BlogEntry } from "@/content/blogs";
 import { getBlogPost } from "@/lib/blog";
 import { BlogArticle } from "@/components/pages/blog-article/BlogArticle";
 import { getPathname } from "@/i18n/navigation";
@@ -12,12 +12,14 @@ import { socialMetadata } from "@/i18n/metadata";
 type Params = { params: Promise<{ locale: string; slug: string }> };
 
 /**
- * Each language pre-renders its own slugs. Any other slug is resolved on request: a slug of the same post in
- * another language (what the language switcher links to) redirects to this language's slug, or to the English
- * post if the post exists only in English; unknown slugs show the 404 page.
+ * Posts are not pre-rendered at build time: 546 article pages (90 posts x 6 languages) pushed the build output past
+ * AWS Amplify's size limit. Each post renders on its first request and is then cached and served statically.
+ * Any slug is resolved on request: a slug of the same post in another language (what the language switcher links
+ * to) redirects to this language's slug, or to the English post if the post exists only in English; unknown slugs
+ * show the 404 page.
  */
-export function generateStaticParams() {
-    return BLOG_ENTRIES.flatMap((e) => Object.entries(e.locales).map(([locale, m]) => ({ locale, slug: m!.slug })));
+export function generateStaticParams(): { locale: string; slug: string }[] {
+    return [];
 }
 
 /** Canonical + hreflang links pointing at each translation's own slug. */

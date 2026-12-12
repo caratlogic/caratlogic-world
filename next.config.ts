@@ -4,6 +4,10 @@ import createNextIntlPlugin from "next-intl/plugin";
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const nextConfig: NextConfig = {
+  // blog posts render on request and read their Markdown from disk, so ship those files with the server code
+  outputFileTracingIncludes: {
+    "/[locale]/blogs/[slug]": ["./src/content/blogs/**/*.md"],
+  },
   async redirects() {
     return [
       { source: "/contact", destination: "/contact-us", permanent: true },
