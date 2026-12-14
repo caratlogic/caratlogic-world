@@ -74,10 +74,11 @@ export function reserveAnswer(visitor: string): "ok" | "limit" | "tooFast" {
     return "ok";
 }
 
-/** Gives a reserved answer back when the AI or the database didn't answer. */
+/**
+ * Gives the visitor their answer back when the AI or the database didn't answer. The per-minute and whole-site
+ * counts stay, so failures caused on purpose can't be used to get past them.
+ */
 export function releaseAnswer(visitor: string): void {
     const c = visitors.get(visitor);
     if (c && c.count > 0) c.count--;
-    if (c && c.inMinute > 0) c.inMinute--;
-    if (site.count > 0) site.count--;
 }

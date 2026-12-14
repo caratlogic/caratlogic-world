@@ -21,6 +21,8 @@ export const dynamic = "force-dynamic";
 
 const noStore = { "cache-control": "no-store" };
 
+let lastAiTest = 0;
+
 function keyMatches(given: string | null): boolean {
     const expected = chatConfig.statusKey();
     if (!expected || !given) return false;
@@ -80,7 +82,10 @@ export async function GET(request: Request) {
         report.database = { connected: false, error: errorText(err) };
     }
 
-    if (url.searchParams.get("test") === "ai") {
+    // At most one paid test a minute, in case the link with the key gets around.
+    if (url.searchParams.get("test") === "ai" && Date.now() - lastAiTest < 60_000) report.aiKeyWorks = "tested less than a minute ago, try again shortly";
+    else if (url.searchParams.get("test") === "ai") {
+        lastAiTest = Date.now();
         try {
             await embedOne("status check");
             report.aiKeyWorks = true;

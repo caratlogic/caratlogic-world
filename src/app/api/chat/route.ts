@@ -9,18 +9,21 @@ export const dynamic = "force-dynamic";
 
 const reply = (body: ChatResponseBody, status = 200) => NextResponse.json(body, { status, headers: { "cache-control": "no-store" } });
 
+/** Cut to a length, without half characters (a cut-off emoji), which the AI service would refuse. */
+const cut = (text: string, length: number) => text.slice(0, length).toWellFormed();
+
 /** The request, checked and trimmed to the caps; undefined when it isn't usable. */
 function readBody(data: unknown): (Required<Omit<ChatRequestBody, "page">> & { page?: string }) | undefined {
     if (!data || typeof data !== "object") return undefined;
     const body = data as Partial<ChatRequestBody>;
-    const message = typeof body.message === "string" ? body.message.trim().slice(0, CHAT_CAPS.questionChars()) : "";
+    const message = typeof body.message === "string" ? cut(body.message.trim(), CHAT_CAPS.questionChars()) : "";
     if (!message) return undefined;
     const locale: ChatLocale = CHAT_LOCALES.includes(body.locale as ChatLocale) ? (body.locale as ChatLocale) : "en";
     const history: ChatTurn[] = Array.isArray(body.history)
         ? body.history
               .filter((t): t is ChatTurn => !!t && (t.role === "user" || t.role === "assistant") && typeof t.content === "string" && t.content.trim() !== "")
               .slice(-CHAT_CAPS.historyMessages())
-              .map((t) => ({ role: t.role, content: t.content.slice(0, CHAT_CAPS.historyChars()) }))
+              .map((t) => ({ role: t.role, content: cut(t.content, CHAT_CAPS.historyChars()) }))
         : [];
     const page = typeof body.page === "string" && /^\/[\w\-/]{0,120}$/.test(body.page) ? body.page : undefined;
     return { message, locale, history, page };
@@ -52,7 +55,7 @@ export async function POST(request: Request) {
         console.info(`[chat] ${result.model} · in ${result.usage.input} (cached ${result.usage.cached}) · out ${result.usage.output} · facts ${result.facts.map((f) => f.key).join(",") || "none"}`);
         return reply({ ok: true, reply: result.reply });
     } catch (err) {
-        // The answer wasn't given, so it doesn't count.
+        // The answer wasn't given, so it doesn't count towards the visitor's day.
         releaseAnswer(visitor);
         console.error("[chat] could not answer:", err instanceof Error ? err.message : err);
         return reply({ ok: false, reason: "unavailable" }, 503);
