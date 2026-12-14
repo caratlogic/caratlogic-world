@@ -61,11 +61,11 @@ Une méthode simple consiste à tester la récupération avant que quelqu’un l
 
 Fixez les règles d’accès et de conservation avec la personne compétente pour le cadre et le type de pièce concernés. Ne déduisez pas une durée du simple fait qu’une plateforme propose une option d’exportation ou qu’un document comporte une date d’expiration. Le dossier de gouvernance et les pièces commerciales liées peuvent avoir des usages et des règles d’accès différents. En interne, les ventes peuvent avoir besoin de la prochaine étape sans qu’il soit nécessaire de leur communiquer les justificatifs ou le détail des conclusions d’un test.
 
-## Le rôle de Carat Logic dans la revue documentaire
+## Le rôle de CaratLogic dans la revue documentaire
 
-La fonction de [revue KYC et suivi des statuts de Carat Logic](/fr/features/kyc-review) présente un espace de travail pour examiner les réponses et les pièces reçues, consigner des notes et suivre les demandes de complément. Elle peut contribuer au suivi des dossiers fournisseurs utilisés comme pièces d’exemple ou sources de preuve. La maîtrise du programme, le choix de l’échantillon, le test indépendant et la décision de clôture restent à la charge du négociant. Les [conditions du service](/fr/terms) excluent notamment la vérification d’identité, le filtrage sur listes de sanctions et le conseil juridique ou de conformité. La plateforme ne tient pas lieu de certification, de dépôt réglementaire ou de test indépendant.
+La fonction de [revue KYC et suivi des statuts de CaratLogic](/fr/features/kyc-review) présente un espace de travail pour examiner les réponses et les pièces reçues, consigner des notes et suivre les demandes de complément. Elle peut contribuer au suivi des dossiers fournisseurs utilisés comme pièces d’exemple ou sources de preuve. La maîtrise du programme, le choix de l’échantillon, le test indépendant et la décision de clôture restent à la charge du négociant. Les [conditions du service](/fr/terms) excluent notamment la vérification d’identité, le filtrage sur listes de sanctions et le conseil juridique ou de conformité. La plateforme ne tient pas lieu de certification, de dépôt réglementaire ou de test indépendant.
 
-Dans une [démonstration de Carat Logic](/fr/contact-us?tab=demo), reprenez le cas KYC-079 sans utiliser de pièces réelles. Demandez à un utilisateur de retrouver une demande de complément, de distinguer l’état visible d’une décision effective et d’indiquer où sera consigné le résultat du test à part de la revue opérationnelle. L’objectif est de vérifier que la plateforme s’insère dans votre processus, et non de lui déléguer la responsabilité du programme.
+Dans une [démonstration de CaratLogic](/fr/contact-us?tab=demo), reprenez le cas KYC-079 sans utiliser de pièces réelles. Demandez à un utilisateur de retrouver une demande de complément, de distinguer l’état visible d’une décision effective et d’indiquer où sera consigné le résultat du test à part de la revue opérationnelle. L’objectif est de vérifier que la plateforme s’insère dans votre processus, et non de lui déléguer la responsabilité du programme.
 
 ## Questions fréquentes
 
@@ -105,6 +105,6 @@ Lorsque la preuve attendue a été vérifiée et que la personne habilitée a pr
 
 Appliquez les obligations confirmées pour votre entreprise et pour chaque catégorie de documents. Le calendrier de formation, la date de clôture et la durée paramétrée dans un outil ne déterminent pas une durée de conservation légale.
 
-### Carat Logic effectue-t-il le test indépendant pour le négociant ?
+### CaratLogic effectue-t-il le test indépendant pour le négociant ?
 
 Non. Le logiciel peut organiser le travail autour de pièces et de statuts ; le négociant doit prévoir le test, préserver son indépendance et traiter les constats.

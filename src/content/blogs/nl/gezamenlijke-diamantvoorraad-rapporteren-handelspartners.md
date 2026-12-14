@@ -77,7 +77,7 @@ Beproef die route met één ontvangen bevestiging en één late correctie. Vraag
 
 Een memo die wordt gesloten of terugkomt, kan logistiek afgehandeld zijn terwijl een geplande verkoop of verrekening niet is doorgegaan. Andersom kan een factuur zijn opgesteld, terwijl kosten, betalingen of de definitieve verdeling nog moeten worden afgestemd. Bepaal daarom welke bewijsstukken het memo- of verkoopproces afsluiten en welke afzonderlijk nodig zijn voor de afrekening. Als de verhouding is gewijzigd, noteer wanneer die wijziging geldt voor het specifieke bedrag en welk document daaraan ten grondslag ligt.
 
-[Carat Logic beschrijft bij zakelijke contacten en partners](/nl/features/business-contacts) partnerrecords, partnerkluizen en het zichtbaar houden van gezamenlijk gehouden voorraad. Gebruik die productinformatie als vertrekpunt om je werkwijze te toetsen. Zij is geen bewijs van automatische fractionele boeking, afdwingbaar eigendom of automatische verdeling van opbrengst en kosten. Vraag in een [Carat Logic-demo](/nl/contact-us?tab=demo) hoe je PART-086 met één centrale steen, afzonderlijke bewaar- en memoinformatie en een beperkte partneruitsnede zou vastleggen.
+[CaratLogic beschrijft bij zakelijke contacten en partners](/nl/features/business-contacts) partnerrecords, partnerkluizen en het zichtbaar houden van gezamenlijk gehouden voorraad. Gebruik die productinformatie als vertrekpunt om je werkwijze te toetsen. Zij is geen bewijs van automatische fractionele boeking, afdwingbaar eigendom of automatische verdeling van opbrengst en kosten. Vraag in een [CaratLogic-demo](/nl/contact-us?tab=demo) hoe je PART-086 met één centrale steen, afzonderlijke bewaar- en memoinformatie en een beperkte partneruitsnede zou vastleggen.
 
 ## Veelgestelde vragen
 

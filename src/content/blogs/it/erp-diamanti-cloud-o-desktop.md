@@ -69,11 +69,11 @@ Aggiungi un costo operativo in ore per valutare la parte invisibile. Chi prepara
 
 Dai maggiore peso ai requisiti senza i quali non venderesti con sicurezza, come il controllo dello stato su memo dalla postazione prevista o la stampa delle etichette necessarie. Se il requisito non è dimostrato, mantienilo aperto invece di compensarlo con punti assegnati a funzioni meno importanti. Valuta il vantaggio di una soluzione cloud per un team in movimento e quello di un assetto locale per un ufficio concentrato sulla base delle prove, non del tipo di licenza o dell’età del software.
 
-## Dove valutare Carat Logic
+## Dove valutare CaratLogic
 
-[Carat Logic](/it) presenta un sistema cloud per la gestione di diamanti e gemme, con inventario, permessi e gestione delle operazioni su memo. Nella [pagina dedicata all’inventario diamanti](/it/features/diamond-inventory) trovi il perimetro pubblicato delle funzioni di magazzino. Non usare la descrizione come conferma dell’operatività senza rete o come garanzia sul comportamento di un dispositivo non ancora provato.
+[CaratLogic](/it) presenta un sistema cloud per la gestione di diamanti e gemme, con inventario, permessi e gestione delle operazioni su memo. Nella [pagina dedicata all’inventario diamanti](/it/features/diamond-inventory) trovi il perimetro pubblicato delle funzioni di magazzino. Non usare la descrizione come conferma dell’operatività senza rete o come garanzia sul comportamento di un dispositivo non ancora provato.
 
-Per confrontarlo con l’assetto attuale, porta alla [demo di Carat Logic](/it/contact-us?tab=demo) un esempio fittizio di pietra richiesta da due sedi, una transizione su memo e un’etichetta rappresentativa. Chiedi di vedere cosa osserva ciascun ruolo, poi annota ciò che il team deve fare quando il dato non è raggiungibile. La decisione finale dovrebbe rispondere a una domanda concreta: se il banco vende oggi e il magazzino assegna contemporaneamente, quale fonte può autorizzare la conferma?
+Per confrontarlo con l’assetto attuale, porta alla [demo di CaratLogic](/it/contact-us?tab=demo) un esempio fittizio di pietra richiesta da due sedi, una transizione su memo e un’etichetta rappresentativa. Chiedi di vedere cosa osserva ciascun ruolo, poi annota ciò che il team deve fare quando il dato non è raggiungibile. La decisione finale dovrebbe rispondere a una domanda concreta: se il banco vende oggi e il magazzino assegna contemporaneamente, quale fonte può autorizzare la conferma?
 
 ## Domande frequenti
 

@@ -71,7 +71,7 @@ Second, work through overdue or unconfirmed handoffs. Ask whether the missing ev
 
 Third, reconcile accepted children to inventory postings and close only branches that meet the agreed release test. Check whether notifications or downstream work should wait until the posting is recorded. A clean handoff should let another person reproduce the count, see the history and confirm the next owner without asking which file is current.
 
-[Carat Logic Manufacturing](/features/manufacturing) documents active lots, pipeline carats, production stages, people and contractors, costs, quality checks and moving finished stones to inventory. In a [Carat Logic demo](/contact-us?tab=demo), bring a redacted split-lot example and ask to walk through pending receipt, rework and release. Confirm how your configuration represents children, records acknowledgments, measures age and controls stock availability. Do not assume the public overview proves every approval, split-lot rule or automatic alert described in this workflow.
+[CaratLogic Manufacturing](/features/manufacturing) documents active lots, pipeline carats, production stages, people and contractors, costs, quality checks and moving finished stones to inventory. In a [CaratLogic demo](/contact-us?tab=demo), bring a redacted split-lot example and ask to walk through pending receipt, rework and release. Confirm how your configuration represents children, records acknowledgments, measures age and controls stock availability. Do not assume the public overview proves every approval, split-lot rule or automatic alert described in this workflow.
 
 ## A short test for supervisors before changing the report
 

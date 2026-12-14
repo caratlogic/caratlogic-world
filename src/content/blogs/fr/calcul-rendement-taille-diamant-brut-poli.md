@@ -82,7 +82,7 @@ Après une modification du plan, conservez la cible d’origine et, si elle exis
 | Bilan matière | Restes réutilisables, pertes d’étape, écart ouvert | Attribuer la vérification et fixer une date de revue |
 | Clôture | Rendements prévu et réalisé, commentaire, preuve | Corriger avec motif et conserver l’historique |
 
-La [page Fabrication de Carat Logic](/fr/features/manufacturing) décrit le suivi du brut jusqu’au poli, l’enregistrement des étapes, des coûts et des intervenants, ainsi que la comparaison entre poids d’entrée et de sortie. Elle décrit aussi la mise en stock des pierres terminées. Pour évaluer le logiciel sur votre flux, demandez une [démo Carat Logic](/fr/contact-us?tab=demo) et apportez un cas anonymisé. Faites vérifier le traitement courant d’un brut avec plusieurs sorties, d’un reste réutilisable, d’une acceptation partielle et d’un écart non expliqué. N’attribuez pas au système une validation ou une alerte que vous n’avez pas observée.
+La [page Fabrication de CaratLogic](/fr/features/manufacturing) décrit le suivi du brut jusqu’au poli, l’enregistrement des étapes, des coûts et des intervenants, ainsi que la comparaison entre poids d’entrée et de sortie. Elle décrit aussi la mise en stock des pierres terminées. Pour évaluer le logiciel sur votre flux, demandez une [démo CaratLogic](/fr/contact-us?tab=demo) et apportez un cas anonymisé. Faites vérifier le traitement courant d’un brut avec plusieurs sorties, d’un reste réutilisable, d’une acceptation partielle et d’un écart non expliqué. N’attribuez pas au système une validation ou une alerte que vous n’avez pas observée.
 
 ## Questions fréquentes
 

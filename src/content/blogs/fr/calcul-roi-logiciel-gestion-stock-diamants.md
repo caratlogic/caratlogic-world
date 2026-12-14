@@ -18,7 +18,7 @@ N’appliquez pas une moyenne annuelle à chaque mois. Un abonnement peut démar
 
 ## Exemple : le seuil de décision d’un grossiste en diamants taillés
 
-Le grossiste de cet exemple est fictif. Il prévoit 1 800 € de décaissements à la mise en route : 900 € pour migrer et nettoyer les données, 450 € pour remplacer temporairement les personnes en formation, 300 € pour configurer le lecteur et les étiquettes, et 150 € pour préparer l’intégration. À compter du premier mois, il ajoute 300 € par mois : 200 € de licence hypothétique et 100 € d’assistance payante. Ces montants constituent un devis de travail fictif, pas le tarif de Carat Logic ni une estimation applicable à tous les négociants.
+Le grossiste de cet exemple est fictif. Il prévoit 1 800 € de décaissements à la mise en route : 900 € pour migrer et nettoyer les données, 450 € pour remplacer temporairement les personnes en formation, 300 € pour configurer le lecteur et les étiquettes, et 150 € pour préparer l’intégration. À compter du premier mois, il ajoute 300 € par mois : 200 € de licence hypothétique et 100 € d’assistance payante. Ces montants constituent un devis de travail fictif, pas le tarif de CaratLogic ni une estimation applicable à tous les négociants.
 
 Le responsable d’exploitation estime que l’entreprise pourra éviter 18 heures supplémentaires payées par mois complet, au coût marginal de 24 € par heure. Aucune économie de paie n’est attendue en mois 1. En mois 2, neuf heures sont évitées, soit 216 €. À partir du mois 3, les 18 heures donnent 432 € par mois. L’ancien abonnement coûte 108 € par mois et reste payable jusqu’à la fin du mois 2 : la résiliation ne fait économiser les 108 € qu’à partir du mois 3. Le coût de l’ancien outil n’est pas imputé une deuxième fois au projet ; dans cette comparaison, il est commun aux deux trajectoires pendant le chevauchement.
 
@@ -49,7 +49,7 @@ La feuille de relevé peut tenir sur une page : identifiant anonymisé de l’op
 
 Évitez également de comparer une semaine calme sur le nouveau système à une semaine chargée sur l’ancien. Si les nombres d’opérations diffèrent, présentez le temps par dossier comparable et expliquez quels dossiers sont atypiques. Faites repasser au moins un cas inhabituel à la personne qui l’exécutera en production. Vérifiez la qualité de la sortie : les références doivent rester justes et le statut des pierres doit être compréhensible pour le commerce comme pour le stock. Un service plus rapide mais qui génère davantage de corrections ne constitue pas une économie si ces corrections se déplacent simplement vers une autre équipe.
 
-Le [module de gestion de stock de diamants de Carat Logic](/fr/features/diamond-inventory) documente la recherche par disponibilité, les confiés, leurs retours partiels et la conversion en facture des lignes acceptées. Ces fonctions donnent des opérations précises à chronométrer avec vos propres exemples. Elles ne garantissent ni la suppression de 18 heures payées ni la date à laquelle votre ancienne application pourra être arrêtée. Lors d’une [démonstration de Carat Logic](/fr/contact-us?tab=demo), apportez des exemples anonymisés, vos volumes et le relevé de temps de référence. Demandez aussi un devis qui distingue le logiciel, l’assistance proposée et les prestations de migration ou d’intégration effectivement incluses ; la [page des offres](/fr/pricing) est un point de départ, pas votre coût total de changement.
+Le [module de gestion de stock de diamants de CaratLogic](/fr/features/diamond-inventory) documente la recherche par disponibilité, les confiés, leurs retours partiels et la conversion en facture des lignes acceptées. Ces fonctions donnent des opérations précises à chronométrer avec vos propres exemples. Elles ne garantissent ni la suppression de 18 heures payées ni la date à laquelle votre ancienne application pourra être arrêtée. Lors d’une [démonstration de CaratLogic](/fr/contact-us?tab=demo), apportez des exemples anonymisés, vos volumes et le relevé de temps de référence. Demandez aussi un devis qui distingue le logiciel, l’assistance proposée et les prestations de migration ou d’intégration effectivement incluses ; la [page des offres](/fr/pricing) est un point de départ, pas votre coût total de changement.
 
 ## N’additionnez pas des avantages de nature différente
 
@@ -101,6 +101,6 @@ Pas sans élément permettant d’attribuer ces ventes au changement. Traitez l�
 
 Utilisez les mêmes opérations et exceptions, le même volume, une qualité de sortie équivalente et un niveau de formation comparable. Mesurez la reprise et la résolution des erreurs, pas uniquement les étapes réalisées à l’écran.
 
-### Le ROI de 4 % est-il une prévision Carat Logic ?
+### Le ROI de 4 % est-il une prévision CaratLogic ?
 
 Non. C’est le résultat d’un cas fictif construit avec des coûts et des économies supposés. Comparez votre propre devis, les relevés de paie et les conditions de résiliation pour établir votre projection.

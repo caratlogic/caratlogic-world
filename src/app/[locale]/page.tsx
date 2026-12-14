@@ -19,6 +19,7 @@ import { Pricing } from "@/components/landing/Pricing";
 import { PricingMobile } from "@/components/landing/PricingMobile";
 import { FAQ } from "@/components/landing/FAQ";
 import { FAQMobile } from "@/components/landing/FAQMobile";
+import { DiamondCursor } from "@/components/landing/DiamondCursor";
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
     const { locale } = await params;
@@ -51,6 +52,8 @@ export default async function Home({ params }: LocaleParams) {
 
                 {/* Mobile hero's sticky action bar (the mobile footer leaves room for it) */}
                 <MobileActionBar />
+                {/* custom cursor (mouse and trackpad only) */}
+                <DiamondCursor />
             </div>
         </PageMessages>
     );

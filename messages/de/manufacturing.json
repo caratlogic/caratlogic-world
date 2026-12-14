@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software für Diamantfertigung | Carat Logic",
+        "title": "Software für Diamantfertigung | CaratLogic",
         "description": "Verfolgen Sie jedes Produktionslos vom Rohsteineingang über Bearbeitung und Qualitätsprüfung bis zur Zertifizierung, samt Ausbeute und Bestandsübernahme."
     },
     "doc": {
         "key": "mfg",
         "title": "Diamant- und Edelsteinfertigung vom Rohstein bis zum Schliff verfolgen",
-        "intro": "Verwalten Sie jedes Produktionslos vom Rohsteineingang über Bearbeitung und Qualitätsprüfung bis zur Zertifizierung. Carat Logic hilft Diamant- und Edelsteinteams, laufende Arbeiten zu verfolgen, die Ausbeute zu überwachen und fertige Steine in den Bestand zu übernehmen.",
+        "intro": "Verwalten Sie jedes Produktionslos vom Rohsteineingang über Bearbeitung und Qualitätsprüfung bis zur Zertifizierung. CaratLogic hilft Diamant- und Edelsteinteams, laufende Arbeiten zu verfolgen, die Ausbeute zu überwachen und fertige Steine in den Bestand zu übernehmen.",
         "sections": [
             {
                 "id": "overview",
@@ -39,7 +39,7 @@
                 "toc": "Diamanten und Edelsteine",
                 "title": "Abläufe für Diamanten und Edelsteine verwalten",
                 "paragraphs": [
-                    "Verfolgen Sie mit Carat Logic die Fertigung von Diamanten ebenso wie von Edelsteinen. Erfassen Sie die Angaben, die für jede Rohsteinart und ihren Bearbeitungsweg relevant sind, während der Losfortschritt in einem einheitlichen Ablauf geordnet bleibt."
+                    "Verfolgen Sie mit CaratLogic die Fertigung von Diamanten ebenso wie von Edelsteinen. Erfassen Sie die Angaben, die für jede Rohsteinart und ihren Bearbeitungsweg relevant sind, während der Losfortschritt in einem einheitlichen Ablauf geordnet bleibt."
                 ]
             },
             {
@@ -62,12 +62,12 @@
                 "Sie begleitet ein Diamant- oder Edelsteinlos vom Eingang über die Produktionsstufen und Qualitätsprüfungen bis zum fertigen Bestand. So sehen Teams Losfortschritt, Produktionsdaten und Ausbeute in einem Ablauf."
             ],
             [
-                "Welche Fertigungsstufen kann Carat Logic verfolgen?",
-                "Carat Logic verfolgt Rohsteineingang, Sortierung, Vorformen oder Sägen, Schleifen, Behandlung, Polieren, Graduierung und Qualitätsprüfung, Zertifizierung und fertigen Bestand."
+                "Welche Fertigungsstufen kann CaratLogic verfolgen?",
+                "CaratLogic verfolgt Rohsteineingang, Sortierung, Vorformen oder Sägen, Schleifen, Behandlung, Polieren, Graduierung und Qualitätsprüfung, Zertifizierung und fertigen Bestand."
             ],
             [
                 "Kann ich die Fertigung von Diamanten und Edelsteinen verfolgen?",
-                "Ja. Carat Logic unterstützt Fertigungsabläufe für Diamanten und Edelsteine, mit Feldern für die relevanten Los- und Produktionsangaben."
+                "Ja. CaratLogic unterstützt Fertigungsabläufe für Diamanten und Edelsteine, mit Feldern für die relevanten Los- und Produktionsangaben."
             ],
             [
                 "Wie überwache ich Ausbeute und Karatverlust?",

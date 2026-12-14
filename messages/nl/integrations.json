@@ -1,22 +1,22 @@
 {
     "index": {
         "meta": {
-            "title": "Integraties: marktplaatsen en e-facturatie | Carat Logic",
-            "description": "Koppel Carat Logic aan RapNet, VDB, Nivoda, IDEX, Peppol, KSeF en GST-e-facturatie. Stuur voorraad en facturen naar buiten en haal updates weer binnen."
+            "title": "Integraties: marktplaatsen en e-facturatie | CaratLogic",
+            "description": "Koppel CaratLogic aan RapNet, VDB, Nivoda, IDEX, Peppol, KSeF en GST-e-facturatie. Stuur voorraad en facturen naar buiten en haal updates weer binnen."
         },
         "kicker": "Integraties",
-        "title": "Koppel Carat Logic aan uw marktplaatsen en e-facturatie",
-        "lead": "Stuur gegevens vanuit Carat Logic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
+        "title": "Koppel CaratLogic aan uw marktplaatsen en e-facturatie",
+        "lead": "Stuur gegevens vanuit CaratLogic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
         "groups": {
             "marketplace": {
                 "kicker": "Diamantmarktplaatsen",
                 "title": "Deel voorraad waar kopers zoeken",
-                "intro": "Stuur voorraad naar de marktplaatsen waarop u handelt en haal hun updates terug in uw Carat Logic-voorraad."
+                "intro": "Stuur voorraad naar de marktplaatsen waarop u handelt en haal hun updates terug in uw CaratLogic-voorraad."
             },
             "e-invoicing": {
                 "kicker": "E-facturatie",
                 "title": "Wissel e-facturen uit met uw handelspartners",
-                "intro": "Verstuur gestructureerde e-facturen via nationale en grensoverschrijdende netwerken en ontvang inkomende facturen rechtstreeks in Carat Logic."
+                "intro": "Verstuur gestructureerde e-facturen via nationale en grensoverschrijdende netwerken en ontvang inkomende facturen rechtstreeks in CaratLogic."
             }
         },
         "cardLabel": "Integratie {name}",
@@ -30,20 +30,20 @@
     },
     "rapnet": {
         "meta": {
-            "title": "Integratie met Rapaport Trade (RapNet) | Carat Logic",
-            "description": "Koppel uw voorraad natuurlijke diamanten aan Rapaport Trade (voorheen RapNet): stuur voorraad naar de marktplaats en haal updates terug in Carat Logic."
+            "title": "Integratie met Rapaport Trade (RapNet) | CaratLogic",
+            "description": "Koppel uw voorraad natuurlijke diamanten aan Rapaport Trade (voorheen RapNet): stuur voorraad naar de marktplaats en haal updates terug in CaratLogic."
         },
         "doc": {
             "key": "int-rapaport-trade-rapnet",
-            "title": "Koppel Carat Logic aan Rapaport Trade",
-            "intro": "Beheer uw voorraad natuurlijke diamanten in Carat Logic en koppel die aan uw werkproces op de marktplaats Rapaport Trade (voorheen RapNet). Stuur voorraad naar de marktplaats en haal updates van de marktplaats terug in Carat Logic.",
+            "title": "Koppel CaratLogic aan Rapaport Trade",
+            "intro": "Beheer uw voorraad natuurlijke diamanten in CaratLogic en koppel die aan uw werkproces op de marktplaats Rapaport Trade (voorheen RapNet). Stuur voorraad naar de marktplaats en haal updates van de marktplaats terug in CaratLogic.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Houd uw marktplaatsproces gekoppeld aan uw voorraad",
                     "paragraphs": [
-                        "Wanneer voorraad en marktplaatsactiviteit in aparte processen zitten, moeten teams informatie vaak op meer dan één plek controleren. Carat Logic koppelt uw voorraad natuurlijke diamanten aan Rapaport Trade, zodat uw team voorraad en marktplaatsactiviteit beheert als onderdeel van het eigen voorraadproces."
+                        "Wanneer voorraad en marktplaatsactiviteit in aparte processen zitten, moeten teams informatie vaak op meer dan één plek controleren. CaratLogic koppelt uw voorraad natuurlijke diamanten aan Rapaport Trade, zodat uw team voorraad en marktplaatsactiviteit beheert als onderdeel van het eigen voorraadproces."
                     ]
                 },
                 {
@@ -58,15 +58,15 @@
                         },
                         {
                             "type": "p",
-                            "text": "Koppel uw Carat Logic-voorraad aan uw werkproces op de marktplaats Rapaport Trade. Uw team beheert de diamantvoorraad in Carat Logic en stuurt van daaruit voorraad naar de marktplaats."
+                            "text": "Koppel uw CaratLogic-voorraad aan uw werkproces op de marktplaats Rapaport Trade. Uw team beheert de diamantvoorraad in CaratLogic en stuurt van daaruit voorraad naar de marktplaats."
                         },
                         {
                             "type": "h3",
-                            "text": "Haal updates van de marktplaats terug in Carat Logic"
+                            "text": "Haal updates van de marktplaats terug in CaratLogic"
                         },
                         {
                             "type": "p",
-                            "text": "Houd marktplaatsactiviteit gekoppeld aan uw voorraadrecords. Updates van Rapaport Trade kunnen terugvloeien naar Carat Logic, zodat uw team een helderder beeld heeft van de voorraad doorheen het hele proces."
+                            "text": "Houd marktplaatsactiviteit gekoppeld aan uw voorraadrecords. Updates van Rapaport Trade kunnen terugvloeien naar CaratLogic, zodat uw team een helderder beeld heeft van de voorraad doorheen het hele proces."
                         },
                         {
                             "type": "h3",
@@ -74,7 +74,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Voor teams die Rapaport Trade gebruiken, biedt Carat Logic ook opzoeking in de Rap-prijslijst en berekent het de Back % van een diamant (de korting of premie ten opzichte van Rap) samen met de totale waardering. Zo heeft uw team prijscontext bij het beoordelen van de voorraad of het bepalen van een prijs voor een koper."
+                            "text": "Voor teams die Rapaport Trade gebruiken, biedt CaratLogic ook opzoeking in de Rap-prijslijst en berekent het de Back % van een diamant (de korting of premie ten opzichte van Rap) samen met de totale waardering. Zo heeft uw team prijscontext bij het beoordelen van de voorraad of het bepalen van een prijs voor een koper."
                         }
                     ]
                 },
@@ -88,16 +88,16 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Beheer uw diamantvoorraad in Carat Logic.",
+                                    "strong": "Beheer uw diamantvoorraad in CaratLogic.",
                                     "text": "Houd uw voorraad natuurlijke diamanten en de bijbehorende records bij in uw voorraadproces."
                                 },
                                 {
                                     "strong": "Koppel uw marktplaatsproces.",
-                                    "text": "Zet de koppeling met Rapaport Trade op samen met het team van Carat Logic."
+                                    "text": "Zet de koppeling met Rapaport Trade op samen met het team van CaratLogic."
                                 },
                                 {
                                     "strong": "Stuur voorraad en ontvang updates.",
-                                    "text": "Deel voorraad met Rapaport Trade en haal updates van de marktplaats terug in Carat Logic."
+                                    "text": "Deel voorraad met Rapaport Trade en haal updates van de marktplaats terug in CaratLogic."
                                 },
                                 {
                                     "strong": "Bekijk voorraad en prijscontext.",
@@ -112,7 +112,7 @@
                     "toc": "Voor wie",
                     "title": "Gemaakt voor diamantbedrijven die Rapaport Trade gebruiken",
                     "paragraphs": [
-                        "De integratie is bedoeld voor diamanthandelaars, leveranciers en fabrikanten die hun voorraad natuurlijke diamanten in Carat Logic beheren en Rapaport Trade gebruiken om in contact te komen met kopers en verkopers op de marktplaats.",
+                        "De integratie is bedoeld voor diamanthandelaars, leveranciers en fabrikanten die hun voorraad natuurlijke diamanten in CaratLogic beheren en Rapaport Trade gebruiken om in contact te komen met kopers en verkopers op de marktplaats.",
                         "Houd voorraadbeheer en marktplaatsactiviteit aan elkaar gekoppeld terwijl uw team diamanten inkoopt, prijst en verkoopt."
                     ]
                 }
@@ -123,12 +123,12 @@
                     "Ja. RapNet is officieel overgegaan naar de naam Rapaport Trade. De handels- en inkoopmogelijkheden van de marktplaats gaan verder onder het nieuwe merk."
                 ],
                 [
-                    "Wat doet de integratie met Carat Logic?",
-                    "Carat Logic kan voorraad naar Rapaport Trade sturen en updates van de marktplaats terughalen in Carat Logic."
+                    "Wat doet de integratie met CaratLogic?",
+                    "CaratLogic kan voorraad naar Rapaport Trade sturen en updates van de marktplaats terughalen in CaratLogic."
                 ],
                 [
-                    "Kan ik Rap-prijzen bekijken in Carat Logic?",
-                    "Ja. Carat Logic biedt opzoeking in de Rap-prijslijst en berekent de Back % en de totale waardering van uw diamantvoorraad."
+                    "Kan ik Rap-prijzen bekijken in CaratLogic?",
+                    "Ja. CaratLogic biedt opzoeking in de Rap-prijslijst en berekent de Back % en de totale waardering van uw diamantvoorraad."
                 ],
                 [
                     "Is deze integratie bedoeld voor natuurlijke diamanten?",
@@ -136,30 +136,30 @@
                 ],
                 [
                     "Hoe koppel ik mijn account?",
-                    "Plan een demo van Carat Logic om uw voorraadproces en de configuratievereisten voor uw Rapaport Trade-account te bespreken."
+                    "Plan een demo van CaratLogic om uw voorraadproces en de configuratievereisten voor uw Rapaport Trade-account te bespreken."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "vdb": {
         "meta": {
-            "title": "VDB-integratie voor uw diamantvoorraad | Carat Logic",
-            "description": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in Carat Logic, zodat uw aanbod en voorraad gekoppeld blijven terwijl uw team verkoopt."
+            "title": "VDB-integratie voor uw diamantvoorraad | CaratLogic",
+            "description": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in CaratLogic, zodat uw aanbod en voorraad gekoppeld blijven terwijl uw team verkoopt."
         },
         "doc": {
             "key": "int-vdb",
-            "title": "Koppel Carat Logic aan VDB",
-            "intro": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in uw Carat Logic-voorraad. Houd uw voorraad en marktplaatsproces gekoppeld terwijl uw team voorraad aanbiedt en beheert.",
+            "title": "Koppel CaratLogic aan VDB",
+            "intro": "Deel voorraad met VDB en ontvang marktplaatsactiviteit terug in uw CaratLogic-voorraad. Houd uw voorraad en marktplaatsproces gekoppeld terwijl uw team voorraad aanbiedt en beheert.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Houd marktplaatsactiviteit gekoppeld aan uw voorraad",
                     "paragraphs": [
-                        "Wanneer uw team voorraad deelt via VDB, is het handig om de marktplaatsactiviteit gekoppeld te houden aan de voorraadrecords die uw team beheert. Carat Logic verbindt beide processen, zodat voorraad met VDB kan worden gedeeld en marktplaatsactiviteit terug kan vloeien naar uw voorraad."
+                        "Wanneer uw team voorraad deelt via VDB, is het handig om de marktplaatsactiviteit gekoppeld te houden aan de voorraadrecords die uw team beheert. CaratLogic verbindt beide processen, zodat voorraad met VDB kan worden gedeeld en marktplaatsactiviteit terug kan vloeien naar uw voorraad."
                     ]
                 },
                 {
@@ -174,7 +174,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Koppel uw Carat Logic-voorraad aan uw werkproces op de VDB-marktplaats. Deel voorraad vanuit Carat Logic met VDB als onderdeel van de manier waarop uw team voorraad aanbiedt."
+                            "text": "Koppel uw CaratLogic-voorraad aan uw werkproces op de VDB-marktplaats. Deel voorraad vanuit CaratLogic met VDB als onderdeel van de manier waarop uw team voorraad aanbiedt."
                         },
                         {
                             "type": "h3",
@@ -182,7 +182,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Haal marktplaatsactiviteit terug in uw voorraadproces in Carat Logic. Uw team kan updates bekijken naast de voorraadrecords die het beheert."
+                            "text": "Haal marktplaatsactiviteit terug in uw voorraadproces in CaratLogic. Uw team kan updates bekijken naast de voorraadrecords die het beheert."
                         },
                         {
                             "type": "h3",
@@ -190,7 +190,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Carat Logic geeft uw team één plek om diamant- en edelsteenvoorraad te beheren. Een koppeling met VDB verbindt dat voorraadproces met marktplaatsactiviteit."
+                            "text": "CaratLogic geeft uw team één plek om diamant- en edelsteenvoorraad te beheren. Een koppeling met VDB verbindt dat voorraadproces met marktplaatsactiviteit."
                         }
                     ]
                 },
@@ -204,16 +204,16 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Beheer voorraad in Carat Logic.",
+                                    "strong": "Beheer voorraad in CaratLogic.",
                                     "text": "Houd voorraadrecords bij in het systeem waarmee uw team de voorraad beheert."
                                 },
                                 {
                                     "strong": "Deel voorraad met VDB.",
-                                    "text": "Koppel uw Carat Logic-voorraad aan uw werkproces op de VDB-marktplaats."
+                                    "text": "Koppel uw CaratLogic-voorraad aan uw werkproces op de VDB-marktplaats."
                                 },
                                 {
                                     "strong": "Ontvang marktplaatsactiviteit terug.",
-                                    "text": "Haal VDB-activiteit binnen in uw voorraadproces in Carat Logic."
+                                    "text": "Haal VDB-activiteit binnen in uw voorraadproces in CaratLogic."
                                 }
                             ]
                         }
@@ -224,7 +224,7 @@
                     "toc": "Voor wie",
                     "title": "Voor teams die via VDB verkopen",
                     "paragraphs": [
-                        "De integratie is bedoeld voor diamant- en juwelenbedrijven die hun voorraad in Carat Logic beheren en VDB gebruiken om kopers op de marktplaats te bereiken. De VDB-marktplaats bedient professionele kopers en verkopers van diamanten, edelstenen en juwelen.",
+                        "De integratie is bedoeld voor diamant- en juwelenbedrijven die hun voorraad in CaratLogic beheren en VDB gebruiken om kopers op de marktplaats te bereiken. De VDB-marktplaats bedient professionele kopers en verkopers van diamanten, edelstenen en juwelen.",
                         "Houd uw marktplaatsproces gekoppeld aan de voorraad waarmee uw team elke dag werkt."
                     ]
                 }
@@ -236,38 +236,38 @@
                 ],
                 [
                     "Wat doet de VDB-integratie?",
-                    "Uw team kan voorraad met VDB delen en marktplaatsactiviteit terug ontvangen in het voorraadproces in Carat Logic."
+                    "Uw team kan voorraad met VDB delen en marktplaatsactiviteit terug ontvangen in het voorraadproces in CaratLogic."
                 ],
                 [
-                    "Kan ik mijn voorraad in Carat Logic beheren en VDB als marktplaats gebruiken?",
-                    "Ja. Carat Logic beheert uw voorraad, en de integratie koppelt dat proces aan de activiteit op de VDB-marktplaats."
+                    "Kan ik mijn voorraad in CaratLogic beheren en VDB als marktplaats gebruiken?",
+                    "Ja. CaratLogic beheert uw voorraad, en de integratie koppelt dat proces aan de activiteit op de VDB-marktplaats."
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw voorraadproces te bespreken en de configuratie van de koppeling voor uw VDB-account te bevestigen."
+                    "Plan een demo van CaratLogic om uw voorraadproces te bespreken en de configuratie van de koppeling voor uw VDB-account te bevestigen."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "nivoda": {
         "meta": {
-            "title": "Nivoda-integratie voor uw diamantvoorraad | Carat Logic",
-            "description": "Plaats diamanten op Nivoda en haal updates van de marktplaats terug in Carat Logic, zodat uw voorraad en uw aanbod op de marktplaats gekoppeld blijven."
+            "title": "Nivoda-integratie voor uw diamantvoorraad | CaratLogic",
+            "description": "Plaats diamanten op Nivoda en haal updates van de marktplaats terug in CaratLogic, zodat uw voorraad en uw aanbod op de marktplaats gekoppeld blijven."
         },
         "doc": {
             "key": "int-nivoda",
-            "title": "Koppel Carat Logic aan Nivoda",
-            "intro": "Plaats voorraad op Nivoda en ontvang updates van de marktplaats automatisch terug in uw Carat Logic-voorraad. Koppel uw voorraadproces aan de marktplaatsactiviteit die uw team moet beheren.",
+            "title": "Koppel CaratLogic aan Nivoda",
+            "intro": "Plaats voorraad op Nivoda en ontvang updates van de marktplaats automatisch terug in uw CaratLogic-voorraad. Koppel uw voorraadproces aan de marktplaatsactiviteit die uw team moet beheren.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Houd uw Nivoda-aanbod gekoppeld aan uw voorraad",
                     "paragraphs": [
-                        "Wie voorraad beheert in een voorraadsysteem én op een marktplaats, moet vaak beide controleren om bij te blijven. Carat Logic koppelt uw voorraad aan Nivoda, zodat uw team voorraad op de marktplaats kan plaatsen en updates terug kan halen in het eigen voorraadproces."
+                        "Wie voorraad beheert in een voorraadsysteem én op een marktplaats, moet vaak beide controleren om bij te blijven. CaratLogic koppelt uw voorraad aan Nivoda, zodat uw team voorraad op de marktplaats kan plaatsen en updates terug kan halen in het eigen voorraadproces."
                     ]
                 },
                 {
@@ -282,7 +282,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Koppel uw Carat Logic-voorraad aan uw werkproces op de Nivoda-marktplaats. Deel voorraad vanuit Carat Logic om op Nivoda aan te bieden."
+                            "text": "Koppel uw CaratLogic-voorraad aan uw werkproces op de Nivoda-marktplaats. Deel voorraad vanuit CaratLogic om op Nivoda aan te bieden."
                         },
                         {
                             "type": "h3",
@@ -290,7 +290,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Haal updates van de marktplaats terug in uw Carat Logic-voorraad. Uw team kan die updates bekijken naast de voorraad die het beheert."
+                            "text": "Haal updates van de marktplaats terug in uw CaratLogic-voorraad. Uw team kan die updates bekijken naast de voorraad die het beheert."
                         },
                         {
                             "type": "h3",
@@ -298,7 +298,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Carat Logic helpt uw team diamant- en edelsteenvoorraad te beheren. Een koppeling met Nivoda verbindt voorraadbeheer met marktplaatsactiviteit."
+                            "text": "CaratLogic helpt uw team diamant- en edelsteenvoorraad te beheren. Een koppeling met Nivoda verbindt voorraadbeheer met marktplaatsactiviteit."
                         }
                     ]
                 },
@@ -312,19 +312,19 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Beheer voorraad in Carat Logic.",
+                                    "strong": "Beheer voorraad in CaratLogic.",
                                     "text": "Houd voorraadrecords bij in het systeem waarmee uw team de voorraad beheert."
                                 },
                                 {
                                     "strong": "Koppel uw Nivoda-proces.",
-                                    "text": "Zet de koppeling met de marktplaats op samen met het team van Carat Logic."
+                                    "text": "Zet de koppeling met de marktplaats op samen met het team van CaratLogic."
                                 },
                                 {
                                     "strong": "Plaats voorraad op Nivoda.",
                                     "text": "Deel voorraad via het gekoppelde proces."
                                 },
                                 {
-                                    "strong": "Ontvang updates in Carat Logic.",
+                                    "strong": "Ontvang updates in CaratLogic.",
                                     "text": "Laat updates van de marktplaats terugvloeien naar uw voorraad."
                                 }
                             ]
@@ -336,49 +336,49 @@
                     "toc": "Voor wie",
                     "title": "Voor teams die voorraad op Nivoda aanbieden",
                     "paragraphs": [
-                        "Nivoda is een online marktplaats voor diamanten en edelstenen die kopers met leveranciers verbindt. Carat Logic koppelt dat marktplaatsproces aan de voorraad die uw team beheert."
+                        "Nivoda is een online marktplaats voor diamanten en edelstenen die kopers met leveranciers verbindt. CaratLogic koppelt dat marktplaatsproces aan de voorraad die uw team beheert."
                     ]
                 }
             ],
             "faq": [
                 [
                     "Wat doet de Nivoda-integratie?",
-                    "Uw team kan voorraad op Nivoda plaatsen en updates van de marktplaats automatisch terug laten komen in uw Carat Logic-voorraad."
+                    "Uw team kan voorraad op Nivoda plaatsen en updates van de marktplaats automatisch terug laten komen in uw CaratLogic-voorraad."
                 ],
                 [
                     "Wat is Nivoda?",
                     "Nivoda is een online marktplaats voor diamanten en edelstenen waar kopers bij meerdere leveranciers kunnen inkopen."
                 ],
                 [
-                    "Komen updates van de marktplaats terug in Carat Logic?",
-                    "Ja. De integratie is ontworpen om updates terug te laten vloeien naar uw Carat Logic-voorraad."
+                    "Komen updates van de marktplaats terug in CaratLogic?",
+                    "Ja. De integratie is ontworpen om updates terug te laten vloeien naar uw CaratLogic-voorraad."
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw voorraadproces te bespreken en de configuratie van uw Nivoda-koppeling te bevestigen."
+                    "Plan een demo van CaratLogic om uw voorraadproces te bespreken en de configuratie van uw Nivoda-koppeling te bevestigen."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "idex": {
         "meta": {
-            "title": "IDEX Online-integratie voor diamantvoorraad | Carat Logic",
-            "description": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit van uw team."
+            "title": "IDEX Online-integratie voor diamantvoorraad | CaratLogic",
+            "description": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in CaratLogic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit van uw team."
         },
         "doc": {
             "key": "int-idex",
-            "title": "Koppel Carat Logic aan IDEX",
-            "intro": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit die uw team beheert.",
+            "title": "Koppel CaratLogic aan IDEX",
+            "intro": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in CaratLogic. Houd uw voorraadproces gekoppeld aan de marktplaatsactiviteit die uw team beheert.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Koppel uw voorraad aan de handel op IDEX",
                     "paragraphs": [
-                        "Wanneer uw team voorraad op IDEX aanbiedt, is het handig om de handelsactiviteit gekoppeld te houden aan de voorraadrecords die u beheert. Carat Logic verbindt uw voorraadproces met IDEX, zodat voorraad naar het platform kan worden gestuurd en handelsupdates terug kunnen vloeien naar Carat Logic."
+                        "Wanneer uw team voorraad op IDEX aanbiedt, is het handig om de handelsactiviteit gekoppeld te houden aan de voorraadrecords die u beheert. CaratLogic verbindt uw voorraadproces met IDEX, zodat voorraad naar het platform kan worden gestuurd en handelsupdates terug kunnen vloeien naar CaratLogic."
                     ]
                 },
                 {
@@ -393,11 +393,11 @@
                         },
                         {
                             "type": "p",
-                            "text": "Koppel uw Carat Logic-voorraad aan uw handelsproces op IDEX. Deel voorraad vanuit Carat Logic om op IDEX aan te bieden."
+                            "text": "Koppel uw CaratLogic-voorraad aan uw handelsproces op IDEX. Deel voorraad vanuit CaratLogic om op IDEX aan te bieden."
                         },
                         {
                             "type": "h3",
-                            "text": "Ontvang handelsupdates in Carat Logic"
+                            "text": "Ontvang handelsupdates in CaratLogic"
                         },
                         {
                             "type": "p",
@@ -409,7 +409,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Beheer uw voorraad in Carat Logic en gebruik IDEX om in contact te komen met kopers en verkopers van diamanten. De integratie verbindt beide processen."
+                            "text": "Beheer uw voorraad in CaratLogic en gebruik IDEX om in contact te komen met kopers en verkopers van diamanten. De integratie verbindt beide processen."
                         }
                     ]
                 },
@@ -423,12 +423,12 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Beheer voorraad in Carat Logic.",
+                                    "strong": "Beheer voorraad in CaratLogic.",
                                     "text": "Houd uw voorraadrecords bij in het systeem waarmee uw team de voorraad beheert."
                                 },
                                 {
                                     "strong": "Koppel uw IDEX-proces.",
-                                    "text": "Zet de koppeling op samen met het team van Carat Logic."
+                                    "text": "Zet de koppeling op samen met het team van CaratLogic."
                                 },
                                 {
                                     "strong": "Stuur voorraad naar IDEX.",
@@ -436,7 +436,7 @@
                                 },
                                 {
                                     "strong": "Ontvang handelsupdates.",
-                                    "text": "Laat updates terugvloeien naar uw Carat Logic-voorraad."
+                                    "text": "Laat updates terugvloeien naar uw CaratLogic-voorraad."
                                 }
                             ]
                         }
@@ -448,49 +448,49 @@
                     "title": "Voor diamantbedrijven die via IDEX handelen",
                     "paragraphs": [
                         "IDEX is een online handelsplatform voor diamanten, bedoeld voor professionele diamanthandelaars en juweliers. Leden kunnen er diamantaanbod doorzoeken, voorraad plaatsen en contact opnemen met verkopers.",
-                        "Carat Logic koppelt uw handelsproces op IDEX aan de voorraad die uw team beheert."
+                        "CaratLogic koppelt uw handelsproces op IDEX aan de voorraad die uw team beheert."
                     ]
                 }
             ],
             "faq": [
                 [
                     "Wat doet de IDEX-integratie?",
-                    "Uw team kan voorraad naar IDEX sturen en handelsupdates terug ontvangen in Carat Logic."
+                    "Uw team kan voorraad naar IDEX sturen en handelsupdates terug ontvangen in CaratLogic."
                 ],
                 [
                     "Wat is IDEX?",
                     "IDEX Online is een handelsplatform voor diamanten waar professionals uit de sector aanbod kunnen doorzoeken, diamanten kunnen plaatsen en contact kunnen leggen met verkopers."
                 ],
                 [
-                    "Komen handelsupdates terug in Carat Logic?",
-                    "Ja. De koppeling is ontworpen om handelsupdates terug te halen in uw voorraadproces in Carat Logic."
+                    "Komen handelsupdates terug in CaratLogic?",
+                    "Ja. De koppeling is ontworpen om handelsupdates terug te halen in uw voorraadproces in CaratLogic."
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw voorraadproces te bespreken en de configuratie van uw IDEX-koppeling te bevestigen."
+                    "Plan een demo van CaratLogic om uw voorraadproces te bespreken en de configuratie van uw IDEX-koppeling te bevestigen."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "peppol": {
         "meta": {
-            "title": "Integratie voor e-facturatie via Peppol | Carat Logic",
-            "description": "Verstuur e-facturen via Peppol naar Europese handelspartners en ontvang inkomende e-facturen rechtstreeks in Carat Logic, gekoppeld aan uw facturatie."
+            "title": "Integratie voor e-facturatie via Peppol | CaratLogic",
+            "description": "Verstuur e-facturen via Peppol naar Europese handelspartners en ontvang inkomende e-facturen rechtstreeks in CaratLogic, gekoppeld aan uw facturatie."
         },
         "doc": {
             "key": "int-peppol-e-invoicing",
-            "title": "Peppol-e-facturen versturen en ontvangen in Carat Logic",
-            "intro": "Verstuur e-facturen naar uw Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in Carat Logic. Houd de uitwisseling van facturen gekoppeld aan het financiële proces van uw team.",
+            "title": "Peppol-e-facturen versturen en ontvangen in CaratLogic",
+            "intro": "Verstuur e-facturen naar uw Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in CaratLogic. Houd de uitwisseling van facturen gekoppeld aan het financiële proces van uw team.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Verbind uitgaande en inkomende e-facturen",
                     "paragraphs": [
-                        "Facturen versturen en ontvangen via verschillende systemen kan extra stappen toevoegen aan het werk van een handelsteam. Met de Peppol-koppeling ondersteunt Carat Logic het versturen van e-facturen naar Europese handelspartners en het rechtstreeks ontvangen van inkomende e-facturen in Carat Logic."
+                        "Facturen versturen en ontvangen via verschillende systemen kan extra stappen toevoegen aan het werk van een handelsteam. Met de Peppol-koppeling ondersteunt CaratLogic het versturen van e-facturen naar Europese handelspartners en het rechtstreeks ontvangen van inkomende e-facturen in CaratLogic."
                     ]
                 },
                 {
@@ -505,15 +505,15 @@
                         },
                         {
                             "type": "p",
-                            "text": "Verstuur e-facturen vanuit Carat Logic via Peppol naar Europese zakenpartners. Houd de uitwisseling van facturen gekoppeld aan uw bestaande werkproces."
+                            "text": "Verstuur e-facturen vanuit CaratLogic via Peppol naar Europese zakenpartners. Houd de uitwisseling van facturen gekoppeld aan uw bestaande werkproces."
                         },
                         {
                             "type": "h3",
-                            "text": "Ontvang inkomende e-facturen in Carat Logic"
+                            "text": "Ontvang inkomende e-facturen in CaratLogic"
                         },
                         {
                             "type": "p",
-                            "text": "Ontvang e-facturen van uw handelspartners rechtstreeks in Carat Logic, zodat uw team één duidelijke plek heeft om inkomende facturen af te handelen."
+                            "text": "Ontvang e-facturen van uw handelspartners rechtstreeks in CaratLogic, zodat uw team één duidelijke plek heeft om inkomende facturen af te handelen."
                         },
                         {
                             "type": "h3",
@@ -521,7 +521,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Beheer facturen als onderdeel van uw werkproces in Carat Logic voor transacties met diamanten en edelstenen."
+                            "text": "Beheer facturen als onderdeel van uw werkproces in CaratLogic voor transacties met diamanten en edelstenen."
                         }
                     ]
                 },
@@ -535,7 +535,7 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Maak een e-factuur op in Carat Logic.",
+                                    "strong": "Maak een e-factuur op in CaratLogic.",
                                     "text": "Maak de factuur aan voor uw handelspartner."
                                 },
                                 {
@@ -544,7 +544,7 @@
                                 },
                                 {
                                     "strong": "Ontvang inkomende e-facturen.",
-                                    "text": "Facturen die via Peppol naar uw bedrijf worden gestuurd, komen rechtstreeks in Carat Logic binnen."
+                                    "text": "Facturen die via Peppol naar uw bedrijf worden gestuurd, komen rechtstreeks in CaratLogic binnen."
                                 }
                             ]
                         }
@@ -563,7 +563,7 @@
                     "toc": "Voor wie",
                     "title": "Voor diamant- en edelsteenbedrijven die met Europese partners werken",
                     "paragraphs": [
-                        "Carat Logic verbindt e-facturatie via Peppol met de financiële processen van diamant- en edelsteenbedrijven. Verstuur facturen naar handelspartners en ontvang hun inkomende e-facturen rechtstreeks in Carat Logic."
+                        "CaratLogic verbindt e-facturatie via Peppol met de financiële processen van diamant- en edelsteenbedrijven. Verstuur facturen naar handelspartners en ontvang hun inkomende e-facturen rechtstreeks in CaratLogic."
                     ]
                 }
             ],
@@ -573,12 +573,12 @@
                     "Peppol ondersteunt de gestandaardiseerde uitwisseling van zakelijke documenten, waaronder e-facturen, tussen organisaties met compatibele systemen."
                 ],
                 [
-                    "Kan ik via Carat Logic e-facturen naar Europese handelspartners sturen?",
-                    "Ja. Met de Peppol-integratie verstuurt u e-facturen naar Europese handelspartners via Carat Logic."
+                    "Kan ik via CaratLogic e-facturen naar Europese handelspartners sturen?",
+                    "Ja. Met de Peppol-integratie verstuurt u e-facturen naar Europese handelspartners via CaratLogic."
                 ],
                 [
-                    "Kunnen inkomende e-facturen in Carat Logic worden ontvangen?",
-                    "Ja. Inkomende e-facturen kunnen rechtstreeks in Carat Logic worden ontvangen."
+                    "Kunnen inkomende e-facturen in CaratLogic worden ontvangen?",
+                    "Ja. Inkomende e-facturen kunnen rechtstreeks in CaratLogic worden ontvangen."
                 ],
                 [
                     "Is een PDF per e-mail hetzelfde als een Peppol-e-factuur?",
@@ -586,30 +586,30 @@
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw facturatieproces en de configuratie van uw Peppol-koppeling te bespreken."
+                    "Plan een demo van CaratLogic om uw facturatieproces en de configuratie van uw Peppol-koppeling te bespreken."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "ksef": {
         "meta": {
-            "title": "KSeF-integratie voor e-facturatie in Polen | Carat Logic",
-            "description": "Verstuur en ontvang gestructureerde e-facturen via het Poolse KSeF-systeem, gekoppeld aan uw facturatie van diamanten en edelstenen in Carat Logic."
+            "title": "KSeF-integratie voor e-facturatie in Polen | CaratLogic",
+            "description": "Verstuur en ontvang gestructureerde e-facturen via het Poolse KSeF-systeem, gekoppeld aan uw facturatie van diamanten en edelstenen in CaratLogic."
         },
         "doc": {
             "key": "int-ksef",
-            "title": "Koppel Carat Logic aan KSeF",
-            "intro": "Verstuur en ontvang gestructureerde e-facturen via het Poolse nationale e-facturatiesysteem (KSeF). Houd de elektronische uitwisseling van facturen gekoppeld aan uw facturatieproces in Carat Logic.",
+            "title": "Koppel CaratLogic aan KSeF",
+            "intro": "Verstuur en ontvang gestructureerde e-facturen via het Poolse nationale e-facturatiesysteem (KSeF). Houd de elektronische uitwisseling van facturen gekoppeld aan uw facturatieproces in CaratLogic.",
             "sections": [
                 {
                     "id": "connected",
                     "toc": "Overzicht van het werkproces",
                     "title": "Koppel uw facturen aan het Poolse nationale systeem",
                     "paragraphs": [
-                        "KSeF is het Poolse systeem voor het uitreiken, versturen, ontvangen en bewaren van gestructureerde facturen. Carat Logic koppelt uw facturatieproces aan KSeF, zodat uw team via het systeem gestructureerde e-facturen kan uitwisselen en ze in Carat Logic kan beheren."
+                        "KSeF is het Poolse systeem voor het uitreiken, versturen, ontvangen en bewaren van gestructureerde facturen. CaratLogic koppelt uw facturatieproces aan KSeF, zodat uw team via het systeem gestructureerde e-facturen kan uitwisselen en ze in CaratLogic kan beheren."
                     ]
                 },
                 {
@@ -624,7 +624,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Verstuur gestructureerde e-facturen via KSeF vanuit uw werkproces in Carat Logic."
+                            "text": "Verstuur gestructureerde e-facturen via KSeF vanuit uw werkproces in CaratLogic."
                         },
                         {
                             "type": "h3",
@@ -632,7 +632,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Ontvang gestructureerde facturen via KSeF en beheer ze in Carat Logic."
+                            "text": "Ontvang gestructureerde facturen via KSeF en beheer ze in CaratLogic."
                         },
                         {
                             "type": "h3",
@@ -654,7 +654,7 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Maak een factuur op in Carat Logic."
+                                    "strong": "Maak een factuur op in CaratLogic."
                                 },
                                 {
                                     "strong": "Reik ze uit via de KSeF-koppeling."
@@ -663,7 +663,7 @@
                                     "strong": "Ontvang inkomende e-facturen via KSeF."
                                 },
                                 {
-                                    "strong": "Beheer uw facturatieproces in Carat Logic."
+                                    "strong": "Beheer uw facturatieproces in CaratLogic."
                                 }
                             ]
                         }
@@ -674,7 +674,7 @@
                     "toc": "Voor wie",
                     "title": "Voor bedrijven die e-facturen uitwisselen in Polen",
                     "paragraphs": [
-                        "Koppel Carat Logic aan het Poolse nationale e-facturatiesysteem om gestructureerde e-facturen uit te reiken en te ontvangen als onderdeel van uw bedrijfsproces."
+                        "Koppel CaratLogic aan het Poolse nationale e-facturatiesysteem om gestructureerde e-facturen uit te reiken en te ontvangen als onderdeel van uw bedrijfsproces."
                     ]
                 }
             ],
@@ -684,8 +684,8 @@
                     "KSeF staat voor Krajowy System e-Faktur, het Poolse nationale e-facturatiesysteem. Het ondersteunt het uitreiken, versturen, ontvangen en bewaren van gestructureerde facturen."
                 ],
                 [
-                    "Wat doet de KSeF-integratie van Carat Logic?",
-                    "Ze koppelt Carat Logic aan KSeF, zodat uw bedrijf via het systeem gestructureerde e-facturen kan uitreiken en ontvangen."
+                    "Wat doet de KSeF-integratie van CaratLogic?",
+                    "Ze koppelt CaratLogic aan KSeF, zodat uw bedrijf via het systeem gestructureerde e-facturen kan uitreiken en ontvangen."
                 ],
                 [
                     "Geldt KSeF voor elk bedrijf?",
@@ -693,23 +693,23 @@
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw facturatieproces en de configuratie van uw KSeF-koppeling te bespreken."
+                    "Plan een demo van CaratLogic om uw facturatieproces en de configuratie van uw KSeF-koppeling te bespreken."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     },
     "gst": {
         "meta": {
-            "title": "Integratie voor GST-e-facturatie in India | Carat Logic",
-            "description": "Registreer facturen voor GST-e-facturatie in India en ontvang de geregistreerde gegevens terug op de factuur, gekoppeld aan uw facturatie in Carat Logic."
+            "title": "Integratie voor GST-e-facturatie in India | CaratLogic",
+            "description": "Registreer facturen voor GST-e-facturatie in India en ontvang de geregistreerde gegevens terug op de factuur, gekoppeld aan uw facturatie in CaratLogic."
         },
         "doc": {
             "key": "int-gst-e-invoicing",
-            "title": "Registreer GST-e-facturen vanuit Carat Logic",
-            "intro": "Verstuur facturen voor registratie als GST-e-factuur en ontvang de geregistreerde gegevens terug op uw factuur. Houd de registratiestap gekoppeld aan uw facturatieproces in Carat Logic.",
+            "title": "Registreer GST-e-facturen vanuit CaratLogic",
+            "intro": "Verstuur facturen voor registratie als GST-e-factuur en ontvang de geregistreerde gegevens terug op uw factuur. Houd de registratiestap gekoppeld aan uw facturatieproces in CaratLogic.",
             "sections": [
                 {
                     "id": "connected",
@@ -717,7 +717,7 @@
                     "title": "Koppel factuurregistratie aan uw werkproces",
                     "paragraphs": [
                         "Binnen het Indiase GST-e-facturatiesysteem worden de gegevens van betreffende facturen gemeld aan een Invoice Registration Portal (IRP). Het portaal stuurt registratiegegevens terug, waaronder een Invoice Reference Number (IRN) en een QR-code.",
-                        "Carat Logic koppelt deze registratiestap aan uw facturatieproces. Verstuur een factuur voor registratie en ontvang de geregistreerde gegevens terug op de factuur."
+                        "CaratLogic koppelt deze registratiestap aan uw facturatieproces. Verstuur een factuur voor registratie en ontvang de geregistreerde gegevens terug op de factuur."
                     ]
                 },
                 {
@@ -732,7 +732,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Dien factuurgegevens vanuit Carat Logic in voor registratie als GST-e-factuur via het gekoppelde proces."
+                            "text": "Dien factuurgegevens vanuit CaratLogic in voor registratie als GST-e-factuur via het gekoppelde proces."
                         },
                         {
                             "type": "h3",
@@ -740,7 +740,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Haal het registratieantwoord terug naar de factuur in Carat Logic. Dit kan het IRN en de QR-code omvatten die via het e-facturatieproces worden teruggestuurd."
+                            "text": "Haal het registratieantwoord terug naar de factuur in CaratLogic. Dit kan het IRN en de QR-code omvatten die via het e-facturatieproces worden teruggestuurd."
                         },
                         {
                             "type": "h3",
@@ -748,7 +748,7 @@
                         },
                         {
                             "type": "p",
-                            "text": "Houd de factuur en de registratiegegevens gekoppeld in Carat Logic, zodat uw team ze kan raadplegen bij het beheren van het facturatieproces."
+                            "text": "Houd de factuur en de registratiegegevens gekoppeld in CaratLogic, zodat uw team ze kan raadplegen bij het beheren van het facturatieproces."
                         }
                     ]
                 },
@@ -762,7 +762,7 @@
                             "type": "steps",
                             "items": [
                                 {
-                                    "strong": "Maak de factuur op in Carat Logic."
+                                    "strong": "Maak de factuur op in CaratLogic."
                                 },
                                 {
                                     "strong": "Verstuur de gegevens voor registratie als GST-e-factuur."
@@ -772,7 +772,7 @@
                                     "text": "Het IRP stuurt de relevante geregistreerde gegevens terug, zoals het IRN en de QR-code."
                                 },
                                 {
-                                    "strong": "Bewaar de gegevens bij de factuur in Carat Logic."
+                                    "strong": "Bewaar de gegevens bij de factuur in CaratLogic."
                                 }
                             ]
                         }
@@ -783,7 +783,7 @@
                     "toc": "Voor wie",
                     "title": "Voor bedrijven die GST-e-facturatie in India gebruiken",
                     "paragraphs": [
-                        "Deze integratie ondersteunt het registratieproces voor GST-e-facturen voor gebruikers van Carat Logic. E-facturatie geldt volgens de huidige GST-regels voor bepaalde belastingplichtigen en documenten; ga dus na of ze op uw bedrijf van toepassing is voordat u het proces gebruikt."
+                        "Deze integratie ondersteunt het registratieproces voor GST-e-facturen voor gebruikers van CaratLogic. E-facturatie geldt volgens de huidige GST-regels voor bepaalde belastingplichtigen en documenten; ga dus na of ze op uw bedrijf van toepassing is voordat u het proces gebruikt."
                     ]
                 }
             ],
@@ -794,7 +794,7 @@
                 ],
                 [
                     "Welke gegevens worden na de registratie teruggestuurd?",
-                    "Het IRP stuurt voor een succesvol geregistreerde factuur een IRN en een QR-code terug. De integratie van Carat Logic zet de geregistreerde gegevens terug op de factuur."
+                    "Het IRP stuurt voor een succesvol geregistreerde factuur een IRN en een QR-code terug. De integratie van CaratLogic zet de geregistreerde gegevens terug op de factuur."
                 ],
                 [
                     "Bepaalt de integratie of mijn bedrijf e-facturatie moet gebruiken?",
@@ -802,11 +802,11 @@
                 ],
                 [
                     "Hoe begin ik?",
-                    "Plan een demo van Carat Logic om uw facturatieproces en de configuratie voor GST-e-facturatie te bespreken."
+                    "Plan een demo van CaratLogic om uw facturatieproces en de configuratie voor GST-e-facturatie te bespreken."
                 ]
             ],
             "cta": {
-                "title": "Bekijk Carat Logic in een demo"
+                "title": "Bekijk CaratLogic in een demo"
             }
         }
     }

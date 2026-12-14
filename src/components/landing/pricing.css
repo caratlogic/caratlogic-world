@@ -1,5 +1,7 @@
-/* Pricing (from Carat Logic design canvas — Pricing.dc.html) */
+/* Pricing (from CaratLogic design canvas — Pricing.dc.html) */
 .lp-pricing {
+    /* cards wait off to the side (tilted) before they reveal: never let that widen the page */
+    overflow-x: clip;
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
 }
 .lp-pricing a {
@@ -36,7 +38,93 @@
         grid-template-columns: minmax(0, 1fr);
     }
 }
+/* background: fades in from white and back out, so the section has no hard edges */
+.lp-pricing .pc-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(50% 36% at 50% 38%, rgba(127, 200, 143, 0.12), rgba(127, 200, 143, 0) 70%),
+        linear-gradient(180deg, #ffffff 0%, #f7f9f8 14%, #f7f9f8 86%, #ffffff 100%);
+}
+
+/* plan and add-on cards: a soft glow follows the cursor (--mx / --my from spotlightMove) */
+.lp-pricing .pc-card,
+.lp-pricing .pc-addon {
+    position: relative;
+    transition: box-shadow 0.35s ease;
+}
+.lp-pricing .pc-card::after,
+.lp-pricing .pc-addon::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 0%), rgba(127, 200, 143, 0.14), rgba(127, 200, 143, 0) 65%);
+    transition: opacity 0.35s ease;
+}
+.lp-pricing .pc-card:hover::after,
+.lp-pricing .pc-addon:hover::after {
+    opacity: 1;
+}
+
+/* the featured plan: a light travels round its border */
+@property --pc-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+.lp-pricing .pc-featured::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 2px;
+    pointer-events: none;
+    background: conic-gradient(from var(--pc-angle), rgba(49, 122, 81, 0) 0deg, #317a51 50deg, #9bd8ab 80deg, rgba(49, 122, 81, 0) 130deg, rgba(49, 122, 81, 0) 360deg);
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: pcSpin 5s linear infinite;
+}
+@keyframes pcSpin {
+    to {
+        --pc-angle: 360deg;
+    }
+}
+
+/* the dark help card: a slow green aurora drifts behind its text */
+.lp-pricing .pc-aurora {
+    position: absolute;
+    inset: -40%;
+    pointer-events: none;
+    background:
+        radial-gradient(30% 40% at 30% 40%, rgba(63, 148, 99, 0.55), rgba(63, 148, 99, 0) 70%),
+        radial-gradient(25% 35% at 70% 60%, rgba(127, 200, 143, 0.35), rgba(127, 200, 143, 0) 70%);
+    filter: blur(20px);
+    animation: pcAurora 12s ease-in-out infinite alternate;
+}
+@keyframes pcAurora {
+    0% {
+        transform: translate(-8%, -4%) rotate(0deg);
+    }
+    100% {
+        transform: translate(10%, 6%) rotate(25deg);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
+    .lp-pricing .pc-featured::before,
+    .lp-pricing .pc-aurora {
+        animation: none;
+    }
     .lp-pricing .cl-btn {
         transition: none;
     }

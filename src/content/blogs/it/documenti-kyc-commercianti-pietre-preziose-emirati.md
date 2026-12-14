@@ -61,9 +61,9 @@ Quando arriva un aggiornamento, collega la nuova informazione al riesame origina
 
 Usa un fascicolo immaginario durante la formazione. Chiedi a tre colleghi di rispondere alla stessa domanda: «Il referente può impegnare la società?». L’addetto alla raccolta dovrebbe trovare la richiesta; il revisore dovrebbe poter consultare le evidenze autorizzate; il commerciale dovrebbe ricevere lo stato utile alla sua attività. Se il test mostra che l’addetto alla raccolta comunica approvazioni o che il commerciale deve aprire documenti identificativi per trovare la risposta, correggi i ruoli e il passaggio di consegne.
 
-La funzione [KYC Review & Status Tracking](/it/features/kyc-review) di Carat Logic è documentata per il riesame delle informazioni e degli allegati, le note, il monitoraggio degli stati e le richieste mirate. I [termini di Carat Logic](/it/terms), sezione 10, specificano che il servizio non verifica identità e non esegue screening contro liste di sanzioni. Non presentarlo come un sistema che assolve automaticamente doveri di conservazione, presenta segnalazioni o garantisce conformità. L’impresa decide quali trattamenti sono ammessi e chi deve effettuare ogni controllo.
+La funzione [KYC Review & Status Tracking](/it/features/kyc-review) di CaratLogic è documentata per il riesame delle informazioni e degli allegati, le note, il monitoraggio degli stati e le richieste mirate. I [termini di CaratLogic](/it/terms), sezione 10, specificano che il servizio non verifica identità e non esegue screening contro liste di sanzioni. Non presentarlo come un sistema che assolve automaticamente doveri di conservazione, presenta segnalazioni o garantisce conformità. L’impresa decide quali trattamenti sono ammessi e chi deve effettuare ogni controllo.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo), puoi mostrare una controparte sintetica KYC-078 e verificare come risalire alla richiesta pendente, chi può vedere lo stato e come annotare l’esito del riesame. Chiedi come assegnare le responsabilità nella configurazione effettiva, senza assumere che una funzione sia inclusa sulla base dell’esempio. Non caricare veri documenti identificativi. Usa numeri e denominazioni inventati anche nelle note destinate alla dimostrazione. La prova riesce se il team individua l’evidenza necessaria e il decisore senza poter confondere la presenza di un file con il via libera.
+In una [demo di CaratLogic](/it/contact-us?tab=demo), puoi mostrare una controparte sintetica KYC-078 e verificare come risalire alla richiesta pendente, chi può vedere lo stato e come annotare l’esito del riesame. Chiedi come assegnare le responsabilità nella configurazione effettiva, senza assumere che una funzione sia inclusa sulla base dell’esempio. Non caricare veri documenti identificativi. Usa numeri e denominazioni inventati anche nelle note destinate alla dimostrazione. La prova riesce se il team individua l’evidenza necessaria e il decisore senza poter confondere la presenza di un file con il via libera.
 
 ## Domande frequenti
 
@@ -99,9 +99,9 @@ Verifica la disciplina applicabile e la politica approvata per quella classe di 
 
 Verifica a quale soggetto si riferiscono evidenze e decisione precedenti. Registra il cambiamento e applica il passaggio di riesame previsto; un nome commerciale simile non rende interscambiabili due entità legali.
 
-### Carat Logic verifica direttamente le identità?
+### CaratLogic verifica direttamente le identità?
 
-No. I termini indicano che Carat Logic aiuta a raccogliere e riesaminare le informazioni e a seguire la pratica, ma non verifica identità né esegue screening contro liste di sanzioni.
+No. I termini indicano che CaratLogic aiuta a raccogliere e riesaminare le informazioni e a seguire la pratica, ma non verifica identità né esegue screening contro liste di sanzioni.
 
 ### Uno stato di riesame concluso consente automaticamente la vendita?
 

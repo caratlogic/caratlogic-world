@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software di fatturazione e transazioni | Carat Logic",
+        "title": "Software di fatturazione e transazioni | CaratLogic",
         "description": "Crei fatture, preventivi, fatture proforma, note di credito e di debito per diamanti e gemme, con totali calcolati e pagamenti sempre sotto controllo."
     },
     "doc": {
         "key": "invoicing",
         "title": "Software di fatturazione e transazioni per aziende di diamanti e gemme",
-        "intro": "Crei fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme. Carat Logic calcola i totali in tempo reale, collega ogni documento alla relativa fattura e mostra cosa è stato pagato e cosa resta da incassare.",
+        "intro": "Crei fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme. CaratLogic calcola i totali in tempo reale, collega ogni documento alla relativa fattura e mostra cosa è stato pagato e cosa resta da incassare.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Vendita parziale di un lotto",
                 "title": "Venda una parte di un lotto",
                 "paragraphs": [
-                    "Quando un acquirente prende solo una parte di un lotto, inserisca la porzione venduta e Carat Logic ne calcola il prezzo."
+                    "Quando un acquirente prende solo una parte di un lotto, inserisca la porzione venduta e CaratLogic ne calcola il prezzo."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Gestione spese",
                 "title": "Attribuisca le spese a pietre e lotti",
                 "paragraphs": [
-                    "Assegni le spese dirette alla pietra o al lotto di riferimento, inclusi certificazione, ritaglio o lucidatura e costi di spedizione. Carat Logic aggiunge questi costi al costo dell’articolo, aiutando il team a valutare l’investimento e a calcolare il margine lordo alla vendita."
+                    "Assegni le spese dirette alla pietra o al lotto di riferimento, inclusi certificazione, ritaglio o lucidatura e costi di spedizione. CaratLogic aggiunge questi costi al costo dell’articolo, aiutando il team a valutare l’investimento e a calcolare il margine lordo alla vendita."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "Cosa posso creare con la fatturazione di Carat Logic?",
+                "Cosa posso creare con la fatturazione di CaratLogic?",
                 "Può creare fatture, preventivi, fatture proforma, note di credito e note di debito per la vendita di diamanti e gemme, e scaricarli in PDF con il Suo marchio."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "Posso vendere una parte di un lotto?",
-                "Sì. Inserisca la porzione del lotto venduta e Carat Logic ne calcola il prezzo."
+                "Sì. Inserisca la porzione del lotto venduta e CaratLogic ne calcola il prezzo."
             ],
             [
                 "Come vengono gestiti resi e provvigioni dei broker?",

@@ -75,9 +75,9 @@ Se il fornitore usa il proprio codice per un lotto, conserva la corrispondenza c
 
 ## Valuta il supporto del gestionale con un esempio controllato
 
-La pagina [operazioni finanziarie di Carat Logic](/it/features/invoicing-transactions) descrive funzioni legate alle operazioni di acquisto, incluse attività su ordini, ricezione e costi. Non presupporre da questa descrizione che il sistema acquisisca tutte le fatture elettroniche in entrata, riconcili automaticamente ogni pietra o le registri su qualunque rete. Distinguere ciò che è documentato da ciò che è stato effettivamente dimostrato protegge il team da una scelta basata su un’associazione sbagliata.
+La pagina [operazioni finanziarie di CaratLogic](/it/features/invoicing-transactions) descrive funzioni legate alle operazioni di acquisto, incluse attività su ordini, ricezione e costi. Non presupporre da questa descrizione che il sistema acquisisca tutte le fatture elettroniche in entrata, riconcili automaticamente ogni pietra o le registri su qualunque rete. Distinguere ciò che è documentato da ciò che è stato effettivamente dimostrato protegge il team da una scelta basata su un’associazione sbagliata.
 
-Per una [demo di Carat Logic](/it/contact-us?tab=demo), porta l’ordine fittizio e la ricezione parziale di MATCH-087. Chiedi di ritrovare le righe pertinenti, distinguere peso ordinato e accettato e mostrare dove tenere traccia della differenza. Se la gestione del documento strutturato in ingresso rientra nel tuo progetto, chiedi una prova separata per il formato e il flusso previsti. Non caricare documenti o contatti reali in un ambiente condiviso.
+Per una [demo di CaratLogic](/it/contact-us?tab=demo), porta l’ordine fittizio e la ricezione parziale di MATCH-087. Chiedi di ritrovare le righe pertinenti, distinguere peso ordinato e accettato e mostrare dove tenere traccia della differenza. Se la gestione del documento strutturato in ingresso rientra nel tuo progetto, chiedi una prova separata per il formato e il flusso previsti. Non caricare documenti o contatti reali in un ambiente condiviso.
 
 ## Domande frequenti
 

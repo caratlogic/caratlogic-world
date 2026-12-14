@@ -65,9 +65,9 @@ Plan for availability and transition. If the review system is temporarily unavai
 
 Compare the work required to maintain mappings, train reviewers, manage user permissions, and investigate bad links in both options. A dedicated tool may be easier to govern if its role is already clear. An integrated model may reduce manual steps if status and customer records work together at the point of sale. Either proposal can fall short if it relies on hidden assumptions about access, renewal, or support for overlapping customer records. Ask the people who would use both roles to perform the trial.
 
-The published [Carat Logic inventory](/inventory) and [KYC](/kyc) pages describe inventory and onboarding workflows, including forms, document collection and review. [Carat Logic's terms](/terms) state that its KYC application does not verify identities or screen against sanctions lists. That distinction matters when the firm elects to use independent verification or screening services. Do not assume a specific integration, automated transfer, or decision gate exists unless it is confirmed in the proposed configuration.
+The published [CaratLogic inventory](/inventory) and [KYC](/kyc) pages describe inventory and onboarding workflows, including forms, document collection and review. [CaratLogic's terms](/terms) state that its KYC application does not verify identities or screen against sanctions lists. That distinction matters when the firm elects to use independent verification or screening services. Do not assume a specific integration, automated transfer, or decision gate exists unless it is confirmed in the proposed configuration.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring a fictional counterparty, one open case, a simple stock request, and a deliberate customer-ID mismatch. Ask each test user to show their actual view. Then compare permissions and handoff results across the designs. Document the action supported, known gaps, responsible owner and required retest. Choose the system design that can make the right decision traceable without unnecessarily sharing the case evidence.
+For a [CaratLogic demo](/contact-us?tab=demo), bring a fictional counterparty, one open case, a simple stock request, and a deliberate customer-ID mismatch. Ask each test user to show their actual view. Then compare permissions and handoff results across the designs. Document the action supported, known gaps, responsible owner and required retest. Choose the system design that can make the right decision traceable without unnecessarily sharing the case evidence.
 
 ## Frequently asked questions
 
@@ -97,7 +97,7 @@ Follow the approved pending or escalation process. Missing, stale or unavailable
 
 ### Does the KYC application verify identity or screen against sanctions lists?
 
-Carat Logic's published terms state that the application does not perform those actions. Verify how any external verification or screening would fit the firm's process.
+CaratLogic's published terms state that the application does not perform those actions. Verify how any external verification or screening would fit the firm's process.
 
 ### Can sales override a review decision?
 

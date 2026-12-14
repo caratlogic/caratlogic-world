@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Raccolta documenti KYC | Carat Logic",
+        "title": "Raccolta documenti KYC | CaratLogic",
         "description": "Richieda documenti aziendali durante l’onboarding KYC, veda cosa è stato inviato e solleciti informazioni mancanti o documenti in scadenza."
     },
     "title": "Raccolga i documenti KYC e ne segua l’iter",
-    "intro": "Richieda documenti aziendali nell’ambito dell’onboarding KYC, tenga traccia di quanto inviato e dia seguito quando le informazioni sono incomplete o i documenti stanno per scadere. Carat Logic KYC supporta le aziende di gioielleria, diamanti e gemme che lavorano con clienti, fornitori, broker e partner.",
+    "intro": "Richieda documenti aziendali nell’ambito dell’onboarding KYC, tenga traccia di quanto inviato e dia seguito quando le informazioni sono incomplete o i documenti stanno per scadere. CaratLogic KYC supporta le aziende di gioielleria, diamanti e gemme che lavorano con clienti, fornitori, broker e partner.",
     "sections": [
         {
             "toc": "Richiesta documenti",
@@ -24,7 +24,7 @@
         {
             "toc": "Solleciti e promemoria",
             "title": "Dia seguito a documenti incompleti o in scadenza",
-            "body": "Carat Logic KYC supporta promemoria per moduli incompleti e documenti in scadenza. Se mancano informazioni o un documento specifico, il team può richiedere i dati aggiuntivi necessari per proseguire la verifica."
+            "body": "CaratLogic KYC supporta promemoria per moduli incompleti e documenti in scadenza. Se mancano informazioni o un documento specifico, il team può richiedere i dati aggiuntivi necessari per proseguire la verifica."
         },
         {
             "toc": "Verifica prima dell’esito",
@@ -38,7 +38,7 @@
     ],
     "faq": [
         [
-            "Quali documenti possono caricare i contatti tramite Carat Logic KYC?",
+            "Quali documenti possono caricare i contatti tramite CaratLogic KYC?",
             "Può aggiungere ai moduli KYC campi per il caricamento di documenti. Ad esempio visure camerali, licenze commerciali e prove di residenza, a seconda del Suo processo."
         ],
         [
@@ -46,17 +46,17 @@
             "Sì. Può configurare i campi documento del modulo come obbligatori o facoltativi."
         ],
         [
-            "Carat Logic KYC può tenere traccia delle scadenze dei documenti?",
+            "CaratLogic KYC può tenere traccia delle scadenze dei documenti?",
             "Sì. È possibile registrare le date di scadenza dei documenti inviati, aiutando il team a capire quando potrebbe essere necessario un seguito."
         ],
         [
-            "Carat Logic KYC ricorda al team i moduli incompleti o i documenti in scadenza?",
-            "Carat Logic KYC supporta promemoria per moduli incompleti e documenti in scadenza."
+            "CaratLogic KYC ricorda al team i moduli incompleti o i documenti in scadenza?",
+            "CaratLogic KYC supporta promemoria per moduli incompleti e documenti in scadenza."
         ],
         [
             "Caricare un documento equivale a verificarlo automaticamente?",
             "No. Il caricamento raccoglie il documento per l’esame. Il Suo team lo esamina e decide se servono ulteriori informazioni o una sostituzione."
         ]
     ],
-    "ctaTitle": "Scopra come Carat Logic KYC supporta la raccolta e la verifica dei documenti"
+    "ctaTitle": "Scopra come CaratLogic KYC supporta la raccolta e la verifica dei documenti"
 }

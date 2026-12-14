@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "KYC-Dokumentenerfassung | Carat Logic",
+        "title": "KYC-Dokumentenerfassung | CaratLogic",
         "description": "Fordern Sie im KYC-Onboarding Geschäftsdokumente an, sehen Sie, was eingereicht wurde, und fassen Sie bei fehlenden oder bald ablaufenden Dokumenten nach."
     },
     "title": "KYC-Dokumente erfassen und nachverfolgen",
-    "intro": "Fordern Sie im KYC-Onboarding Geschäftsdokumente an, verfolgen Sie, was eingereicht wurde, und fassen Sie nach, wenn Angaben unvollständig sind oder Dokumente bald ablaufen. Carat Logic KYC unterstützt Schmuck-, Diamanten- und Edelsteinunternehmen in der Zusammenarbeit mit Kunden, Lieferanten, Maklern und Partnern.",
+    "intro": "Fordern Sie im KYC-Onboarding Geschäftsdokumente an, verfolgen Sie, was eingereicht wurde, und fassen Sie nach, wenn Angaben unvollständig sind oder Dokumente bald ablaufen. CaratLogic KYC unterstützt Schmuck-, Diamanten- und Edelsteinunternehmen in der Zusammenarbeit mit Kunden, Lieferanten, Maklern und Partnern.",
     "sections": [
         {
             "toc": "Dokumente anfordern",
@@ -24,7 +24,7 @@
         {
             "toc": "Nachfassen und Erinnerungen",
             "title": "Bei unvollständigen oder ablaufenden Dokumenten nachfassen",
-            "body": "Carat Logic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten. Fehlen Angaben oder ein bestimmtes Dokument, kann Ihr Team die zusätzlichen Angaben anfordern, die für die weitere Prüfung nötig sind."
+            "body": "CaratLogic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten. Fehlen Angaben oder ein bestimmtes Dokument, kann Ihr Team die zusätzlichen Angaben anfordern, die für die weitere Prüfung nötig sind."
         },
         {
             "toc": "Prüfung vor dem Ergebnis",
@@ -38,7 +38,7 @@
     ],
     "faq": [
         [
-            "Welche Dokumente können Kontakte über Carat Logic KYC hochladen?",
+            "Welche Dokumente können Kontakte über CaratLogic KYC hochladen?",
             "Sie können KYC-Formularen Upload-Felder für Dokumente hinzufügen. Je nach Prozess etwa Handelsregisterauszüge, Gewerbeerlaubnisse und Adressnachweise."
         ],
         [
@@ -46,17 +46,17 @@
             "Ja. Dokumentfelder lassen sich im Formular als Pflichtfeld oder optional konfigurieren."
         ],
         [
-            "Kann Carat Logic KYC Ablaufdaten von Dokumenten verfolgen?",
+            "Kann CaratLogic KYC Ablaufdaten von Dokumenten verfolgen?",
             "Ja. Für eingereichte Dokumente lassen sich Ablaufdaten erfassen, damit Ihr Team erkennt, wann nachgefasst werden muss."
         ],
         [
-            "Erinnert Carat Logic KYC Teams an unvollständige Formulare oder ablaufende Dokumente?",
-            "Carat Logic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten."
+            "Erinnert CaratLogic KYC Teams an unvollständige Formulare oder ablaufende Dokumente?",
+            "CaratLogic KYC unterstützt Erinnerungen bei unvollständigen Formularen und bald ablaufenden Dokumenten."
         ],
         [
             "Wird ein Dokument durch das Hochladen automatisch verifiziert?",
             "Nein. Der Upload stellt das Dokument zur Prüfung bereit. Ihr Team prüft es und entscheidet, ob weitere Informationen oder ein Ersatz nötig sind."
         ]
     ],
-    "ctaTitle": "Sehen Sie, wie Carat Logic KYC Dokumentenerfassung und Prüfung unterstützt"
+    "ctaTitle": "Sehen Sie, wie CaratLogic KYC Dokumentenerfassung und Prüfung unterstützt"
 }

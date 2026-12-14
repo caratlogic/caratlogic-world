@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Custom KYC Forms | Carat Logic",
+        "title": "Custom KYC Forms | CaratLogic",
         "description": "Build multi-page KYC forms with the questions and document requests your process needs, for customers, suppliers, brokers and partners."
     },
     "title": "Custom KYC Forms for Jewellery, Diamond and Gemstone Businesses",
-    "intro": "Create multi-page KYC forms with the questions and document requests your process needs. Carat Logic KYC helps B2B, B2C and manufacturing teams tailor onboarding for customers, suppliers, brokers and partners.",
+    "intro": "Create multi-page KYC forms with the questions and document requests your process needs. CaratLogic KYC helps B2B, B2C and manufacturing teams tailor onboarding for customers, suppliers, brokers and partners.",
     "sections": [
         {
             "toc": "Default and custom forms",
@@ -36,7 +36,7 @@
     ],
     "faq": [
         [
-            "What can I customize in a Carat Logic KYC form?",
+            "What can I customize in a CaratLogic KYC form?",
             "You can organize a form across multiple pages, choose from 15+ field types, and configure each field’s label, placeholder, description, required status, visibility and editability."
         ],
         [
@@ -56,5 +56,5 @@
             "No. The form collects information for your team to review. Your team makes and records the KYC decision."
         ]
     ],
-    "ctaTitle": "See how Carat Logic KYC can fit your onboarding process"
+    "ctaTitle": "See how CaratLogic KYC can fit your onboarding process"
 }

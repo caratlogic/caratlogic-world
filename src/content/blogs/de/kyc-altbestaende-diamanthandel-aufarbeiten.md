@@ -58,13 +58,13 @@ Ein Wochenbericht kann den Ausgangsbestand, neu erkannte Fälle, bestätigte Dub
 
 Sehen Sie sich zusätzlich an, wie lange Fälle je Zustand liegen. Eine lange Wartezeit nach Versand derselben Anfrage weist auf ein anderes Problem hin als eine lange Wartezeit nach Eingang eines Belegs. Im ersten Fall prüft das Team etwa die Klarheit der Anfrage, den richtigen Empfänger oder den vorgesehenen Kanal. Im zweiten Fall braucht die Akte womöglich einen anderen Prüftermin oder eine klare Zuständigkeit. Die Kennzahl zeigt, wo nachzusehen ist; sie erklärt den Grund nicht von selbst. Legen Sie deshalb zu jedem besonders lange offenen Fall einen nächsten Termin und eine konkret benannte Handlung fest.
 
-## Wobei Carat Logic helfen kann
+## Wobei CaratLogic helfen kann
 
 Mit [KYC Review & Status Tracking](/de/features/kyc-review) können Teams eingereichte Informationen und Unterlagen ansehen, Bearbeitungsstände verfolgen, Prüfungsergebnisse und Notizen festhalten und fehlende Angaben gezielt nachfordern. Das ist hilfreich, wenn beispielsweise die Verlängerung der Lizenz eingegangen ist, der zuständige Prüfer aber noch nicht beurteilt hat, auf welche juristische Person sie ausgestellt wurde. Der Arbeitsstand bleibt erkennbar, ohne einen Eingang mit einer Freigabe gleichzusetzen.
 
-Das ist keine automatische Sanierung eines Altbestands. Die veröffentlichten [Carat-Logic-Bedingungen](/de/terms) grenzen in Abschnitt 10 das Sammeln, Prüfen durch das Team und Nachverfolgen von der Identitätsverifizierung und der Prüfung gegen Sanktionslisten ab. Die Priorität, der zulässige Umgang mit einem anstehenden Geschäft und die Entscheidung selbst verbleiben beim zuständigen Team. Prüfen Sie vor einer Übernahme alter Akten, welche Angaben sich in Ihrer Einrichtung übertragen oder verknüpfen lassen und welche Nachweise zunächst kontrolliert zugeordnet werden müssen. Eine vorhandene Statusanzeige ist kein Beleg für automatisierte Massenbearbeitung oder Risikobewertung.
+Das ist keine automatische Sanierung eines Altbestands. Die veröffentlichten [CaratLogic-Bedingungen](/de/terms) grenzen in Abschnitt 10 das Sammeln, Prüfen durch das Team und Nachverfolgen von der Identitätsverifizierung und der Prüfung gegen Sanktionslisten ab. Die Priorität, der zulässige Umgang mit einem anstehenden Geschäft und die Entscheidung selbst verbleiben beim zuständigen Team. Prüfen Sie vor einer Übernahme alter Akten, welche Angaben sich in Ihrer Einrichtung übertragen oder verknüpfen lassen und welche Nachweise zunächst kontrolliert zugeordnet werden müssen. Eine vorhandene Statusanzeige ist kein Beleg für automatisierte Massenbearbeitung oder Risikobewertung.
 
-Bringen Sie die drei fiktiven Fälle zu einer [Carat-Logic-Demo](/de/contact-us?tab=demo) mit. Lassen Sie für jeden Fall zeigen, wo der aktuelle Stand sichtbar ist, wie eine gezielte Nachforderung formuliert wird und wo eine Entscheidung hinterlegt werden kann. Prüfen Sie danach außerhalb der Demo, welche Rollen, Fristen und Freigaben Ihr Unternehmen festlegen muss. Nutzen Sie dafür Beispieldaten statt echter Identitätsunterlagen. Als Mindestresultat sollte jede beteiligte Person denselben nächsten Schritt erkennen, ohne ihn aus einer alten E-Mail-Kette rekonstruieren zu müssen.
+Bringen Sie die drei fiktiven Fälle zu einer [CaratLogic-Demo](/de/contact-us?tab=demo) mit. Lassen Sie für jeden Fall zeigen, wo der aktuelle Stand sichtbar ist, wie eine gezielte Nachforderung formuliert wird und wo eine Entscheidung hinterlegt werden kann. Prüfen Sie danach außerhalb der Demo, welche Rollen, Fristen und Freigaben Ihr Unternehmen festlegen muss. Nutzen Sie dafür Beispieldaten statt echter Identitätsunterlagen. Als Mindestresultat sollte jede beteiligte Person denselben nächsten Schritt erkennen, ohne ihn aus einer alten E-Mail-Kette rekonstruieren zu müssen.
 
 ## Häufige Fragen
 
@@ -104,6 +104,6 @@ Wenn die für diesen Fall festgelegten Kriterien erfüllt sind und die zuständi
 
 Vergleichen Sie den offenen Bestand zum Stichtag mit dem Vorbestand und weisen Sie neue, geschlossene und bereinigte Fälle getrennt aus. Berichten Sie daneben, wie viele Fälle warten, geprüft oder eskaliert sind. Die Zahl der versandten Anfragen ist keine Abschlusskennzahl.
 
-### Bewertet Carat Logic Altakten automatisch nach Risiko?
+### Bewertet CaratLogic Altakten automatisch nach Risiko?
 
-Eine automatische Risikobewertung oder Bearbeitung des gesamten Altbestands ist auf der Funktionsseite nicht beschrieben. Carat Logic unterstützt Übersicht, Prüfung durch das Team, Dokumentation und gezielte Nachfragen. Die Priorisierung und Freigabe bestimmt das zuständige Team nach den für den Betrieb geltenden Regeln.
+Eine automatische Risikobewertung oder Bearbeitung des gesamten Altbestands ist auf der Funktionsseite nicht beschrieben. CaratLogic unterstützt Übersicht, Prüfung durch das Team, Dokumentation und gezielte Nachfragen. Die Priorisierung und Freigabe bestimmt das zuständige Team nach den für den Betrieb geltenden Regeln.

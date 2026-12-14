@@ -65,11 +65,11 @@ Segundo, registra por separado el dato examinado, el alcance de cada comprobaci�
 
 Por último, comprueba cómo se traduce esto en una actuación: si existe una operación pendiente, ¿quién debe conocer el estado, a quién se deriva y dónde se anota la decisión? No confíes en que un estado verde de una ficha responda automáticamente a esas preguntas. Vuelve al caso KYC-075 y pide a una persona que no lo haya trabajado que identifique qué se verificó, qué quedó pendiente y quién decide. Si no puede hacerlo sin preguntar a ventas, los estados y las referencias no bastan.
 
-## Qué aporta Carat Logic y qué sigue fuera de su alcance
+## Qué aporta CaratLogic y qué sigue fuera de su alcance
 
-La página de [revisión y seguimiento KYC de Carat Logic](/es/features/kyc-review) explica cómo el equipo puede revisar datos y archivos, registrar notas y decisiones, pedir información concreta y ver estados de una solicitud. Son funciones relacionadas con la gestión de la evidencia y el trabajo del revisor. La sección 10 de las [condiciones publicadas de Carat Logic](/es/terms) aclara un límite esencial: Carat Logic no verifica identidades ni realiza comprobaciones contra listas de sanciones. Tampoco sustituye el asesoramiento de cumplimiento ni convierte por sí solo el proceso en conforme.
+La página de [revisión y seguimiento KYC de CaratLogic](/es/features/kyc-review) explica cómo el equipo puede revisar datos y archivos, registrar notas y decisiones, pedir información concreta y ver estados de una solicitud. Son funciones relacionadas con la gestión de la evidencia y el trabajo del revisor. La sección 10 de las [condiciones publicadas de CaratLogic](/es/terms) aclara un límite esencial: CaratLogic no verifica identidades ni realiza comprobaciones contra listas de sanciones. Tampoco sustituye el asesoramiento de cumplimiento ni convierte por sí solo el proceso en conforme.
 
-En una [demo de Carat Logic](/es/contact-us?tab=demo), plantea el ejemplo sin datos personales ni empresas reales. Pide ver cómo queda constancia de que los documentos del alta se revisaron y cómo se distinguiría un pendiente que vuestro equipo gestiona por separado. Determina dónde registraréis el resultado de la revisión externa, qué referencias se admiten en vuestro entorno y quién puede consultarlas. No deduzcas de la existencia de notas que una consulta externa se realiza, sincroniza o actualiza automáticamente.
+En una [demo de CaratLogic](/es/contact-us?tab=demo), plantea el ejemplo sin datos personales ni empresas reales. Pide ver cómo queda constancia de que los documentos del alta se revisaron y cómo se distinguiría un pendiente que vuestro equipo gestiona por separado. Determina dónde registraréis el resultado de la revisión externa, qué referencias se admiten en vuestro entorno y quién puede consultarlas. No deduzcas de la existencia de notas que una consulta externa se realiza, sincroniza o actualiza automáticamente.
 
 ## Preguntas frecuentes
 
@@ -109,6 +109,6 @@ No necesariamente. Una lista financiera no recoge por sí sola todas las medidas
 
 No existe una regla universal de arquitectura. Lo fundamental es que las evidencias, responsabilidades y resultados se puedan distinguir y consultar con los permisos apropiados. Verifica qué herramientas cubren cada comprobación.
 
-### ¿Carat Logic verifica identidades o comprueba listas de sanciones?
+### ¿CaratLogic verifica identidades o comprueba listas de sanciones?
 
-No. Sus condiciones distinguen la recogida, revisión y seguimiento de documentos de la verificación de identidades y la comprobación contra listas de sanciones, que Carat Logic no realiza.
+No. Sus condiciones distinguen la recogida, revisión y seguimiento de documentos de la verificación de identidades y la comprobación contra listas de sanciones, que CaratLogic no realiza.

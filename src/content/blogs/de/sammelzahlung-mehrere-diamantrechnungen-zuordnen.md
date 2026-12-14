@@ -85,9 +85,9 @@ Die Reihenfolge allein beweist noch keine korrekte Zuordnung. Öffnen Sie für d
 
 In der täglichen Übergabe braucht es dafür keine lange Beschreibung. Eine kurze Notiz kann sagen, dass PAY-038 einmal gegen den Bankposten abgestimmt und vollständig gemäß der schriftlichen Mitteilung verteilt wurde, während INV-383 noch 500 EUR offen ausweist. Kann ein Kollege diese Aussage aus den verknüpften Unterlagen selbst herleiten, ist der Vorgang verständlich dokumentiert. Bleibt dagegen ein Betrag ungeklärt, sollte die Notiz auch die fehlende Information und die zuständige Person nennen. So muss am nächsten Arbeitstag niemand erneut bei null beginnen.
 
-## Den Ablauf mit Carat Logic prüfen
+## Den Ablauf mit CaratLogic prüfen
 
-[Carat Logic Financial Operations](/de/features/invoicing-transactions) beschreibt die Erfassung von Kundenzahlungen und die Verteilung eines Zahlungseingangs auf mehrere offene Rechnungsbeträge. In einer [Carat Logic Demo](/de/contact-us?tab=demo) können Sie PAY-038 mit drei fiktiven Rechnungen testen. Bitten Sie darum, die drei Zuordnungen, den offenen Betrag auf der dritten Rechnung und die Verbindung zum einmaligen Zahlungseingang zu zeigen. Prüfen Sie außerdem, welcher Abgleich und welche Kontrolle auf wiederholte Eingaben in Ihrer Konfiguration tatsächlich vorgesehen sind. Die öffentliche Produktbeschreibung bestätigt keine automatische Bankzuordnung oder bestimmte Bankintegration.
+[CaratLogic Financial Operations](/de/features/invoicing-transactions) beschreibt die Erfassung von Kundenzahlungen und die Verteilung eines Zahlungseingangs auf mehrere offene Rechnungsbeträge. In einer [CaratLogic Demo](/de/contact-us?tab=demo) können Sie PAY-038 mit drei fiktiven Rechnungen testen. Bitten Sie darum, die drei Zuordnungen, den offenen Betrag auf der dritten Rechnung und die Verbindung zum einmaligen Zahlungseingang zu zeigen. Prüfen Sie außerdem, welcher Abgleich und welche Kontrolle auf wiederholte Eingaben in Ihrer Konfiguration tatsächlich vorgesehen sind. Die öffentliche Produktbeschreibung bestätigt keine automatische Bankzuordnung oder bestimmte Bankintegration.
 
 ## Häufige Fragen
 

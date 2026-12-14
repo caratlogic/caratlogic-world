@@ -66,13 +66,13 @@ Para cada grupo de datos, determina por qué se recoge, cuál es la base jurídi
 
 Para el seguimiento, identifica cambios que merecen revisión: una nueva persona facultada, datos societarios que ya no coinciden con la documentación, una modalidad de negocio diferente o nueva información que altera el riesgo. No se trata de pedir a todos los clientes todos los documentos en cada venta, sino de comprobar si la evidencia anterior responde aún a la pregunta de hoy. Define qué cambios reabren una revisión, quién los evalúa y dónde queda constancia, sin sustituir las obligaciones vigentes.
 
-## Qué probar en una demostración de Carat Logic
+## Qué probar en una demostración de CaratLogic
 
-[Carat Logic documenta formularios KYC configurables](/es/features/kyc-forms) con campos que pueden marcarse como obligatorios, visibles o editables. Su descripción del [alta de contactos](/es/features/kyc-onboarding) incluye la búsqueda y clasificación de contactos, la asignación de una versión publicada del formulario y la revisión posterior al envío y recepción. Un formulario enviado o completado no equivale a una aprobación.
+[CaratLogic documenta formularios KYC configurables](/es/features/kyc-forms) con campos que pueden marcarse como obligatorios, visibles o editables. Su descripción del [alta de contactos](/es/features/kyc-onboarding) incluye la búsqueda y clasificación de contactos, la asignación de una versión publicada del formulario y la revisión posterior al envío y recepción. Un formulario enviado o completado no equivale a una aprobación.
 
 Para evaluar si encaja en tu joyería, lleva los tres casos de Maya con datos ficticios. En la compra ordinaria, prueba que el personal puede distinguir la gestión del pedido de una solicitud de documentación. En el alta de River Bench Ltd., comprueba que el formulario profesional se asigna a la contraparte correcta y que la decisión puede delimitarse. Para la compra particular revisada, comprueba qué campos se pueden omitir y si el equipo puede explicar cuál fue el resultado de la revisión sin confundirlo con el alta comercial. Si necesitas una integración con la web, un bloqueo automático de expedición o verificaciones externas, plantéalos como pruebas independientes. No deduzcas que existen por el mero hecho de disponer de un formulario.
 
-La mejor demostración no es el formulario más largo, sino aquella en la que dos empleados llegan a la misma decisión con los mismos datos, sin pedir información que no necesitan. Puedes [solicitar una demostración de Carat Logic](/es/contact-us?tab=demo) y usar los tres expedientes como prueba de aceptación.
+La mejor demostración no es el formulario más largo, sino aquella en la que dos empleados llegan a la misma decisión con los mismos datos, sin pedir información que no necesitan. Puedes [solicitar una demostración de CaratLogic](/es/contact-us?tab=demo) y usar los tres expedientes como prueba de aceptación.
 
 ## Preguntas frecuentes
 
@@ -112,6 +112,6 @@ Cuando dejen de ser fiables o pertinentes las comprobaciones anteriores o cuando
 
 No, si para su tarea basta con el estado del expediente y la instrucción de entrega. Define los accesos por función y limita la visibilidad de la evidencia a las personas autorizadas que la necesiten.
 
-### ¿El envío de un formulario en Carat Logic aprueba automáticamente al cliente?
+### ¿El envío de un formulario en CaratLogic aprueba automáticamente al cliente?
 
 No. La documentación pública distingue entre asignar el formulario, recibir la información y revisarla. El equipo evalúa lo recibido antes de registrar el resultado; cualquier automatización adicional debe comprobarse por separado.

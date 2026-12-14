@@ -1,0 +1,374 @@
+/*
+ * "Build your plan" (PricingBuilder.tsx): one slim bar of add-on pills above the pricing packages.
+ * Dark green like the nav pill so it reads as the control strip over the white package cards.
+ */
+.pb {
+    --pb-mint: #8fe0a5;
+    --pb-line: rgba(255, 255, 255, 0.07);
+    position: relative;
+    display: grid;
+    /* label, then KYC, inventory module, user and API key (never narrower than their content), then the total */
+    grid-template-columns: auto repeat(4, minmax(max-content, 1fr)) auto;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    padding: 7px;
+    border-radius: 20px;
+    background:
+        radial-gradient(120% 140% at 100% 0%, rgba(143, 224, 165, 0.1), transparent 46%),
+        linear-gradient(180deg, #17271f 0%, #101c16 100%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.06),
+        0 2px 4px rgba(16, 40, 28, 0.08),
+        0 18px 40px rgba(16, 40, 28, 0.18);
+    color: #ffffff;
+    box-sizing: border-box;
+    isolation: isolate;
+}
+.pb-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 10px 0 12px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+}
+.pb-label svg {
+    color: var(--pb-mint);
+}
+
+/* a pill: icon, name and price on the left, its control on the right */
+.pb-opt {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+    height: 54px;
+    padding: 0 9px;
+    border-radius: 14px;
+    border: 1px solid var(--pb-line);
+    background: rgba(255, 255, 255, 0.04);
+    font: inherit;
+    text-align: left;
+    color: inherit;
+    box-sizing: border-box;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+button.pb-opt {
+    cursor: pointer;
+}
+.pb-opt:hover {
+    background-color: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+.pb-on,
+.pb-on:hover {
+    background: linear-gradient(180deg, rgba(143, 224, 165, 0.16), rgba(143, 224, 165, 0.07));
+    border-color: rgba(143, 224, 165, 0.42);
+    box-shadow: 0 0 0 3px rgba(143, 224, 165, 0.06);
+}
+
+.pb-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+/* the icon tile turns solid mint once the add-on is picked */
+.pb-ic {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: rgba(143, 224, 165, 0.1);
+    box-shadow: inset 0 0 0 1px rgba(143, 224, 165, 0.16);
+    color: var(--pb-mint);
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pb-on .pb-ic {
+    background: var(--pb-mint);
+    color: #103020;
+    box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.4),
+        0 4px 14px rgba(143, 224, 165, 0.3);
+    transform: scale(1.04);
+}
+.pb-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+.pb-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.94);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pb-price {
+    font-size: 12.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--pb-mint);
+    white-space: nowrap;
+}
+.pb-price small {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.45);
+}
+/* the bar's total already says "/ month"; only the roomier phone layout repeats it per option */
+.pb:not(.pb-compact) .pb-price small {
+    display: none;
+}
+
+/* stepper: − n + */
+.pb-step {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    padding: 2px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.28);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.pb-step-btn {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.88);
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease,
+        transform 0.15s ease;
+}
+.pb-step-btn:hover:not(:disabled) {
+    background: rgba(143, 224, 165, 0.18);
+    color: var(--pb-mint);
+}
+.pb-step-btn:active:not(:disabled) {
+    transform: scale(0.88);
+}
+.pb-step-btn:disabled {
+    color: rgba(255, 255, 255, 0.22);
+    cursor: default;
+}
+/* a one-digit window the numbers roll through */
+.pb-step-n {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 22px;
+    overflow: hidden;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+.pb-step-n > span {
+    display: block;
+    grid-area: 1 / 1;
+}
+
+/* the KYC pill's switch (the pill itself is the button) */
+.pb-switch {
+    flex: none;
+    display: flex;
+    align-items: center;
+    width: 40px;
+    height: 24px;
+    margin-right: 2px;
+    padding: 3px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+    transition: background-color 0.2s ease;
+}
+.pb-switch-on {
+    justify-content: flex-end;
+    background: linear-gradient(180deg, #4cc07a, #2f8a55);
+}
+.pb-knob {
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* running total and reset */
+.pb-sum {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 3px 0 12px;
+}
+.pb-total {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 62px;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+.pb-total-n {
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.4);
+    transition: color 0.2s ease;
+}
+.pb-total small {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.45);
+}
+.pb-total-on .pb-total-n {
+    color: var(--pb-mint);
+}
+.pb-reset {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.88);
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        opacity 0.15s ease,
+        transform 0.3s ease;
+}
+.pb-reset:hover:not(:disabled) {
+    background: rgba(143, 224, 165, 0.18);
+    color: var(--pb-mint);
+    transform: rotate(-60deg);
+}
+.pb-reset:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.pb-opt:focus-visible,
+.pb-step-btn:focus-visible,
+.pb-reset:focus-visible {
+    outline: 2px solid var(--pb-mint);
+    outline-offset: 2px;
+}
+
+/* the line under a plan's price */
+.pb-break {
+    display: block;
+    min-height: 18px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #245c3e;
+    opacity: 0;
+    transform: translateY(-3px);
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+.pb-break-on {
+    opacity: 1;
+    transform: none;
+}
+
+/* narrower desktops drop the label, then the icon tiles; tablets go two by two with the total on its own row */
+@media (max-width: 1180px) {
+    .pb {
+        grid-template-columns: repeat(4, minmax(max-content, 1fr)) auto;
+    }
+    .pb-label {
+        display: none;
+    }
+}
+@media (max-width: 960px) {
+    .pb-ic {
+        display: none;
+    }
+    .pb-opt {
+        padding-left: 14px;
+    }
+}
+@media (max-width: 860px) {
+    .pb {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .pb-ic {
+        display: grid;
+    }
+    .pb-opt {
+        padding-left: 9px;
+    }
+    .pb-sum {
+        grid-column: 1 / -1;
+        justify-content: flex-end;
+        padding: 2px 4px;
+    }
+}
+
+/* phones (PricingMobile): label on top, one pill per row, total under them */
+.pb-compact {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 7px;
+}
+.pb-compact .pb-opt {
+    height: 52px;
+    padding: 0 8px 0 9px;
+}
+.pb-compact .pb-ic {
+    display: grid;
+    width: 32px;
+    height: 32px;
+}
+.pb-compact .pb-label {
+    display: inline-flex;
+    grid-column: 1 / -1;
+    padding: 8px 8px 4px;
+}
+.pb-compact .pb-sum {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    padding: 6px 4px 2px 10px;
+}
+.pb-compact .pb-total {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pb-break,
+    .pb-reset,
+    .pb-ic,
+    .pb-step-btn {
+        transition: none;
+    }
+}

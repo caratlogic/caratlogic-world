@@ -12,7 +12,7 @@ export type BlogPost = { t: string; e: string; d: string; r: number; img: string
 /** Posts shown before "Show more" (and added per click). */
 export const PAGE_SIZE = 12;
 
-/** Shared cover for every card: Carat Logic logo + "Blog" on the site's pale green (no text to translate). */
+/** Shared cover for every card: CaratLogic logo + "Blog" on the site's pale green (no text to translate). */
 const COVER = "/blog-cover.webp";
 
 export function toCards(posts: BlogMeta[]): BlogPost[] {

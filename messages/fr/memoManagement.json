@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Gestion des mémos pour diamantaires | Carat Logic",
+        "title": "Gestion des mémos pour diamantaires | CaratLogic",
         "description": "Suivez les pierres en mémo sortant, en mémo entrant ou en réservation pour un client, dès qu’elles bougent jusqu’à leur retour ou leur vente."
     },
     "doc": {
         "key": "memo",
         "title": "Gestion des mémos",
-        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. Carat Logic suit les pierres confiées en consignation à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, dès qu’elles partent jusqu’à leur retour ou leur vente.",
+        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. CaratLogic suit les pierres confiées en consignation à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, dès qu’elles partent jusqu’à leur retour ou leur vente.",
         "video": "memo",
         "sections": [
             {
@@ -66,7 +66,7 @@
                 "toc": "Numérotation et exports",
                 "title": "Numéros de mémo et exports à votre format",
                 "paragraphs": [
-                    "Définissez votre propre format de numérotation des mémos, avec des variables pour l’année, le mois et le numéro séquentiel. Lorsque vous exportez un mémo vers Excel, le fichier ne contient que les colonnes choisies : les informations internes, comme les prix de revient, restent dans Carat Logic."
+                    "Définissez votre propre format de numérotation des mémos, avec des variables pour l’année, le mois et le numéro séquentiel. Lorsque vous exportez un mémo vers Excel, le fichier ne contient que les colonnes choisies : les informations internes, comme les prix de revient, restent dans CaratLogic."
                 ]
             }
         ],
@@ -77,7 +77,7 @@
         },
         "faq": [
             [
-                "Qu’est-ce que la gestion des mémos dans Carat Logic ?",
+                "Qu’est-ce que la gestion des mémos dans CaratLogic ?",
                 "Elle suit les pierres qui circulent sans être vendues : Mémo sortant pour les pierres confiées en consignation à vos clients, Mémo entrant pour celles reçues en mémo de vos fournisseurs, et Réservation pour les pierres mises de côté pour un client."
             ],
             [

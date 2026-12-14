@@ -62,7 +62,7 @@ Start with a deliberately small test. Use one pair, one flexible set, and one pa
 
 Include a realistic conflict in the test. Ask one authorized staff member to prepare a pair offer while another begins a separate offer for a member. Confirm which view wins and how the other person learns about the change. If a process depends on review before sending rather than an automatic block, document the review explicitly. Test active holds, partial withdrawals, and what happens if the group is retired after one of its items has been listed in another channel.
 
-[Carat Logic’s Gem Inventory](/features/gem-inventory) documents single stones, parcels, pairs, sets, parcel split and merge, and matched layouts with reserved members. These capabilities provide examples of where to organize records. Verify how your configuration deals with overlapping offers, identifier history, exports, and hold release. For a [Carat Logic demo](/contact-us?tab=demo), bring a typical receiving record and your most difficult nested or split stock example. Ask to see each available unit before and after regrouping, not only a screenshot of the group record.
+[CaratLogic’s Gem Inventory](/features/gem-inventory) documents single stones, parcels, pairs, sets, parcel split and merge, and matched layouts with reserved members. These capabilities provide examples of where to organize records. Verify how your configuration deals with overlapping offers, identifier history, exports, and hold release. For a [CaratLogic demo](/contact-us?tab=demo), bring a typical receiving record and your most difficult nested or split stock example. Ask to see each available unit before and after regrouping, not only a screenshot of the group record.
 
 ## Make clear what a record controls at the counter
 

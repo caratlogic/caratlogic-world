@@ -4,7 +4,7 @@
         "description": "Cloudgebaseerde diamant-ERP voor groothandels, juweliersateliers en edelsteenhandelaars. Beheer voorraad, memo's, verkoop en KYC in één platform."
     },
     "brand": {
-        "home": "Carat Logic startpagina"
+        "home": "CaratLogic startpagina"
     },
     "cta": {
         "getStarted": "Aan de slag",
@@ -26,8 +26,8 @@
         "contact": "Contact"
     },
     "links": {
-        "inventory": "Carat Logic Inventory",
-        "kyc": "Carat Logic KYC",
+        "inventory": "CaratLogic Inventory",
+        "kyc": "CaratLogic KYC",
         "pricing": "Prijzen",
         "demo": "Plan een demo",
         "contact": "Contact",
@@ -85,7 +85,7 @@
             "kycKicker": "KYC-functies",
             "exploreAll": "Alle functies ontdekken",
             "viewAllIntegrations": "Alle integraties bekijken",
-            "banner": "Elk pakket bevat alle platformfuncties. Voeg KYC toe aan elk pakket voor €50 per maand.",
+            "banner": "Elk pakket bevat alle platformfuncties. Voeg KYC toe aan elk pakket voor €79 per maand.",
             "compare": "Pakketten vergelijken →"
         },
         "resources": {
@@ -97,9 +97,9 @@
             "viewAllArticles": "Alle artikelen bekijken",
             "minRead": "{minutes} min lezen",
             "featured": "Uitgelicht",
-            "featuredAlt": "Carat Logic-dashboard met bedrijfsoverzicht",
+            "featuredAlt": "CaratLogic-dashboard met bedrijfsoverzicht",
             "featuredBadge": "Inventory · KYC",
-            "featuredTitle": "Ontdek hoe Carat Logic bij uw bedrijf past",
+            "featuredTitle": "Ontdek hoe CaratLogic bij uw bedrijf past",
             "featuredText": "Een korte productrondleiding langs voorraad, memo's, betalingen en KYC.",
             "watch": "Rondleiding bekijken"
         },
@@ -129,7 +129,8 @@
         "replyTime": "We antwoorden meestal binnen één werkdag.",
         "emailUs": "Mail ons",
         "callUs": "Bel ons",
-        "copyright": "© 2026 Carat Logic",
+        "copyright": "© 2026 CaratLogic",
+        "backToTop": "Terug naar boven",
         "cols": {
             "products": "Producten",
             "inventoryFeatures": "Voorraadfuncties",
@@ -140,12 +141,12 @@
     },
     "notFound": {
         "meta": {
-            "title": "Pagina niet gevonden | Carat Logic"
+            "title": "Pagina niet gevonden | CaratLogic"
         },
         "pill": "Fout 404",
         "title": "Deze pagina zit niet in onze voorraad.",
         "titleMuted": "We helpen u graag weer op weg.",
-        "lead": "De pagina die u zoekt is mogelijk verplaatst, of de link is verouderd. Ga terug naar de startpagina of ontdek hieronder de rest van Carat Logic.",
+        "lead": "De pagina die u zoekt is mogelijk verplaatst, of de link is verouderd. Ga terug naar de startpagina of ontdek hieronder de rest van CaratLogic.",
         "home": "Terug naar start",
         "contact": "Contact opnemen",
         "popular": "Populaire pagina's"
@@ -158,7 +159,7 @@
         "invoicing": "Video-rondleiding facturatie",
         "transactions": "Video-rondleiding offertes, pro-formafacturen, creditnota's en debetnota's",
         "customisations": "Video-rondleiding instellingen en aanpassingen",
-        "kyc": "Video-rondleiding Carat Logic KYC"
+        "kyc": "Video-rondleiding CaratLogic KYC"
     },
     "video": {
         "mute": "Video dempen",
@@ -167,7 +168,7 @@
     "integrations": {
         "rapnet": {
             "category": "Diamantmarktplaats",
-            "desc": "Stuur voorraad naar Rapaport Trade / RapNet en haal updates van de marktplaats terug in Carat Logic."
+            "desc": "Stuur voorraad naar Rapaport Trade / RapNet en haal updates van de marktplaats terug in CaratLogic."
         },
         "vdb": {
             "category": "Diamantmarktplaats",
@@ -175,15 +176,15 @@
         },
         "nivoda": {
             "category": "Diamantmarktplaats",
-            "desc": "Plaats voorraad op Nivoda en ontvang updates automatisch terug in uw Carat Logic-voorraad."
+            "desc": "Plaats voorraad op Nivoda en ontvang updates automatisch terug in uw CaratLogic-voorraad."
         },
         "idex": {
             "category": "Diamantmarktplaats",
-            "desc": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in Carat Logic."
+            "desc": "Stuur voorraad naar IDEX en ontvang handelsupdates terug in CaratLogic."
         },
         "peppol": {
             "category": "E-facturatie · Europa",
-            "desc": "Verstuur e-facturen naar Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in Carat Logic."
+            "desc": "Verstuur e-facturen naar Europese handelspartners en ontvang hun inkomende e-facturen rechtstreeks in CaratLogic."
         },
         "ksef": {
             "category": "E-facturatie · Polen",
@@ -200,13 +201,13 @@
         "faqTitle": "Veelgestelde vragen"
     },
     "screens": {
-        "diamondInventory": "Scherm Diamantvoorraad van Carat Logic met diamanten, afbeelding, vorm, beschikbare karaat en status op voorraad of in memo uit",
-        "gemInventory": "Scherm Edelsteenvoorraad van Carat Logic met edelstenen, vorm, afbeelding, edelsteensoort en kostprijs per karaat",
-        "layoutDetails": "Scherm Layoutdetails van Carat Logic met een oorbellenlayout met saffieren en diamanten, de specificaties en de waarde",
-        "inventoryTally": "Scherm Voorraadtelling van Carat Logic met een barcodescanveld, de voortgang van de telling en een lijst van openstaande stenen per stock-ID, voorraadtype en vorm",
-        "kycDashboard": "KYC-dashboard van Carat Logic met het aantal contacten per status en een lijst van zakelijke contacten met hun contacttype",
-        "kycForms": "Scherm Formulierbeheer van Carat Logic met KYC-formulieren, hun laatste versie, versiegeschiedenis, maker en laatste wijziging",
-        "kycActivityLog": "KYC-activiteitenlogboek van Carat Logic met een tijdlijn van gebeurtenissen voor een zakelijk contact: uitnodiging verstuurd, OTP aangevraagd en geverifieerd, KYC-formulier ingediend",
-        "kycReview": "Scherm KYC beoordelen van Carat Logic met een ingediend KYC-formulier van een klant per sectie, een geüpload identiteitsdocument en beoordelingsacties"
+        "diamondInventory": "Scherm Diamantvoorraad van CaratLogic met diamanten, afbeelding, vorm, beschikbare karaat en status op voorraad of in memo uit",
+        "gemInventory": "Scherm Edelsteenvoorraad van CaratLogic met edelstenen, vorm, afbeelding, edelsteensoort en kostprijs per karaat",
+        "layoutDetails": "Scherm Layoutdetails van CaratLogic met een oorbellenlayout met saffieren en diamanten, de specificaties en de waarde",
+        "inventoryTally": "Scherm Voorraadtelling van CaratLogic met een barcodescanveld, de voortgang van de telling en een lijst van openstaande stenen per stock-ID, voorraadtype en vorm",
+        "kycDashboard": "KYC-dashboard van CaratLogic met het aantal contacten per status en een lijst van zakelijke contacten met hun contacttype",
+        "kycForms": "Scherm Formulierbeheer van CaratLogic met KYC-formulieren, hun laatste versie, versiegeschiedenis, maker en laatste wijziging",
+        "kycActivityLog": "KYC-activiteitenlogboek van CaratLogic met een tijdlijn van gebeurtenissen voor een zakelijk contact: uitnodiging verstuurd, OTP aangevraagd en geverifieerd, KYC-formulier ingediend",
+        "kycReview": "Scherm KYC beoordelen van CaratLogic met een ingediend KYC-formulier van een klant per sectie, een geüpload identiteitsdocument en beoordelingsacties"
     }
 }

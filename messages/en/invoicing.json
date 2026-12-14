@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Invoicing and Transaction Software | Carat Logic",
+        "title": "Invoicing and Transaction Software | CaratLogic",
         "description": "Create invoices, quotations, proformas, credit and debit notes for diamond and gemstone sales, with totals calculated and payments tracked."
     },
     "doc": {
         "key": "invoicing",
         "title": "Invoicing and Transaction Software for Diamond and Gem Businesses",
-        "intro": "Create invoices, quotations, proforma invoices, credit notes and debit notes for diamond and gemstone sales. Carat Logic calculates totals as you go, keeps every document linked to its invoice, and shows what has been paid and what is still due.",
+        "intro": "Create invoices, quotations, proforma invoices, credit notes and debit notes for diamond and gemstone sales. CaratLogic calculates totals as you go, keeps every document linked to its invoice, and shows what has been paid and what is still due.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Sell part of a parcel",
                 "title": "Sell part of a parcel",
                 "paragraphs": [
-                    "When a buyer takes only part of a parcel, enter the portion being sold and Carat Logic calculates the price for you."
+                    "When a buyer takes only part of a parcel, enter the portion being sold and CaratLogic calculates the price for you."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Expense management",
                 "title": "Allocate expenses to stones and parcels",
                 "paragraphs": [
-                    "Assign direct expenses to the relevant stone or parcel, including certification, recutting or polishing, and shipping costs. Carat Logic adds these costs to the item’s cost basis, helping the team review its investment and calculate gross profit when the item is sold."
+                    "Assign direct expenses to the relevant stone or parcel, including certification, recutting or polishing, and shipping costs. CaratLogic adds these costs to the item’s cost basis, helping the team review its investment and calculate gross profit when the item is sold."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "What can I create with Carat Logic invoicing?",
+                "What can I create with CaratLogic invoicing?",
                 "You can create invoices, quotations, proforma invoices, credit notes and debit notes for diamond and gemstone sales, and download each one as a branded PDF."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "Can I sell part of a parcel?",
-                "Yes. Enter the portion of the parcel being sold and Carat Logic calculates the price."
+                "Yes. Enter the portion of the parcel being sold and CaratLogic calculates the price."
             ],
             [
                 "How are returns and broker commissions handled?",

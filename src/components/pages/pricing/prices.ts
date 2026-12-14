@@ -6,4 +6,4 @@
 /** Monthly price per package, in the order of `pricing.plans` / `pricing.compare.plans`. */
 export const PLAN_PRICES = ["€150", "€200", "€250"];
 /** Add-on prices, in the order of `pricing.addons.items`. */
-export const ADDON_PRICES = ["+€50", "+€25", "+€25", "+€50"];
+export const ADDON_PRICES = ["+€50", "+€25", "+€25", "+€79"];

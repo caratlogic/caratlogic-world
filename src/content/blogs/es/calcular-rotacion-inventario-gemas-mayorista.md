@@ -66,7 +66,7 @@ No confundas este indicador con un informe de antigüedad. Este último parte de
 
 Repasa cada mes los orígenes de datos antes de discutir un objetivo. Finanzas verifica el numerador y los ajustes; inventario comprueba propiedad, estado y los saldos de cada fecha; la persona que prepara el informe guarda fórmula, población y exclusiones. Al circular el resultado, acompáñalo de la media utilizada, el coste de las ventas y la duración del periodo. Esa base permite distinguir un cambio en el negocio de un cambio en la medición.
 
-El [Inventario de Gemas de Carat Logic](/es/features/gem-inventory) describe el registro de coste, el manejo de piedras y lotes, el reparto del coste cuando se dividen lotes y la selección de columnas para exportar listas. En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva TR-042 y comprueba con qué datos se pueden preparar cortes consistentes y cómo obtener el coste de las ventas que necesita tu equipo. Confirma si el indicador se calcula en tu configuración o si se prepara en un informe externo. Que existan datos de coste y stock no demuestra que haya una ratio nativa.
+El [Inventario de Gemas de CaratLogic](/es/features/gem-inventory) describe el registro de coste, el manejo de piedras y lotes, el reparto del coste cuando se dividen lotes y la selección de columnas para exportar listas. En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva TR-042 y comprueba con qué datos se pueden preparar cortes consistentes y cómo obtener el coste de las ventas que necesita tu equipo. Confirma si el indicador se calcula en tu configuración o si se prepara en un informe externo. Que existan datos de coste y stock no demuestra que haya una ratio nativa.
 
 ## Preguntas frecuentes
 

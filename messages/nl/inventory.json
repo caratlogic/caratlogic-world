@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Voorraadsoftware voor diamanten en edelstenen | Carat Logic",
+        "title": "Voorraadsoftware voor diamanten en edelstenen | CaratLogic",
         "description": "Voorraadsoftware voor diamanthandelaars en groothandels: volg voorraad, memo's, layouts, facturen en uw aanbod op marktplaatsen op één plek."
     },
     "hero": {
@@ -53,7 +53,7 @@
         "backToStock": "Terug in voorraad"
     },
     "overview": {
-        "kicker": "Carat Logic Inventory",
+        "kicker": "CaratLogic Inventory",
         "title": "Meer grip op elke steen, verkoop en betaling",
         "lead": "Beheer uw voorraad diamanten en edelstenen, volg memo's op en volg verkopen tot en met facturen en betalingen, allemaal in één werkomgeving.",
         "cards": [
@@ -153,7 +153,7 @@
     "memo": {
         "tag": "Memobeheer",
         "title": "Uit in memo, in op zicht, gereserveerd",
-        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. Carat Logic volgt stenen die u in memo aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
+        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. CaratLogic volgt stenen die u in memo aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
         "cards": [
             {
                 "tag": "Memo uit",
@@ -195,14 +195,14 @@
     "faq": {
         "kicker": "FAQ",
         "title": "Veelgestelde vragen",
-        "lead": "Antwoorden over Carat Logic Inventory, de voorraad die het beheert en hoe het in uw werkwijze past.",
+        "lead": "Antwoorden over CaratLogic Inventory, de voorraad die het beheert en hoe het in uw werkwijze past.",
         "items": [
             [
-                "Wat is Carat Logic Inventory?",
-                "Carat Logic Inventory is software voor voorraad en bedrijfsvoering voor diamant- en edelsteenbedrijven. Het verbindt steenrecords met voorraadbeheer, memo's, orders, facturen en fysieke voorraadcontroles."
+                "Wat is CaratLogic Inventory?",
+                "CaratLogic Inventory is software voor voorraad en bedrijfsvoering voor diamant- en edelsteenbedrijven. Het verbindt steenrecords met voorraadbeheer, memo's, orders, facturen en fysieke voorraadcontroles."
             ],
             [
-                "Welke soorten voorraad kan Carat Logic beheren?",
+                "Welke soorten voorraad kan CaratLogic beheren?",
                 "Natuurlijke en labgekweekte diamanten, gekleurde edelstenen, losse stenen, partijen, paren, bij elkaar passende sets en layouts."
             ],
             [
@@ -211,27 +211,27 @@
             ],
             [
                 "Kan mijn team voorraad over meerdere locaties beheren?",
-                "Ja. Carat Logic ondersteunt voorraadopvolging over magazijnen en vestigingen heen, met locatiegegevens en registratie van voorraadoverdrachten."
+                "Ja. CaratLogic ondersteunt voorraadopvolging over magazijnen en vestigingen heen, met locatiegegevens en registratie van voorraadoverdrachten."
             ],
             [
                 "Kan ik de fysieke voorraad controleren met barcode- of RFID-scanners?",
                 "Ja. Met Voorraadtelling scant uw team de voorraad en vergelijkt het de fysieke telling met het systeem, zodat u ziet welke items kloppen, nog openstaan of afwijken."
             ],
             [
-                "Kan Carat Logic de productie van ruw tot gepolijst opvolgen?",
+                "Kan CaratLogic de productie van ruw tot gepolijst opvolgen?",
                 "Ja. De productiemodule volgt lots ruwe diamanten en edelstenen door de productiefasen. Afgewerkte stenen kunnen daarna aan de actieve voorraad worden toegevoegd."
             ],
             [
                 "Kan ik offertes, facturen en betalingen beheren?",
-                "Ja. Maak offertes en zet geaccepteerde selecties om in een memo of factuur. Carat Logic ondersteunt ook pro-formafacturen, creditnota's, betalingsrecords en het toewijzen van betalingen aan facturen."
+                "Ja. Maak offertes en zet geaccepteerde selecties om in een memo of factuur. CaratLogic ondersteunt ook pro-formafacturen, creditnota's, betalingsrecords en het toewijzen van betalingen aan facturen."
             ],
             [
                 "Kan ik steengegevens met kopers delen zonder interne kostprijzen te tonen?",
                 "Ja. Maak productlinks in uw huisstijl met geselecteerde steengegevens, certificaten en media. Links kunnen met een wachtwoord worden beveiligd, en klantweergaven kunnen interne kostprijzen en leveranciersgegevens weglaten."
             ],
             [
-                "Is Carat Logic Inventory hetzelfde als Carat Logic KYC?",
-                "Nee. Carat Logic Inventory beheert voorraad en handelsprocessen. Carat Logic KYC is een apart product voor de onboarding van klanten en leveranciers."
+                "Is CaratLogic Inventory hetzelfde als CaratLogic KYC?",
+                "Nee. CaratLogic Inventory beheert voorraad en handelsprocessen. CaratLogic KYC is een apart product voor de onboarding van klanten en leveranciers."
             ]
         ]
     }

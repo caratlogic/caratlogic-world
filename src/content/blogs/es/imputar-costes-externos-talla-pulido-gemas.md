@@ -63,11 +63,11 @@ Si vuelve solo una parte de la orden, separa el trabajo aceptado del trabajo pen
 
 Mantén el expediente técnico aparte del asiento: la orden demuestra qué se autorizó y el proveedor declara qué facturó, pero una referencia contable no sustituye la documentación gemológica. Cuando existe un informe, verifica que su número y piedra coinciden y lee el alcance indicado. [GIA describe el análisis de piedras de color](https://www.gia.edu/gem-lab-service/colored-stone-analysis-report-service) y la información sobre tratamientos detectables que puede recoger el servicio correspondiente. Si hay una incoherencia, resuélvela antes de trasladar esa descripción a una ficha de venta. No deduzcas el resultado técnico, su permanencia ni las obligaciones de divulgación únicamente del cargo.
 
-## Qué probar en una demostración de Carat Logic
+## Qué probar en una demostración de CaratLogic
 
-La página de [fabricación de Carat Logic](/es/features/manufacturing) describe el registro de etapas, personas o contratistas y costes de procesamiento, así como el traspaso de piedras terminadas y sus costes al inventario. Su página de [operaciones financieras](/es/features/invoicing-transactions) documenta la asignación de gastos directos a piedras o lotes. Estas funciones dan puntos de partida para contrastar el flujo, pero las páginas públicas no bastan para asegurar que una clave de reparto concreta, una reversión de proveedor o un ajuste a una pieza ya vendida se ejecuten automáticamente.
+La página de [fabricación de CaratLogic](/es/features/manufacturing) describe el registro de etapas, personas o contratistas y costes de procesamiento, así como el traspaso de piedras terminadas y sus costes al inventario. Su página de [operaciones financieras](/es/features/invoicing-transactions) documenta la asignación de gastos directos a piedras o lotes. Estas funciones dan puntos de partida para contrastar el flujo, pero las páginas públicas no bastan para asegurar que una clave de reparto concreta, una reversión de proveedor o un ajuste a una pieza ya vendida se ejecuten automáticamente.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), pide reproducir B-033 en dos momentos: primero las tres imputaciones que suman 465 € y después el abono que solo afecta a B y reduce el total a 440 €. Pregunta qué pasos son nativos, cuáles necesitan configuración y cuáles exigen importar o revisar un reparto preparado fuera. Pide ver el registro de origen y la exportación de las tres fichas, no solo el total de un cuadro de mando. Haz una tercera prueba con B ya vendida para ver cómo quedan documentados el responsable, el periodo y el vínculo con la línea original. Si conservas una hoja auxiliar, decide durante la prueba qué sistema conserva la versión aprobada.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), pide reproducir B-033 en dos momentos: primero las tres imputaciones que suman 465 € y después el abono que solo afecta a B y reduce el total a 440 €. Pregunta qué pasos son nativos, cuáles necesitan configuración y cuáles exigen importar o revisar un reparto preparado fuera. Pide ver el registro de origen y la exportación de las tres fichas, no solo el total de un cuadro de mando. Haz una tercera prueba con B ya vendida para ver cómo quedan documentados el responsable, el periodo y el vínculo con la línea original. Si conservas una hoja auxiliar, decide durante la prueba qué sistema conserva la versión aprobada.
 
 ## Preguntas frecuentes
 
@@ -107,6 +107,6 @@ Mantén el abono ligado a B y solicita a finanzas que revise su tratamiento y pe
 
 Enlázalos por el servicio y el identificador de trabajo, concílialos y deja solo el importe vigente conforme al procedimiento aplicable. Conserva ambos comprobantes y el historial de la corrección.
 
-### ¿Carat Logic reparte automáticamente cualquier cargo común?
+### ¿CaratLogic reparte automáticamente cualquier cargo común?
 
 Sus páginas públicas describen el registro del coste de producción y la asignación de gastos directos. Comprueba en una demostración el reparto que usa tu empresa y cómo se registran ajustes y abonos.

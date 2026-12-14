@@ -62,7 +62,7 @@ Bei Teilzahlungen erhält jede Zahlung ihren eigenen Betrag, Abrechnungstag und 
 
 Für die interne Freigabe reicht oft eine kurze Kontrollliste. Sind Rechnungsbetrag und Zahlung in der richtigen Währung erfasst? Ist der Kurs so notiert, dass der Rechenweg ohne Rückfrage nachvollziehbar ist? Liegt eine gesonderte Bankabrechnung vor? Ist die Forderung wirklich ausgeglichen oder wurde nur ein Eurobetrag nach Gefühl passend gemacht? Die Prüfung funktioniert unabhängig davon, ob der Vertrieb einen Tagesexport oder einzelne Belege verwendet. Entscheidend ist, dass dieselben Werte bei einer späteren Kontrolle wiederzufinden sind und berichtigt werden können, ohne die ursprüngliche Kunderechnung zu überschreiben.
 
-Die öffentliche Übersicht zu [Finanzprozessen in Carat Logic](/de/features/invoicing-transactions) beschreibt unter anderem Rechnungen, Zahlungszuordnungen und die Erfassung von Kosten. Sie bestätigt für sich nicht, dass eine konkrete Konfiguration Wechselkurse automatisch neu bewertet, bestimmte Währungen unterstützt oder Kursdifferenzen nach Ihrem Regelwerk ausweist. Bringen Sie für eine [Carat Logic Demo](/de/contact-us?tab=demo) eine anonymisierte Rechnung, den zugehörigen Kostenbeleg und eine Bankabrechnung mit. Testen Sie, welche Beträge und Kurse exportiert werden, wo die verantwortliche Stelle die Stichtagswerte hält und wie offene Differenzen zur Finanzbuchhaltung übergeben werden. Erst der Test mit Ihrer Belegkette zeigt, welche Prüfungen sich im System und welche sich besser in der Finanzbuchhaltung abbilden lassen.
+Die öffentliche Übersicht zu [Finanzprozessen in CaratLogic](/de/features/invoicing-transactions) beschreibt unter anderem Rechnungen, Zahlungszuordnungen und die Erfassung von Kosten. Sie bestätigt für sich nicht, dass eine konkrete Konfiguration Wechselkurse automatisch neu bewertet, bestimmte Währungen unterstützt oder Kursdifferenzen nach Ihrem Regelwerk ausweist. Bringen Sie für eine [CaratLogic Demo](/de/contact-us?tab=demo) eine anonymisierte Rechnung, den zugehörigen Kostenbeleg und eine Bankabrechnung mit. Testen Sie, welche Beträge und Kurse exportiert werden, wo die verantwortliche Stelle die Stichtagswerte hält und wie offene Differenzen zur Finanzbuchhaltung übergeben werden. Erst der Test mit Ihrer Belegkette zeigt, welche Prüfungen sich im System und welche sich besser in der Finanzbuchhaltung abbilden lassen.
 
 ## Welche Zahlen gehören in welchen Bericht?
 
@@ -108,6 +108,6 @@ Fordern Sie intern die detaillierte Abrechnung an. Ohne belegten Bruttogegenwert
 
 Eine Gutschrift ist eine Änderung am Geschäft und braucht ihre eigene Prüfung. Sie kann den offenen Betrag verändern, ist aber nicht schon deshalb eine Kursdifferenz. Lassen Sie die zeitliche Abgrenzung und die konkrete Behandlung prüfen.
 
-### Kann ich Wechselkurseffekte automatisch in Carat Logic auswerten?
+### Kann ich Wechselkurseffekte automatisch in CaratLogic auswerten?
 
 Die öffentliche Produktbeschreibung bestätigt Rechnungen, Zahlungszuordnung und Kostenfunktionen, aber keine bestimmte automatische Wechselkursbewertung. Prüfen Sie die benötigten Felder und Berichte in einer Demo mit einem Beispiel aus Ihrem Geschäftsablauf.

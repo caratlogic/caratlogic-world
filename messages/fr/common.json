@@ -4,7 +4,7 @@
         "description": "ERP diamantaire dans le cloud pour grossistes, fabricants de bijoux et négociants en pierres. Gérez inventaire, mémos, ventes et KYC sur une plateforme."
     },
     "brand": {
-        "home": "Accueil Carat Logic"
+        "home": "Accueil CaratLogic"
     },
     "cta": {
         "getStarted": "Commencer",
@@ -26,8 +26,8 @@
         "contact": "Contact"
     },
     "links": {
-        "inventory": "Carat Logic Inventory",
-        "kyc": "Carat Logic KYC",
+        "inventory": "CaratLogic Inventory",
+        "kyc": "CaratLogic KYC",
         "pricing": "Tarifs",
         "demo": "Réserver une démo",
         "contact": "Contact",
@@ -85,7 +85,7 @@
             "kycKicker": "Fonctionnalités KYC",
             "exploreAll": "Toutes les fonctionnalités",
             "viewAllIntegrations": "Toutes les intégrations",
-            "banner": "Chaque formule inclut toutes les fonctionnalités de la plateforme. Ajoutez KYC à n’importe quelle formule pour €50 par mois.",
+            "banner": "Chaque formule inclut toutes les fonctionnalités de la plateforme. Ajoutez KYC à n’importe quelle formule pour €79 par mois.",
             "compare": "Comparer les formules →"
         },
         "resources": {
@@ -97,9 +97,9 @@
             "viewAllArticles": "Tous les articles",
             "minRead": "{minutes} min de lecture",
             "featured": "À la une",
-            "featuredAlt": "Tableau de bord de synthèse de l’activité dans Carat Logic",
+            "featuredAlt": "Tableau de bord de synthèse de l’activité dans CaratLogic",
             "featuredBadge": "Inventory · KYC",
-            "featuredTitle": "Découvrez comment Carat Logic s’adapte à votre activité",
+            "featuredTitle": "Découvrez comment CaratLogic s’adapte à votre activité",
             "featuredText": "Une courte visite guidée du stock, des mémos, des paiements et du KYC.",
             "watch": "Voir la visite guidée"
         },
@@ -129,7 +129,8 @@
         "replyTime": "Nous répondons généralement sous un jour ouvrable.",
         "emailUs": "Écrivez-nous",
         "callUs": "Appelez-nous",
-        "copyright": "© 2026 Carat Logic",
+        "copyright": "© 2026 CaratLogic",
+        "backToTop": "Retour en haut",
         "cols": {
             "products": "Produits",
             "inventoryFeatures": "Fonctionnalités Inventory",
@@ -140,12 +141,12 @@
     },
     "notFound": {
         "meta": {
-            "title": "Page introuvable | Carat Logic"
+            "title": "Page introuvable | CaratLogic"
         },
         "pill": "Erreur 404",
         "title": "Cette page ne figure pas dans notre inventaire.",
         "titleMuted": "Remettons-vous sur la bonne voie.",
-        "lead": "La page que vous cherchez a peut-être été déplacée, ou le lien n’est plus à jour. Revenez à l’accueil ou découvrez le reste de Carat Logic ci-dessous.",
+        "lead": "La page que vous cherchez a peut-être été déplacée, ou le lien n’est plus à jour. Revenez à l’accueil ou découvrez le reste de CaratLogic ci-dessous.",
         "home": "Retour à l’accueil",
         "contact": "Nous contacter",
         "popular": "Pages populaires"
@@ -158,7 +159,7 @@
         "invoicing": "Vidéo de présentation de la facturation",
         "transactions": "Vidéo de présentation des devis, factures pro forma, notes de crédit et notes de débit",
         "customisations": "Vidéo de présentation des paramètres et personnalisations",
-        "kyc": "Vidéo de présentation de Carat Logic KYC"
+        "kyc": "Vidéo de présentation de CaratLogic KYC"
     },
     "video": {
         "mute": "Couper le son de la vidéo",
@@ -167,7 +168,7 @@
     "integrations": {
         "rapnet": {
             "category": "Place de marché diamants",
-            "desc": "Envoyez votre stock vers Rapaport Trade / RapNet et rapatriez les mises à jour de la place de marché dans Carat Logic."
+            "desc": "Envoyez votre stock vers Rapaport Trade / RapNet et rapatriez les mises à jour de la place de marché dans CaratLogic."
         },
         "vdb": {
             "category": "Place de marché diamants",
@@ -175,15 +176,15 @@
         },
         "nivoda": {
             "category": "Place de marché diamants",
-            "desc": "Publiez votre stock sur Nivoda et recevez les mises à jour en continu dans votre inventaire Carat Logic."
+            "desc": "Publiez votre stock sur Nivoda et recevez les mises à jour en continu dans votre inventaire CaratLogic."
         },
         "idex": {
             "category": "Place de marché diamants",
-            "desc": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans Carat Logic."
+            "desc": "Envoyez votre stock vers IDEX et recevez les mises à jour de négoce dans CaratLogic."
         },
         "peppol": {
             "category": "Facturation électronique · Europe",
-            "desc": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans Carat Logic."
+            "desc": "Envoyez des factures électroniques à vos partenaires commerciaux européens et recevez leurs factures électroniques directement dans CaratLogic."
         },
         "ksef": {
             "category": "Facturation électronique · Pologne",
@@ -200,13 +201,13 @@
         "faqTitle": "Questions fréquentes"
     },
     "screens": {
-        "diamondInventory": "Écran Inventaire des diamants de Carat Logic listant les diamants avec image, forme, carats disponibles et statut en stock ou sorti en mémo",
-        "gemInventory": "Écran Inventaire des pierres de couleur de Carat Logic listant les pierres avec forme, image, type de pierre et prix de revient par carat",
-        "layoutDetails": "Écran Détails de la composition de Carat Logic montrant une paire de boucles d’oreilles en saphirs et diamants, ses spécifications et sa valeur",
-        "inventoryTally": "Écran Inventaire physique de Carat Logic avec un champ de lecture de code-barres, l’avancement du comptage et la liste des pierres en attente par référence, type de stock et forme",
-        "kycDashboard": "Tableau de bord KYC de Carat Logic avec le nombre de contacts par statut et la liste des contacts professionnels avec leur type",
-        "kycForms": "Écran Gestion des formulaires de Carat Logic listant les formulaires KYC avec leur dernière version, l’historique des versions, l’auteur et la dernière mise à jour",
-        "kycActivityLog": "Journal d’activité KYC de Carat Logic montrant la chronologie d’un contact professionnel : invitation envoyée, OTP demandé et vérifié, formulaire KYC soumis",
-        "kycReview": "Écran Examen KYC de Carat Logic montrant un formulaire KYC client soumis, par section, avec une pièce d’identité téléversée et les actions d’examen"
+        "diamondInventory": "Écran Inventaire des diamants de CaratLogic listant les diamants avec image, forme, carats disponibles et statut en stock ou sorti en mémo",
+        "gemInventory": "Écran Inventaire des pierres de couleur de CaratLogic listant les pierres avec forme, image, type de pierre et prix de revient par carat",
+        "layoutDetails": "Écran Détails de la composition de CaratLogic montrant une paire de boucles d’oreilles en saphirs et diamants, ses spécifications et sa valeur",
+        "inventoryTally": "Écran Inventaire physique de CaratLogic avec un champ de lecture de code-barres, l’avancement du comptage et la liste des pierres en attente par référence, type de stock et forme",
+        "kycDashboard": "Tableau de bord KYC de CaratLogic avec le nombre de contacts par statut et la liste des contacts professionnels avec leur type",
+        "kycForms": "Écran Gestion des formulaires de CaratLogic listant les formulaires KYC avec leur dernière version, l’historique des versions, l’auteur et la dernière mise à jour",
+        "kycActivityLog": "Journal d’activité KYC de CaratLogic montrant la chronologie d’un contact professionnel : invitation envoyée, OTP demandé et vérifié, formulaire KYC soumis",
+        "kycReview": "Écran Examen KYC de CaratLogic montrant un formulaire KYC client soumis, par section, avec une pièce d’identité téléversée et les actions d’examen"
     }
 }

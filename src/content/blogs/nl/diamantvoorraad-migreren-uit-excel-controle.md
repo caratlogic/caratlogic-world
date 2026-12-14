@@ -67,11 +67,11 @@ Laat iemand die de import niet opstelde een aantal hoog-risicoregels van bron na
 
 Houd ook bij welke open, niet-blokkerende punten uitdrukkelijk buiten de vrijgave zijn gelaten. Een oude interne opmerking die buiten het afgesproken migratiebereik valt, kan bijvoorbeeld apart worden afgehandeld. Een onverklaarde beschikbaarheidsstatus of ontbrekende identiteit is iets anders. Leg de reden vast waarom een punt niet blokkeert, wie daarover besloot en wanneer het team terugkomt op het restant. Zo blijft een praktische vrijgavebeslissing controleerbaar zonder dat echte voorraadproblemen onder het tapijt verdwijnen.
 
-## Hoe Carat Logic past in de overstap
+## Hoe CaratLogic past in de overstap
 
-[Het diamantvoorraadbeheer van Carat Logic](/nl/features/diamond-inventory) ondersteunt CSV-import met kolomtoewijzing voor bestaande lijsten, voorraadgegevens zoals specificaties en beschikbaarheid, en export met selecteerbare kolommen. Test op een kleine set of de velden voor het verschilrapport in de uitvoer beschikbaar zijn. De importfunctie betekent niet dat Excel-werkmappen rechtstreeks ingaan, historische memo-documenten worden overgenomen of fouten vanzelf worden hersteld.
+[Het diamantvoorraadbeheer van CaratLogic](/nl/features/diamond-inventory) ondersteunt CSV-import met kolomtoewijzing voor bestaande lijsten, voorraadgegevens zoals specificaties en beschikbaarheid, en export met selecteerbare kolommen. Test op een kleine set of de velden voor het verschilrapport in de uitvoer beschikbaar zijn. De importfunctie betekent niet dat Excel-werkmappen rechtstreeks ingaan, historische memo-documenten worden overgenomen of fouten vanzelf worden hersteld.
 
-Neem naar een [demo van Carat Logic](/nl/contact-us?tab=demo) een fictieve of afgeschermde set mee met de lastigste situaties. Doorloop originele bronwaarden, mapping, proefimport, doel-export en beslisregels in die volgorde. Zo ontdek je welke controles je binnen het systeem kunt uitvoeren en welke je apart organiseert. Houd de vrijgaveverantwoordelijkheid bij mensen die de bron en het operationele bewijs kunnen beoordelen.
+Neem naar een [demo van CaratLogic](/nl/contact-us?tab=demo) een fictieve of afgeschermde set mee met de lastigste situaties. Doorloop originele bronwaarden, mapping, proefimport, doel-export en beslisregels in die volgorde. Zo ontdek je welke controles je binnen het systeem kunt uitvoeren en welke je apart organiseert. Houd de vrijgaveverantwoordelijkheid bij mensen die de bron en het operationele bewijs kunnen beoordelen.
 
 ## Veelgestelde vragen
 
@@ -81,7 +81,7 @@ Nee. Een extra doelregel en een ontbrekende bronregel kunnen elkaar in de tellin
 
 ### Moet ik mijn Excel-werkmap altijd eerst naar CSV exporteren?
 
-Volg het ondersteunde importformaat. Voor de beschreven Carat Logic-route gaat het om CSV met kolomtoewijzing. Verifieer dat tekstcodes, decimalen en relevante kolommen na omzetting correct zijn. De oorspronkelijke werkmap blijft bewaard als bewijs.
+Volg het ondersteunde importformaat. Voor de beschreven CaratLogic-route gaat het om CSV met kolomtoewijzing. Verifieer dat tekstcodes, decimalen en relevante kolommen na omzetting correct zijn. De oorspronkelijke werkmap blijft bewaard als bewijs.
 
 ### Hoe voorkom ik verlies van voorloopnullen?
 

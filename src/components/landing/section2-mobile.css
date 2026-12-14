@@ -28,6 +28,26 @@
 .lp-section2-m .cl-pulse2 {
     animation: lpS2MFlow 5s linear -2.5s infinite;
 }
+.lp-section2-m .s2-icon {
+    background: #eef6f0;
+    color: #245c3e;
+}
+.lp-section2-m .s2-dash {
+    background: repeating-linear-gradient(90deg, rgba(36, 92, 62, 0.22) 0 6px, rgba(36, 92, 62, 0) 6px 12px);
+}
+
+/* glowing head riding the front of the filling tube */
+.lp-section2-m .s2m-head {
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 3px rgba(49, 122, 81, 0.55),
+        0 0 18px 6px rgba(127, 200, 143, 0.6);
+}
+
 @media (prefers-reduced-motion: reduce) {
     .lp-section2-m .cl-pulse,
     .lp-section2-m .cl-pulse2 {

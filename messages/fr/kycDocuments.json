@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Collecte de documents KYC | Carat Logic",
+        "title": "Collecte de documents KYC | CaratLogic",
         "description": "Demandez les documents de l’entreprise lors de l’entrée en relation KYC, suivez ce qui a été transmis et relancez en cas de manque ou d’expiration proche."
     },
     "title": "Collectez et suivez vos documents KYC",
-    "intro": "Demandez les documents de l’entreprise lors de l’entrée en relation KYC, suivez ce qui a été transmis et relancez lorsque des informations manquent ou que des documents arrivent à expiration. Carat Logic KYC accompagne les entreprises de la bijouterie, du diamant et des pierres précieuses dans leurs relations avec clients, fournisseurs, courtiers et partenaires.",
+    "intro": "Demandez les documents de l’entreprise lors de l’entrée en relation KYC, suivez ce qui a été transmis et relancez lorsque des informations manquent ou que des documents arrivent à expiration. CaratLogic KYC accompagne les entreprises de la bijouterie, du diamant et des pierres précieuses dans leurs relations avec clients, fournisseurs, courtiers et partenaires.",
     "sections": [
         {
             "toc": "Demander des documents",
@@ -24,7 +24,7 @@
         {
             "toc": "Relances et rappels",
             "title": "Relancez pour les documents incomplets ou expirants",
-            "body": "Carat Logic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration. Si une information ou un document précis manque, votre équipe peut demander les compléments nécessaires pour poursuivre la revue."
+            "body": "CaratLogic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration. Si une information ou un document précis manque, votre équipe peut demander les compléments nécessaires pour poursuivre la revue."
         },
         {
             "toc": "Revue avant décision",
@@ -38,7 +38,7 @@
     ],
     "faq": [
         [
-            "Quels documents les contacts peuvent-ils téléverser via Carat Logic KYC ?",
+            "Quels documents les contacts peuvent-ils téléverser via CaratLogic KYC ?",
             "Vous pouvez ajouter des champs de téléversement à vos formulaires KYC. Selon votre processus, il peut s’agir d’un extrait du registre des sociétés, de licences commerciales ou d’un justificatif de domicile."
         ],
         [
@@ -46,17 +46,17 @@
             "Oui. Vous pouvez configurer les champs de document comme obligatoires ou facultatifs dans le formulaire."
         ],
         [
-            "Carat Logic KYC peut-il suivre les dates d’expiration des documents ?",
+            "CaratLogic KYC peut-il suivre les dates d’expiration des documents ?",
             "Oui. Les dates d’expiration peuvent être enregistrées pour les documents soumis, ce qui aide votre équipe à repérer quand une relance peut être nécessaire."
         ],
         [
-            "Carat Logic KYC rappelle-t-il aux équipes les formulaires incomplets ou les documents expirants ?",
-            "Carat Logic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration."
+            "CaratLogic KYC rappelle-t-il aux équipes les formulaires incomplets ou les documents expirants ?",
+            "CaratLogic KYC prend en charge les rappels pour les formulaires incomplets et les documents proches de leur expiration."
         ],
         [
             "Le téléversement d’un document vaut-il vérification automatique ?",
             "Non. Le téléversement collecte le document en vue de sa revue. Votre équipe l’examine et décide si des informations complémentaires ou un remplacement sont nécessaires."
         ]
     ],
-    "ctaTitle": "Découvrez comment Carat Logic KYC facilite la collecte et la revue des documents"
+    "ctaTitle": "Découvrez comment CaratLogic KYC facilite la collecte et la revue des documents"
 }

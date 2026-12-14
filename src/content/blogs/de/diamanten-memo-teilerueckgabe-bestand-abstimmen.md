@@ -79,7 +79,7 @@ Ein hilfreicher Prüfungstest beginnt mit einem absichtlich unvollständigen Vor
 
 ## Prüfen Sie den Ablauf mit einem echten Beispielfall
 
-[Carat Logic Financial Operations](/de/features/invoicing-transactions) beschreibt ausgehende Memos, Teilrückgaben, die Übersicht über noch ausliegende Steine und die Fakturierung vom Käufer angenommener Ware. Die Produktseite zur [Diamantbestandsverwaltung](/de/features/diamond-inventory) beschreibt außerdem Bestandsdaten, Standorte und die Suche nach Verfügbarkeit. Für eine [Carat Logic Demo](/de/contact-us?tab=demo) lässt sich MO-035 mit fünf anonymisierten Stein-IDs nachstellen. Testen Sie ausdrücklich, wie die gewählte Konfiguration eine Prüfsperre abbildet, ob ein erneut eingelesener Beleg erkannt wird und wie bereits fakturierte Positionen behandelt werden. Das sind sinnvolle Abnahmefragen, keine Behauptungen über automatisch aktivierte Produktfunktionen.
+[CaratLogic Financial Operations](/de/features/invoicing-transactions) beschreibt ausgehende Memos, Teilrückgaben, die Übersicht über noch ausliegende Steine und die Fakturierung vom Käufer angenommener Ware. Die Produktseite zur [Diamantbestandsverwaltung](/de/features/diamond-inventory) beschreibt außerdem Bestandsdaten, Standorte und die Suche nach Verfügbarkeit. Für eine [CaratLogic Demo](/de/contact-us?tab=demo) lässt sich MO-035 mit fünf anonymisierten Stein-IDs nachstellen. Testen Sie ausdrücklich, wie die gewählte Konfiguration eine Prüfsperre abbildet, ob ein erneut eingelesener Beleg erkannt wird und wie bereits fakturierte Positionen behandelt werden. Das sind sinnvolle Abnahmefragen, keine Behauptungen über automatisch aktivierte Produktfunktionen.
 
 ## Häufige Fragen
 

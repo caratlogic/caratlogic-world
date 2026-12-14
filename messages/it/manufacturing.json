@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software per la produzione di diamanti | Carat Logic",
+        "title": "Software per la produzione di diamanti | CaratLogic",
         "description": "Segua ogni partita di produzione dal grezzo a lavorazione, controlli qualità e certificazione, monitori la resa e sposti le pietre finite in inventario."
     },
     "doc": {
         "key": "mfg",
         "title": "Segua la produzione di diamanti e gemme dal grezzo al lucidato",
-        "intro": "Gestisca ogni partita di produzione dall’accettazione del grezzo alla lavorazione, ai controlli qualità e alla certificazione. Carat Logic aiuta i team di diamanti e gemme a seguire il semilavorato, monitorare la resa e spostare le pietre finite in inventario.",
+        "intro": "Gestisca ogni partita di produzione dall’accettazione del grezzo alla lavorazione, ai controlli qualità e alla certificazione. CaratLogic aiuta i team di diamanti e gemme a seguire il semilavorato, monitorare la resa e spostare le pietre finite in inventario.",
         "sections": [
             {
                 "id": "overview",
@@ -39,7 +39,7 @@
                 "toc": "Processi per diamanti e gemme",
                 "title": "Gestisca i processi per diamanti e gemme",
                 "paragraphs": [
-                    "Usi Carat Logic per seguire la produzione sia di diamanti sia di gemme. Registri i dati pertinenti a ogni tipo di grezzo e al suo percorso di lavorazione, mantenendo l’avanzamento delle partite organizzato in un flusso coerente."
+                    "Usi CaratLogic per seguire la produzione sia di diamanti sia di gemme. Registri i dati pertinenti a ogni tipo di grezzo e al suo percorso di lavorazione, mantenendo l’avanzamento delle partite organizzato in un flusso coerente."
                 ]
             },
             {
@@ -62,16 +62,16 @@
                 "Segue una partita di diamanti o gemme dall’accettazione iniziale, attraverso le fasi di produzione e i controlli qualità, fino all’inventario finito. Aiuta il team a vedere avanzamento, dati di produzione e resa in un unico flusso."
             ],
             [
-                "Quali fasi di produzione può monitorare Carat Logic?",
-                "Carat Logic può monitorare accettazione del grezzo, cernita, sbozzatura o segagione, taglio, trattamento, lucidatura, classificazione e controlli qualità, certificazione e inventario finito."
+                "Quali fasi di produzione può monitorare CaratLogic?",
+                "CaratLogic può monitorare accettazione del grezzo, cernita, sbozzatura o segagione, taglio, trattamento, lucidatura, classificazione e controlli qualità, certificazione e inventario finito."
             ],
             [
                 "Posso monitorare la produzione di diamanti e di gemme?",
-                "Sì. Carat Logic supporta processi produttivi sia per diamanti sia per gemme, con campi che il team può usare per registrare i dati rilevanti delle partite e della produzione."
+                "Sì. CaratLogic supporta processi produttivi sia per diamanti sia per gemme, con campi che il team può usare per registrare i dati rilevanti delle partite e della produzione."
             ],
             [
                 "Come posso monitorare resa e calo in carati?",
-                "Registri il grezzo in entrata e il lucidato in uscita di una partita per valutarne resa e calo peso. Carat Logic mostra inoltre il calo totale in carati e i carati in lavorazione nella dashboard di produzione."
+                "Registri il grezzo in entrata e il lucidato in uscita di una partita per valutarne resa e calo peso. CaratLogic mostra inoltre il calo totale in carati e i carati in lavorazione nella dashboard di produzione."
             ],
             [
                 "Le pietre finite possono passare in inventario?",

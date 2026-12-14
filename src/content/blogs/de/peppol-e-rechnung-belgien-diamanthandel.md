@@ -70,9 +70,9 @@ Testen Sie gelegentlich die Wiederauffindbarkeit am Beispiel einer älteren Rech
 
 Wählen Sie einen unauffälligen B2B-Verkauf, eine genehmigte Teilposition aus einem Memo und einen Lieferanteneingang mit einer bewusst eingebauten Abweichung in einem zulässigen Testkontext. Halten Sie vorher fest, wie die Ergebnisse aussehen sollen. Beschäftigte aus Verkauf und Buchhaltung sollten hinsichtlich versandter, eingegangener, geprüfter und bezahlter Dokumente zum selben Ergebnis kommen. Welche Prüfschritte automatisiert oder manuell sind, lässt sich erst an solchen Unterschieden verlässlich erkennen.
 
-Die [Carat-Logic-Anbindung für Peppol](/de/integrations/peppol-e-invoicing) wird für das Senden und Empfangen strukturierter E-Rechnungen im Finanzablauf beschrieben. Daraus folgt nicht, dass jede Finanzbuchhaltung automatisch abgeglichen wird oder dass der konkrete Umsatz allein durch die Anbindung korrekt eingeordnet wird. Prüfen Sie, welche Teilnehmerkennungen und Dokumentarten Ihr Team tatsächlich nutzt und wie Buchung, Nachweise und Archivierung im konkreten Betrieb zusammenspielen.
+Die [CaratLogic-Anbindung für Peppol](/de/integrations/peppol-e-invoicing) wird für das Senden und Empfangen strukturierter E-Rechnungen im Finanzablauf beschrieben. Daraus folgt nicht, dass jede Finanzbuchhaltung automatisch abgeglichen wird oder dass der konkrete Umsatz allein durch die Anbindung korrekt eingeordnet wird. Prüfen Sie, welche Teilnehmerkennungen und Dokumentarten Ihr Team tatsächlich nutzt und wie Buchung, Nachweise und Archivierung im konkreten Betrieb zusammenspielen.
 
-Zur [Carat-Logic-Demo](/de/contact-us?tab=demo) können Sie anonymisierte Bestands-, Auftrags- und Rechnungsbeispiele mitbringen. Bitten Sie darum, den Ausgangsbeleg, die Versandmeldung, den Prüfstatus eines Lieferanteneingangs und die Ablage getrennt zu zeigen. Je genauer Ihr tatsächliches Szenario abgebildet wird, desto besser lässt sich die tägliche Verantwortung zwischen den beteiligten Programmen und Teams festlegen.
+Zur [CaratLogic-Demo](/de/contact-us?tab=demo) können Sie anonymisierte Bestands-, Auftrags- und Rechnungsbeispiele mitbringen. Bitten Sie darum, den Ausgangsbeleg, die Versandmeldung, den Prüfstatus eines Lieferanteneingangs und die Ablage getrennt zu zeigen. Je genauer Ihr tatsächliches Szenario abgebildet wird, desto besser lässt sich die tägliche Verantwortung zwischen den beteiligten Programmen und Teams festlegen.
 
 ## 6. Für Ausnahmen einen Ansprechpartner und einen Prüfweg benennen
 
@@ -118,6 +118,6 @@ Vergleichen Sie sie mit Bestellung, Warenbewegung und den freigegebenen Konditio
 
 Stellen Sie die Auffindbarkeit und Lesbarkeit des strukturierten Belegs sicher und beachten Sie die für Ihren Betrieb geltenden belgischen Archivregeln. Testen Sie, ob die benötigte Datei auch später noch abrufbar ist.
 
-### Welche Fragen sollte ich vor dem Start mit Carat Logic klären?
+### Welche Fragen sollte ich vor dem Start mit CaratLogic klären?
 
 Prüfen Sie Senden und Empfangen, unterstützte Dokumentarten, die Anzeige von Übermittlungsrückmeldungen und den Bezug zu Ihrer Finanzbuchhaltung. Legen Sie fest, wer inhaltliche Fehler und offene Zahlungen bearbeitet.

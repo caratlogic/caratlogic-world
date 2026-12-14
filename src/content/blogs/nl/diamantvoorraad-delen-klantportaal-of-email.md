@@ -63,7 +63,7 @@ E-mail kan ook de herinnering of uitnodiging dragen, terwijl de voorraad in het 
 
 Een offline export kan een uitzondering zijn naast die vaste route. Zet dan op de bijlage welke koper haar mag krijgen en op welk moment zij is gemaakt. Een koper die onderweg wil vergelijken heeft misschien voldoende aan kenmerken en voorraadreferenties zonder alle beschikbare prijzen. Verwerk de noodzakelijke velden op basis van het doel, niet op basis van wat exporteren technisch mogelijk maakt. Controleer bij terugkomst aan de werkplek dat een eventuele aankoopvraag tegen de huidige voorraad is bevestigd.
 
-De [website van Carat Logic](/nl) beschrijft het tonen van voorraad en prijzen via een klantportaal. De [inventarispagina](/nl/inventory) beschrijft ook voorraadlinks onder eigen merk en het afschermen van interne leveranciers- en kostengegevens. Verifieer bij een [demo van Carat Logic](/nl/contact-us?tab=demo) hoe dit in jouw inrichting werkt. Gebruik twee proefkopers, één gewijzigde reservering en één toegestane export. Vraag de demonstratie ook buiten het beheerscherm uit te voeren, zodat je ziet wat beide kopers echt kunnen openen en downloaden.
+De [website van CaratLogic](/nl) beschrijft het tonen van voorraad en prijzen via een klantportaal. De [inventarispagina](/nl/inventory) beschrijft ook voorraadlinks onder eigen merk en het afschermen van interne leveranciers- en kostengegevens. Verifieer bij een [demo van CaratLogic](/nl/contact-us?tab=demo) hoe dit in jouw inrichting werkt. Gebruik twee proefkopers, één gewijzigde reservering en één toegestane export. Vraag de demonstratie ook buiten het beheerscherm uit te voeren, zodat je ziet wat beide kopers echt kunnen openen en downloaden.
 
 ## Houd bewijs bij zonder het proces zwaar te maken
 

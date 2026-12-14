@@ -63,11 +63,11 @@ Si detectas que muchas empresas adjuntan la licencia de otra sociedad, revisa la
 
 Dedica parte de la prueba al traspaso entre turnos o compañeros. Pide a otro revisor que retome el caso sin explicaciones verbales y que localice la pregunta pendiente, la fecha prevista y el resultado de la comprobación anterior. Si necesita releer toda la correspondencia para saber si una licencia ya se revisó, mejora el registro. Si no puede recuperar el resultado sin acceder a documentos que no necesita, revisa cómo se comparten las referencias y los permisos.
 
-## Qué puedes comprobar en Carat Logic
+## Qué puedes comprobar en CaratLogic
 
-La página de [revisión y seguimiento KYC de Carat Logic](/es/features/kyc-review) describe la revisión de información y documentos, el registro de resultados y notas, y la posibilidad de pedir una aclaración o un documento específico. También describe plantillas de correo que se pueden editar y previsualizar para comunicaciones como peticiones de información adicional. El equipo sigue siendo responsable de la decisión. Que una entrega figure como recibida no significa que la documentación haya sido verificada ni que la relación esté aprobada.
+La página de [revisión y seguimiento KYC de CaratLogic](/es/features/kyc-review) describe la revisión de información y documentos, el registro de resultados y notas, y la posibilidad de pedir una aclaración o un documento específico. También describe plantillas de correo que se pueden editar y previsualizar para comunicaciones como peticiones de información adicional. El equipo sigue siendo responsable de la decisión. Que una entrega figure como recibida no significa que la documentación haya sido verificada ni que la relación esté aprobada.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), reproduce el caso ficticio KYC-070: extracto adecuado, licencia de otra entidad y una respuesta que corrige la prueba o cambia quién contratará. Comprueba dónde se ve la información original y cómo registrar una incidencia, una aclaración y el resultado. Verifica los permisos y la trazabilidad en tu configuración; no des por hecho un histórico inmutable de cada campo, una migración automática entre sociedades ni la aprobación por reglas. Lo importante es que el revisor pueda explicar qué cambió y por qué se tomó la decisión.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), reproduce el caso ficticio KYC-070: extracto adecuado, licencia de otra entidad y una respuesta que corrige la prueba o cambia quién contratará. Comprueba dónde se ve la información original y cómo registrar una incidencia, una aclaración y el resultado. Verifica los permisos y la trazabilidad en tu configuración; no des por hecho un histórico inmutable de cada campo, una migración automática entre sociedades ni la aprobación por reglas. Lo importante es que el revisor pueda explicar qué cambió y por qué se tomó la decisión.
 
 La documentación de [recogida de documentos KYC](/es/features/kyc-documents) describe la solicitud de archivos de respaldo como parte del proceso. Comprueba en tu configuración cómo se muestran los archivos recibidos y sus referencias.
 
@@ -109,6 +109,6 @@ Normalmente necesita conocer el estado operativo y el responsable de la siguient
 
 Mantén un solo responsable del seguimiento, una referencia común, el texto de la petición y una fecha visible para el equipo autorizado. Comprueba los mensajes ya enviados antes de contactar otra vez.
 
-### ¿Carat Logic aprueba automáticamente los expedientes?
+### ¿CaratLogic aprueba automáticamente los expedientes?
 
 No es lo que describe su documentación. El producto permite organizar entregas, solicitar elementos concretos y registrar el resultado; el equipo revisa la evidencia y decide.

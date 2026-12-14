@@ -71,11 +71,11 @@ Make exceptions somebody’s job, not just an end-of-report figure. Give each un
 
 For a multi-user handoff, capture who prepared the application and who reviewed it. If a reviewer changes the allocation, keep the reason alongside the payment so the accounts team can match the revised statement without guessing.
 
-## How the workflow fits in Carat Logic
+## How the workflow fits in CaratLogic
 
-[Carat Logic Financial Operations](/features/invoicing-transactions) describes recording customer payments and applying one payment across relevant outstanding invoices. For a meaningful trial, bring the three-invoice example rather than checking only that the application has a payment screen. Verify that the team can see one receipt of EUR 2,000, three invoice applications and EUR 500 outstanding on INV-383, without creating three separate deposit records in your process.
+[CaratLogic Financial Operations](/features/invoicing-transactions) describes recording customer payments and applying one payment across relevant outstanding invoices. For a meaningful trial, bring the three-invoice example rather than checking only that the application has a payment screen. Verify that the team can see one receipt of EUR 2,000, three invoice applications and EUR 500 outstanding on INV-383, without creating three separate deposit records in your process.
 
-At a [Carat Logic demo](/contact-us?tab=demo), ask how the allocation and customer balance appear in your intended setup and what staff do when instructions are missing. Test a repeat receipt and a misapplied payment as separate exercises. Ask which checks the product supports in your setup and which remain part of your bank reconciliation or approval process. Do not assume that public product descriptions guarantee automatic matching, particular bank integrations or a specific method of processing currency differences.
+At a [CaratLogic demo](/contact-us?tab=demo), ask how the allocation and customer balance appear in your intended setup and what staff do when instructions are missing. Test a repeat receipt and a misapplied payment as separate exercises. Ask which checks the product supports in your setup and which remain part of your bank reconciliation or approval process. Do not assume that public product descriptions guarantee automatic matching, particular bank integrations or a specific method of processing currency differences.
 
 ## Frequently asked questions
 

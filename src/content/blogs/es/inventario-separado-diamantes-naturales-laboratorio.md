@@ -83,11 +83,11 @@ En lotes, preserva las relaciones entre la partida inicial y sus desgloses. Si e
 
 Prueba el recorrido con una incidencia realista: sustituye deliberadamente, en una copia de ensayo, el informe vinculado a N-231 por el de L-232. Comprueba si el equipo lo detecta y dónde. La revisión es satisfactoria si la oferta no puede avanzar inadvertidamente y queda claro quién puede resolver el problema. Si el proceso actual se basa en una comprobación manual, escríbela en la hoja de trabajo; no la presentes como un control automático. Prueba también una devolución sin etiqueta y el cambio de destino de un fichero ya preparado. Son fallos distintos y pueden aparecer en puntos distintos.
 
-## Cómo comprobar el flujo en una demo de Carat Logic
+## Cómo comprobar el flujo en una demo de CaratLogic
 
-La página de [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) describe el registro de diamantes naturales y de laboratorio, incluidos CVD y HPHT, así como las fichas, importaciones y ubicaciones de stock. Su página de [integración de Rapaport Trade](/es/integrations/rapaport-trade-rapnet) describe un flujo para inventario natural. Utiliza los tres casos ficticios para comprobar en una demo cómo se representan ambas clases y qué ocurre cuando faltan datos. Pide ver qué campos utiliza el filtro, qué necesita revisión manual y cómo puedes confirmar el fichero antes de publicarlo. No des por hecho que la clasificación o la exclusión de registros se aplicará en tu configuración sin probarla.
+La página de [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) describe el registro de diamantes naturales y de laboratorio, incluidos CVD y HPHT, así como las fichas, importaciones y ubicaciones de stock. Su página de [integración de Rapaport Trade](/es/integrations/rapaport-trade-rapnet) describe un flujo para inventario natural. Utiliza los tres casos ficticios para comprobar en una demo cómo se representan ambas clases y qué ocurre cuando faltan datos. Pide ver qué campos utiliza el filtro, qué necesita revisión manual y cómo puedes confirmar el fichero antes de publicarlo. No des por hecho que la clasificación o la exclusión de registros se aplicará en tu configuración sin probarla.
 
-Lleva a la [demo de Carat Logic](/es/contact-us?tab=demo) dos filas desidentificadas de tu stock y una incidencia típica de recepción. La prueba es útil si al final puedes seguir el código desde el informe hasta el presupuesto, identificar por qué una fila quedó fuera de un destino y saber qué control debe hacer tu equipo si se modifica una ficha.
+Lleva a la [demo de CaratLogic](/es/contact-us?tab=demo) dos filas desidentificadas de tu stock y una incidencia típica de recepción. La prueba es útil si al final puedes seguir el código desde el informe hasta el presupuesto, identificar por qué una fila quedó fuera de un destino y saber qué control debe hacer tu equipo si se modifica una ficha.
 
 ## Preguntas frecuentes
 

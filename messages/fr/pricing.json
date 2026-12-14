@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Tarifs | Carat Logic",
-        "description": "Formules Carat Logic pour le diamant et les pierres précieuses : Standard €150, Premium €200 et Enterprise €250 par mois, KYC et modules en option."
+        "title": "Tarifs | CaratLogic",
+        "description": "Formules CaratLogic pour le diamant et les pierres précieuses : Standard €150, Premium €200 et Enterprise €250 par mois, KYC et modules en option."
     },
     "title": "Des tarifs clairs pour les entreprises du diamant et des pierres précieuses",
     "choose": "Choisissez votre formule",
@@ -70,15 +70,15 @@
             },
             {
                 "name": "Application KYC",
-                "desc": "Le KYC clients et fournisseurs est une option distincte, avec un tarif unique quelle que soit la formule : €50 par mois pour les formulaires d’entrée en relation, la collecte de documents, les revues, les approbations et les renouvellements."
+                "desc": "Le KYC clients et fournisseurs est une option distincte, avec un tarif unique quelle que soit la formule : €79 par mois pour les formulaires d’entrée en relation, la collecte de documents, les revues, les approbations et les renouvellements."
             }
         ]
     },
     "priceNote": "Les prix des formules et options payantes sont indiqués par mois, en euros.",
     "trusted": "Adopté par des entreprises du diamant et des pierres précieuses du monde entier",
     "compare": {
-        "title": "Comparez les formules Carat Logic",
-        "caption": "Comparatif des formules Carat Logic",
+        "title": "Comparez les formules CaratLogic",
+        "caption": "Comparatif des formules CaratLogic",
         "feature": "Fonctionnalité",
         "included": "Inclus",
         "plans": [
@@ -190,9 +190,9 @@
             {
                 "label": "KYC clients et fournisseurs",
                 "cells": [
-                    "+€50 / mois",
-                    "+€50 / mois",
-                    "+€50 / mois"
+                    "+€79 / mois",
+                    "+€79 / mois",
+                    "+€79 / mois"
                 ]
             },
             {
@@ -216,7 +216,7 @@
         "items": [
             [
                 "Comment accéder à l’essai à €0 ?",
-                "Réservez d’abord une démo gratuite. Après la présentation, l’équipe Carat Logic peut vous aider à obtenir l’accès à l’essai."
+                "Réservez d’abord une démo gratuite. Après la présentation, l’équipe CaratLogic peut vous aider à obtenir l’accès à l’essai."
             ],
             [
                 "Qu’est-ce qui est inclus dans chaque formule ?",
@@ -228,7 +228,7 @@
             ],
             [
                 "Puis-je ajouter le KYC, des modules d’inventaire, des clés API ou des utilisateurs ?",
-                "Oui. Quelle que soit la formule, l’application KYC coûte €50 par mois, chaque module d’inventaire supplémentaire €50 par mois, chaque clé API supplémentaire €25 par mois et chaque utilisateur supplémentaire €25 par mois. Le KYC n’a qu’un seul tarif : le prix est le même quelle que soit la formule choisie."
+                "Oui. Quelle que soit la formule, l’application KYC coûte €79 par mois, chaque module d’inventaire supplémentaire €50 par mois, chaque clé API supplémentaire €25 par mois et chaque utilisateur supplémentaire €25 par mois. Le KYC n’a qu’un seul tarif : le prix est le même quelle que soit la formule choisie."
             ],
             [
                 "Les pierres, documents ou médias sont-ils limités selon la formule ?",
@@ -241,7 +241,7 @@
         ]
     },
     "closing": {
-        "title": "Découvrez Carat Logic en démo",
+        "title": "Découvrez CaratLogic en démo",
         "lead": "Réservez une démo gratuite pour explorer la plateforme et trouver la formule adaptée à votre équipe.",
         "button": "Réserver une démo gratuite"
     }

@@ -61,13 +61,13 @@ The person managing a shipment may need to know whether the proposed action can 
 
 Use synthetic data to test what happens if the reviewer is absent, an item expires or an export is needed. Have a colleague reconstruct the case without relying on the original reviewer’s memory. Ask them to identify the source, outstanding question, authority and permitted action. If they cannot do so, improve the notes or permission design before you scale the workflow. Any legal retention, reporting or access requirement should be checked against current primary guidance for the actual business. MyKYCBank’s terms explain its service, not all regulatory obligations for gem exporters.
 
-## Where Carat Logic fits
+## Where CaratLogic fits
 
-The [Carat Logic KYC review page](/features/kyc-review) describes tools for reviewing submitted information and documents, requesting missing material and recording notes, status and outcomes. Its [terms](/terms) distinguish these workflow functions from identity verification and sanctions screening. Use the feature for what it is documented to do. Verification, screening, legal determinations and the decision to trade remain separate responsibilities under the firm’s procedure.
+The [CaratLogic KYC review page](/features/kyc-review) describes tools for reviewing submitted information and documents, requesting missing material and recording notes, status and outcomes. Its [terms](/terms) distinguish these workflow functions from identity verification and sanctions screening. Use the feature for what it is documented to do. Verification, screening, legal determinations and the decision to trade remain separate responsibilities under the firm’s procedure.
 
-Neither the MyKYCBank material nor the Carat Logic pages cited here document an integration between the two. Do not promise automatic synchronization, shared approvals, permission transfers or import of full profiles. Where both tools form part of a firm’s approved process, evaluate them independently and document a permitted manual reference or follow-up. Check where the actual data lives and how authorized users set or see statuses. A written procedure for a handoff is not evidence of a software connector.
+Neither the MyKYCBank material nor the CaratLogic pages cited here document an integration between the two. Do not promise automatic synchronization, shared approvals, permission transfers or import of full profiles. Where both tools form part of a firm’s approved process, evaluate them independently and document a permitted manual reference or follow-up. Check where the actual data lives and how authorized users set or see statuses. A written procedure for a handoff is not evidence of a software connector.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring a fictional KYC-077 case and show the difference between a basic profile already visible, a pending evidence request and a final internal decision. Ask where a reviewer would record the missing item and its outcome without suggesting that the product verified the person or pulled information from MyKYCBank. Include an example where sales sees only the permitted outcome. Verify each required control before depending on it in production.
+For a [CaratLogic demo](/contact-us?tab=demo), bring a fictional KYC-077 case and show the difference between a basic profile already visible, a pending evidence request and a final internal decision. Ask where a reviewer would record the missing item and its outcome without suggesting that the product verified the person or pulled information from MyKYCBank. Include an example where sales sees only the permitted outcome. Verify each required control before depending on it in production.
 
 ## Frequently asked questions
 
@@ -99,7 +99,7 @@ Do not assume it is a minor spelling issue or a different party. Use the applica
 
 Only share information appropriate and authorized for the purpose. A limited view of status and the permitted next step can often support sales without disclosing personal documents.
 
-### Does Carat Logic connect to MyKYCBank?
+### Does CaratLogic connect to MyKYCBank?
 
 The public sources reviewed do not document a connector. Verify any proposed integration before representing it as available. An approved manual reference is a different process.
 

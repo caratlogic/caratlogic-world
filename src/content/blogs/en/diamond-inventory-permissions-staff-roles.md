@@ -57,7 +57,7 @@ Keep the access review practical. Choose roles with the highest consequence firs
 
 ## Verify the workflow in your own system
 
-The [Carat Logic diamond inventory page](/features/diamond-inventory) describes role-based limits for sensitive information, including costs and supplier details, selectable export columns, and dispatch and receipt records. Those are useful points to explore in a [Carat Logic demo](/contact-us?tab=demo). Bring the ACL-049 example and ask to see what each sample role can read, change and export, how a pending transfer appears to each location, and what evidence is available when a material adjustment is reviewed.
+The [CaratLogic diamond inventory page](/features/diamond-inventory) describes role-based limits for sensitive information, including costs and supplier details, selectable export columns, and dispatch and receipt records. Those are useful points to explore in a [CaratLogic demo](/contact-us?tab=demo). Bring the ACL-049 example and ask to see what each sample role can read, change and export, how a pending transfer appears to each location, and what evidence is available when a material adjustment is reviewed.
 
 If the business requires location-scoped permissions, separate approval enforcement, or cross-system audit records, verify those exact behaviors rather than assuming them from a feature list. Use test records that include costs, supplier details, and a movement between two sample locations. Agree how to handle gaps before granting broad production access. A manager who understands the role matrix should be able to predict both what a staff member can do and what they cannot do without depending on undocumented behavior.
 

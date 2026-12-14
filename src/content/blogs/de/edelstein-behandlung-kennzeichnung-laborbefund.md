@@ -60,9 +60,9 @@ Wenn ein Bericht erst nach Versand der Käuferliste eintrifft, verfolgen Sie die
 
 ## Ein Muster zur Abnahme in der Warenverwaltung verwenden
 
-Die [öffentliche Beschreibung der Edelstein-Bestandsverwaltung von Carat Logic](/de/features/gem-inventory) nennt Behandlungs- und Herkunftsangaben, anpassbare Kategorien sowie Berichte und auswählbare Exportinhalte. Daraus folgt nicht, dass eine Lieferantenerklärung automatisch geprüft, ein Laborbericht auf Echtheit verifiziert oder ein Widerspruch selbstständig aufgelöst wird. Trennen Sie die Frage, ob ein Feld vorhanden ist, von der Frage, wer die passende Aussage freigibt und wie die Belegkette erhalten bleibt. Ein Feldname allein legt weder die Reichweite einer Aussage noch die Verlässlichkeit der Quelle fest.
+Die [öffentliche Beschreibung der Edelstein-Bestandsverwaltung von CaratLogic](/de/features/gem-inventory) nennt Behandlungs- und Herkunftsangaben, anpassbare Kategorien sowie Berichte und auswählbare Exportinhalte. Daraus folgt nicht, dass eine Lieferantenerklärung automatisch geprüft, ein Laborbericht auf Echtheit verifiziert oder ein Widerspruch selbstständig aufgelöst wird. Trennen Sie die Frage, ob ein Feld vorhanden ist, von der Frage, wer die passende Aussage freigibt und wie die Belegkette erhalten bleibt. Ein Feldname allein legt weder die Reichweite einer Aussage noch die Verlässlichkeit der Quelle fest.
 
-Nehmen Sie zu einer [Carat Logic Demo](/de/contact-us?tab=demo) eine anonymisierte Wareneingangszeile, einen neutralen Musterbericht und eine gewünschte Käuferansicht mit. Lassen Sie sich zeigen, ob eine ältere Lieferantenaussage beim Nachtragen eines Berichts nachvollziehbar bleibt, wie die zugehörige Stein-ID sichtbar ist und welchen Wortlaut eine Ausgabe enthält. Ergänzen Sie einen nicht zuordenbaren Bericht und eine geteilte Partie als Prüffälle. Beurteilen Sie anschließend, welche Schritte im System abgebildet werden können und wo eine dokumentierte manuelle Kontrolle erforderlich bleibt.
+Nehmen Sie zu einer [CaratLogic Demo](/de/contact-us?tab=demo) eine anonymisierte Wareneingangszeile, einen neutralen Musterbericht und eine gewünschte Käuferansicht mit. Lassen Sie sich zeigen, ob eine ältere Lieferantenaussage beim Nachtragen eines Berichts nachvollziehbar bleibt, wie die zugehörige Stein-ID sichtbar ist und welchen Wortlaut eine Ausgabe enthält. Ergänzen Sie einen nicht zuordenbaren Bericht und eine geteilte Partie als Prüffälle. Beurteilen Sie anschließend, welche Schritte im System abgebildet werden können und wo eine dokumentierte manuelle Kontrolle erforderlich bleibt.
 
 Beteiligen Sie Einkauf, Bestandspflege und Vertrieb an einem gemeinsamen Test. Der Einkauf soll erkennen, welche Erklärung bei Lieferung erfasst wurde. Die Bestandspflege prüft die Zuordnung und kennzeichnet offene Fragen. Der Vertrieb kontrolliert, ob sein exportierter Text genau die freigegebene Aussage enthält. Lassen Sie diese drei Personen dieselbe Position aus ihren Ansichten erklären. Wenn jede eine andere Antwort auf die Frage gibt, was belegt ist, muss die Datenstruktur oder die Benennung vor dem Einsatz klarer werden.
 
@@ -112,6 +112,6 @@ Den freigegebenen, verständlichen und hinreichend eingegrenzten Wortlaut. Prüf
 
 Nein. Speichern Sie die Angebotsformulierung getrennt. Der tatsächliche Laborwortlaut und sein Kontext müssen im internen Datensatz nachvollziehbar bleiben.
 
-### Prüft Carat Logic einen Laborbeleg automatisch auf Echtheit?
+### Prüft CaratLogic einen Laborbeleg automatisch auf Echtheit?
 
 Die öffentliche Beschreibung der genannten Bestandsfunktionen bestätigt keine solche automatische Prüfung. Testen Sie in einer Demo, wie Ihre Dokumente und Freigabeschritte abgebildet werden können.

@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Prezzi | Carat Logic",
-        "description": "Pacchetti Carat Logic per aziende di diamanti e gemme: Standard (€150), Premium (€200) ed Enterprise (€250) al mese, con KYC e moduli aggiuntivi opzionali."
+        "title": "Prezzi | CaratLogic",
+        "description": "Pacchetti CaratLogic per aziende di diamanti e gemme: Standard (€150), Premium (€200) ed Enterprise (€250) al mese, con KYC e moduli aggiuntivi opzionali."
     },
     "title": "Prezzi chiari per aziende di diamanti e gemme",
     "choose": "Scelga il Suo pacchetto",
@@ -70,15 +70,15 @@
             },
             {
                 "name": "Applicazione KYC",
-                "desc": "Il KYC di clienti e fornitori è un componente aggiuntivo separato con un unico piano per ogni pacchetto: €50 al mese per moduli di onboarding, raccolta documenti, verifiche, approvazioni e rinnovi."
+                "desc": "Il KYC di clienti e fornitori è un componente aggiuntivo separato con un unico piano per ogni pacchetto: €79 al mese per moduli di onboarding, raccolta documenti, verifiche, approvazioni e rinnovi."
             }
         ]
     },
     "priceNote": "I prezzi dei pacchetti a pagamento e dei componenti aggiuntivi sono indicati al mese, in euro.",
     "trusted": "Scelto da aziende di diamanti e gemme in tutto il mondo",
     "compare": {
-        "title": "Confronti i pacchetti Carat Logic",
-        "caption": "Confronto dei pacchetti Carat Logic",
+        "title": "Confronti i pacchetti CaratLogic",
+        "caption": "Confronto dei pacchetti CaratLogic",
         "feature": "Funzionalità",
         "included": "Incluso",
         "plans": [
@@ -190,9 +190,9 @@
             {
                 "label": "KYC clienti e fornitori",
                 "cells": [
-                    "+€50 / mese",
-                    "+€50 / mese",
-                    "+€50 / mese"
+                    "+€79 / mese",
+                    "+€79 / mese",
+                    "+€79 / mese"
                 ]
             },
             {
@@ -216,7 +216,7 @@
         "items": [
             [
                 "Come accedo alla prova a €0?",
-                "Prenoti prima una demo gratuita. Dopo la presentazione, il team Carat Logic può aiutarLa ad attivare l’accesso alla prova."
+                "Prenoti prima una demo gratuita. Dopo la presentazione, il team CaratLogic può aiutarLa ad attivare l’accesso alla prova."
             ],
             [
                 "Cosa è incluso in ogni pacchetto?",
@@ -228,7 +228,7 @@
             ],
             [
                 "Posso aggiungere KYC, altri moduli di inventario, chiavi API o utenti?",
-                "Sì. Su qualsiasi pacchetto, l’applicazione KYC costa €50 al mese, ogni modulo di inventario aggiuntivo €50 al mese, ogni chiave API aggiuntiva €25 al mese e ogni utente aggiuntivo €25 al mese. Il KYC ha un unico piano, quindi il prezzo è lo stesso qualunque pacchetto scelga."
+                "Sì. Su qualsiasi pacchetto, l’applicazione KYC costa €79 al mese, ogni modulo di inventario aggiuntivo €50 al mese, ogni chiave API aggiuntiva €25 al mese e ogni utente aggiuntivo €25 al mese. Il KYC ha un unico piano, quindi il prezzo è lo stesso qualunque pacchetto scelga."
             ],
             [
                 "Pietre, documenti o media sono limitati in base al pacchetto?",
@@ -241,7 +241,7 @@
         ]
     },
     "closing": {
-        "title": "Scopra Carat Logic in una demo",
+        "title": "Scopra CaratLogic in una demo",
         "lead": "Prenoti una demo gratuita per esplorare la piattaforma e trovare il pacchetto adatto al Suo team.",
         "button": "Prenota una demo gratuita"
     }

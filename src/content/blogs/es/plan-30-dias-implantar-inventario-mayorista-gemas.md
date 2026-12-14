@@ -61,9 +61,9 @@ Asegúrate de que existe una alternativa si hay un fallo importante. Decide qui�
 
 Antes de ampliar, utiliza un momento breve de revisión para clasificar fallos. Una etiqueta con un texto poco cómodo para el almacén puede tener solución posterior si aún identifica el artículo. Una impresión que revela costes o una salida en memo que se ofrece como disponible exige otra decisión. Los responsables deben poder aplazar el lanzamiento aunque se haya anunciado el día 30. Fija la siguiente revisión y las pruebas pendientes, en lugar de mover toda la carga por presión de calendario.
 
-## Qué comprobar con Carat Logic durante el piloto
+## Qué comprobar con CaratLogic durante el piloto
 
-El [inventario de gemas de Carat Logic](/es/features/gem-inventory) admite piedras individuales, lotes, parejas y conjuntos. Su página de producto describe campos de variedad, origen y tratamiento, así como referencias a documentos y medios, selección de campos para etiquetas y exportaciones y acceso restringido a información como costes o proveedores. Son capacidades que conviene probar con los tipos de existencias, los perfiles y los formatos que utilizará tu empresa.
+El [inventario de gemas de CaratLogic](/es/features/gem-inventory) admite piedras individuales, lotes, parejas y conjuntos. Su página de producto describe campos de variedad, origen y tratamiento, así como referencias a documentos y medios, selección de campos para etiquetas y exportaciones y acceso restringido a información como costes o proveedores. Son capacidades que conviene probar con los tipos de existencias, los perfiles y los formatos que utilizará tu empresa.
 
 Si quieres comparar el sistema con tu procedimiento, [solicita una demo](/es/contact-us?tab=demo) y lleva un conjunto ficticio con una pareja, un lote y una piedra en memo. Incluye una impresión de ventas sin costes y una salida interna que deba conservarlos. Pide que se complete la tarea con ambos perfiles y que se señale qué queda fuera del flujo mostrado. No presupongas que el programa autentica el origen o el tratamiento de la gema, ni que resuelve cualquier proceso personalizado sin configurarlo y validarlo.
 

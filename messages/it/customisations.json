@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Personalizzazioni | Carat Logic Inventory",
-        "description": "Definisca anagrafiche, etichette con codice a barre, numerazione, modelli e colonne di esportazione. Configuri una volta e Carat Logic segue le Sue regole."
+        "title": "Personalizzazioni | CaratLogic Inventory",
+        "description": "Definisca anagrafiche, etichette con codice a barre, numerazione, modelli e colonne di esportazione. Configuri una volta e CaratLogic segue le Sue regole."
     },
     "doc": {
         "key": "customisations",
-        "title": "Adatti Carat Logic al modo in cui lavora la Sua azienda",
-        "intro": "Definisca anagrafiche di gemme e diamanti, etichette con codice a barre, numerazione dei documenti, modelli di documenti ed e-mail, colonne di esportazione e registro di audit. Configuri tutto una volta e Carat Logic seguirà le Sue regole ogni giorno.",
+        "title": "Adatti CaratLogic al modo in cui lavora la Sua azienda",
+        "intro": "Definisca anagrafiche di gemme e diamanti, etichette con codice a barre, numerazione dei documenti, modelli di documenti ed e-mail, colonne di esportazione e registro di audit. Configuri tutto una volta e CaratLogic seguirà le Sue regole ogni giorno.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Colonne di esportazione Excel",
                 "title": "Esporti esattamente ciò che sceglie",
                 "paragraphs": [
-                    "Excel Export Columns stabilisce esattamente quali campi escono dal sistema. Esporti un memo e il foglio di calcolo conterrà solo le colonne scelte, così i dati interni come i prezzi di costo possono restare in Carat Logic."
+                    "Excel Export Columns stabilisce esattamente quali campi escono dal sistema. Esporti un memo e il foglio di calcolo conterrà solo le colonne scelte, così i dati interni come i prezzi di costo possono restare in CaratLogic."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "Modelli e-mail",
                 "title": "E-mail scritte con il Suo stile",
                 "paragraphs": [
-                    "Modifichi saluto, messaggio, punti salienti e note delle e-mail inviate da Carat Logic, con anteprima in tempo reale. L’e-mail che riceve il cliente è identica all’anteprima."
+                    "Modifichi saluto, messaggio, punti salienti e note delle e-mail inviate da CaratLogic, con anteprima in tempo reale. L’e-mail che riceve il cliente è identica all’anteprima."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "Cosa posso personalizzare in Carat Logic?",
+                "Cosa posso personalizzare in CaratLogic?",
                 "Può definire le anagrafiche di gemme e diamanti, il layout delle etichette con codice a barre, i formati di numerazione dei documenti, i modelli di documento, le colonne di esportazione Excel, i modelli e-mail e quali funzionalità vengono registrate nel registro di audit."
             ],
             [

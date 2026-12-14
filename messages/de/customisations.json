@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Anpassungen | Carat Logic Inventory",
-        "description": "Legen Sie Stammdaten, Barcode-Etiketten, Belegnummern, Vorlagen und Exportspalten fest. Einmal eingerichtet, folgt Carat Logic täglich Ihren Regeln."
+        "title": "Anpassungen | CaratLogic Inventory",
+        "description": "Legen Sie Stammdaten, Barcode-Etiketten, Belegnummern, Vorlagen und Exportspalten fest. Einmal eingerichtet, folgt CaratLogic täglich Ihren Regeln."
     },
     "doc": {
         "key": "customisations",
-        "title": "Carat Logic an die Arbeitsweise Ihres Unternehmens anpassen",
-        "intro": "Legen Sie eigene Stammdaten für Edelsteine und Diamanten, Barcode-Etiketten, Belegnummern, Dokument- und E-Mail-Vorlagen, Exportspalten und Audit-Protokollierung fest. Einmal eingerichtet, folgt Carat Logic jeden Tag Ihren Regeln.",
+        "title": "CaratLogic an die Arbeitsweise Ihres Unternehmens anpassen",
+        "intro": "Legen Sie eigene Stammdaten für Edelsteine und Diamanten, Barcode-Etiketten, Belegnummern, Dokument- und E-Mail-Vorlagen, Exportspalten und Audit-Protokollierung fest. Einmal eingerichtet, folgt CaratLogic jeden Tag Ihren Regeln.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Excel-Exportspalten",
                 "title": "Genau das exportieren, was Sie wählen",
                 "paragraphs": [
-                    "Die Excel-Exportspalten bestimmen genau, welche Felder das System verlassen. Exportieren Sie ein Memo, enthält die Tabelle nur die gewählten Spalten – interne Angaben wie Einkaufspreise bleiben in Carat Logic."
+                    "Die Excel-Exportspalten bestimmen genau, welche Felder das System verlassen. Exportieren Sie ein Memo, enthält die Tabelle nur die gewählten Spalten – interne Angaben wie Einkaufspreise bleiben in CaratLogic."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "E-Mail-Vorlagen",
                 "title": "E-Mails in Ihrem eigenen Ton",
                 "paragraphs": [
-                    "Bearbeiten Sie Anrede, Nachricht, Hervorhebungen und Hinweise der E-Mails, die Carat Logic versendet – mit Live-Vorschau. Die E-Mail, die Ihr Kunde erhält, sieht genau so aus wie die Vorschau."
+                    "Bearbeiten Sie Anrede, Nachricht, Hervorhebungen und Hinweise der E-Mails, die CaratLogic versendet – mit Live-Vorschau. Die E-Mail, die Ihr Kunde erhält, sieht genau so aus wie die Vorschau."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "Was kann ich in Carat Logic anpassen?",
+                "Was kann ich in CaratLogic anpassen?",
                 "Sie können Stammdaten für Edelsteine und Diamanten, Etikettenlayouts, Nummernformate, Dokumentvorlagen, Excel-Exportspalten und E-Mail-Vorlagen festlegen sowie bestimmen, welche Funktionen im Audit-Protokoll erfasst werden."
             ],
             [

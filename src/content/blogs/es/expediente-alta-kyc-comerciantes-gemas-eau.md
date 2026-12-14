@@ -56,11 +56,11 @@ La conservación del expediente tampoco implica que haya que compartir todos sus
 
 Antes de archivar un caso cerrado, pide a otra persona autorizada que localice la decisión sin consultar al primer revisor. Debería poder encontrar la versión pertinente, la cuestión de representación y el vínculo con el pedido concreto. Si ve el fichero pero no sabe qué alcance tuvo la autorización, mejora el índice o la nota de decisión.
 
-## Qué aporta Carat Logic al circuito interno
+## Qué aporta CaratLogic al circuito interno
 
-La [revisión KYC de Carat Logic](/es/features/kyc-review) ayuda a examinar la información aportada, seguir el estado y solicitar datos que falten. Las [condiciones del producto](/es/terms), en su apartado 10, aclaran que recopilar, revisar y hacer seguimiento no equivale a verificar identidades ni a consultar listas de sanciones, tareas que el producto no realiza. Tampoco debe describirse como un sistema que cumple automáticamente un plazo legal, presenta informes oficiales o garantiza el cumplimiento del comerciante.
+La [revisión KYC de CaratLogic](/es/features/kyc-review) ayuda a examinar la información aportada, seguir el estado y solicitar datos que falten. Las [condiciones del producto](/es/terms), en su apartado 10, aclaran que recopilar, revisar y hacer seguimiento no equivale a verificar identidades ni a consultar listas de sanciones, tareas que el producto no realiza. Tampoco debe describirse como un sistema que cumple automáticamente un plazo legal, presenta informes oficiales o garantiza el cumplimiento del comerciante.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), utiliza un expediente inventado parecido al KYC-078. Pide que el equipo muestre la diferencia entre documento recibido y revisión concluida, cómo se pide la prueba pendiente y qué información puede consultar cada persona. Incluye una segunda prueba: una nueva licencia llega mientras el expediente está abierto y el revisor debe explicar qué versión se tuvo en cuenta. Confirma las funciones y los permisos antes de trasladar el ejemplo a operaciones reales. El objetivo es que el sistema ayude a organizar la evidencia y a seguir el trabajo, no que se le atribuya la decisión.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), utiliza un expediente inventado parecido al KYC-078. Pide que el equipo muestre la diferencia entre documento recibido y revisión concluida, cómo se pide la prueba pendiente y qué información puede consultar cada persona. Incluye una segunda prueba: una nueva licencia llega mientras el expediente está abierto y el revisor debe explicar qué versión se tuvo en cuenta. Confirma las funciones y los permisos antes de trasladar el ejemplo a operaciones reales. El objetivo es que el sistema ayude a organizar la evidencia y a seguir el trabajo, no que se le atribuya la decisión.
 
 ## Preguntas frecuentes
 
@@ -100,6 +100,6 @@ No se puede deducir un plazo universal de este ejemplo. Consulta qué regla y he
 
 No por defecto. Comunica lo necesario para sus tareas y supervisa el acceso a las pruebas conforme a los permisos y a la política de la empresa.
 
-### ¿Carat Logic verifica identidades, criba sanciones o presenta informes regulatorios?
+### ¿CaratLogic verifica identidades, criba sanciones o presenta informes regulatorios?
 
 No verifica identidades ni consulta listas de sanciones, según sus condiciones. Las funciones de revisión no deben presentarse como presentación oficial de informes ni como garantía de cumplimiento.

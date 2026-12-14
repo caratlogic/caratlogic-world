@@ -93,7 +93,7 @@ Create dropdowns for record status, ownership, custody and availability so that 
 
 Do a small reconciliation before trusting a new workbook. Pick five stock units from the physical stock and match them to the register. Then pick five records from the register and find either the goods or the documented custodian. Those checks work in opposite directions: the first catches received goods missing from the sheet, and the second catches rows that are no longer represented by goods at the stated location. Finally, test that P-120 is excluded while its children remain visible. A workbook that passes a clean test on paper still needs someone assigned to investigate exceptions.
 
-When several colleagues frequently work on the same goods, use one of your real examples to assess how a more structured workflow would help. Bring an anonymized parcel, an outgoing memo and an incoming memo to a [Carat Logic demo](/contact-us?tab=demo). Ask to see how an individual stone, parcel or matched pair can sit in gemstone inventory, and how the two memo directions are recorded. Ask which of your fields can be carried forward and how they should be mapped before submitting any live workbook. This template gives you a concrete set of records and correct totals to compare against.
+When several colleagues frequently work on the same goods, use one of your real examples to assess how a more structured workflow would help. Bring an anonymized parcel, an outgoing memo and an incoming memo to a [CaratLogic demo](/contact-us?tab=demo). Ask to see how an individual stone, parcel or matched pair can sit in gemstone inventory, and how the two memo directions are recorded. Ask which of your fields can be carried forward and how they should be mapped before submitting any live workbook. This template gives you a concrete set of records and correct totals to compare against.
 
 ## Frequently asked questions
 
@@ -137,6 +137,6 @@ Enter an explicit unknown or pending status and record what has been requested. 
 
 Export a new file with approved columns and only the intended selection, then open the exported file to check it. Do not rely on hidden columns to protect sensitive fields. The buyer version should still carry the relevant disclosure, description and correct weights.
 
-### Is the sample a Carat Logic import template?
+### Is the sample a CaratLogic import template?
 
-No. It is a worksheet model for getting dealer data into a consistent shape. Confirm supported fields and the actual import process with Carat Logic before preparing a live migration.
+No. It is a worksheet model for getting dealer data into a consistent shape. Confirm supported fields and the actual import process with CaratLogic before preparing a live migration.

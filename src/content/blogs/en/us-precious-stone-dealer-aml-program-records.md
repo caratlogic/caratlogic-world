@@ -69,7 +69,7 @@ Write the program index so someone with permission can locate the evidence witho
 
 Use a dealer-approved retention and access procedure. This article does not set a period for every record or advise on separate filing obligations. When material is subject to an applicable obligation or a preservation instruction, route the issue to the responsible role rather than assuming a software setting settles it. Check retrieval the same way you check entry: can the dealer find the assessment, the approved policy in force at the time, training evidence, and an independent testing record without relying on somebody’s inbox?
 
-[Carat Logic’s KYC review workspace](/features/kyc-review) can help staff collect and review documents and track the state of a request. It is not the dealer’s independent tester and does not determine whether your program satisfies the law. Its [terms](/terms) exclude identity verification and sanctions-list screening. In a [Carat Logic demo](/contact-us?tab=demo), bring a redacted sample and ask how collection, decision ownership, and retrieval would work; leave regulatory judgments with the people responsible for your program.
+[CaratLogic’s KYC review workspace](/features/kyc-review) can help staff collect and review documents and track the state of a request. It is not the dealer’s independent tester and does not determine whether your program satisfies the law. Its [terms](/terms) exclude identity verification and sanctions-list screening. In a [CaratLogic demo](/contact-us?tab=demo), bring a redacted sample and ask how collection, decision ownership, and retrieval would work; leave regulatory judgments with the people responsible for your program.
 
 ## Frequently asked questions
 
@@ -109,6 +109,6 @@ Implementation means the responsible team changed the record or process. Verific
 
 Do not assume so. Have the responsible person define the record categories and confirm relevant legal and policy requirements. A product setting is not a legal retention schedule.
 
-### Can Carat Logic run the AML program on behalf of a dealer?
+### Can CaratLogic run the AML program on behalf of a dealer?
 
 No. The KYC workflow supports collecting and reviewing evidence. The dealer owns the program, its legal and operational decisions, and arrangements for independent testing.

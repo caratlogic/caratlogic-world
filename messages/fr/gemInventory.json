@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Logiciel d’inventaire de pierres précieuses | Carat Logic",
+        "title": "Logiciel d’inventaire de pierres précieuses | CaratLogic",
         "description": "Gérez pierres précieuses, lots, paires assorties et parures dans un seul système, avec données gemmologiques, certificats, prix, images et emplacements."
     },
     "hero": {
@@ -42,14 +42,14 @@
         {
             "title": "Gérez pierres seules, lots, paires et parures",
             "body": [
-                "Carat Logic prend en charge différents types de stock de pierres précieuses : pierres individuelles, lots, paires et parures. Organisez chaque article ou groupe selon la manière dont votre entreprise l’achète, le transforme et le vend.",
+                "CaratLogic prend en charge différents types de stock de pierres précieuses : pierres individuelles, lots, paires et parures. Organisez chaque article ou groupe selon la manière dont votre entreprise l’achète, le transforme et le vend.",
                 "Lorsqu’un lot doit être divisé, répartissez-le en pierres individuelles ou en lots plus petits et attribuez à chacun sa part du coût de revient. Lorsque des lots restants similaires sont regroupés, leurs fiches et le rapprochement des coûts restent liés au stock d’origine."
             ]
         },
         {
             "title": "Réunissez certificats, images et partage client",
             "body": [
-                "Conservez les données du certificat avec la pierre concernée, y compris le numéro de rapport et la date d’émission. Carat Logic prend en charge les rapports GRS, GIA, Gübelin, SSEF, Lotus et AGL, avec des liens de vérification téléchargeables depuis la fiche.",
+                "Conservez les données du certificat avec la pierre concernée, y compris le numéro de rapport et la date d’émission. CaratLogic prend en charge les rapports GRS, GIA, Gübelin, SSEF, Lotus et AGL, avec des liens de vérification téléchargeables depuis la fiche.",
                 "Ajoutez des photos haute résolution, des vidéos à 360 degrés et des diagrammes d’inclusions pour aider votre équipe à examiner et présenter les pierres. Lorsque vous êtes prêt à partager une sélection, créez un lien client à vos couleurs. Les liens peuvent être ouverts ou protégés par mot de passe et affichent les caractéristiques, vidéos et certificats des pierres sans révéler vos coûts internes ni vos fournisseurs."
             ]
         },
@@ -70,15 +70,15 @@
         {
             "title": "Créez des compositions de pierres assorties",
             "body": [
-                "Regroupez vos pierres en compositions nommées pour des paires assorties, colliers, bracelets ou parures en dégradé. Carat Logic calcule le poids total en carats, la taille moyenne des pierres, le coût total et le prix de vente de l’ensemble.",
+                "Regroupez vos pierres en compositions nommées pour des paires assorties, colliers, bracelets ou parures en dégradé. CaratLogic calcule le poids total en carats, la taille moyenne des pierres, le coût total et le prix de vente de l’ensemble.",
                 "Les pierres incluses dans une composition sont marquées comme réservées, ce qui évite de les vendre séparément par erreur. Une fiche détaillée et un lien de présentation public permettent de partager la sélection finale avec un client."
             ]
         },
         {
             "title": "Suivez les pierres brutes tout au long de la production",
             "body": [
-                "Pour les fabricants, Carat Logic relie l’inventaire à un processus de production du brut au poli. Suivez les lots bruts à travers des étapes telles que la réception, le tri, le préformage, la taille, le traitement, le polissage, la classification, la certification et le rendement final.",
-                "Enregistrez le poids et les coûts de transformation à chaque étape. Carat Logic calcule le rendement poli et la perte de poids, et les pierres terminées peuvent entrer dans l’inventaire actif avec leurs coûts de production. Les équipes peuvent aussi indiquer l’artisan, le sous-traitant ou la machine responsable de chaque étape, ainsi que le temps et le coût de traitement."
+                "Pour les fabricants, CaratLogic relie l’inventaire à un processus de production du brut au poli. Suivez les lots bruts à travers des étapes telles que la réception, le tri, le préformage, la taille, le traitement, le polissage, la classification, la certification et le rendement final.",
+                "Enregistrez le poids et les coûts de transformation à chaque étape. CaratLogic calcule le rendement poli et la perte de poids, et les pierres terminées peuvent entrer dans l’inventaire actif avec leurs coûts de production. Les équipes peuvent aussi indiquer l’artisan, le sous-traitant ou la machine responsable de chaque étape, ainsi que le temps et le coût de traitement."
             ],
             "note": "Par exemple, un lot de saphirs bruts peut être enregistré à sa réception, suivi pendant la taille et le traitement, puis évalué après polissage. Les pierres finies peuvent être ajoutées à l’inventaire avec leur poids final et leurs coûts de production."
         },
@@ -107,23 +107,23 @@
                 "Il aide les entreprises de pierres précieuses à enregistrer les données gemmologiques, à gérer certificats et médias, à suivre les prix et emplacements de stock, et à organiser les pierres en lots, paires, parures et compositions."
             ],
             [
-                "Carat Logic gère-t-il différentes variétés de pierres précieuses ?",
-                "Oui. Carat Logic gère des variétés comme le rubis, le saphir, l’émeraude, le spinelle, l’alexandrite et la tourmaline, avec des champs pour l’origine, le traitement, la couleur, la pureté et les dimensions."
+                "CaratLogic gère-t-il différentes variétés de pierres précieuses ?",
+                "Oui. CaratLogic gère des variétés comme le rubis, le saphir, l’émeraude, le spinelle, l’alexandrite et la tourmaline, avec des champs pour l’origine, le traitement, la couleur, la pureté et les dimensions."
             ],
             [
                 "Puis-je gérer des lots, paires et parures de pierres précieuses ?",
-                "Oui. Carat Logic prend en charge les pierres individuelles, les lots, les paires et les parures. Les équipes peuvent aussi diviser ou fusionner des lots et regrouper des pierres en compositions."
+                "Oui. CaratLogic prend en charge les pierres individuelles, les lots, les paires et les parures. Les équipes peuvent aussi diviser ou fusionner des lots et regrouper des pierres en compositions."
             ],
             [
                 "Quels certificats de pierres précieuses puis-je conserver ?",
-                "Carat Logic prend en charge les informations de certificats GRS, GIA, Gübelin, SSEF, Lotus et AGL, y compris les numéros de rapport, dates d’émission et liens de vérification téléchargeables."
+                "CaratLogic prend en charge les informations de certificats GRS, GIA, Gübelin, SSEF, Lotus et AGL, y compris les numéros de rapport, dates d’émission et liens de vérification téléchargeables."
             ],
             [
                 "Puis-je partager les détails d’une pierre avec un acheteur ?",
                 "Oui. Créez des liens clients à vos couleurs pour présenter les caractéristiques, images, vidéos à 360 degrés et certificats. Les liens peuvent être ouverts ou protégés par mot de passe et ne révèlent ni vos coûts internes ni vos fournisseurs."
             ],
             [
-                "Carat Logic peut-il suivre la fabrication de pierres précieuses ?",
+                "CaratLogic peut-il suivre la fabrication de pierres précieuses ?",
                 "Oui. Les fabricants peuvent suivre les lots de pierres brutes à travers les étapes de production, enregistrer le poids et les coûts de transformation, et transférer les pierres terminées dans l’inventaire actif."
             ]
         ]

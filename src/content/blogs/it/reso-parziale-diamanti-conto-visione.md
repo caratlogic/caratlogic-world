@@ -70,7 +70,7 @@ Per separare gli errori dell’interfaccia da quelli del processo, confronta due
 
 ## Cosa verificare in una demo del software
 
-La pagina [Financial Operations di Carat Logic](/it/features/invoicing-transactions) documenta Memo Out, tracciamento delle pietre ancora fuori, resi parziali e fatturazione dei pezzi approvati dal cliente. La sezione [Diamond Inventory](/it/features/diamond-inventory) spiega come consultare e gestire i record di stock dei diamanti. Porta alla [demo di Carat Logic](/it/contact-us?tab=demo) una distinta fittizia come MO-035 e chiedi di vedere la stessa pietra prima dell’uscita, durante la custodia al cliente e dopo un reso parziale.
+La pagina [Financial Operations di CaratLogic](/it/features/invoicing-transactions) documenta Memo Out, tracciamento delle pietre ancora fuori, resi parziali e fatturazione dei pezzi approvati dal cliente. La sezione [Diamond Inventory](/it/features/diamond-inventory) spiega come consultare e gestire i record di stock dei diamanti. Porta alla [demo di CaratLogic](/it/contact-us?tab=demo) una distinta fittizia come MO-035 e chiedi di vedere la stessa pietra prima dell’uscita, durante la custodia al cliente e dopo un reso parziale.
 
 Verifica in configurazione chi può ricevere e chi può liberare il pezzo, dove si vede una pietra in controllo e come viene esclusa dall’elenco commerciale. Prova a ripresentare una ricevuta e a selezionare una riga già fatturata. Un buon test non si limita a verificare che il pulsante funzioni: misura che cosa cambia nella distinta, nella giacenza e nell’eventuale fattura. Non dare per scontati il blocco automatico delle scansioni duplicate, l’autorizzazione di rilascio o la gestione di tutte le eccezioni finché non li hai verificati nel tuo ambiente.
 

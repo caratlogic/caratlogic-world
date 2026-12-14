@@ -7,6 +7,7 @@ import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion";
 import { FOOTER_COLUMNS } from "./footerLinks";
 import { useLinkText } from "./Header";
+import { FooterWordmark } from "./FooterWordmark";
 import "./footer-mobile.css";
 
 function ArrowUpRight({ stroke }: { stroke: string }) {
@@ -26,13 +27,13 @@ export function FooterMobile() {
     const t = reduce ? { duration: 0 } : { duration: 0.3, ease: EASE };
 
     return (
-        <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box" }}>
+        <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box", overflowX: "clip" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 {/* brand */}
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Link href="/" aria-label={tc("brand.home")} style={{ alignSelf: "flex-start" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="Carat Logic" style={{ height: 48, width: "auto", display: "block" }} />
+                        <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="CaratLogic" style={{ height: 48, width: "auto", display: "block" }} />
                     </Link>
                     <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "rgba(255,255,255,0.72)" }}>{tc("footer.tagline")}</p>
                 </Reveal>
@@ -145,6 +146,7 @@ export function FooterMobile() {
                 <Reveal y={12} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
                     <span style={{ fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>{tc("footer.copyright")}</span>
                 </Reveal>
+                <FooterWordmark compact />
             </div>
         </footer>
     );

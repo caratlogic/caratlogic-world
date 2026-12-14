@@ -66,11 +66,11 @@ If a disclosure mistake is suspected, identify the exact output and stop further
 
 Run a final check from an operational, buyer, and reissue perspective. Can the salesperson trace a buyer question back to the correct stock without disclosing the purchase line? Can the buyer tell whether the specification and offer apply to this stone? Can a second employee regenerate the same kind of approved selection without copying a private worksheet manually? If the answer is no, fix the process before assuming everyone will remember which column to remove under time pressure.
 
-## Apply the workflow with Carat Logic
+## Apply the workflow with CaratLogic
 
-[Carat Logic Inventory](/inventory) describes branded links that share stone details while keeping internal costs and supplier information private. [Gem Inventory](/features/gem-inventory) describes open and password-protected branded links. Have the team demonstrate the exact fields, attachments, and exports exposed by the configuration you intend to use. A product feature description is not a review of your individual buyer accounts or proof that forwarded copies can be recalled.
+[CaratLogic Inventory](/inventory) describes branded links that share stone details while keeping internal costs and supplier information private. [Gem Inventory](/features/gem-inventory) describes open and password-protected branded links. Have the team demonstrate the exact fields, attachments, and exports exposed by the configuration you intend to use. A product feature description is not a review of your individual buyer accounts or proof that forwarded copies can be recalled.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring a fictional stock record like D-057 with deliberately different supplier cost and offer price. Bring two distinct test buyer roles and one realistic attachment. Generate a branded selection and a file, then verify both from an external view. Ask who can change the release template and how an existing share would be corrected. The demonstration should show the approved offer clearly and leave the underlying acquisition details out entirely.
+For a [CaratLogic demo](/contact-us?tab=demo), bring a fictional stock record like D-057 with deliberately different supplier cost and offer price. Bring two distinct test buyer roles and one realistic attachment. Generate a branded selection and a file, then verify both from an external view. Ask who can change the release template and how an existing share would be corrected. The demonstration should show the approved offer clearly and leave the underlying acquisition details out entirely.
 
 ## Frequently asked questions
 

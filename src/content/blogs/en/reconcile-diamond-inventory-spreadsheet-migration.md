@@ -37,7 +37,7 @@ A blank is not always zero or “available.” The first might mean no value was
 
 ## Pilot the mapping before using it on the full list
 
-[Carat Logic’s diamond inventory feature](/features/diamond-inventory) supports CSV import and column mapping from existing stock lists. Use the pilot to find where the export format and field assumptions break, not simply to check that some records can load. Start with different shapes and labs, a parcel, a leading-zero ID, a row with incomplete evidence, an open memo case, and a non-default currency. Keep the mapping used, the test file, and a dated destination export.
+[CaratLogic’s diamond inventory feature](/features/diamond-inventory) supports CSV import and column mapping from existing stock lists. Use the pilot to find where the export format and field assumptions break, not simply to check that some records can load. Start with different shapes and labs, a parcel, a leading-zero ID, a row with incomplete evidence, an open memo case, and a non-default currency. Keep the mapping used, the test file, and a dated destination export.
 
 Validate the source CSV outside the spreadsheet’s display view. Spreadsheet applications may show a long report number in scientific notation or strip a leading zero when opening the export later. Review the actual text supplied to the importer. Check the pilot’s destination export the same way, with identifier and field types preserved, so the comparison does not change the values a second time.
 
@@ -73,7 +73,7 @@ Give each exception an owner, cause, corrective action, independent check when a
 
 Prepare a rollback plan before releasing the migration. Specify who can stop the cutover, when the source remains authoritative, and how to preserve activity that occurred after the freeze. If sales and memo activity resumes, reversing the change is not as simple as loading yesterday’s spreadsheet. The team must account for events during the transition. Test how to retrieve approved exports, mapping records, exception evidence, and the cutover log without relying on one person’s computer.
 
-A cutover sign-off is also a promise to hand over enough information for routine work. Tell the team how to look up an old stock ID, which tool owns availability, and who handles a late break in the comparison. In a [Carat Logic demo](/contact-us?tab=demo), bring a fabricated or properly redacted CSV and ask to walk through mapping, the resulting stock view, and a reconciliation export. That shows how the tool fits your procedure; it does not replace the dealer’s controls.
+A cutover sign-off is also a promise to hand over enough information for routine work. Tell the team how to look up an old stock ID, which tool owns availability, and who handles a late break in the comparison. In a [CaratLogic demo](/contact-us?tab=demo), bring a fabricated or properly redacted CSV and ask to walk through mapping, the resulting stock view, and a reconciliation export. That shows how the tool fits your procedure; it does not replace the dealer’s controls.
 
 ## Frequently asked questions
 
@@ -109,7 +109,7 @@ Reconcile them to the relevant transaction or memo evidence and confirm the assi
 
 Identify the authoritative source and confirm currency and whether the amount is per carat or total. Keep the discrepancy visible until the responsible role approves the treatment.
 
-### Can Carat Logic migrate a diamond stock list from a spreadsheet?
+### Can CaratLogic migrate a diamond stock list from a spreadsheet?
 
 The published diamond inventory feature supports CSV import and mapping columns into relevant fields. Test your own structure and prove the output before release.
 

@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software de facturación y transacciones | Carat Logic",
+        "title": "Software de facturación y transacciones | CaratLogic",
         "description": "Cree facturas, presupuestos, proformas y notas de crédito y débito para la venta de diamantes y gemas, con totales calculados y seguimiento de cobros."
     },
     "doc": {
         "key": "invoicing",
         "title": "Software de facturación y transacciones para empresas de diamantes y gemas",
-        "intro": "Cree facturas, presupuestos, facturas proforma, notas de crédito y notas de débito para la venta de diamantes y gemas. Carat Logic calcula los totales sobre la marcha, vincula cada documento a su factura y muestra lo cobrado y lo pendiente.",
+        "intro": "Cree facturas, presupuestos, facturas proforma, notas de crédito y notas de débito para la venta de diamantes y gemas. CaratLogic calcula los totales sobre la marcha, vincula cada documento a su factura y muestra lo cobrado y lo pendiente.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Vender parte de un lote",
                 "title": "Venda parte de un lote",
                 "paragraphs": [
-                    "Cuando un comprador se lleva solo una parte de un lote, introduzca la parte que se vende y Carat Logic calcula el precio por usted."
+                    "Cuando un comprador se lleva solo una parte de un lote, introduzca la parte que se vende y CaratLogic calcula el precio por usted."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Gestión de gastos",
                 "title": "Asigne gastos a piedras y lotes",
                 "paragraphs": [
-                    "Asigne los gastos directos a la piedra o el lote correspondiente, como certificación, retallado o pulido, y envío. Carat Logic suma estos costes a la base de coste del artículo, lo que ayuda al equipo a revisar su inversión y a calcular el margen bruto cuando se vende."
+                    "Asigne los gastos directos a la piedra o el lote correspondiente, como certificación, retallado o pulido, y envío. CaratLogic suma estos costes a la base de coste del artículo, lo que ayuda al equipo a revisar su inversión y a calcular el margen bruto cuando se vende."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "¿Qué puedo crear con la facturación de Carat Logic?",
+                "¿Qué puedo crear con la facturación de CaratLogic?",
                 "Puede crear facturas, presupuestos, facturas proforma, notas de crédito y notas de débito para la venta de diamantes y gemas, y descargar cada uno en PDF con su marca."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "¿Puedo vender parte de un lote?",
-                "Sí. Introduzca la parte del lote que se vende y Carat Logic calcula el precio."
+                "Sí. Introduzca la parte del lote que se vende y CaratLogic calcula el precio."
             ],
             [
                 "¿Cómo se gestionan las devoluciones y las comisiones de brókeres?",

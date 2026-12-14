@@ -35,7 +35,7 @@ De Amerikaanse beveiligingsdienst [CISA](https://www.cisa.gov/sites/default/file
 
 Laat een proef vooraf beschrijven. Wie heeft toestemming, welke gecontroleerde omgeving wordt gebruikt, wat geldt als startpunt en welke controles tellen als gereed? Gebruik fictieve dossiers of toegestane, passend beveiligde proefgegevens. Laat de medewerkers die het werk echt uitvoeren controleren op een herkenbare voorraadcode, een memo en het correcte rapportbestand. Noteer per controle het waargenomen resultaat en de duur, plus tijd die verloren ging aan toestemming, ondersteuning en nacontrole.
 
-Vraag bewijs voordat je een marketingtekst als afspraak gebruikt. [Carat Logic](/nl) noemt op zijn site versleutelde cloudopslag en automatische back-ups. De beschrijving van [diamantvoorraadbeheer](/nl/features/diamond-inventory) noemt bovendien de mogelijkheid om kolommen voor een voorraadexport te kiezen. Daaruit kun je niet afleiden met welke exacte frequentie kopieën plaatsvinden, welk herstelpunt gegarandeerd wordt of dat elk dossier inclusief onderliggende relaties en bestanden zelfstandig downloadbaar is. Stel die vragen rechtstreeks vóór je de oplossing beoordeelt.
+Vraag bewijs voordat je een marketingtekst als afspraak gebruikt. [CaratLogic](/nl) noemt op zijn site versleutelde cloudopslag en automatische back-ups. De beschrijving van [diamantvoorraadbeheer](/nl/features/diamond-inventory) noemt bovendien de mogelijkheid om kolommen voor een voorraadexport te kiezen. Daaruit kun je niet afleiden met welke exacte frequentie kopieën plaatsvinden, welk herstelpunt gegarandeerd wordt of dat elk dossier inclusief onderliggende relaties en bestanden zelfstandig downloadbaar is. Stel die vragen rechtstreeks vóór je de oplossing beoordeelt.
 
 Maak de test herhaalbaar. Een resultaat van drie maanden geleden met alleen losse stenen helpt minder wanneer er sindsdien grote aantallen foto’s of transacties zijn toegevoegd. Vraag bij een wezenlijke wijziging opnieuw welke functies en hoeveelheden zijn beproefd. Een goede herhaalproef gebruikt hetzelfde besliscriterium, ook als de gekozen steekproef verandert. Zo kun je zien of een oplossing aantoonbaar is verbeterd of alleen anders wordt omschreven.
 
@@ -63,9 +63,9 @@ Meet apart hoeveel tijd het kost om de uitvoer te ontvangen, te openen, de relat
 
 Laat vastleggen hoe de aanvraag verloopt: wie bevoegd is, vanaf welke datum de tijd begint te lopen, welke gegevens geleverd kunnen worden, hoe de leverancier de bestanden beveiligt en welke ondersteuning of kosten van toepassing zijn. Vraag welke toegang tijdens de overstap beschikbaar blijft. Voor een proefabonnement kan andere toegang of een ander dataproces gelden dan na beëindiging van een betaald pakket. Controleer de documenten die op jouw concrete afspraak van toepassing zijn.
 
-Bij Carat Logic vermeldt artikel 15 van de [publieke voorwaarden](/nl/terms) dat gegevens na de einddatum gedurende 30 dagen op verzoek voor export beschikbaar blijven en daarna worden verwijderd. Dat is een venster om aan te vragen, geen belofte over behandeltijd of over onbeperkte zelfbediening. In de [privacyverklaring](/nl/privacy-policy) staat bovendien dat verwijderde gegevens tijdelijk in back-ups kunnen achterblijven totdat die worden overschreven. Vraag apart naar de operationele set, de behandeling van kopieën en eventuele toepasselijke uitzonderingen. Ga niet uit van onmiddellijke verwijdering uit iedere kopie op dezelfde dag.
+Bij CaratLogic vermeldt artikel 15 van de [publieke voorwaarden](/nl/terms) dat gegevens na de einddatum gedurende 30 dagen op verzoek voor export beschikbaar blijven en daarna worden verwijderd. Dat is een venster om aan te vragen, geen belofte over behandeltijd of over onbeperkte zelfbediening. In de [privacyverklaring](/nl/privacy-policy) staat bovendien dat verwijderde gegevens tijdelijk in back-ups kunnen achterblijven totdat die worden overschreven. Vraag apart naar de operationele set, de behandeling van kopieën en eventuele toepasselijke uitzonderingen. Ga niet uit van onmiddellijke verwijdering uit iedere kopie op dezelfde dag.
 
-Kies vóór de aanschaf iemand die de exitproef beheert en iemand die de uitkomst controleert. Bewaar een kort oordeel per functie: geschikt voor een voorraadlijst, geschikt voor gecontroleerde reconstructie, of nog niet vastgesteld. Voeg de toepasselijke voorwaarden en de lijst met open vragen toe. Tijdens een [Carat Logic-demo](/nl/contact-us?tab=demo) kun je met EXIT-083 toetsen wat het verschil is tussen uitvoer vanuit de voorraad, ondersteuning bij een formeel exportverzoek en een herstelactie. Vraag om zichtbaar bewijs voor de onderdelen waarop je besluit steunt.
+Kies vóór de aanschaf iemand die de exitproef beheert en iemand die de uitkomst controleert. Bewaar een kort oordeel per functie: geschikt voor een voorraadlijst, geschikt voor gecontroleerde reconstructie, of nog niet vastgesteld. Voeg de toepasselijke voorwaarden en de lijst met open vragen toe. Tijdens een [CaratLogic-demo](/nl/contact-us?tab=demo) kun je met EXIT-083 toetsen wat het verschil is tussen uitvoer vanuit de voorraad, ondersteuning bij een formeel exportverzoek en een herstelactie. Vraag om zichtbaar bewijs voor de onderdelen waarop je besluit steunt.
 
 Leg voor de uiteindelijke overdracht ook een datum en tijdstip vast waarop je twee snapshots vergelijkt. Bij een levende voorraad kan de export compleet zijn op het moment van aanmaken en toch afwijken van het systeem nadat een memo is teruggekomen. Noteer welke wijzigingen tussen het exportmoment en de ingebruikname zijn verricht. Beoordeel die wijzigingen afzonderlijk, zodat een gewone nieuwe transactie niet wordt afgekeurd als exportfout en een werkelijke fout niet verdwijnt onder het label normale mutatie.
 
@@ -97,13 +97,13 @@ Een lijst kan alle regels bevatten en toch geen geschiedenis, rapporten, foto’
 
 Alleen als de overeengekomen toegang en koppeling bruikbaar blijven voor het bedoelde doel. Controleer bij een exitproef of een bevoegde ontvanger de documenten daadwerkelijk kan openen.
 
-### Hoe lang kan ik na beëindiging een export bij Carat Logic aanvragen?
+### Hoe lang kan ik na beëindiging een export bij CaratLogic aanvragen?
 
 De publieke voorwaarden noemen 30 dagen na de einddatum. Controleer je eigen overeenkomst en vraag naar procedure, inhoud en afhandeling; het venster is geen toegezegde levertijd.
 
 ### Worden back-ups meteen verwijderd als de operationele gegevens worden verwijderd?
 
-Ga daar niet vanuit. De publieke privacyverklaring van Carat Logic maakt onderscheid en vermeldt mogelijke tijdelijke aanwezigheid in back-ups tot overschrijving. Laat toepasselijke details bevestigen.
+Ga daar niet vanuit. De publieke privacyverklaring van CaratLogic maakt onderscheid en vermeldt mogelijke tijdelijke aanwezigheid in back-ups tot overschrijving. Laat toepasselijke details bevestigen.
 
 ### Wat kan ik in een afgeschermde proef vergelijken?
 

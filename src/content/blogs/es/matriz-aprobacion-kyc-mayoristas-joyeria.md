@@ -61,11 +61,11 @@ Cuando devuelvas un expediente, deja una pregunta precisa y una acción rastreab
 
 Una vez al mes, o con la periodicidad que encaje en vuestro proceso, toma una muestra de decisiones ordinarias, escaladas y tramitadas por un suplente. Comprueba si el revisor tenía facultades, si la nota explica la decisión y si se aplicaron correctamente las separaciones. Revisa también casos que quedaron «en revisión» sin próxima fecha: una matriz puede estar bien escrita mientras los expedientes se atascan por una ausencia o porque nadie acepta el traspaso. No sustituyas esta comprobación cualitativa por un recuento de formularios enviados.
 
-## Cómo probar el flujo en Carat Logic sin presumir controles automáticos
+## Cómo probar el flujo en CaratLogic sin presumir controles automáticos
 
-La página de [incorporación de contactos empresariales de Carat Logic](/es/features/kyc-onboarding) describe tipos de relación que incluyen clientes, proveedores, intermediarios y socios. La página de [revisión y seguimiento KYC](/es/features/kyc-review) documenta la revisión de datos y archivos, estados, notas y solicitudes de información adicional. La empresa puede evaluar cómo utilizar esas funciones para hacer visible el estado y dejar constancia del resultado. La decisión sigue siendo de su equipo.
+La página de [incorporación de contactos empresariales de CaratLogic](/es/features/kyc-onboarding) describe tipos de relación que incluyen clientes, proveedores, intermediarios y socios. La página de [revisión y seguimiento KYC](/es/features/kyc-review) documenta la revisión de datos y archivos, estados, notas y solicitudes de información adicional. La empresa puede evaluar cómo utilizar esas funciones para hacer visible el estado y dejar constancia del resultado. La decisión sigue siendo de su equipo.
 
-En una [demo de Carat Logic](/es/contact-us?tab=demo), lleva los ejemplos ficticios KYC-074 y prueba qué puede ver recepción, cómo queda anotado el conflicto del intermediario y dónde se registra que decidió el suplente autorizado. Pregunta qué se puede configurar en vuestro entorno y qué controles dependen del procedimiento propio. Una nota que indica que un expediente se ha escalado no prueba que exista un bloqueo automático de ventas. No des por demostrados el enrutamiento automático, un sistema de doble autorización o la ejecución técnica de una restricción de operaciones. Si alguno es imprescindible para la compra del software, valida ese comportamiento concreto antes de contar con él.
+En una [demo de CaratLogic](/es/contact-us?tab=demo), lleva los ejemplos ficticios KYC-074 y prueba qué puede ver recepción, cómo queda anotado el conflicto del intermediario y dónde se registra que decidió el suplente autorizado. Pregunta qué se puede configurar en vuestro entorno y qué controles dependen del procedimiento propio. Una nota que indica que un expediente se ha escalado no prueba que exista un bloqueo automático de ventas. No des por demostrados el enrutamiento automático, un sistema de doble autorización o la ejecución técnica de una restricción de operaciones. Si alguno es imprescindible para la compra del software, valida ese comportamiento concreto antes de contar con él.
 
 ## Preguntas frecuentes
 
@@ -105,6 +105,6 @@ Indica el estado, el responsable y cuándo habrá una revisión, si se conoce. E
 
 No necesariamente. Un proceso KYC, uno de crédito y uno de ejecución de operaciones pueden tener facultades y verificaciones distintas. La matriz debe indicar cómo se comunican, no sustituirlos por un único estado.
 
-### ¿Carat Logic impone automáticamente los límites de mi matriz?
+### ¿CaratLogic impone automáticamente los límites de mi matriz?
 
 La documentación revisada describe estados, notas, revisión y seguimiento. No demuestra que la herramienta imponga automáticamente autorizaciones, reglas de suplencia o bloqueos comerciales. Verifica las funciones específicas que necesites y documenta los controles que queden a cargo de tu equipo.

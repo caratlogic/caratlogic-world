@@ -69,7 +69,7 @@ Separa además la meta de equilibrio de la meta de beneficio. Para añadir, por 
 
 Repite el cálculo con cifras observadas un mes después. Si las ventas alcanzaron el objetivo y la contribución no, separa la diferencia derivada del precio, los costes y la mezcla antes de ajustar el umbral. Esos datos muestran qué premisa merece revisión y evitan cambiar todas a la vez.
 
-Las [operaciones financieras de Carat Logic](/es/features/invoicing-transactions) describen gastos, asignación de costes y base de coste por artículo. Pueden ayudar a organizar datos para revisar el resultado; no presupongas que calculan automáticamente el punto de equilibrio o sustituyen el sistema contable. En una [demo de Carat Logic](/es/contact-us?tab=demo), lleva un caso ficticio como BE-089 y pide comprobar qué importes puedes rastrear con el dato de una piedra y cuáles prepararás en tu modelo de gestión.
+Las [operaciones financieras de CaratLogic](/es/features/invoicing-transactions) describen gastos, asignación de costes y base de coste por artículo. Pueden ayudar a organizar datos para revisar el resultado; no presupongas que calculan automáticamente el punto de equilibrio o sustituyen el sistema contable. En una [demo de CaratLogic](/es/contact-us?tab=demo), lleva un caso ficticio como BE-089 y pide comprobar qué importes puedes rastrear con el dato de una piedra y cuáles prepararás en tu modelo de gestión.
 
 ## Preguntas frecuentes
 

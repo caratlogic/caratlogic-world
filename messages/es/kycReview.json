@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Revisión KYC y seguimiento del estado | Carat Logic",
+        "title": "Revisión KYC y seguimiento del estado | CaratLogic",
         "description": "Vea en qué punto está cada solicitud KYC, revise la información y los documentos aportados y haga el seguimiento cuando falte algo."
     },
     "title": "Revise las solicitudes KYC y siga su estado",
-    "intro": "Vea en qué punto está cada solicitud KYC, revise la información y los documentos aportados y haga el seguimiento cuando falte algo. Carat Logic KYC ayuda a empresas de joyería, diamantes y gemas a gestionar el alta de clientes, proveedores, brókeres y socios.",
+    "intro": "Vea en qué punto está cada solicitud KYC, revise la información y los documentos aportados y haga el seguimiento cuando falte algo. CaratLogic KYC ayuda a empresas de joyería, diamantes y gemas a gestionar el alta de clientes, proveedores, brókeres y socios.",
     "sections": [
         {
             "toc": "Estado de la solicitud",
@@ -29,7 +29,7 @@
         {
             "toc": "Su equipo decide",
             "title": "La decisión es de su equipo",
-            "body": "Carat Logic KYC organiza las solicitudes, las actualizaciones de estado y el seguimiento. Su equipo revisa la información y registra el resultado; enviar un formulario no aprueba automáticamente a una empresa."
+            "body": "CaratLogic KYC organiza las solicitudes, las actualizaciones de estado y el seguimiento. Su equipo revisa la información y registra el resultado; enviar un formulario no aprueba automáticamente a una empresa."
         }
     ],
     "faq": [
@@ -43,12 +43,12 @@
         ],
         [
             "¿Pueden los contactos recibir notificaciones por correo sobre su solicitud KYC?",
-            "Carat Logic KYC incluye plantillas de correo para invitaciones, actualizaciones de la solicitud, peticiones de información adicional y decisiones. El contenido de los mensajes se puede editar y previsualizar."
+            "CaratLogic KYC incluye plantillas de correo para invitaciones, actualizaciones de la solicitud, peticiones de información adicional y decisiones. El contenido de los mensajes se puede editar y previsualizar."
         ],
         [
-            "¿Aprueba Carat Logic KYC automáticamente una solicitud?",
+            "¿Aprueba CaratLogic KYC automáticamente una solicitud?",
             "No. Su equipo revisa la información presentada y registra el resultado KYC."
         ]
     ],
-    "ctaTitle": "Descubra cómo Carat Logic KYC facilita la revisión y el seguimiento"
+    "ctaTitle": "Descubra cómo CaratLogic KYC facilita la revisión y el seguimiento"
 }

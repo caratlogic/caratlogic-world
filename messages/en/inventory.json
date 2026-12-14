@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Diamond and Gem Inventory Software | Carat Logic",
+        "title": "Diamond and Gem Inventory Software | CaratLogic",
         "description": "Diamond and gemstone inventory software for dealers and wholesalers: track stock, memos, layouts, invoices and marketplace listings in one place."
     },
     "hero": {
@@ -53,7 +53,7 @@
         "backToStock": "Back to stock"
     },
     "overview": {
-        "kicker": "Carat Logic Inventory",
+        "kicker": "CaratLogic Inventory",
         "title": "More Control Over Every Stone, Sale and Payment",
         "lead": "Manage diamond and gemstone inventory, track memos, and follow sales through invoices and payments—all in one workspace.",
         "cards": [
@@ -153,7 +153,7 @@
     "memo": {
         "tag": "Memo Management",
         "title": "Out on Memo, In on Approval, On Hold",
-        "intro": "Not every stone that leaves your safe is sold. Carat Logic tracks stones sent to customers on consignment, stones received from suppliers on approval, and stones held for a client, from the moment they move until they come back or become a sale.",
+        "intro": "Not every stone that leaves your safe is sold. CaratLogic tracks stones sent to customers on consignment, stones received from suppliers on approval, and stones held for a client, from the moment they move until they come back or become a sale.",
         "cards": [
             {
                 "tag": "Memo Out",
@@ -195,14 +195,14 @@
     "faq": {
         "kicker": "FAQ",
         "title": "Frequently Asked Questions",
-        "lead": "Answers about Carat Logic Inventory, the stock it manages and how it fits your workflows.",
+        "lead": "Answers about CaratLogic Inventory, the stock it manages and how it fits your workflows.",
         "items": [
             [
-                "What is Carat Logic Inventory?",
-                "Carat Logic Inventory is inventory and operations software for diamond and gemstone businesses. It connects stone records with stock control, memos, orders, invoices and physical stock checks."
+                "What is CaratLogic Inventory?",
+                "CaratLogic Inventory is inventory and operations software for diamond and gemstone businesses. It connects stone records with stock control, memos, orders, invoices and physical stock checks."
             ],
             [
-                "What types of inventory can Carat Logic manage?",
+                "What types of inventory can CaratLogic manage?",
                 "It can manage natural and lab-grown diamonds, coloured gemstones, loose stones, parcels, pairs, matched sets and layouts."
             ],
             [
@@ -211,27 +211,27 @@
             ],
             [
                 "Can my team manage stock across multiple locations?",
-                "Yes. Carat Logic supports stock tracking across warehouses and branches, with location details and stock transfer records."
+                "Yes. CaratLogic supports stock tracking across warehouses and branches, with location details and stock transfer records."
             ],
             [
                 "Can I check physical inventory with barcode or RFID scanners?",
                 "Yes. Inventory Tally lets your team scan stock and compare physical counts with system records, helping identify items that are matched, pending or discrepant."
             ],
             [
-                "Can Carat Logic track rough-to-polished production?",
+                "Can CaratLogic track rough-to-polished production?",
                 "Yes. Its manufacturing module tracks rough diamond and gemstone lots through production stages. Completed stones can then be added to active inventory."
             ],
             [
                 "Can I manage quotations, invoices and payments?",
-                "Yes. Create quotations and move accepted selections into a memo or invoice. Carat Logic also supports proforma invoices, credit notes, payment records and invoice allocation."
+                "Yes. Create quotations and move accepted selections into a memo or invoice. CaratLogic also supports proforma invoices, credit notes, payment records and invoice allocation."
             ],
             [
                 "Can I share stone details with buyers without showing internal costs?",
                 "Yes. Create branded product links with selected stone details, certificates and media. Links can be password-protected, and client views can exclude internal costs and supplier details."
             ],
             [
-                "Is Carat Logic Inventory the same as Carat Logic KYC?",
-                "No. Carat Logic Inventory manages stock and trade workflows. Carat Logic KYC is a separate product for customer and supplier onboarding."
+                "Is CaratLogic Inventory the same as CaratLogic KYC?",
+                "No. CaratLogic Inventory manages stock and trade workflows. CaratLogic KYC is a separate product for customer and supplier onboarding."
             ]
         ]
     }

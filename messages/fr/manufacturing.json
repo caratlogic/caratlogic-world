@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Suivi de fabrication diamantaire | Carat Logic",
+        "title": "Suivi de fabrication diamantaire | CaratLogic",
         "description": "Suivez chaque lot de production, du brut à la certification via la taille et les contrôles qualité, mesurez le rendement et passez les pierres en stock."
     },
     "doc": {
         "key": "mfg",
         "title": "Suivez la fabrication de diamants et de pierres précieuses, du brut au poli",
-        "intro": "Gérez chaque lot de production, de la réception du brut à la certification, en passant par la transformation et les contrôles qualité. Carat Logic aide les équipes diamants et pierres précieuses à suivre les travaux en cours, à surveiller le rendement et à transférer les pierres finies en inventaire.",
+        "intro": "Gérez chaque lot de production, de la réception du brut à la certification, en passant par la transformation et les contrôles qualité. CaratLogic aide les équipes diamants et pierres précieuses à suivre les travaux en cours, à surveiller le rendement et à transférer les pierres finies en inventaire.",
         "sections": [
             {
                 "id": "overview",
@@ -39,7 +39,7 @@
                 "toc": "Diamants et pierres précieuses",
                 "title": "Gérez la fabrication de diamants et de pierres précieuses",
                 "paragraphs": [
-                    "Utilisez Carat Logic pour suivre la fabrication des diamants comme celle des pierres précieuses. Saisissez les informations propres à chaque type de brut et à son parcours de transformation, tout en organisant l’avancement des lots dans un processus cohérent."
+                    "Utilisez CaratLogic pour suivre la fabrication des diamants comme celle des pierres précieuses. Saisissez les informations propres à chaque type de brut et à son parcours de transformation, tout en organisant l’avancement des lots dans un processus cohérent."
                 ]
             },
             {
@@ -62,16 +62,16 @@
                 "Le suivi du brut au poli accompagne un lot de diamants ou de pierres précieuses depuis sa réception, à travers les étapes de production et les contrôles qualité, jusqu’à l’inventaire des pierres finies. Les équipes visualisent l’avancement, les données de production et le rendement dans un seul processus."
             ],
             [
-                "Quelles étapes de fabrication Carat Logic peut-il suivre ?",
-                "Carat Logic peut suivre la réception du brut, le tri, le préformage ou sciage, la taille, le traitement, le polissage, la classification et les contrôles qualité, la certification et l’inventaire des pierres finies."
+                "Quelles étapes de fabrication CaratLogic peut-il suivre ?",
+                "CaratLogic peut suivre la réception du brut, le tri, le préformage ou sciage, la taille, le traitement, le polissage, la classification et les contrôles qualité, la certification et l’inventaire des pierres finies."
             ],
             [
                 "Puis-je suivre la fabrication de diamants et de pierres précieuses ?",
-                "Oui. Carat Logic prend en charge les processus de fabrication des diamants comme des pierres précieuses, avec des champs permettant d’enregistrer les informations utiles sur les lots et la production."
+                "Oui. CaratLogic prend en charge les processus de fabrication des diamants comme des pierres précieuses, avec des champs permettant d’enregistrer les informations utiles sur les lots et la production."
             ],
             [
                 "Comment surveiller le rendement et les pertes en carats ?",
-                "Enregistrez le poids brut entrant et le poids poli obtenu pour un lot afin d’examiner son rendement et sa perte de poids. Carat Logic affiche également la perte totale en carats et les carats en cours de production sur le tableau de bord de fabrication."
+                "Enregistrez le poids brut entrant et le poids poli obtenu pour un lot afin d’examiner son rendement et sa perte de poids. CaratLogic affiche également la perte totale en carats et les carats en cours de production sur le tableau de bord de fabrication."
             ],
             [
                 "Les pierres terminées peuvent-elles être transférées en inventaire ?",

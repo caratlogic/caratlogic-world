@@ -30,7 +30,7 @@ Likewise, lower memo exposure is not cash income. A diamond returned to the vaul
 
 ## Worked example: when does a polished-diamond wholesaler break even?
 
-The fictional wholesaler expects to pay €1,800 upfront: €900 for migration and data cleanup, €450 for paid training cover, €300 for scanner and label setup, and €150 for basic integration setup. Its incremental recurring outlay is €300 from month one, made up of a hypothetical €200 software quote and €100 of paid support. These are not Carat Logic prices or a model quotation. It also has an old tool that costs €108 a month. The subscription can end after month two; the avoided payments are included only from month three.
+The fictional wholesaler expects to pay €1,800 upfront: €900 for migration and data cleanup, €450 for paid training cover, €300 for scanner and label setup, and €150 for basic integration setup. Its incremental recurring outlay is €300 from month one, made up of a hypothetical €200 software quote and €100 of paid support. These are not CaratLogic prices or a model quotation. It also has an old tool that costs €108 a month. The subscription can end after month two; the avoided payments are included only from month three.
 
 The wholesaler estimates 18 fewer paid overtime hours in each full month at a marginal rate of €24 per hour. It expects no payroll reduction in month one while preparing live data, half savings in month two, and full savings starting in month three. The monthly value is €432 at full adoption and €216 in the half month. The site rollout, training and billing terms could easily change the timing, so the model tests that separately.
 
@@ -60,7 +60,7 @@ Bring three rows to the decision meeting: the cost schedule, the expected reduct
 
 If the base case only clears break-even by €216, wait for evidence on the hours and timing before treating it as financially proven. Consider choosing a smaller rollout, delaying a nonessential integration, or obtaining a clearer migration quote. If the 12-hour case is believable and the project still has compelling noncash reasons, list them explicitly and ask the owner to approve the trade-off. A negative first-year cash model does not tell you to reject a system automatically. It tells you how much unsupported optimism you would need if you called it a cash-saving project. For multi-year contracts or material exit costs, extend the timeline, include the cash cost of leaving where relevant, and ask finance to consider discounting.
 
-[Carat Logic Diamond Inventory](/features/diamond-inventory) documents availability-based search, memo tracking, partial returns, and conversion of approved items into invoices. Those are operations you can test, not evidence of a specific reduction in paid work. Use the [pricing page](/pricing) to identify relevant options and obtain a quote for your full scope. In a [Carat Logic demo](/contact-us?tab=demo), bring a representative set of memo issues, partial returns, and corrections. Ask your staff to repeat the test on sanitized dealer data, then compare measured workflow time and actual payroll. A timed demo helps estimate one part of the model; it is not a promise about the whole year.
+[CaratLogic Diamond Inventory](/features/diamond-inventory) documents availability-based search, memo tracking, partial returns, and conversion of approved items into invoices. Those are operations you can test, not evidence of a specific reduction in paid work. Use the [pricing page](/pricing) to identify relevant options and obtain a quote for your full scope. In a [CaratLogic demo](/contact-us?tab=demo), bring a representative set of memo issues, partial returns, and corrections. Ask your staff to repeat the test on sanitized dealer data, then compare measured workflow time and actual payroll. A timed demo helps estimate one part of the model; it is not a promise about the whole year.
 
 ## Frequently asked questions
 
@@ -104,6 +104,6 @@ Shift the related benefits to the months they can realistically occur, and leave
 
 No. Sales can change for many reasons, and the invoice amount is not contribution. Check whether the sales are incremental, deduct the relevant variable costs, and avoid double-counting time or other benefit lines.
 
-### Are the numbers an offer from Carat Logic?
+### Are the numbers an offer from CaratLogic?
 
 No. This is a fictional calculation. Obtain your own license, support, migration and integration quotes and confirm how your team would measure any savings.

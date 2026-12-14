@@ -73,9 +73,9 @@ Nel caso R-034, dire che il percorso equivale a 600 euro per carato che soddisfa
 
 ## Come collegare acquisto, lavorazione e stock
 
-Il flusso ufficiale di [Carat Logic per le operazioni finanziarie](/it/features/invoicing-transactions) descrive gli ordini d’acquisto e il collegamento fra ricevimento, inventario e alcuni costi accessori. Il modulo [Manufacturing](/it/features/manufacturing) documenta il tracciamento delle fasi e dei costi di lavorazione e il trasferimento delle pietre finite a stock. [Gem Inventory](/it/features/gem-inventory) completa il quadro per le schede delle gemme. Questi elementi aiutano a conservare i dati del consuntivo; la formula per decidere quanto spendere sul grezzo resta una valutazione del compratore, non una previsione automatica attribuita al software.
+Il flusso ufficiale di [CaratLogic per le operazioni finanziarie](/it/features/invoicing-transactions) descrive gli ordini d’acquisto e il collegamento fra ricevimento, inventario e alcuni costi accessori. Il modulo [Manufacturing](/it/features/manufacturing) documenta il tracciamento delle fasi e dei costi di lavorazione e il trasferimento delle pietre finite a stock. [Gem Inventory](/it/features/gem-inventory) completa il quadro per le schede delle gemme. Questi elementi aiutano a conservare i dati del consuntivo; la formula per decidere quanto spendere sul grezzo resta una valutazione del compratore, non una previsione automatica attribuita al software.
 
-Per una [demo di Carat Logic](/it/contact-us?tab=demo), prepara un ordine reale anonimizzato con due alternative e un esempio di gemma respinta al controllo. Chiedi di vedere come mantenere il collegamento fra partita iniziale, lavorazioni e schede finali, senza far entrare i pezzi fuori specifica nell’assortimento disponibile per la commessa. Confronta poi i dati registrati con la scheda previsionale e spiega quale ipotesi è cambiata.
+Per una [demo di CaratLogic](/it/contact-us?tab=demo), prepara un ordine reale anonimizzato con due alternative e un esempio di gemma respinta al controllo. Chiedi di vedere come mantenere il collegamento fra partita iniziale, lavorazioni e schede finali, senza far entrare i pezzi fuori specifica nell’assortimento disponibile per la commessa. Confronta poi i dati registrati con la scheda previsionale e spiega quale ipotesi è cambiata.
 
 ## Domande frequenti
 

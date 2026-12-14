@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Gemstone Inventory Management Software | Carat Logic",
+        "title": "Gemstone Inventory Management Software | CaratLogic",
         "description": "Manage gemstones, parcels, matched pairs and sets in one system, with gemological details, certificates, pricing, images and stock locations."
     },
     "hero": {
@@ -42,14 +42,14 @@
         {
             "title": "Manage single stones, parcels, pairs and sets",
             "body": [
-                "Carat Logic supports different types of gemstone stock, including individual stones, parcels, pairs and sets. Keep each item or group organised according to how your business buys, processes and sells it.",
+                "CaratLogic supports different types of gemstone stock, including individual stones, parcels, pairs and sets. Keep each item or group organised according to how your business buys, processes and sells it.",
                 "When a parcel needs to be divided, split it into individual stones or smaller parcels and allocate the appropriate share of its cost basis. When similar remaining parcels are combined, their records and cost reconciliation stay connected to the source stock."
             ]
         },
         {
             "title": "Keep certificates, images and client sharing together",
             "body": [
-                "Store certificate details with the relevant gemstone, including the report number and issue date. Carat Logic supports reports from GRS, GIA, Gübelin, SSEF, Lotus and AGL, with downloadable verification links available from the record.",
+                "Store certificate details with the relevant gemstone, including the report number and issue date. CaratLogic supports reports from GRS, GIA, Gübelin, SSEF, Lotus and AGL, with downloadable verification links available from the record.",
                 "Add high-resolution photography, 360-degree gemstone videos and plot diagrams to help your team review and present stones. When you are ready to share a selection, create a branded client link. Links can be open or password-protected and show stone details, videos and certificates without revealing internal cost or supplier information."
             ]
         },
@@ -70,15 +70,15 @@
         {
             "title": "Create matched gemstone layouts",
             "body": [
-                "Group gemstones into named layouts for matched pairs, necklaces, bracelets or graduated suites. Carat Logic calculates combined carat weight, average stone size, total cost and package selling price for the layout.",
+                "Group gemstones into named layouts for matched pairs, necklaces, bracelets or graduated suites. CaratLogic calculates combined carat weight, average stone size, total cost and package selling price for the layout.",
                 "Stones included in a layout are marked as reserved, helping prevent them from being sold separately by mistake. A layout detail sheet and public presentation link can be used to share the completed selection with a client."
             ]
         },
         {
             "title": "Follow rough gemstones through production",
             "body": [
-                "For gemstone manufacturers, Carat Logic connects inventory with a rough-to-polished production workflow. Track rough lots through stages such as intake, sorting, preforming, cutting, treatment, polishing, grading, certification and final yield.",
-                "Record weight and processing costs as a lot moves through production. Carat Logic calculates polished yield and weight loss, and completed stones can move into active gemstone inventory with their production costs. Teams can also record the artisan, contractor or machine responsible for a stage, along with processing time and cost."
+                "For gemstone manufacturers, CaratLogic connects inventory with a rough-to-polished production workflow. Track rough lots through stages such as intake, sorting, preforming, cutting, treatment, polishing, grading, certification and final yield.",
+                "Record weight and processing costs as a lot moves through production. CaratLogic calculates polished yield and weight loss, and completed stones can move into active gemstone inventory with their production costs. Teams can also record the artisan, contractor or machine responsible for a stage, along with processing time and cost."
             ],
             "note": "For example, a rough sapphire lot can be recorded at intake, tracked through cutting and treatment, then assessed after polishing. The finished stones can be added to inventory with their resulting weights and production costs."
         },
@@ -107,23 +107,23 @@
                 "It helps gemstone businesses record gemological details, manage certificates and media, track pricing and stock locations, and organise stones into parcels, pairs, sets and layouts."
             ],
             [
-                "Can Carat Logic manage different gemstone varieties?",
-                "Yes. Carat Logic can manage varieties such as rubies, sapphires, emeralds, spinels, alexandrites and tourmalines, with fields for details including origin, treatment, colour, clarity and dimensions."
+                "Can CaratLogic manage different gemstone varieties?",
+                "Yes. CaratLogic can manage varieties such as rubies, sapphires, emeralds, spinels, alexandrites and tourmalines, with fields for details including origin, treatment, colour, clarity and dimensions."
             ],
             [
                 "Can I manage gemstone parcels, pairs and sets?",
-                "Yes. Carat Logic supports individual stones, parcels, pairs and sets. Teams can also split or merge parcels and group stones into layouts."
+                "Yes. CaratLogic supports individual stones, parcels, pairs and sets. Teams can also split or merge parcels and group stones into layouts."
             ],
             [
                 "Which gemstone certificates can I store?",
-                "Carat Logic supports certificate information from GRS, GIA, Gübelin, SSEF, Lotus and AGL, including report numbers, issue dates and downloadable verification links."
+                "CaratLogic supports certificate information from GRS, GIA, Gübelin, SSEF, Lotus and AGL, including report numbers, issue dates and downloadable verification links."
             ],
             [
                 "Can I share gemstone details with a buyer?",
                 "Yes. Create branded client links to show stone details, images, 360-degree videos and certificates. Links can be open or password-protected and do not expose internal cost or supplier information."
             ],
             [
-                "Can Carat Logic track gemstone manufacturing?",
+                "Can CaratLogic track gemstone manufacturing?",
                 "Yes. Manufacturers can track rough gemstone lots through production stages, record weight and processing costs, and move completed stones into active inventory."
             ]
         ]

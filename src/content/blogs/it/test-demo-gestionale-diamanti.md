@@ -80,7 +80,7 @@ Per ciascuna prova annota risultato atteso, risultato osservato, ruolo, riferime
 
 Considera bloccanti i casi che incidono direttamente su ciò che prometti al compratore o su ciò che divulghi. A o B libere prima del loro rilascio, una fattura duplicata non rilevabile o un costo interno nel file cliente richiedono una spiegazione verificabile prima di accettare il sistema. Se il problema dipende da impostazioni, salva l’elenco delle modifiche e riapri la prova dalla situazione iniziale.
 
-La pagina [inventario diamanti di Carat Logic](/it/features/diamond-inventory) descrive importazione con mappatura, disponibilità, flussi di memo, resi parziali, fatturazione delle righe approvate ed esportazione selettiva. Porta questo campione alla [demo di Carat Logic](/it/contact-us?tab=demo). Le funzioni pubblicate offrono un punto di partenza; il copione serve a verificare comportamenti, ruoli e configurazione adatti al tuo reparto.
+La pagina [inventario diamanti di CaratLogic](/it/features/diamond-inventory) descrive importazione con mappatura, disponibilità, flussi di memo, resi parziali, fatturazione delle righe approvate ed esportazione selettiva. Porta questo campione alla [demo di CaratLogic](/it/contact-us?tab=demo). Le funzioni pubblicate offrono un punto di partenza; il copione serve a verificare comportamenti, ruoli e configurazione adatti al tuo reparto.
 
 ## Domande frequenti
 

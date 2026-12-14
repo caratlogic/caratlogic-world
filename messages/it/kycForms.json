@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Moduli KYC personalizzati | Carat Logic",
+        "title": "Moduli KYC personalizzati | CaratLogic",
         "description": "Crei moduli KYC su più pagine con le domande e le richieste di documenti che servono al Suo processo, per clienti, fornitori, broker e partner."
     },
     "title": "Moduli KYC personalizzati per aziende di gioielleria, diamanti e gemme",
-    "intro": "Crei moduli KYC su più pagine con le domande e le richieste di documenti di cui il Suo processo ha bisogno. Carat Logic KYC aiuta i team B2B, B2C e di produzione ad adattare l’onboarding di clienti, fornitori, broker e partner.",
+    "intro": "Crei moduli KYC su più pagine con le domande e le richieste di documenti di cui il Suo processo ha bisogno. CaratLogic KYC aiuta i team B2B, B2C e di produzione ad adattare l’onboarding di clienti, fornitori, broker e partner.",
     "sections": [
         {
             "toc": "Modulo predefinito e personalizzato",
@@ -36,7 +36,7 @@
     ],
     "faq": [
         [
-            "Cosa posso personalizzare in un modulo Carat Logic KYC?",
+            "Cosa posso personalizzare in un modulo CaratLogic KYC?",
             "Può organizzare un modulo su più pagine, scegliere tra oltre 15 tipi di campo e configurare per ogni campo etichetta, segnaposto, descrizione, obbligatorietà, visibilità e modificabilità."
         ],
         [
@@ -56,5 +56,5 @@
             "No. Il modulo raccoglie informazioni che il team deve esaminare. La decisione KYC viene presa e registrata dal Suo team."
         ]
     ],
-    "ctaTitle": "Scopra come Carat Logic KYC può adattarsi al Suo processo di onboarding"
+    "ctaTitle": "Scopra come CaratLogic KYC può adattarsi al Suo processo di onboarding"
 }

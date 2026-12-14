@@ -62,11 +62,11 @@ Leg na de eerste maand vast wat het team handhaaft, wat opnieuw wordt getest en 
 
 Plan het evaluatiemoment voordat de eerste groep live gaat. Leg meteen vast wie de eerste gebruikservaringen verzamelt en wie kan besluiten een uitbreiding uit te stellen.
 
-## Waar past Carat Logic in dit plan?
+## Waar past CaratLogic in dit plan?
 
-[Het edelstenenvoorraadbeheer van Carat Logic](/nl/features/gem-inventory) ondersteunt losse stenen, partijen, paren en sets en biedt velden voor onder meer variëteit, herkomst en behandeling. De productpagina beschrijft ook document- en mediaverwijzingen, selecteerbare velden voor labels en exports, en beperkte toegang tot kostprijs en leveranciersinformatie. Beoordeel in je eigen pilot hoe gekozen rollen, sjablonen en documenten werken. Een veld voor herkomst of behandeling maakt het bewijs zelf niet authentiek en een productomschrijving bevestigt niet dat elke bedrijfsuitzondering is ingericht.
+[Het edelstenenvoorraadbeheer van CaratLogic](/nl/features/gem-inventory) ondersteunt losse stenen, partijen, paren en sets en biedt velden voor onder meer variëteit, herkomst en behandeling. De productpagina beschrijft ook document- en mediaverwijzingen, selecteerbare velden voor labels en exports, en beperkte toegang tot kostprijs en leveranciersinformatie. Beoordeel in je eigen pilot hoe gekozen rollen, sjablonen en documenten werken. Een veld voor herkomst of behandeling maakt het bewijs zelf niet authentiek en een productomschrijving bevestigt niet dat elke bedrijfsuitzondering is ingericht.
 
-Neem naar een [demo van Carat Logic](/nl/contact-us?tab=demo) één representatieve ontvangst, één memo of verkoop, één correctie en één beperkt verkoopsjabloon mee. Vraag of jullie de handelingen onder verschillende rollen zelf kunnen doorlopen en vooraf kunnen aangeven wat voor jullie een geslaagde test is. Gebruik fictieve of afgeschermde gegevens. Dan kun je bepalen of de inrichting past voordat je extra groepen toevoegt of medewerkers van het huidige proces laat overstappen.
+Neem naar een [demo van CaratLogic](/nl/contact-us?tab=demo) één representatieve ontvangst, één memo of verkoop, één correctie en één beperkt verkoopsjabloon mee. Vraag of jullie de handelingen onder verschillende rollen zelf kunnen doorlopen en vooraf kunnen aangeven wat voor jullie een geslaagde test is. Gebruik fictieve of afgeschermde gegevens. Dan kun je bepalen of de inrichting past voordat je extra groepen toevoegt of medewerkers van het huidige proces laat overstappen.
 
 ## Veelgestelde vragen
 

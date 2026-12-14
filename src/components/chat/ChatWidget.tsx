@@ -12,7 +12,7 @@ import { ChatsView, Conversation, ExploreView, HomeView } from "./views";
 import "./chat.css";
 
 /**
- * The Carat Logic Assistant: a launcher at the bottom right of every page and a chat panel (a card on
+ * The CaratLogic Assistant: a launcher at the bottom right of every page and a chat panel (a card on
  * desktop, the whole screen on phones) with Home, Chats, Explore and the conversation. Answers come from
  * /api/chat. There are no forms in the chat: demos and questions for the team are buttons to the contact
  * page. When the chat isn't configured, the panel offers the contact options instead.

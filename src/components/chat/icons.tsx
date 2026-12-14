@@ -75,7 +75,7 @@ export function Icon({ name, size = 18, filled = false }: { name: IconName; size
     );
 }
 
-/** The Carat Logic mark in a circle: the launcher, the header and beside each answer. */
+/** The CaratLogic mark in a circle: the launcher, the header and beside each answer. */
 export function Mark({ size, tint = false }: { size: number; tint?: boolean }) {
     return (
         <span className={`clc-mark${tint ? " clc-tint" : ""}`} style={{ width: size, height: size }}>

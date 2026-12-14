@@ -2,7 +2,7 @@
 
 KYC helps a diamond business understand who it is dealing with. Anti-money laundering, or AML, is the broader program used to identify and respond to money-laundering risks. Sanctions screening checks names and other details against relevant sanctions information. The three can use some of the same evidence, but they answer different questions. A completed KYC form does not clear a screening alert. A screening result does not establish the counterparty’s identity, ownership or authority.
 
-Keep a separate record of what the team knows about the counterparty, where the screening case stands and who owns the business decision. If a screen returns a possible name match, use the applicable procedure to review it. Record which sources and relevant identifiers were checked, and leave unresolved matters open for the designated reviewer. Local requirements, applicable sanctions and the business’s policies determine the action. Carat Logic helps collect and review KYC records; it does not verify identities or screen against sanctions lists.
+Keep a separate record of what the team knows about the counterparty, where the screening case stands and who owns the business decision. If a screen returns a possible name match, use the applicable procedure to review it. Record which sources and relevant identifiers were checked, and leave unresolved matters open for the designated reviewer. Local requirements, applicable sanctions and the business’s policies determine the action. CaratLogic helps collect and review KYC records; it does not verify identities or screen against sanctions lists.
 
 ## Three questions rather than one compliance checkbox
 
@@ -60,11 +60,11 @@ Make the decision trail readable for someone who was not there. It should show w
 
 Test the design on fictional cases. Ask intake staff what changes when a form is submitted. Ask the screening reviewer what changes when a match appears. Ask the approval owner whether an external referral is resolved or merely assigned. If everyone gives the same status but means a different thing, rewrite the labels and assess the real system behavior. Human review, configured rules and regulated checks are different capabilities; verify each one separately.
 
-## Where Carat Logic fits
+## Where CaratLogic fits
 
-[Carat Logic’s KYC review documentation](/features/kyc-review) describes tools for reviewing submitted records, recording notes, asking for missing evidence and tracking status. Its [published terms](/terms) state in Section 10 that it provides tools for collection, review and tracking, but does not verify identities or screen against sanctions lists. It does not replace the business’s legal assessment or confer compliance. Keep any required screening and identity verification in the procedure and service approved for those jobs.
+[CaratLogic’s KYC review documentation](/features/kyc-review) describes tools for reviewing submitted records, recording notes, asking for missing evidence and tracking status. Its [published terms](/terms) state in Section 10 that it provides tools for collection, review and tracking, but does not verify identities or screen against sanctions lists. It does not replace the business’s legal assessment or confer compliance. Keep any required screening and identity verification in the procedure and service approved for those jobs.
 
-In a [Carat Logic demo](/contact-us?tab=demo), bring a synthetic KYC-075 record and ask how the reviewer would identify the missing material, record a note and refer to an external case without confusing its status with the KYC submission. Ask which records your team should keep separately and what commercial status communicates the next step. Do not assume any automatic connector, cleared alert, regulated decision or enforcement behavior from a demonstration of document review.
+In a [CaratLogic demo](/contact-us?tab=demo), bring a synthetic KYC-075 record and ask how the reviewer would identify the missing material, record a note and refer to an external case without confusing its status with the KYC submission. Ask which records your team should keep separately and what commercial status communicates the next step. Do not assume any automatic connector, cleared alert, regulated decision or enforcement behavior from a demonstration of document review.
 
 ## Frequently asked questions
 
@@ -100,7 +100,7 @@ Follow the business’s actual procedure. Commercial deadlines can be communicat
 
 No. Depending on the applicable regime, restrictions on goods, geography, control or specified activity may need separate assessment. A listed-name search only answers what its stated scope can establish.
 
-### Does Carat Logic screen against sanctions lists or verify identities?
+### Does CaratLogic screen against sanctions lists or verify identities?
 
 No. Its published terms exclude sanctions-list screening and identity verification. The product helps with KYC information collection, review and tracking.
 

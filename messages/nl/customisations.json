@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Aanpassingen | Carat Logic Inventory",
-        "description": "Stel uw eigen stamgegevens, barcodelabels, documentnummering, sjablonen en exportkolommen in. Eén keer instellen, en Carat Logic volgt elke dag uw regels."
+        "title": "Aanpassingen | CaratLogic Inventory",
+        "description": "Stel uw eigen stamgegevens, barcodelabels, documentnummering, sjablonen en exportkolommen in. Eén keer instellen, en CaratLogic volgt elke dag uw regels."
     },
     "doc": {
         "key": "customisations",
-        "title": "Stem Carat Logic af op de manier waarop uw bedrijf werkt",
-        "intro": "Stel uw eigen stamgegevens voor edelstenen en diamanten, barcodelabels, documentnummering, document- en e-mailsjablonen, exportkolommen en auditlogging in. Eén keer instellen, en Carat Logic volgt elke dag uw regels.",
+        "title": "Stem CaratLogic af op de manier waarop uw bedrijf werkt",
+        "intro": "Stel uw eigen stamgegevens voor edelstenen en diamanten, barcodelabels, documentnummering, document- en e-mailsjablonen, exportkolommen en auditlogging in. Eén keer instellen, en CaratLogic volgt elke dag uw regels.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Excel-exportkolommen",
                 "title": "Exporteer precies wat u kiest",
                 "paragraphs": [
-                    "Excel-exportkolommen bepalen precies welke velden het systeem verlaten. Exporteert u een memo, dan bevat de spreadsheet alleen de kolommen die u hebt gekozen, zodat interne gegevens zoals kostprijzen binnen Carat Logic blijven."
+                    "Excel-exportkolommen bepalen precies welke velden het systeem verlaten. Exporteert u een memo, dan bevat de spreadsheet alleen de kolommen die u hebt gekozen, zodat interne gegevens zoals kostprijzen binnen CaratLogic blijven."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "E-mailsjablonen",
                 "title": "Schrijf e-mails in uw eigen stijl",
                 "paragraphs": [
-                    "Bewerk de aanhef, het bericht, de highlights en de opmerkingen van de e-mails die Carat Logic verstuurt, met een live voorbeeld. De e-mail die uw klant ontvangt, ziet er precies zo uit als het voorbeeld."
+                    "Bewerk de aanhef, het bericht, de highlights en de opmerkingen van de e-mails die CaratLogic verstuurt, met een live voorbeeld. De e-mail die uw klant ontvangt, ziet er precies zo uit als het voorbeeld."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "Wat kan ik aanpassen in Carat Logic?",
+                "Wat kan ik aanpassen in CaratLogic?",
                 "U kunt stamgegevens voor edelstenen en diamanten instellen, net als de opmaak van barcodelabels, nummeringsformaten voor documenten, documentsjablonen, Excel-exportkolommen, e-mailsjablonen en welke functies in het auditlog worden vastgelegd."
             ],
             [

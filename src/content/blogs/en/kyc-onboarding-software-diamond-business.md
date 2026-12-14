@@ -79,8 +79,8 @@ Before choosing a platform, ask the vendor to demonstrate a complete workflow us
 
 If memo or consignment is part of your business, use that scenario to test what the software actually records and how it relates to the customer or supplier profile. Ask the vendor to demonstrate any connection you expect between onboarding and inventory or memo workflows.
 
-## How Carat Logic fits this evaluation
-Carat Logic’s KYC application is designed for businesses that need customizable forms, email invitations with one-time passcodes, document uploads, saved progress, submission review, and reminders for incomplete forms or documents approaching expiry. It can support onboarding for customers and suppliers.
+## How CaratLogic fits this evaluation
+CaratLogic’s KYC application is designed for businesses that need customizable forms, email invitations with one-time passcodes, document uploads, saved progress, submission review, and reminders for incomplete forms or documents approaching expiry. It can support onboarding for customers and suppliers.
 
 During a product demo, confirm how the KYC application fits your specific inventory and business workflows. In particular, ask which information is shared between applications and which steps your team completes separately. The KYC workflow helps organize information and review; your business remains responsible for deciding what to request and how to assess it.
 

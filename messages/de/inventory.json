@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Software für Diamant- und Edelsteinbestand | Carat Logic",
+        "title": "Software für Diamant- und Edelsteinbestand | CaratLogic",
         "description": "Bestandssoftware für Diamant- und Edelsteinhändler: Bestand, Memos, Layouts, Rechnungen und Marktplatz-Listings an einem Ort verwalten."
     },
     "hero": {
@@ -53,7 +53,7 @@
         "backToStock": "Wieder im Bestand"
     },
     "overview": {
-        "kicker": "Carat Logic Inventory",
+        "kicker": "CaratLogic Inventory",
         "title": "Mehr Kontrolle über jeden Stein, jeden Verkauf und jede Zahlung",
         "lead": "Verwalten Sie Ihren Diamant- und Edelsteinbestand, verfolgen Sie Memos und begleiten Sie Verkäufe bis zu Rechnung und Zahlung – alles in einem Arbeitsbereich.",
         "cards": [
@@ -153,7 +153,7 @@
     "memo": {
         "tag": "Memo-Verwaltung",
         "title": "In Kommission, zur Ansicht, reserviert",
-        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. Carat Logic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment der Bewegung bis zur Rückkehr oder zum Verkauf.",
+        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. CaratLogic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment der Bewegung bis zur Rückkehr oder zum Verkauf.",
         "cards": [
             {
                 "tag": "Memo aus",
@@ -195,14 +195,14 @@
     "faq": {
         "kicker": "FAQ",
         "title": "Häufig gestellte Fragen",
-        "lead": "Antworten zu Carat Logic Inventory, dem verwalteten Bestand und wie es zu Ihren Abläufen passt.",
+        "lead": "Antworten zu CaratLogic Inventory, dem verwalteten Bestand und wie es zu Ihren Abläufen passt.",
         "items": [
             [
-                "Was ist Carat Logic Inventory?",
-                "Carat Logic Inventory ist Bestands- und Betriebssoftware für Diamanten- und Edelsteinunternehmen. Sie verbindet Steindaten mit Bestandskontrolle, Memos, Aufträgen, Rechnungen und Inventuren."
+                "Was ist CaratLogic Inventory?",
+                "CaratLogic Inventory ist Bestands- und Betriebssoftware für Diamanten- und Edelsteinunternehmen. Sie verbindet Steindaten mit Bestandskontrolle, Memos, Aufträgen, Rechnungen und Inventuren."
             ],
             [
-                "Welche Arten von Bestand kann Carat Logic verwalten?",
+                "Welche Arten von Bestand kann CaratLogic verwalten?",
                 "Natürliche und im Labor gezüchtete Diamanten, Farbedelsteine, lose Steine, Partien, Paare, passende Sets und Layouts."
             ],
             [
@@ -211,27 +211,27 @@
             ],
             [
                 "Kann mein Team Bestand an mehreren Standorten verwalten?",
-                "Ja. Carat Logic verfolgt Bestand über Lager und Filialen hinweg, mit Standortangaben und Umlagerungsbelegen."
+                "Ja. CaratLogic verfolgt Bestand über Lager und Filialen hinweg, mit Standortangaben und Umlagerungsbelegen."
             ],
             [
                 "Kann ich den physischen Bestand mit Barcode- oder RFID-Scannern prüfen?",
                 "Ja. Mit der Inventur scannt Ihr Team den Bestand und gleicht die Zählung mit den Systemdaten ab – so werden abgeglichene, ausstehende und abweichende Positionen sichtbar."
             ],
             [
-                "Kann Carat Logic die Produktion vom Rohstein zum Schliff verfolgen?",
+                "Kann CaratLogic die Produktion vom Rohstein zum Schliff verfolgen?",
                 "Ja. Das Fertigungsmodul verfolgt Lose von Rohdiamanten und Roh-Edelsteinen durch die Produktionsstufen. Fertige Steine werden anschließend in den aktiven Bestand übernommen."
             ],
             [
                 "Kann ich Angebote, Rechnungen und Zahlungen verwalten?",
-                "Ja. Erstellen Sie Angebote und übernehmen Sie angenommene Auswahlen in ein Memo oder eine Rechnung. Carat Logic unterstützt außerdem Proformarechnungen, Gutschriften, Zahlungsbelege und die Zuordnung von Zahlungen zu Rechnungen."
+                "Ja. Erstellen Sie Angebote und übernehmen Sie angenommene Auswahlen in ein Memo oder eine Rechnung. CaratLogic unterstützt außerdem Proformarechnungen, Gutschriften, Zahlungsbelege und die Zuordnung von Zahlungen zu Rechnungen."
             ],
             [
                 "Kann ich Steindaten mit Käufern teilen, ohne interne Kosten zu zeigen?",
                 "Ja. Erstellen Sie Produktlinks in Ihrem Branding mit ausgewählten Steindaten, Zertifikaten und Medien. Links können passwortgeschützt sein, und Kundenansichten können interne Kosten und Lieferantendaten ausblenden."
             ],
             [
-                "Ist Carat Logic Inventory dasselbe wie Carat Logic KYC?",
-                "Nein. Carat Logic Inventory verwaltet Bestand und Handelsabläufe. Carat Logic KYC ist ein eigenständiges Produkt für das Onboarding von Kunden und Lieferanten."
+                "Ist CaratLogic Inventory dasselbe wie CaratLogic KYC?",
+                "Nein. CaratLogic Inventory verwaltet Bestand und Handelsabläufe. CaratLogic KYC ist ein eigenständiges Produkt für das Onboarding von Kunden und Lieferanten."
             ]
         ]
     }

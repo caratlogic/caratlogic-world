@@ -64,11 +64,11 @@ La invitación abandonada merece una comprobación independiente. Antes de retir
 
 Vuelve a probar la matriz cuando añadas una herramienta, cambies quién revisa o empieces a exportar datos para un nuevo informe. Un control que funcionaba con una carpeta restringida puede dejar de funcionar cuando los adjuntos se comparten mediante otra integración. Selecciona un caso ficticio ya evaluado y repite qué puede ver cada rol, de dónde sale el plazo y qué evidencia quedaría después de una retirada. Anota las diferencias respecto a la última prueba antes de considerar el cambio terminado.
 
-## Comprueba qué puede hacer Carat Logic en tu configuración
+## Comprueba qué puede hacer CaratLogic en tu configuración
 
-La página de [recopilación de documentos KYC de Carat Logic](/es/features/kyc-documents) explica cómo incorporar solicitudes de documentación al formulario y organizar los archivos recibidos para su revisión. Utilízala para definir qué parte del proceso se puede evaluar en el producto. No debe interpretarse como prueba de aplicación automática de calendarios, permisos para todas las categorías, borrado irreversible, reglas sobre copias de seguridad ni registros inmutables.
+La página de [recopilación de documentos KYC de CaratLogic](/es/features/kyc-documents) explica cómo incorporar solicitudes de documentación al formulario y organizar los archivos recibidos para su revisión. Utilízala para definir qué parte del proceso se puede evaluar en el producto. No debe interpretarse como prueba de aplicación automática de calendarios, permisos para todas las categorías, borrado irreversible, reglas sobre copias de seguridad ni registros inmutables.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), reproduce KYC-072 con permisos de ventas, revisión y supervisión y sin documentos reales. Haz que cada rol intente abrir la misma evidencia y explica qué debería suceder según el proceso aprobado. Pide que se contraste la vigencia de una licencia con la fecha que la política usa para revisar el expediente. Identifica qué puede hacerse en la plataforma y qué debe coordinarse con herramientas o responsables externos. Lo importante es no prometer una medida que el equipo aún no ha probado.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), reproduce KYC-072 con permisos de ventas, revisión y supervisión y sin documentos reales. Haz que cada rol intente abrir la misma evidencia y explica qué debería suceder según el proceso aprobado. Pide que se contraste la vigencia de una licencia con la fecha que la política usa para revisar el expediente. Identifica qué puede hacerse en la plataforma y qué debe coordinarse con herramientas o responsables externos. Lo importante es no prometer una medida que el equipo aún no ha probado.
 
 ## Preguntas frecuentes
 
@@ -108,6 +108,6 @@ No debes asumirlo. Comprueba la operación en cada sistema, los ciclos de respal
 
 No por sí solo. Sus principios de limitación del plazo y seguridad, cuando sean aplicables, deben considerarse junto con las obligaciones pertinentes y la finalidad concreta de los documentos.
 
-### ¿Carat Logic aplica automáticamente una política de conservación?
+### ¿CaratLogic aplica automáticamente una política de conservación?
 
 La página citada documenta la recopilación de archivos y su uso en revisión. Verifica controles de acceso, exportación, conservación y retirada en el entorno previsto antes de atribuir un cumplimiento automático al producto.

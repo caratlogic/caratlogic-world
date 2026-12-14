@@ -58,7 +58,7 @@ Trifft später eine Frage zu einer bestimmten Ausgangsposition ein, können Sie 
 
 ## So prüfen Sie den Ablauf in einem Warenwirtschaftssystem
 
-Die öffentliche Übersicht zum [Carat Logic Edelsteinbestand](/de/features/gem-inventory) beschreibt das Zusammenführen und Aufteilen von Partien, verknüpften Ursprungsbestand und Kostenabgleich. Daraus ergibt sich keine automatische Bestätigung, dass die Zusammenlegung unter allen betrieblichen Bedingungen zulässig oder jeder Ausnahmefall technisch abgesichert ist. Bringen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) eine anonymisierte Partie aus zwei Einkäufen mit. Lassen Sie sich vorführen, wie Beiträge, Einkaufsverweise und die Änderung der Verfügbarkeit in Ihrer vorgesehenen Ansicht erscheinen.
+Die öffentliche Übersicht zum [CaratLogic Edelsteinbestand](/de/features/gem-inventory) beschreibt das Zusammenführen und Aufteilen von Partien, verknüpften Ursprungsbestand und Kostenabgleich. Daraus ergibt sich keine automatische Bestätigung, dass die Zusammenlegung unter allen betrieblichen Bedingungen zulässig oder jeder Ausnahmefall technisch abgesichert ist. Bringen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) eine anonymisierte Partie aus zwei Einkäufen mit. Lassen Sie sich vorführen, wie Beiträge, Einkaufsverweise und die Änderung der Verfügbarkeit in Ihrer vorgesehenen Ansicht erscheinen.
 
 Ein guter Probelauf zeigt zuerst die zwei Einkaufsvorgänge, dann je eine verfügbare Restmenge und schließlich die gemeinsame Partie. Prüfen Sie anschließend drei Perspektiven: Das Lager muss den neuen Standort und die zählbare Menge sehen. Der Einkauf muss die beiden ursprünglichen Belege finden können. Der Vertrieb darf nur die bestätigte verfügbare Menge anbieten. Legen Sie außerdem probeweise eine Reservierung oder einen unklaren Befund an. So sehen Sie, an welcher Stelle das Team den Vorgang tatsächlich anhalten würde und was es für die spätere Freigabe dokumentieren muss.
 
@@ -108,6 +108,6 @@ Halten Sie die Freigabe an und prüfen Sie Messung, Einheit, Stückzahl und vora
 
 Prüfen Sie die konkrete Zusage und halten Sie die Zusammenlegung zurück, solange sie mit dieser Bindung unvereinbar ist. Setzen Sie bestehende Reservierungen nicht durch eine neue Nummer außer Kraft.
 
-### Verhindert Carat Logic automatisch jeden Fehler beim Mischen?
+### Verhindert CaratLogic automatisch jeden Fehler beim Mischen?
 
 Die bekannte Funktionsbeschreibung bestätigt das Zusammenführen und Aufteilen sowie verknüpften Ursprungsbestand und Kostenabgleich. Prüfen Sie Ihre konkreten Sperren, Freigaben und Ausnahmen in einer Demo.

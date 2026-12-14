@@ -66,9 +66,9 @@ Conserva también la razón del cierre. Puede ser una actualización documentada
 
 Deja en el expediente la referencia al documento original, la información verificada, la discrepancia si la hubo, el razonamiento, el nombre de quien revisó, la fecha y el resultado final. Usa versiones o referencias según la política para no perder lo que estaba disponible cuando se tomó la decisión anterior. Si un dato deja de ser válido, distingue «sustituido» de «eliminado». Una nota breve y precisa que permita localizar la evidencia vale más que duplicar cada documento en una carpeta del proyecto.
 
-La página de [revisión y seguimiento KYC de Carat Logic](/es/features/kyc-review) describe estados de la solicitud, revisión de documentos, notas de seguimiento y peticiones de información específica. Puedes evaluar estas funciones para organizar los expedientes que requieren intervención. El equipo determina los criterios, comprueba los datos y registra el resultado. La documentación no atribuye a la herramienta una puntuación automática de riesgo ni una regularización masiva de expedientes anteriores. Si quieres importar archivos históricos, pide que se demuestre con un ejemplo no real de tu configuración, incluyendo las referencias y los permisos necesarios.
+La página de [revisión y seguimiento KYC de CaratLogic](/es/features/kyc-review) describe estados de la solicitud, revisión de documentos, notas de seguimiento y peticiones de información específica. Puedes evaluar estas funciones para organizar los expedientes que requieren intervención. El equipo determina los criterios, comprueba los datos y registra el resultado. La documentación no atribuye a la herramienta una puntuación automática de riesgo ni una regularización masiva de expedientes anteriores. Si quieres importar archivos históricos, pide que se demuestre con un ejemplo no real de tu configuración, incluyendo las referencias y los permisos necesarios.
 
-Para valorar el proceso, lleva a una [demo de Carat Logic](/es/contact-us?tab=demo) las tres variantes ficticias de KYC-073. Pide ver cómo se deja explícita una cuestión de propiedad sin resolver, cómo se solicita la renovación de una licencia y cómo queda anotado que una relación cerrada sigue el circuito de conservación. Después separa lo que hace la herramienta de lo que tu equipo tendrá que resolver por procedimiento. Prueba sin nombres, documentos personales ni operaciones reales.
+Para valorar el proceso, lleva a una [demo de CaratLogic](/es/contact-us?tab=demo) las tres variantes ficticias de KYC-073. Pide ver cómo se deja explícita una cuestión de propiedad sin resolver, cómo se solicita la renovación de una licencia y cómo queda anotado que una relación cerrada sigue el circuito de conservación. Después separa lo que hace la herramienta de lo que tu equipo tendrá que resolver por procedimiento. Prueba sin nombres, documentos personales ni operaciones reales.
 
 ## Preguntas frecuentes
 
@@ -108,6 +108,6 @@ Conserva la cifra inicial e informa por separado de nuevas entradas, reaperturas
 
 No. El vencimiento informa de la vigencia de una prueba. La conservación depende de la categoría documental, el evento correspondiente y las reglas aplicables. Cerrar el trabajo de revisión no autoriza por sí mismo a borrar documentos.
 
-### ¿Carat Logic puede resolver automáticamente todo el atraso?
+### ¿CaratLogic puede resolver automáticamente todo el atraso?
 
 Su documentación describe apoyo a la revisión, seguimiento, notas y solicitudes concretas. No da por demostrada una regularización automática o a gran escala. Los responsables de la empresa conservan la tarea de priorizar, comprobar evidencias y resolver los expedientes.

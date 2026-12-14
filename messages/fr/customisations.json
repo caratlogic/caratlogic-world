@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Personnalisations | Carat Logic Inventory",
-        "description": "Définissez données de référence, étiquettes code-barres, numérotation, modèles et colonnes d’export. Configurez Carat Logic une fois, il suit vos règles."
+        "title": "Personnalisations | CaratLogic Inventory",
+        "description": "Définissez données de référence, étiquettes code-barres, numérotation, modèles et colonnes d’export. Configurez CaratLogic une fois, il suit vos règles."
     },
     "doc": {
         "key": "customisations",
-        "title": "Adaptez Carat Logic à votre façon de travailler",
-        "intro": "Définissez vos propres données de référence pour pierres précieuses et diamants, étiquettes code-barres, numérotation des documents, modèles de documents et d’e-mails, colonnes d’export et journal d’audit. Configurez une fois, et Carat Logic applique vos règles au quotidien.",
+        "title": "Adaptez CaratLogic à votre façon de travailler",
+        "intro": "Définissez vos propres données de référence pour pierres précieuses et diamants, étiquettes code-barres, numérotation des documents, modèles de documents et d’e-mails, colonnes d’export et journal d’audit. Configurez une fois, et CaratLogic applique vos règles au quotidien.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Colonnes d’export Excel",
                 "title": "Exportez exactement ce que vous choisissez",
                 "paragraphs": [
-                    "Les colonnes d’export Excel (Excel Export Columns) déterminent précisément quels champs sortent du système. Exportez un mémo : le tableur ne contient que les colonnes choisies, et les informations internes comme les prix de revient restent dans Carat Logic."
+                    "Les colonnes d’export Excel (Excel Export Columns) déterminent précisément quels champs sortent du système. Exportez un mémo : le tableur ne contient que les colonnes choisies, et les informations internes comme les prix de revient restent dans CaratLogic."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "Modèles d’e-mails",
                 "title": "Rédigez vos e-mails à votre manière",
                 "paragraphs": [
-                    "Modifiez la formule d’appel, le message, les points clés et les notes des e-mails envoyés par Carat Logic, avec un aperçu en direct. L’e-mail reçu par votre client est identique à l’aperçu."
+                    "Modifiez la formule d’appel, le message, les points clés et les notes des e-mails envoyés par CaratLogic, avec un aperçu en direct. L’e-mail reçu par votre client est identique à l’aperçu."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "Que puis-je personnaliser dans Carat Logic ?",
+                "Que puis-je personnaliser dans CaratLogic ?",
                 "Vous pouvez définir les données de référence pour pierres précieuses et diamants, la mise en page des étiquettes code-barres, les formats de numérotation, les modèles de documents, les colonnes d’export Excel, les modèles d’e-mails et les fonctionnalités enregistrées dans le journal d’audit."
             ],
             [

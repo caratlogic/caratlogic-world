@@ -78,7 +78,7 @@ Como mínimo, conserva el identificador de la piedra, tipo de evento, hora efect
 
 Haz una prueba de sobremesa antes de cambiar un proceso. Entrega a dos comerciales una lista con las cifras de las 10:00. Pide al primero que reserve D-151 y al segundo que la consulte a las 10:06. A continuación, comprueba qué ve custodia cuando se despacha la piedra y qué ve ventas cuando vuelve D-153 pendiente de inspección. La prueba es útil si cada participante puede explicar qué número cambió, por qué y con qué referencia, sin que otra persona tenga que narrarle el caso.
 
-Carat Logic documenta ubicaciones, movimientos de stock y flujos de consignación entrante y saliente con devoluciones parciales. En una [demo de Carat Logic](/es/contact-us?tab=demo), lleva cuatro referencias anonimizadas y pide reproducir la secuencia. Comprueba cómo se gestiona una consulta simultánea, qué informa a cada usuario, cómo se tratan los vencimientos y cuándo una devolución vuelve a estar disponible. Verifica estos detalles en la configuración que emplearía tu equipo, sin deducir de la documentación que todas las reglas del ejemplo se aplican de forma automática.
+CaratLogic documenta ubicaciones, movimientos de stock y flujos de consignación entrante y saliente con devoluciones parciales. En una [demo de CaratLogic](/es/contact-us?tab=demo), lleva cuatro referencias anonimizadas y pide reproducir la secuencia. Comprueba cómo se gestiona una consulta simultánea, qué informa a cada usuario, cómo se tratan los vencimientos y cuándo una devolución vuelve a estar disponible. Verifica estos detalles en la configuración que emplearía tu equipo, sin deducir de la documentación que todas las reglas del ejemplo se aplican de forma automática.
 
 ## Preguntas frecuentes
 

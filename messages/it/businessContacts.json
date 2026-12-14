@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Contatti commerciali e stock condiviso | Carat Logic",
+        "title": "Contatti commerciali e stock condiviso | CaratLogic",
         "description": "Riunisca schede di clienti, fornitori e partner, divida e unisca le pietre senza perdere un carato e segua la quota di ogni partner nello stock in comune."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Anagrafiche commerciali",
                 "title": "Tutte le anagrafiche commerciali in un unico posto",
                 "paragraphs": [
-                    "Carat Logic offre al Suo team un archivio centrale per i contatti commerciali. Organizzi le schede per tipo di contatto e conservi i dati aziendali insieme al nome e ai recapiti della persona di riferimento. Aggiunga informazioni aziendali, stato KYC e dati commerciali per aiutare il team a comprendere ogni rapporto."
+                    "CaratLogic offre al Suo team un archivio centrale per i contatti commerciali. Organizzi le schede per tipo di contatto e conservi i dati aziendali insieme al nome e ai recapiti della persona di riferimento. Aggiunga informazioni aziendali, stato KYC e dati commerciali per aiutare il team a comprendere ogni rapporto."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "Quali contatti commerciali posso gestire in Carat Logic?",
+                "Quali contatti commerciali posso gestire in CaratLogic?",
                 "Può organizzare le schede di clienti, fornitori, broker e partner, con i dati dell’azienda e della persona di riferimento."
             ],
             [
@@ -95,12 +95,12 @@
                 "Sì. Ogni divisione e unione viene registrata con la pietra di origine, i nuovi pezzi e i carati residui."
             ],
             [
-                "Come gestisce Carat Logic le pietre in comproprietà con i partner?",
+                "Come gestisce CaratLogic le pietre in comproprietà con i partner?",
                 "Aggiunga i partner a una pietra e imposti la quota e l’apporto di capitale di ciascuno. La pagina partner della pietra mostra il costo totale e la quota di ogni partner, mentre la dashboard Partner Analytics mostra l’esposizione di ciascun partner sull’intero inventario."
             ]
         ],
         "cta": {
-            "title": "Scopra come Carat Logic può supportare le Sue attività"
+            "title": "Scopra come CaratLogic può supportare le Sue attività"
         }
     }
 }

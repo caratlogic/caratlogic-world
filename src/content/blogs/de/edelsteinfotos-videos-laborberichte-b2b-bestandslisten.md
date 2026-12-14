@@ -55,7 +55,7 @@ Legen Sie fest, welche Dateien ein konkreter Empfänger sehen soll. Manche Käuf
 
 Achten Sie bei der Probe darauf, ob der Käufer bei einem Klick auf das Foto zu einer weiteren Datei, einer internen Information oder einer anderen Position gelangt. Ein Vorschaubild kann unter einer alten Referenz zwischengespeichert sein, während der Download bereits aktuell ist. Prüfen Sie beide Ansichten. Wiederholen Sie die Kontrolle auf einem zweiten Gerät oder in einer separaten Sitzung, wenn das Ihrem typischen Verkaufsablauf entspricht. Prüfen Sie auch leere Fälle: Wird eine nicht freigegebene PDF einfach nicht angezeigt, oder erscheint ein irreführender Platzhalter, der einen Bericht verspricht?
 
-Die öffentliche Beschreibung des [Edelsteinbestands in Carat Logic](/de/features/gem-inventory) nennt hochauflösende Fotos, Rundumvideos, Zertifikatsdetails sowie offene und passwortgeschützte Links mit eigenem Markenauftritt. Daraus folgt nicht, dass jede gewünschte Einstellung verfügbar ist oder jede Datei automatisch korrekt zugeordnet wird. Bringen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) einen anonymisierten Beispielsatz mit. Lassen Sie das freie und das eingeschränkte Käufererlebnis mit den vorgesehenen Geräten prüfen. Fragen Sie konkret nach Ersatzdatei, Vorschau und Download, statt aus der Existenz einer Upload-Funktion auf die vollständige Freigabekette zu schließen.
+Die öffentliche Beschreibung des [Edelsteinbestands in CaratLogic](/de/features/gem-inventory) nennt hochauflösende Fotos, Rundumvideos, Zertifikatsdetails sowie offene und passwortgeschützte Links mit eigenem Markenauftritt. Daraus folgt nicht, dass jede gewünschte Einstellung verfügbar ist oder jede Datei automatisch korrekt zugeordnet wird. Bringen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) einen anonymisierten Beispielsatz mit. Lassen Sie das freie und das eingeschränkte Käufererlebnis mit den vorgesehenen Geräten prüfen. Fragen Sie konkret nach Ersatzdatei, Vorschau und Download, statt aus der Existenz einer Upload-Funktion auf die vollständige Freigabekette zu schließen.
 
 ## Eine konkrete Abnahmeprobe für das Packen des Medienpakets
 
@@ -107,6 +107,6 @@ Nein. Prüfen Sie, ob der Zugriff tatsächlich widerrufen werden kann, und unter
 
 Nein. Eine für die Anfrage geeignete Vorschau genügt oft. Bewahren Sie das Original intern auf und geben Sie bei Bedarf nur die freigegebene Auflösung weiter.
 
-### Was sollte man in einer Carat-Logic-Demo prüfen?
+### Was sollte man in einer CaratLogic-Demo prüfen?
 
 Testen Sie das passende Bild, die Vorschau, den Download, die Zuordnung des Berichts und den tatsächlichen Empfängerzugang mit Ihrem vorgesehenen Ablauf.

@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Jewellery and Gemstone Layout Management | Carat Logic",
+        "title": "Jewellery and Gemstone Layout Management | CaratLogic",
         "description": "Arrange stones from inventory into necklaces, bracelets, earrings or client selections, see each layout’s total value and share it in one click."
     },
     "doc": {
         "key": "layouts",
         "title": "Layout Management for Jewellery, Diamond and Gem Collections",
-        "intro": "Arrange stones from your inventory into a necklace, a bracelet, a pair of earrings or a client’s selection. Carat Logic shows each layout with its image, stones and total value, and lets you share it with anyone in one click.",
+        "intro": "Arrange stones from your inventory into a necklace, a bracelet, a pair of earrings or a client’s selection. CaratLogic shows each layout with its image, stones and total value, and lets you share it with anyone in one click.",
         "video": "layouts",
         "sections": [
             {
@@ -64,7 +64,7 @@
                 "toc": "A public view for clients",
                 "title": "A public view for anyone you share with",
                 "paragraphs": [
-                    "The people you share a layout with see a clean public view with the image of the piece and every stone inside it. They do not need a Carat Logic account to view it."
+                    "The people you share a layout with see a clean public view with the image of the piece and every stone inside it. They do not need a CaratLogic account to view it."
                 ]
             }
         ],
@@ -75,7 +75,7 @@
         },
         "faq": [
             [
-                "What is a layout in Carat Logic?",
+                "What is a layout in CaratLogic?",
                 "A layout is a group of stones from your inventory arranged as a piece or a selection, such as a necklace, a bracelet, a pair of earrings or a set chosen for a client."
             ],
             [

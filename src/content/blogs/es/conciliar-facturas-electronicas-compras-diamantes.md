@@ -72,7 +72,7 @@ Un pedido parcialmente recibido deja, como mínimo, dos preguntas: qué falta po
 
 Un resumen por proveedor puede ayudar a priorizar casos, pero debe poder abrirse hasta el detalle. Prepara un recuento de documentos abiertos y un total por moneda en lugar de sumar sin más importes de distinta naturaleza. El seguimiento debe mostrar si falta evidencia, si el proveedor envió una corrección o si el responsable ya tomó una decisión.
 
-La página de [operaciones financieras de Carat Logic](/es/features/invoicing-transactions) describe gestión de compras, recepciones y costes asociados. Para evaluar cómo encaja en tu flujo, lleva MATCH-087 a una [demo de Carat Logic](/es/contact-us?tab=demo) y pide que se muestre qué registros se pueden vincular y qué pasos requieren revisión humana. No extrapoles que cualquier factura electrónica entrante se ingiere, coteja o contabiliza automáticamente ni que una función opera igual en todas las redes.
+La página de [operaciones financieras de CaratLogic](/es/features/invoicing-transactions) describe gestión de compras, recepciones y costes asociados. Para evaluar cómo encaja en tu flujo, lleva MATCH-087 a una [demo de CaratLogic](/es/contact-us?tab=demo) y pide que se muestre qué registros se pueden vincular y qué pasos requieren revisión humana. No extrapoles que cualquier factura electrónica entrante se ingiere, coteja o contabiliza automáticamente ni que una función opera igual en todas las redes.
 
 ## Preguntas frecuentes
 

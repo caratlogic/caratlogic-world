@@ -64,11 +64,11 @@ Dans un fichier de contrôle, gardez l’identifiant de la pierre, la date de r�
 
 Un repère absent ou nul n’autorise aucun Back % calculable. Ne renvoyez pas zéro par défaut : zéro exprime une égalité avec un repère valide, pas une absence de donnée. Distinguez un champ non renseigné, une édition manquante et une référence hors périmètre. Le résultat peut rester vide accompagné d’un motif. Cela aide la personne qui reçoit l’export à traiter les exceptions sans confondre les lignes incomplètes et les offres réellement à parité.
 
-## Préparer une vérification dans Carat Logic
+## Préparer une vérification dans CaratLogic
 
-La page [Gestion du stock de diamants de Carat Logic](/fr/features/diamond-inventory) décrit, pour les équipes utilisant RapNet, la consultation de la liste de référence, le calcul du Back % et le montant total correspondant. Elle décrit aussi les fiches de stock avec les caractéristiques et rapports de la pierre. Le calcul contextualise un prix ; il ne remplace ni la vérification de la catégorie couverte ni la décision de prix de l’équipe.
+La page [Gestion du stock de diamants de CaratLogic](/fr/features/diamond-inventory) décrit, pour les équipes utilisant RapNet, la consultation de la liste de référence, le calcul du Back % et le montant total correspondant. Elle décrit aussi les fiches de stock avec les caractéristiques et rapports de la pierre. Le calcul contextualise un prix ; il ne remplace ni la vérification de la catégorie couverte ni la décision de prix de l’équipe.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez une fiche d’exemple contenant le poids, la classification, une offre au carat et le résultat attendu. Demandez comment sont affichés la date du repère et le total, dans quel format l’écart est exporté et quel champ sert de base quand une valeur évolue. Faites aussi vérifier un cas sans référence. Ce test permet de distinguer les réglages réellement disponibles de la procédure interne que votre équipe devra éventuellement tenir à côté.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez une fiche d’exemple contenant le poids, la classification, une offre au carat et le résultat attendu. Demandez comment sont affichés la date du repère et le total, dans quel format l’écart est exporté et quel champ sert de base quand une valeur évolue. Faites aussi vérifier un cas sans référence. Ce test permet de distinguer les réglages réellement disponibles de la procédure interne que votre équipe devra éventuellement tenir à côté.
 
 ## Questions fréquentes
 

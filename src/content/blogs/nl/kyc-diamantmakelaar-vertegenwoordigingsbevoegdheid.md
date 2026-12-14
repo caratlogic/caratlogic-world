@@ -59,11 +59,11 @@ In België beschrijft de [FOD Economie de administratieve verplichtingen voor di
 
 ## Hoe toets je dit in een KYC-demo?
 
-[Carat Logic](/nl/features/kyc-onboarding) documenteert het indelen van zakelijke contacten, waaronder brokers en partners, en het koppelen van een gepubliceerde formulierversie. De pagina over [KYC-beoordeling en statussen](/nl/features/kyc-review) beschrijft hoe een team inzendingen en documenten kan beoordelen, ontbrekende gegevens kan opvragen en een uitkomst registreert. Gebruik voor de proef een testmandaat met een beperkt doel, een extra verzoek en een latere intrekking. Vraag de demonstrator eerst de offertebeslissing vast te leggen. Laat vervolgens zien hoe de reviewer een verzoek om acceptatie en afhaling naast het oorspronkelijke bewijs beoordeelt.
+[CaratLogic](/nl/features/kyc-onboarding) documenteert het indelen van zakelijke contacten, waaronder brokers en partners, en het koppelen van een gepubliceerde formulierversie. De pagina over [KYC-beoordeling en statussen](/nl/features/kyc-review) beschrijft hoe een team inzendingen en documenten kan beoordelen, ontbrekende gegevens kan opvragen en een uitkomst registreert. Gebruik voor de proef een testmandaat met een beperkt doel, een extra verzoek en een latere intrekking. Vraag de demonstrator eerst de offertebeslissing vast te leggen. Laat vervolgens zien hoe de reviewer een verzoek om acceptatie en afhaling naast het oorspronkelijke bewijs beoordeelt.
 
 Vraag naar de werkelijke koppeling tussen het klantdossier en verkoop of expeditie. Wie ziet de voorwaarden van het mandaat? Wat wordt er bewaard nadat het is vervangen? Moeten jullie een intrekking handmatig doorgeven? Laat de medewerker van de balie in de proef uitleggen welke handeling nog openstaat, zonder de hele bewijsmap te openen. Een algemene status 'Approved' is geen waarborg dat het systeem de juiste bestelling tegenhoudt, een wijziging automatisch doorgeeft of juridisch valide machtigingen afdwingt. Beoordeel afzonderlijk wat het product documenteert en welke controles jouw team daarvoor moet inrichten.
 
-[Plan een Carat Logic-demo](/nl/contact-us?tab=demo) met een fictief dossier uit je eigen praktijk. Vraag om een binnen en een buiten de machtiging vallend verzoek te laten zien. Het resultaat is bruikbaar als verkoop, reviewer en expeditie achteraf onafhankelijk hetzelfde antwoord geven op de vraag wie wat mag doen.
+[Plan een CaratLogic-demo](/nl/contact-us?tab=demo) met een fictief dossier uit je eigen praktijk. Vraag om een binnen en een buiten de machtiging vallend verzoek te laten zien. Het resultaat is bruikbaar als verkoop, reviewer en expeditie achteraf onafhankelijk hetzelfde antwoord geven op de vraag wie wat mag doen.
 
 ## Veelgestelde vragen
 
@@ -103,6 +103,6 @@ Een betaalbewijs kan gegevens over een betaling geven. Het bepaalt niet vanzelf 
 
 Nee, bepaal het bereik op basis van de daadwerkelijk verrichte activiteit en toepasselijke regels. Dit artikel geeft een werkwijze voor het vastleggen van bevoegdheid, geen universele wettelijke vereistenlijst.
 
-### Blokkeert Carat Logic automatisch de overdracht bij een ingetrokken mandaat?
+### Blokkeert CaratLogic automatisch de overdracht bij een ingetrokken mandaat?
 
 De openbare documentatie beschrijft formulieren, beoordelingen en statussen. Controleer in een demo hoe een ingetrokken bevoegdheid beschikbaar wordt voor verkoop en expeditie en welke blokkades of handmatige stappen in jouw inrichting nodig zijn.

@@ -1,0 +1,51 @@
+/* Footer wordmark (FooterWordmark.tsx) */
+.fw {
+    position: relative;
+    width: 100%;
+    margin-top: 28px;
+    /* sink the word into the footer's bottom edge so about 90% of the letters show; the footer clips the rest */
+    margin-bottom: -0.37em;
+    user-select: none;
+    font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+    font-size: 20vw; /* until FooterWordmark fits it to the exact width */
+    font-weight: 700;
+    line-height: 0.86;
+    letter-spacing: -0.05em;
+    text-align: center;
+}
+.fw-compact {
+    /* run past the mobile footer's 20px side padding to its edges */
+    width: calc(100% + 40px);
+    margin: 28px -20px 0;
+    font-size: 20vw;
+}
+.fw-line {
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+}
+.fw-light {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+/* each letter rises out of its own clipped slot */
+.fw-slot {
+    flex: none; /* never squeezed by the row, so the fit measures the real width */
+    display: inline-block;
+    overflow: hidden;
+    padding-bottom: 0.22em; /* room for the g's descender */
+}
+/* a faint ghost fill (an outline would show the variable font's overlapping contours) */
+.fw-ch {
+    display: inline-block;
+    color: transparent;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+.fw-ch-fill {
+    background: linear-gradient(180deg, #c6f5d3 0%, #4fae74 62%, #245c3e 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}

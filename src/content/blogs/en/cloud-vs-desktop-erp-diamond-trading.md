@@ -71,7 +71,7 @@ Finally, make the test reflect both employee turnover and routine changes to the
 
 Write the top decisions on one page and have each supplier show the proposed configuration, not just its default environment. Test normal access in each location, a low-connectivity case, the handoff between memo and sale, and a role-restricted export. Document outcomes as pass, conditional, or not proven. For a conditional outcome, ask for the exact dependency, owner, and verification date. Leave detailed restore and portability acceptance tests to a separate review.
 
-[Carat Logic](/) describes its product as cloud-based diamond and gemstone inventory software. Public product information shows inventory, memo tracking, and role permissions. It does not establish an offline capability or guarantee how your locations, devices or permissions will behave. Ask for [a Carat Logic demo](/contact-us?tab=demo) using a redacted stone record, two role accounts, and the location constraints that matter. Ask to see the actual status after the memo action, what a buyer-facing preview shows, and what your users should do if they lose access halfway through the trade.
+[CaratLogic](/) describes its product as cloud-based diamond and gemstone inventory software. Public product information shows inventory, memo tracking, and role permissions. It does not establish an offline capability or guarantee how your locations, devices or permissions will behave. Ask for [a CaratLogic demo](/contact-us?tab=demo) using a redacted stone record, two role accounts, and the location constraints that matter. Ask to see the actual status after the memo action, what a buyer-facing preview shows, and what your users should do if they lose access halfway through the trade.
 
 ## Frequently asked questions
 
@@ -111,6 +111,6 @@ Include service fees, equipment, setup, support, updates, training, device maint
 
 A dated copy may help answer specification questions if policy allows. It should not be represented as current availability or replace the approved pending-request process.
 
-### What should we bring to a Carat Logic demo?
+### What should we bring to a CaratLogic demo?
 
 Bring redacted records, two real role profiles, a memo case, and the devices or network constraints that affect your team. Ask for evidence of the exact workflow rather than a general tour.

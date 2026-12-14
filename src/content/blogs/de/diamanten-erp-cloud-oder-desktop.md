@@ -81,7 +81,7 @@ Für die Entscheidung genügt eine einfache Aufzeichnung mit Rolle, tatsächlich
 
 Legen Sie vor der Auswahl schriftlich fest, welche Aufgaben zwingend funktionieren müssen: aktuelle Auskunft am Verkaufspunkt, nachvollziehbare Statusänderung durch das Lager, angemessene Zugriffsrechte und korrekte Geschäftsausgaben sind mögliche Beispiele. Spielen Sie diese Aufgaben mit zwei Rollen durch und halten Sie pro Aufgabe Zustand, Zeitpunkt und Ergebnis fest. Im Fall ERP-082 zählen insbesondere die Behandlung der offenen Anfrage, der Zuständigkeitswechsel nach Wiederverbindung und der Ausschluss einer vorzeitigen Zusage.
 
-[Carat Logic](/de) beschreibt eine cloudbasierte Warenwirtschaft für Diamanten und Edelsteine, einschließlich Bestandsstatus und Memo-Vorgängen. Prüfen Sie in einer [Carat-Logic-Demo](/de/contact-us?tab=demo), wie die für Sie wichtigen Schritte mit Ihren vorgesehenen Rollen und Geräten aussehen. Verwenden Sie einen erfundenen oder anonymisierten Bestand. Lassen Sie sich offene Fragen zum Betrieb schriftlich beantworten, bevor Sie die Beobachtung aus der Demo auf Dauerbetrieb, Offline-Funktionen oder bestimmte Verfügbarkeitswerte übertragen.
+[CaratLogic](/de) beschreibt eine cloudbasierte Warenwirtschaft für Diamanten und Edelsteine, einschließlich Bestandsstatus und Memo-Vorgängen. Prüfen Sie in einer [CaratLogic-Demo](/de/contact-us?tab=demo), wie die für Sie wichtigen Schritte mit Ihren vorgesehenen Rollen und Geräten aussehen. Verwenden Sie einen erfundenen oder anonymisierten Bestand. Lassen Sie sich offene Fragen zum Betrieb schriftlich beantworten, bevor Sie die Beobachtung aus der Demo auf Dauerbetrieb, Offline-Funktionen oder bestimmte Verfügbarkeitswerte übertragen.
 
 ## Häufige Fragen
 

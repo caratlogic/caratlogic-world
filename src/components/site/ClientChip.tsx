@@ -21,7 +21,6 @@ export function ClientChip({ client, size = "lg", hidden = false, className = "c
             className={className}
             aria-hidden={hidden || undefined}
             tabIndex={hidden ? -1 : undefined}
-            title={client.name}
             style={{ display: "flex", alignItems: "center", gap: s.gap, color: "#2b302e", textDecoration: "none", flex: "none", ...style }}
         >
             <span

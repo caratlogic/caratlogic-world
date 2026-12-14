@@ -1,6 +1,6 @@
 ## Samenvatting
 
-MyKYCBank is een sectorplatform voor het beheren en uitwisselen van KYC-informatie in de edelstenen- en juwelenhandel. Bij een gewone verbinding tussen geregistreerde leden wordt het basisprofiel zichtbaar voor de verbonden partij. Voor inzage in de volledige KYC-informatie en bijbehorende stukken is volgens de platformvoorwaarden een afzonderlijk verzoek nodig dat de andere partij accepteert. Als inkoper gebruik je die informatie bij je eigen beoordeling; een actief profiel, verbinding of geaccepteerd verzoek is geen goedkeuring van de leverancier. In voorbeeld KYC-077 vraagt een inkoper gericht bewijs over de huidige eigendomsstructuur, legt de bron en datum vast en beslist pas nadat het open punt is behandeld. Bevestig toegang en werkwijze bij het platform of de relevante brancheorganisatie en behandel een eventuele interne Carat Logic-workflow als een apart proces.
+MyKYCBank is een sectorplatform voor het beheren en uitwisselen van KYC-informatie in de edelstenen- en juwelenhandel. Bij een gewone verbinding tussen geregistreerde leden wordt het basisprofiel zichtbaar voor de verbonden partij. Voor inzage in de volledige KYC-informatie en bijbehorende stukken is volgens de platformvoorwaarden een afzonderlijk verzoek nodig dat de andere partij accepteert. Als inkoper gebruik je die informatie bij je eigen beoordeling; een actief profiel, verbinding of geaccepteerd verzoek is geen goedkeuring van de leverancier. In voorbeeld KYC-077 vraagt een inkoper gericht bewijs over de huidige eigendomsstructuur, legt de bron en datum vast en beslist pas nadat het open punt is behandeld. Bevestig toegang en werkwijze bij het platform of de relevante brancheorganisatie en behandel een eventuele interne CaratLogic-workflow als een apart proces.
 
 ## Waarom speelt MyKYCBank een rol in de handel?
 
@@ -57,11 +57,11 @@ Welke gegevens een organisatie moet bewaren of mag overnemen, is een afzonderlij
 
 Bespreek tenslotte wat er moet gebeuren als de leverancier of zijn situatie verandert. Hetzelfde profiel kan later een andere datum of inhoud hebben. Bij een nieuwe bankrekening, gewijzigde facturerende partij of gerapporteerde eigendomswijziging stel je opnieuw vast welke vraag je moet beantwoorden. Laat een oude acceptatie niet in stilte als actuele beslissing gelden voor een wezenlijk ander feitenpatroon. Leg vast waarom een signaal wel of niet tot herbeoordeling heeft geleid, en wie dat heeft vastgesteld.
 
-## Waar past Carat Logic in dit proces?
+## Waar past CaratLogic in dit proces?
 
-De [KYC-review van Carat Logic](/nl/features/kyc-review) beschrijft hoe een team een inzending beoordeelt, notities en de status bijhoudt en gericht om ontbrekende informatie kan vragen. Dat is een afzonderlijk dossier- en opvolgproces. Het hier beschreven voorbeeld gaat niet uit van een connector met MyKYCBank, automatische import of een gedeelde status. Bevestig eventuele technische mogelijkheden rechtstreeks bij de leveranciers en bepaal eerst welke overdracht inhoudelijk en qua toegang passend is.
+De [KYC-review van CaratLogic](/nl/features/kyc-review) beschrijft hoe een team een inzending beoordeelt, notities en de status bijhoudt en gericht om ontbrekende informatie kan vragen. Dat is een afzonderlijk dossier- en opvolgproces. Het hier beschreven voorbeeld gaat niet uit van een connector met MyKYCBank, automatische import of een gedeelde status. Bevestig eventuele technische mogelijkheden rechtstreeks bij de leveranciers en bepaal eerst welke overdracht inhoudelijk en qua toegang passend is.
 
-De [voorwaarden van Carat Logic](/nl/terms) maken in sectie 10 duidelijk dat de dienst geen identiteiten verifieert en geen sanctielijstscreening uitvoert. Verwar een profielbeoordeling op het ene platform en een dossierstatus op het andere dus niet met een identiteitscontrole of een sanctieonderzoek. In een [Carat Logic-demo](/nl/contact-us?tab=demo) kun je met fictieve gegevens uit KYC-077 laten zien hoe het team een bronverwijzing, een open eigendomsvraag en een eigen besluit van elkaar wil onderscheiden. Vraag wat je in de beschikbare workflow kunt vastleggen en welke stappen intern of extern uitgevoerd blijven.
+De [voorwaarden van CaratLogic](/nl/terms) maken in sectie 10 duidelijk dat de dienst geen identiteiten verifieert en geen sanctielijstscreening uitvoert. Verwar een profielbeoordeling op het ene platform en een dossierstatus op het andere dus niet met een identiteitscontrole of een sanctieonderzoek. In een [CaratLogic-demo](/nl/contact-us?tab=demo) kun je met fictieve gegevens uit KYC-077 laten zien hoe het team een bronverwijzing, een open eigendomsvraag en een eigen besluit van elkaar wil onderscheiden. Vraag wat je in de beschikbare workflow kunt vastleggen en welke stappen intern of extern uitgevoerd blijven.
 
 ## Veelgestelde vragen
 
@@ -97,9 +97,9 @@ Nee. Het platform is geen partij bij de koop en verleent geen algemene vrijgave 
 
 Nee. Dat MyKYCBank AWDC als deelnemende partij vermeldt, maakt het niet hetzelfde platform als AWDC KYCP. Gebruik voor deelname, toegang en functies steeds de actuele informatie van de betreffende aanbieder.
 
-### Is er een automatische koppeling met Carat Logic?
+### Is er een automatische koppeling met CaratLogic?
 
-In dit voorbeeld is geen koppeling bevestigd of verondersteld. Carat Logic ondersteunt de afzonderlijke beoordeling en opvolging van de eigen dossiers. Ga alleen uit van integraties die door de betreffende leveranciers zijn bevestigd en beoordeeld voor je gebruikssituatie.
+In dit voorbeeld is geen koppeling bevestigd of verondersteld. CaratLogic ondersteunt de afzonderlijke beoordeling en opvolging van de eigen dossiers. Ga alleen uit van integraties die door de betreffende leveranciers zijn bevestigd en beoordeeld voor je gebruikssituatie.
 
 ### Kan ik hiermee aan alle lokale KYC- of AML-verplichtingen voldoen?
 

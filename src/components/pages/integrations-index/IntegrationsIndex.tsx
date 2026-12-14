@@ -36,7 +36,7 @@ function SyncIcon() {
     );
 }
 
-/** Card for one integration: monogram tile ⇄ Carat Logic tile (as in the hub's hover card), name, summary, link. */
+/** Card for one integration: monogram tile ⇄ CaratLogic tile (as in the hub's hover card), name, summary, link. */
 function IntegrationCard({ item }: { item: Integration }) {
     const it = useIntegrationText();
     const t = useTranslations("integrations.index");

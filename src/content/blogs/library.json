@@ -1269,7 +1269,7 @@
     "nl": {
      "slug": "voorraad-afstemmen-na-sieradenbeurs",
      "title": "Voorraad afstemmen na een sieradenbeurs: retouren, memo’s en verkopen",
-     "metaTitle": "Voorraad afstemmen na een sieradenbeurs | Carat Logic",
+     "metaTitle": "Voorraad afstemmen na een sieradenbeurs | CaratLogic",
      "description": "Stem na een sieradenbeurs voorraad, consignaties, verkopen en betalingen af. Met een controleblad en een praktijkvoorbeeld met 60 partij-ID’s.",
      "readMinutes": 12
     }
@@ -1598,7 +1598,7 @@
     "fr": {
      "slug": "repartir-couts-sous-traitance-taille-polissage-pierres",
      "title": "Comment répartir les coûts de sous-traitance entre les pierres finies ?",
-     "metaTitle": "Répartir les coûts de taille et de polissage | Carat Logic",
+     "metaTitle": "Répartir les coûts de taille et de polissage | CaratLogic",
      "description": "Affectez les frais de taille, de polissage et de traitement à chaque pierre finie. Exemple chiffré, clé de répartition et correction après un avoir.",
      "readMinutes": 14
     },
@@ -4369,43 +4369,43 @@
    "locales": {
     "de": {
      "slug": "carat-logic-preise-pakete-diamanten-edelsteine",
-     "title": "Welches Carat-Logic-Paket passt zu meinem Diamanten- oder Edelsteinbetrieb?",
-     "metaTitle": "Carat Logic: Preise, Pakete und Zusatzmodule vergleichen",
+     "title": "Welches CaratLogic-Paket passt zu meinem Diamanten- oder Edelsteinbetrieb?",
+     "metaTitle": "CaratLogic: Preise, Pakete und Zusatzmodule vergleichen",
      "description": "Vergleichen Sie Standard, Premium und Enterprise für den Diamanten- und Edelsteinhandel. Mit Nutzern, Medienlimits, Bestandsmodulen und KYC.",
      "readMinutes": 11
     },
     "en": {
      "slug": "choose-carat-logic-package-diamond-gemstone-business",
      "title": "How to choose the right CaratLogic package for a diamond or gemstone business",
-     "metaTitle": "Choose the Right Carat Logic Package for Your Business",
-     "description": "Compare Carat Logic Standard, Premium and Enterprise, then price the inventory modules, active users, media and KYC your trade needs.",
+     "metaTitle": "Choose the Right CaratLogic Package for Your Business",
+     "description": "Compare CaratLogic Standard, Premium and Enterprise, then price the inventory modules, active users, media and KYC your trade needs.",
      "readMinutes": 11
     },
     "es": {
      "slug": "carat-logic-precios-planes-elegir-paquete",
-     "title": "Cómo elegir el paquete de Carat Logic para un negocio de diamantes o gemas",
-     "metaTitle": "Precios y planes de Carat Logic: cómo elegir tu paquete",
+     "title": "Cómo elegir el paquete de CaratLogic para un negocio de diamantes o gemas",
+     "metaTitle": "Precios y planes de CaratLogic: cómo elegir tu paquete",
      "description": "Compara Standard, Premium y Enterprise para diamantes y gemas: usuarios, imágenes, vídeos, módulos, KYC y claves API.",
      "readMinutes": 11
     },
     "fr": {
      "slug": "carat-logic-tarifs-choisir-forfait-stock-kyc",
-     "title": "Quel forfait Carat Logic choisir pour une entreprise de diamants ou de pierres précieuses ?",
-     "metaTitle": "Carat Logic : quel forfait choisir pour les diamants ou les gemmes ?",
+     "title": "Quel forfait CaratLogic choisir pour une entreprise de diamants ou de pierres précieuses ?",
+     "metaTitle": "CaratLogic : quel forfait choisir pour les diamants ou les gemmes ?",
      "description": "Comparez Standard, Premium et Enterprise avec vos modules, utilisateurs, médias, clés API et besoins KYC avant de chiffrer l’abonnement.",
      "readMinutes": 11
     },
     "it": {
      "slug": "carat-logic-prezzi-piani-inventario-kyc",
-     "title": "Come scegliere il piano Carat Logic per un’azienda di diamanti o gemme",
-     "metaTitle": "Carat Logic: prezzi e scelta del piano per diamanti o gemme",
-     "description": "Confronta Standard, Premium ed Enterprise di Carat Logic per utenti, moduli, KYC, immagini, video e costo complessivo prima delle imposte.",
+     "title": "Come scegliere il piano CaratLogic per un’azienda di diamanti o gemme",
+     "metaTitle": "CaratLogic: prezzi e scelta del piano per diamanti o gemme",
+     "description": "Confronta Standard, Premium ed Enterprise di CaratLogic per utenti, moduli, KYC, immagini, video e costo complessivo prima delle imposte.",
      "readMinutes": 11
     },
     "nl": {
      "slug": "carat-logic-pakket-kiezen-diamant-edelstenen",
-     "title": "Hoe kies je het juiste Carat Logic-pakket voor een diamant- of edelsteenbedrijf?",
-     "metaTitle": "Welk Carat Logic-pakket past bij je diamant- of edelsteenbedrijf?",
+     "title": "Hoe kies je het juiste CaratLogic-pakket voor een diamant- of edelsteenbedrijf?",
+     "metaTitle": "Welk CaratLogic-pakket past bij je diamant- of edelsteenbedrijf?",
      "description": "Vergelijk Standard, Premium en Enterprise op modules, actieve gebruikers, media, API-sleutels en KYC, met een berekening voor vijf gebruikers.",
      "readMinutes": 12
     }

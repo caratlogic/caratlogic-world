@@ -1,4 +1,4 @@
-/* Site header — announcement bar + navigation with mega menus (Carat Logic design canvas) */
+/* Site header — announcement bar, navigation and its menus */
 .site-header {
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
     color: #111114;
@@ -7,75 +7,12 @@
     color: #111114;
     text-decoration: none;
 }
-.site-header .cl-lk {
-    color: #4f5753;
-    transition: color 0.15s ease;
-}
-.site-header .cl-lk:hover {
-    color: #245c3e;
-}
-.site-header .cl-lk:hover .cl-lt {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-}
-.site-header .cl-card img,
-.site-header .cl-art img,
-.site-header .cl-vid img {
-    transition: transform 0.4s ease;
-}
-.site-header .cl-card:hover img,
-.site-header .cl-art:hover img,
-.site-header .cl-vid:hover img {
-    transform: scale(1.03);
-}
-.site-header .cl-art:hover .cl-at {
-    color: #245c3e;
-}
-.site-header .cl-res-row {
-    transition: background-color 0.15s ease;
-}
-.site-header .cl-res-row:hover {
-    background: #f6f7f7;
-}
-.site-header .cl-chip {
-    transition: border-color 0.15s ease, color 0.15s ease;
-}
-.site-header .cl-chip:hover {
-    border-color: #9cc9a8;
-    color: #245c3e;
-}
-.site-header .cl-mega {
-    display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-    gap: 48px;
-}
-.site-header .cl-cols {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 36px;
-}
-.site-header .cl-res {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr) minmax(0, 1.2fr);
-    gap: 44px;
-}
 .site-header .cl-links,
 .site-header .cl-cta {
     display: flex;
 }
 .site-header .cl-burger {
     display: none;
-}
-@media (max-width: 1100px) {
-    .site-header .cl-mega {
-        grid-template-columns: minmax(0, 1fr);
-    }
-    .site-header .cl-res {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    }
-    .site-header .cl-feat {
-        grid-column: 1 / -1;
-    }
 }
 @media (max-width: 900px) {
     .site-header .cl-links,
@@ -86,25 +23,112 @@
     .site-header .cl-burger {
         display: flex;
     }
-    .site-header .cl-cols {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
 
 
-/* Bar sizing: desktop nav design, then the mobile hero header (14px 16px, 38px logo) */
+/* The bar: one floating dark pill, held in from the window's edges */
+.site-header .cl-shell {
+    padding: 12px 24px 0;
+}
+.site-header .cl-wrap {
+    position: relative;
+    max-width: 1280px;
+    margin: 0 auto;
+}
 .site-header .cl-bar {
-    padding: 18px 24px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 9px 9px 9px 22px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #17271f 0%, #101c16 100%);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow:
+        0 14px 34px rgba(8, 20, 13, 0.22),
+        0 2px 6px rgba(8, 20, 13, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+/* the logo is drawn twice: the mark keeps its green, the wordmark beside it is turned white */
+.site-header .cl-logo-link {
+    position: relative;
+    display: block;
+    flex: none;
 }
 .site-header .cl-logo {
-    height: 48px;
+    display: block;
+    width: auto;
+    height: 42px;
+}
+.site-header .cl-logo-mark {
+    clip-path: inset(0 61.7% 0 0);
+}
+.site-header .cl-logo-word {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 38.3%);
+    filter: brightness(0) invert(1);
+}
+/* right side: a quiet text link, then the white button with its mint arrow tile */
+.site-header .cl-demo {
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.82);
+    white-space: nowrap;
+    transition: color 0.15s ease;
+}
+.site-header .cl-demo:hover {
+    color: #ffffff;
+}
+.site-header .cl-start {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 44px;
+    padding: 0 5px 0 18px;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #0f1a14;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background 0.15s ease;
+}
+.site-header .cl-start:hover {
+    background: #f1f8f3;
+}
+.site-header .cl-start-arrow {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #d6f1df;
+    transition: transform 0.2s ease, background 0.15s ease;
+}
+.site-header .cl-start:hover .cl-start-arrow {
+    background: #bfe8cc;
+    transform: translateX(2px);
+}
+.site-header .cl-demo:focus-visible,
+.site-header .cl-start:focus-visible,
+.site-header .cl-logo-link:focus-visible {
+    outline: 2px solid #8fe0a5;
+    outline-offset: 3px;
+    border-radius: 10px;
 }
 @media (max-width: 767px) {
+    .site-header .cl-shell {
+        padding: 8px 10px 0;
+    }
     .site-header .cl-bar {
-        padding: 14px 16px;
+        padding: 7px 7px 7px 14px;
+        border-radius: 15px;
     }
     .site-header .cl-logo {
-        height: 38px;
+        height: 34px;
     }
 }
 
@@ -123,38 +147,14 @@
     outline-offset: 2px;
 }
 
-/* Features menu (NavFeatures design): Inventory | Integrations | KYC, split by dividers */
-.site-header .cl-feat2-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.1fr);
-    gap: 40px;
-}
-.site-header .cl-feat2-sep {
-    border-left: 1px solid #eceeed;
-    padding-left: 40px;
-}
-.site-header .cl-feat-link {
-    transition: color 0.15s ease, background-color 0.15s ease;
-}
-.site-header .cl-feat-link:hover {
-    background: #f6f7f7;
-}
-@media (max-width: 1100px) {
-    .site-header .cl-feat2-grid {
-        gap: 24px;
-    }
-    .site-header .cl-feat2-sep {
-        padding-left: 24px;
-    }
-}
-
-/* Fixed header's in-flow placeholder: announcement (44px) + bar (84px + 1px border; 66px + 1px on phones) */
+/* Fixed header's in-flow placeholder: announcement (44px) + 12px gap + pill (62px + 2px border);
+   on phones 44 + 8 + pill (56 + 2) */
 .site-header-spacer {
-    height: 129px;
+    height: 120px;
 }
 @media (max-width: 767px) {
     .site-header-spacer {
-        height: 111px;
+        height: 110px;
     }
 }
 
@@ -195,4 +195,644 @@
 .site-header .cl-lang-opt:focus-visible {
     outline: 3px solid #317a51;
     outline-offset: -3px;
+}
+
+/* reading progress along the pill's bottom edge */
+.site-header .cl-progress {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    z-index: 2;
+    transform-origin: 0 50%;
+    pointer-events: none;
+    background: linear-gradient(90deg, #2f8a55, #8fe0a5);
+}
+
+/* ---- tabs: white text on the dark pill; one soft highlight slides to the hovered tab (or the open menu's) */
+.site-header .cl-track {
+    align-items: center;
+    gap: 2px;
+}
+.site-header .cl-tab {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    padding: 0 14px;
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.82);
+    box-sizing: border-box;
+    transition: color 0.15s ease;
+}
+.site-header .cl-tab {
+    white-space: nowrap;
+}
+/* narrower desktops: tighter tabs; the demo text link gives way (Get Started and the menus still offer a demo) */
+@media (max-width: 1080px) {
+    .site-header .cl-tab {
+        padding: 0 10px;
+    }
+    .site-header .cl-demo {
+        display: none;
+    }
+    .site-header .cl-bar {
+        gap: 12px;
+    }
+}
+.site-header .cl-tab:hover,
+.site-header .cl-tab-on {
+    color: #ffffff;
+}
+.site-header .cl-tab-label {
+    position: relative;
+    z-index: 1;
+}
+.site-header .cl-pill {
+    position: absolute;
+    inset: 0;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.site-header .cl-tab:focus-visible {
+    outline: 2px solid #8fe0a5;
+    outline-offset: 2px;
+}
+
+/* ---- the menu card */
+.site-header .cl-pop-wrap {
+    position: absolute;
+    top: calc(100% - 6px);
+    z-index: 20;
+    padding-top: 14px; /* transparent bridge from the pill down to the card */
+}
+.site-header .cl-pop {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e6e9e8;
+    box-shadow:
+        0 24px 60px rgba(16, 24, 20, 0.14),
+        0 6px 16px rgba(16, 24, 20, 0.06);
+}
+.site-header .cl-caret {
+    position: absolute;
+    top: 6px;
+    z-index: 1;
+    width: 14px;
+    height: 14px;
+    border-radius: 3px;
+    background: #ffffff;
+    border-left: 1px solid #e6e9e8;
+    border-top: 1px solid #e6e9e8;
+    transform: rotate(45deg);
+}
+.site-header .cl-pop-side {
+    padding: 10px 8px 8px;
+    border-radius: 14px;
+    background: #f7f9f8;
+}
+
+/* rows: icon tile, title, one-line description; an arrow slides in on hover */
+.site-header .cl-row {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 9px 36px 9px 10px;
+    border-radius: 14px;
+    transition: background-color 0.15s ease;
+}
+.site-header .cl-row-compact {
+    align-items: center;
+    gap: 10px;
+    padding: 5px 10px;
+    border-radius: 11px;
+}
+.site-header .cl-row:hover {
+    background: #f1f5f3;
+}
+.site-header .cl-pop-side .cl-row:hover {
+    background: #ffffff;
+}
+.site-header .cl-row-icon {
+    flex: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #245c3e;
+    background: #eaf4ed;
+    box-shadow: inset 0 0 0 1px rgba(49, 122, 81, 0.12);
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
+}
+.site-header .cl-row-compact .cl-row-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 9px;
+}
+.site-header .cl-row-icon-accent {
+    color: #ffffff;
+    background: linear-gradient(150deg, #4fae74, #245c3e);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 6px 14px rgba(36, 92, 62, 0.25);
+}
+.site-header .cl-row:hover .cl-row-icon {
+    transform: scale(1.06);
+}
+.site-header .cl-row-title {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #0c0c10;
+}
+.site-header .cl-row-compact .cl-row-title {
+    font-weight: 500;
+    color: #1d2320;
+}
+.site-header .cl-row-desc {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #6b736f;
+}
+.site-header .cl-row-arrow {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    opacity: 0;
+    transform: translate(-6px, -50%);
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+.site-header .cl-row:hover .cl-row-arrow {
+    opacity: 1;
+    transform: translate(0, -50%);
+}
+
+/* Products: a dark promo card beside the two products */
+.site-header .cl-promo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    overflow: hidden;
+    background: linear-gradient(155deg, #18382b 0%, #0e2219 100%);
+}
+.site-header .cl-promo::before {
+    content: "";
+    position: absolute;
+    right: -40px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(79, 174, 116, 0.45), rgba(79, 174, 116, 0));
+}
+.site-header .cl-promo-btn {
+    padding: 9px 14px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #0c0c10 !important;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.2s ease;
+}
+.site-header .cl-promo-btn:hover {
+    transform: translateY(-1px);
+}
+.site-header .cl-promo-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 6px;
+    color: #bfe6cb !important;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Features: integration chips */
+.site-header .cl-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #e3e7e5;
+    font-size: 12px;
+    font-weight: 500;
+    color: #3a403d !important;
+    transition:
+        border-color 0.15s ease,
+        color 0.15s ease;
+}
+.site-header .cl-chip:hover {
+    border-color: #9cc9a8;
+    color: #245c3e !important;
+}
+.site-header .cl-kicker-link {
+    flex: none;
+    padding-right: 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #245c3e !important;
+    white-space: nowrap;
+}
+.site-header .cl-kicker-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.site-header .cl-chip-all {
+    border-style: dashed;
+    color: #245c3e !important;
+}
+
+/* Products: a card per product, a preview of its screen on top */
+.site-header .cl-prod-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px;
+    border-radius: 16px;
+    transition: background-color 0.15s ease;
+}
+.site-header .cl-prod-card:hover {
+    background: #f6f8f7;
+}
+.site-header .cl-prod-frame {
+    position: relative;
+    display: block;
+    height: 112px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #e3ece6;
+    background:
+        radial-gradient(120% 90% at 0% 0%, #e6f5eb 0%, rgba(230, 245, 235, 0) 60%),
+        linear-gradient(160deg, #f3f8f5 0%, #e4efe8 100%);
+}
+.site-header .cl-prod-body {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 36px 2px 4px;
+}
+.site-header .cl-prod-card:hover .cl-row-arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+/* the screen inside a card: a window running off the right and bottom edges, lifting a little on hover */
+.site-header .cl-shot {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    right: -36px;
+    bottom: -36px;
+    overflow: hidden;
+    border-radius: 10px 0 0 0;
+    background: #ffffff;
+    border: 1px solid rgba(16, 24, 20, 0.08);
+    box-shadow:
+        0 18px 40px rgba(16, 40, 26, 0.16),
+        0 2px 6px rgba(16, 40, 26, 0.06);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.site-header .cl-shot img {
+    display: block;
+    width: 175%;
+    height: auto;
+    max-width: none;
+}
+.site-header .cl-prod-card:hover .cl-shot {
+    transform: translate(-5px, -5px);
+}
+/* the KYC submissions screen, drawn in HTML */
+.site-header .cl-kyc {
+    display: flex;
+    flex-direction: column;
+    padding: 9px 48px 0 12px;
+    gap: 0;
+}
+.site-header .cl-kyc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #0c0c10;
+}
+.site-header .cl-kyc-btn {
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: #2f7a50;
+    color: #ffffff;
+    font-size: 9px;
+    font-weight: 700;
+}
+.site-header .cl-kyc-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 0;
+    border-top: 1px solid #f0f2f1;
+}
+.site-header .cl-kyc-av {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    background: #e3f1e7;
+    color: #245c3e;
+    font-size: 9px;
+    font-weight: 700;
+}
+.site-header .cl-kyc-name {
+    flex: 1;
+    min-width: 0;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #1d2320;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.site-header .cl-kyc-tag {
+    flex: none;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+/* Features: the inventory screen beside a link to every inventory feature */
+.site-header .cl-feat-preview {
+    position: relative;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    min-height: 96px;
+    padding: 12px 16px;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 1px solid #e3ece6;
+    background:
+        radial-gradient(90% 120% at 0% 0%, #e6f5eb 0%, rgba(230, 245, 235, 0) 60%),
+        linear-gradient(160deg, #f6faf7 0%, #e4efe8 100%);
+    box-sizing: border-box;
+}
+.site-header .cl-feat-preview .cl-shot {
+    left: 50%;
+    top: 20px;
+}
+.site-header .cl-feat-preview .cl-shot img {
+    width: 230%;
+}
+.site-header .cl-feat-preview:hover .cl-shot {
+    transform: translate(-5px, -5px);
+}
+
+/* the line under Products and Features: every package has every feature */
+.site-header .cl-strip {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 2px;
+    padding: 7px 7px 7px 14px;
+    border-radius: 12px;
+    background: #f4f7f5;
+}
+.site-header .cl-strip-text {
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: #4a524e;
+}
+.site-header .cl-strip-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #245c3e !important;
+    white-space: nowrap;
+}
+.site-header .cl-strip-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.site-header .cl-strip-btn {
+    padding: 7px 12px;
+    border-radius: 9px;
+    background: #12201a;
+    color: #ffffff !important;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.15s ease;
+}
+.site-header .cl-strip-btn:hover {
+    background: #245c3e;
+}
+
+/* Integrations: each chip carries the partner's monogram */
+.site-header .cl-chip-mono {
+    display: inline-grid;
+    place-items: center;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    margin-left: -6px;
+    border-radius: 999px;
+    background: #e3f1e7;
+    color: #245c3e;
+    font-size: 8.5px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    box-sizing: border-box;
+}
+
+/* Resources: the featured walkthrough, a play button over the product screen */
+.site-header .cl-video {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    padding: 0 6px 6px;
+    border-radius: 14px;
+}
+.site-header .cl-video-frame {
+    position: relative;
+    display: block;
+    height: 112px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #e3e6e5;
+    background: #eef1ef;
+}
+.site-header .cl-video-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left top;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.site-header .cl-video-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 20, 14, 0) 35%, rgba(10, 20, 14, 0.5) 100%);
+}
+.site-header .cl-video:hover .cl-video-frame img {
+    transform: scale(1.04);
+}
+.site-header .cl-video-play {
+    position: absolute;
+    left: 50%;
+    top: 46%;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 7px rgba(255, 255, 255, 0.28),
+        0 10px 24px rgba(0, 0, 0, 0.22);
+    transform: translate(-50%, -50%);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.site-header .cl-video-play svg {
+    margin-left: 2px;
+}
+.site-header .cl-video:hover .cl-video-play {
+    transform: translate(-50%, -50%) scale(1.08);
+    box-shadow:
+        0 0 0 10px rgba(255, 255, 255, 0.3),
+        0 12px 28px rgba(0, 0, 0, 0.26);
+}
+.site-header .cl-video-badge {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    z-index: 1;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    font-size: 11px;
+    font-weight: 600;
+    color: #0c0c10;
+}
+.site-header .cl-video-title {
+    margin-top: 4px;
+    padding: 0 4px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: #0c0c10;
+}
+.site-header .cl-video:hover .cl-video-title {
+    color: #245c3e;
+}
+
+/* Resources: the newest posts */
+.site-header .cl-post {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 8px;
+    border-radius: 12px;
+    transition: background-color 0.15s ease;
+}
+.site-header .cl-post:hover {
+    background: #ffffff;
+}
+.site-header .cl-post-thumb {
+    flex: none;
+    width: 60px;
+    height: 46px;
+    border-radius: 9px;
+    overflow: hidden;
+    background: #eef1ef;
+    border: 1px solid #e3e6e5;
+}
+.site-header .cl-post-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(2.2);
+    transform-origin: 30% 20%;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.site-header .cl-post:hover .cl-post-thumb img {
+    transform: scale(2.4);
+}
+.site-header .cl-post-tag {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #2c6f4b;
+}
+.site-header .cl-post-title {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #0c0c10;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.site-header .cl-post-meta {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #7a827e;
+}
+.site-header .cl-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin: 4px 12px 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #245c3e !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-header .cl-row-icon,
+    .site-header .cl-row-arrow,
+    .site-header .cl-promo-btn {
+        transition: none;
+    }
 }

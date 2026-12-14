@@ -44,7 +44,7 @@ Email and spreadsheets can work when a business has only a few counterparties an
 
 An online onboarding workflow can bring invitations, submitted answers, uploaded documents, review status, and follow-up into a more organized process. Before selecting software, check that the forms can be adapted to your business, counterparties can complete them easily, and your team can see which submissions need attention.
 
-Carat Logic’s KYC application is designed for customer and supplier onboarding. Its published feature information describes customizable questionnaires, email invitations with a one-time passcode, document uploads, submission review, reminders, and document-expiry alerts. These tools can help organize the process; the business remains responsible for setting its own requirements and carrying out the appropriate review.[caratlogic.com](https://caratlogic.com/pricing)
+CaratLogic’s KYC application is designed for customer and supplier onboarding. Its published feature information describes customizable questionnaires, email invitations with a one-time passcode, document uploads, submission review, reminders, and document-expiry alerts. These tools can help organize the process; the business remains responsible for setting its own requirements and carrying out the appropriate review.[caratlogic.com](https://caratlogic.com/pricing)
 
 ## Questions diamond business owners often ask
 ### Should I onboard both customers and suppliers?
@@ -62,4 +62,4 @@ Software can organize submissions and support a review workflow. Your business s
 ## Build a process your team can follow
 A clear customer and supplier onboarding process helps a diamond business request relevant information, review submissions, follow up on missing documents, and keep records organized. Start by defining what your business needs from each type of relationship, then assign responsibility for review and renewals.
 
-If your team is looking for a way to organize these steps, [book a Carat Logic demo](/contact-us?tab=demo) to see how its KYC application handles customer and supplier submissions.
+If your team is looking for a way to organize these steps, [book a CaratLogic demo](/contact-us?tab=demo) to see how its KYC application handles customer and supplier submissions.

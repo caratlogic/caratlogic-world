@@ -9,8 +9,8 @@
         "titleMuted": "Todo en un solo lugar.",
         "lead": "Controle cada piedra, gestione memos y pedidos, supervise los pagos y dé de alta a clientes y proveedores con <dark>flujos KYC personalizables.</dark>",
         "getStartedFree": "Empiece gratis",
-        "dashboardAlt": "Panel de resumen del negocio de Carat Logic con el valor del stock, la exposición en memo, las cuentas por cobrar y la posición de capital",
-        "phoneAlt": "Resumen del negocio de Carat Logic en el móvil, con el patrimonio neto, la posición de capital y la exposición de los socios",
+        "dashboardAlt": "Panel de resumen del negocio de CaratLogic con el valor del stock, la exposición en memo, las cuentas por cobrar y la posición de capital",
+        "phoneAlt": "Resumen del negocio de CaratLogic en el móvil, con el patrimonio neto, la posición de capital y la exposición de los socios",
         "chips": {
             "totalCost": "Total en propiedad a coste",
             "stockSummary": "{stock} en stock · {carats} ct",
@@ -18,15 +18,39 @@
             "memos": "{count} memos",
             "invoicePaid": "Factura pagada",
             "receivablesUpdated": "Cuentas por cobrar actualizadas"
-        }
+        },
+        "live": "Actividad en vivo",
+        "justNow": "Ahora mismo",
+        "toasts": [
+            {
+                "title": "Memo #M-1042 devuelto",
+                "text": "8 piedras · 12.40 ct de vuelta en stock"
+            },
+            {
+                "title": "Factura #INV-2321 pagada",
+                "text": "$6,840 · Cuentas por cobrar actualizadas"
+            },
+            {
+                "title": "KYC aprobado",
+                "text": "Shah Diamonds · 5 de 5 documentos"
+            },
+            {
+                "title": "Sincronización con RapNet completada",
+                "text": "309 piedras actualizadas"
+            },
+            {
+                "title": "Piedra añadida",
+                "text": "RD 1.02 ct · F · VS1 · GIA"
+            }
+        ]
     },
     "logos": {
         "title": "Con la confianza de empresas de diamantes y gemas de todo el mundo"
     },
     "platform": {
-        "pill": "La plataforma Carat Logic",
+        "pill": "La plataforma CaratLogic",
         "title": "Más control sobre cada piedra, venta y pago.",
-        "lead": "Encuentre el stock disponible, gestione transacciones, manténgase en contacto con los compradores y supervise su negocio, todo dentro de Carat Logic.",
+        "lead": "Encuentre el stock disponible, gestione transacciones, manténgase en contacto con los compradores y supervise su negocio, todo dentro de CaratLogic.",
         "cards": [
             {
                 "title": "Encuentre antes la piedra adecuada",
@@ -48,11 +72,28 @@
                 "title": "Proteja sus datos. Controle el acceso del equipo.",
                 "desc": "Gestione quién puede ver y actualizar los registros de su empresa mediante roles y permisos. Mantenga sus datos protegidos con almacenamiento cifrado en la nube y copias de seguridad automáticas."
             }
-        ]
+        ],
+        "viz": {
+            "quote": "Presupuesto",
+            "memo": "Memo",
+            "invoice": "Factura",
+            "memoDue": "El memo #M-1042 vence en 2 días",
+            "seen": "Visto",
+            "reply": "Se ve genial. ¿Me la puedes reservar?",
+            "revenue": "Ingresos",
+            "outstanding": "Pendiente",
+            "owner": "Propietario",
+            "sales": "Ventas",
+            "accounts": "Contabilidad",
+            "costPrices": "Precios de coste",
+            "encrypted": "Cifrado",
+            "backedUp": "Copia de seguridad hace 2 min",
+            "found": "{count} encontrados"
+        }
     },
     "section2": {
         "title": "Deje de perseguir actualizaciones de stock, memos y pagos.",
-        "lead": "Carat Logic reúne su inventario, sus contactos comerciales y sus transacciones, para que sepa qué está disponible, qué está en memo y qué se le debe.",
+        "lead": "CaratLogic reúne su inventario, sus contactos comerciales y sus transacciones, para que sepa qué está disponible, qué está en memo y qué se le debe.",
         "steps": [
             {
                 "title": "Organice su inventario",
@@ -157,7 +198,7 @@
     },
     "integrations": {
         "title": "Sus marketplaces y su facturación electrónica. Conectados en ambos sentidos.",
-        "lead": "Envíe datos desde Carat Logic Inventory y reciba la información de vuelta. Comparta stock y facturas con marketplaces y redes de facturación electrónica, e incorpore las actualizaciones y las facturas electrónicas entrantes directamente a su flujo de trabajo.",
+        "lead": "Envíe datos desde CaratLogic Inventory y reciba la información de vuelta. Comparta stock y facturas con marketplaces y redes de facturación electrónica, e incorpore las actualizaciones y las facturas electrónicas entrantes directamente a su flujo de trabajo.",
         "extra": {
             "moreMarketplaces": {
                 "label": "Más marketplaces",
@@ -249,7 +290,7 @@
             },
             {
                 "name": "Aplicación KYC",
-                "desc": "El KYC de clientes y proveedores es un complemento independiente con un único plan para todos los paquetes: €50 al mes por formularios de alta, recopilación de documentos, revisiones, aprobaciones y renovaciones."
+                "desc": "El KYC de clientes y proveedores es un complemento independiente con un único plan para todos los paquetes: €79 al mes por formularios de alta, recopilación de documentos, revisiones, aprobaciones y renovaciones."
             }
         ],
         "modulesLabel": "Módulos de inventario disponibles",
@@ -258,6 +299,18 @@
             "Inventario de diamantes naturales",
             "Inventario de diamantes cultivados en laboratorio"
         ],
+        "config": {
+            "title": "Configure su plan",
+            "hint": "Elija los complementos que necesite: el precio de cada paquete se actualiza al instante.",
+            "reset": "Restablecer",
+            "breakdown": "{base} paquete + {extra} complementos",
+            "less": "Quitar uno",
+            "more": "Añadir uno",
+            "kyc": "Formularios de alta, documentos, revisiones y renovaciones",
+            "users": "Más personas de las que incluye su paquete",
+            "apiKeys": "Además de la clave API gratuita",
+            "short": {"kyc": "KYC", "module": "Módulo de inventario", "user": "Usuario", "apiKey": "Clave API"}
+        },
         "unlimited": {
             "title": "Piedras y documentos ilimitados en todos los paquetes.",
             "text": "Elija su paquete según el número de usuarios y las herramientas de alta que necesite y, después, añada los módulos de inventario, las claves API y los usuarios que requiera su negocio."
@@ -270,36 +323,36 @@
     "faq": {
         "eyebrow": "Preguntas frecuentes",
         "title": "Preguntas frecuentes",
-        "lead": "Encuentre respuestas sobre el software de inventario de diamantes de Carat Logic, el KYC de clientes y proveedores, las integraciones y los precios.",
+        "lead": "Encuentre respuestas sobre el software de inventario de diamantes de CaratLogic, el KYC de clientes y proveedores, las integraciones y los precios.",
         "helpTitle": "¿Tiene alguna pregunta sobre su negocio?",
         "helpText": "Vea en una demo del producto los flujos de trabajo que importan a su equipo.",
         "items": [
             [
-                "¿Qué es Carat Logic y para quién es?",
-                "Carat Logic ofrece software de gestión de inventario y KYC para empresas de diamantes y gemas. Ayuda a comerciantes, mayoristas y equipos comerciales a organizar su stock, gestionar memos y ventas, supervisar los pagos y llevar a cabo el alta de clientes y proveedores."
+                "¿Qué es CaratLogic y para quién es?",
+                "CaratLogic ofrece software de gestión de inventario y KYC para empresas de diamantes y gemas. Ayuda a comerciantes, mayoristas y equipos comerciales a organizar su stock, gestionar memos y ventas, supervisar los pagos y llevar a cabo el alta de clientes y proveedores."
             ],
             [
-                "¿Cuál es la diferencia entre Carat Logic Inventory y Carat Logic KYC?",
-                "Carat Logic Inventory gestiona los registros de piedras, los precios, la disponibilidad, los memos, los pedidos y los pagos. Carat Logic KYC gestiona los formularios de alta, la recopilación de documentos, las revisiones, las aprobaciones y las renovaciones. KYC es un complemento independiente disponible en cualquier paquete por €50 al mes."
+                "¿Cuál es la diferencia entre CaratLogic Inventory y CaratLogic KYC?",
+                "CaratLogic Inventory gestiona los registros de piedras, los precios, la disponibilidad, los memos, los pedidos y los pagos. CaratLogic KYC gestiona los formularios de alta, la recopilación de documentos, las revisiones, las aprobaciones y las renovaciones. KYC es un complemento independiente disponible en cualquier paquete por €79 al mes."
             ],
             [
                 "¿Puedo controlar las piedras en memo y los pagos pendientes?",
-                "Sí. Carat Logic Inventory le permite controlar las piedras enviadas en memo, seguir su estado y gestionar los pedidos y facturas relacionados. También puede revisar los pagos y los saldos pendientes para ver qué transacciones requieren atención."
+                "Sí. CaratLogic Inventory le permite controlar las piedras enviadas en memo, seguir su estado y gestionar los pedidos y facturas relacionados. También puede revisar los pagos y los saldos pendientes para ver qué transacciones requieren atención."
             ],
             [
                 "¿Puedo personalizar los formularios KYC para clientes y proveedores?",
                 "Sí. Cree formularios KYC de varias páginas con los campos y las solicitudes de documentos que necesita su empresa. Asigne formularios publicados a contactos comerciales, envíe invitaciones por correo electrónico y siga las solicitudes durante la revisión y la aprobación. Los contactos pueden guardar su progreso y volver para completar el formulario."
             ],
             [
-                "¿Qué integraciones con marketplaces y de facturación electrónica ofrece Carat Logic?",
-                "Carat Logic ofrece conexiones con Rapaport Trade / RapNet, VDB, Nivoda e IDEX, además de integraciones de facturación electrónica con Peppol y con el sistema GST de la India. Durante su demo, podemos hablar de las conexiones que necesita, de lo que gestiona cada una y de la configuración necesaria para su negocio."
+                "¿Qué integraciones con marketplaces y de facturación electrónica ofrece CaratLogic?",
+                "CaratLogic ofrece conexiones con Rapaport Trade / RapNet, VDB, Nivoda e IDEX, además de integraciones de facturación electrónica con Peppol y con el sistema GST de la India. Durante su demo, podemos hablar de las conexiones que necesita, de lo que gestiona cada una y de la configuración necesaria para su negocio."
             ],
             [
-                "¿Cuánto cuesta Carat Logic y qué paquete debo elegir?",
-                "Todos los paquetes incluyen un módulo de inventario a elegir (gemas, diamantes naturales o diamantes cultivados en laboratorio), las 17 funciones de la plataforma, 1 clave API gratuita y piedras y documentos ilimitados. Standard cuesta €150 al mes para 1 usuario activo, con 2 imágenes y 1 vídeo (hasta 50 MB) por piedra. Premium cuesta €200 al mes para hasta 3 usuarios activos, con 5 imágenes y 2 vídeos (hasta 50 MB cada uno) por piedra. Enterprise cuesta €250 al mes para hasta 5 usuarios activos, con 10 imágenes y 5 vídeos (hasta 100 MB cada uno) por piedra. La aplicación KYC es un complemento de €50 al mes con un único plan para todos los paquetes. Cada módulo de inventario adicional cuesta €50 al mes, y cada clave API o usuario adicional, €25 al mes."
+                "¿Cuánto cuesta CaratLogic y qué paquete debo elegir?",
+                "Todos los paquetes incluyen un módulo de inventario a elegir (gemas, diamantes naturales o diamantes cultivados en laboratorio), las 17 funciones de la plataforma, 1 clave API gratuita y piedras y documentos ilimitados. Standard cuesta €150 al mes para 1 usuario activo, con 2 imágenes y 1 vídeo (hasta 50 MB) por piedra. Premium cuesta €200 al mes para hasta 3 usuarios activos, con 5 imágenes y 2 vídeos (hasta 50 MB cada uno) por piedra. Enterprise cuesta €250 al mes para hasta 5 usuarios activos, con 10 imágenes y 5 vídeos (hasta 100 MB cada uno) por piedra. La aplicación KYC es un complemento de €79 al mes con un único plan para todos los paquetes. Cada módulo de inventario adicional cuesta €50 al mes, y cada clave API o usuario adicional, €25 al mes."
             ],
             [
-                "¿Puedo ver Carat Logic antes de elegir un paquete?",
+                "¿Puedo ver CaratLogic antes de elegir un paquete?",
                 "Sí. Reserve una demo para conocer Inventory, KYC o ambos. Cuéntenos qué comercializa, cuántas personas necesitan acceso y qué integraciones son importantes para su negocio, para que la demostración se centre en sus necesidades."
             ]
         ]

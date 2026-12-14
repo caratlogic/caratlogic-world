@@ -1,9 +1,9 @@
 {
-    "launcher": "Vraag het Carat Logic",
-    "open": "Open de Carat Logic-assistent",
-    "close": "Sluit de assistent",
-    "title": "Carat Logic-assistent",
-    "subtitle": "AI-assistent",
+    "launcher": "Vraag het Emmy",
+    "open": "Open Emmy, de CaratLogic-assistent",
+    "close": "Sluit Emmy",
+    "title": "Emmy",
+    "subtitle": "AI-assistent van CaratLogic",
     "greeting": "Vragen over Inventory, KYC of prijzen?",
     "greetingClose": "Sluiten",
     "back": "Terug",
@@ -16,7 +16,7 @@
         "explore": "Ontdekken"
     },
     "home": {
-        "hello": "Hallo. Waarmee kunnen we helpen?",
+        "hello": "Hallo, ik ben Emmy. Waarmee kan ik u helpen?",
         "placeholder": "Vraag over Inventory, KYC of prijzen",
         "quick": {
             "findPackage": "Vind mijn pakket",
@@ -45,7 +45,7 @@
         "title": "Ontdekken",
         "search": "Zoek in de vragen",
         "noResults": "Geen passende vragen",
-        "askInstead": "Vraag het de assistent",
+        "askInstead": "Vraag het Emmy",
         "topics": {
             "inventory": {
                 "label": "Inventory",
@@ -65,14 +65,14 @@
             },
             "start": {
                 "label": "Aan de slag",
-                "questions": ["Wat doet Carat Logic?", "Is het geschikt voor een klein bedrijf?", "Wat gebeurt er tijdens een demo?", "Kan ik mijn pakket later upgraden?"]
+                "questions": ["Wat doet CaratLogic?", "Is het geschikt voor een klein bedrijf?", "Wat gebeurt er tijdens een demo?", "Kan ik mijn pakket later upgraden?"]
             }
         }
     },
     "placeholder": "Stel een vervolgvraag…",
     "inputLabel": "Uw vraag",
     "send": "Versturen",
-    "typing": "De assistent schrijft…",
+    "typing": "Emmy schrijft…",
     "disclaimer": "AI-antwoorden kunnen fouten bevatten.",
     "readMore": "Lees meer",
     "readArticle": "Lees het artikel",
@@ -106,8 +106,8 @@
         "all": "Bekijk alle integraties"
     },
     "notice": {
-        "unavailableTitle": "Assistent niet beschikbaar",
-        "unavailableText": "De assistent is tijdelijk offline. U kunt ons team nog steeds rechtstreeks bereiken.",
+        "unavailableTitle": "Emmy niet beschikbaar",
+        "unavailableText": "Emmy is tijdelijk offline. U kunt ons team nog steeds rechtstreeks bereiken.",
         "limitTitle": "Daglimiet bereikt",
         "limitText": "U hebt de vragenlimiet van vandaag bereikt. Plan een demo of mail ons team om verder te gaan.",
         "tooFastTitle": "Een ogenblik geduld",

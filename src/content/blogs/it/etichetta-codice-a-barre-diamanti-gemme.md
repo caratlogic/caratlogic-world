@@ -61,7 +61,7 @@ Un buon controllo prova un piccolo gruppo di etichette con riferimenti molto sim
 
 ## Cosa verificare in una dimostrazione del gestionale
 
-La pagina [Carat Logic Gem Inventory](/it/features/gem-inventory) descrive campi selezionabili per etichette con barcode o QR e controlli basati sui ruoli. In una [demo di Carat Logic](/it/contact-us?tab=demo), chiedi di provare il formato effettivo della tua bustina e distinguere i campi visibili dal contenuto codificato. Verifica dispositivo di lettura, stampante, template, unità di misura e metodi per scegliere i campi. Non presumere che ogni combinazione di hardware, modello e simbolo sia supportata o che ogni ristampa segua automaticamente la procedura desiderata.
+La pagina [CaratLogic Gem Inventory](/it/features/gem-inventory) descrive campi selezionabili per etichette con barcode o QR e controlli basati sui ruoli. In una [demo di CaratLogic](/it/contact-us?tab=demo), chiedi di provare il formato effettivo della tua bustina e distinguere i campi visibili dal contenuto codificato. Verifica dispositivo di lettura, stampante, template, unità di misura e metodi per scegliere i campi. Non presumere che ogni combinazione di hardware, modello e simbolo sia supportata o che ogni ristampa segua automaticamente la procedura desiderata.
 
 Prova a spostare D-054 da A2 a C1 e controlla che il codice interno resti identico. Simula poi un peso da verificare e una ristampa autorizzata. Per G-054, confronta il modello con 18 pietre e 6,30 ct con quello successivo a una modifica del lotto. Infine apri l’anteprima del modello per il cliente e leggi il codice come farebbe chi lo riceve. L’obiettivo è usare meno dati sulla bustina senza perdere la capacità di identificare con sicurezza l’articolo.
 

@@ -8,7 +8,7 @@ import "./legal.css";
  * The text is in messages/<locale>/legal.json: `legal.<doc>.sections.<id>` holds a title and a body, where each
  * body entry is a paragraph (string) or a bullet list (string[]). Inline markup in that text: <b>, <mail></mail>,
  * <tel>, internal links (<terms>, <privacy>, <pricing>, <guides>, <contact>), <dpa> (the Belgian DPA's website)
- * and the {entity} placeholder (the company behind Carat Logic).
+ * and the {entity} placeholder (the company behind CaratLogic).
  */
 
 export type LegalDoc = "privacy" | "terms";

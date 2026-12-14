@@ -7,26 +7,26 @@
     "entity": "KevalAI BV, einer Gesellschaft mit beschränkter Haftung belgischen Rechts (besloten vennootschap), eingetragen in der Zentralen Datenbank der Unternehmen (Crossroads Bank for Enterprises) unter der Nummer 1044.720.781, mit Sitz in Avenue des Anciens Combattants 85, Box 43, 1140 Evere, Belgien",
     "privacy": {
         "meta": {
-            "title": "Datenschutzerklärung | Carat Logic",
-            "description": "Wie Carat Logic personenbezogene Daten erhebt, nutzt und schützt, wenn Sie unsere Website oder Software nutzen oder uns kontaktieren, und Ihre Rechte."
+            "title": "Datenschutzerklärung | CaratLogic",
+            "description": "Wie CaratLogic personenbezogene Daten erhebt, nutzt und schützt, wenn Sie unsere Website oder Software nutzen oder uns kontaktieren, und Ihre Rechte."
         },
-        "title": "Datenschutzerklärung von Carat Logic",
+        "title": "Datenschutzerklärung von CaratLogic",
         "updated": "12. Dezember 2026",
-        "lead": "Diese Erklärung beschreibt, wie Carat Logic personenbezogene Daten erhebt und verwendet, wenn Sie unsere Website besuchen, uns kontaktieren oder die Software Carat Logic nutzen, und welche Rechte Sie in Bezug auf diese Daten haben.",
+        "lead": "Diese Erklärung beschreibt, wie CaratLogic personenbezogene Daten erhebt und verwendet, wenn Sie unsere Website besuchen, uns kontaktieren oder die Software CaratLogic nutzen, und welche Rechte Sie in Bezug auf diese Daten haben.",
         "contactTopic": "dieser Erklärung oder Ihren personenbezogenen Daten",
         "sections": {
             "who-we-are": {
                 "title": "Wer wir sind",
                 "body": [
-                    "Carat Logic ist ein Produkt der {entity}. In dieser Erklärung bezeichnen „Carat Logic“, „wir“ und „uns“ die KevalAI BV, die Verantwortliche für die hier beschriebenen personenbezogenen Daten. Wir verarbeiten sie im Einklang mit der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung, DSGVO) und dem belgischen Gesetz vom 30. Juli 2018.",
+                    "CaratLogic ist ein Produkt der {entity}. In dieser Erklärung bezeichnen „CaratLogic“, „wir“ und „uns“ die KevalAI BV, die Verantwortliche für die hier beschriebenen personenbezogenen Daten. Wir verarbeiten sie im Einklang mit der Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung, DSGVO) und dem belgischen Gesetz vom 30. Juli 2018.",
                     "Bei Fragen zu Ihren personenbezogenen Daten schreiben Sie uns an <mail></mail>."
                 ]
             },
             "scope": {
                 "title": "Wann diese Erklärung gilt",
                 "body": [
-                    "Diese Erklärung gilt, wenn Sie unsere Website besuchen, uns kontaktieren oder eine Demo buchen, Carat Logic testen oder abonnieren oder die Software als Benutzer verwenden.",
-                    "Unsere Kunden speichern in Carat Logic auch personenbezogene Daten über ihre eigenen Kunden, Lieferanten und sonstigen Geschäftskontakte, zum Beispiel in Geschäftskontakt-Datensätzen sowie in KYC-Formularen und -Dokumenten. Für diese Daten ist der jeweilige Kunde der Verantwortliche, und Carat Logic verarbeitet sie ausschließlich in seinem Auftrag, wie in Abschnitt 10 unserer <terms>Allgemeinen Geschäftsbedingungen</terms> beschrieben. Wenn einer unserer Kunden Ihre Daten erhoben hat, lesen Sie bitte dessen Datenschutzhinweise und wenden Sie sich zur Ausübung Ihrer Rechte an ihn."
+                    "Diese Erklärung gilt, wenn Sie unsere Website besuchen, uns kontaktieren oder eine Demo buchen, CaratLogic testen oder abonnieren oder die Software als Benutzer verwenden.",
+                    "Unsere Kunden speichern in CaratLogic auch personenbezogene Daten über ihre eigenen Kunden, Lieferanten und sonstigen Geschäftskontakte, zum Beispiel in Geschäftskontakt-Datensätzen sowie in KYC-Formularen und -Dokumenten. Für diese Daten ist der jeweilige Kunde der Verantwortliche, und CaratLogic verarbeitet sie ausschließlich in seinem Auftrag, wie in Abschnitt 10 unserer <terms>Allgemeinen Geschäftsbedingungen</terms> beschrieben. Wenn einer unserer Kunden Ihre Daten erhoben hat, lesen Sie bitte dessen Datenschutzhinweise und wenden Sie sich zur Ausübung Ihrer Rechte an ihn."
                 ]
             },
             "data-we-collect": {
@@ -39,7 +39,7 @@
                         "<b>Support und Kommunikation.</b> Wir bewahren die E-Mails, Anrufe und Nachrichten, die Sie mit uns austauschen, auf, um Ihnen zu helfen, Anfragen nachzuverfolgen und den Dienst zu verbessern. Rechtsgrundlage: Erfüllung des Vertrags sowie unser berechtigtes Interesse an gutem Support.",
                         "<b>Website-Assistent.</b> Wenn Sie unserem Website-Assistenten eine Frage stellen, verarbeiten wir Ihre Frage, die letzten Nachrichten dieser Unterhaltung und die Seite, auf der Sie sich befinden, um Ihnen zu antworten. Sie werden an OpenAI gesendet, dessen KI-Dienst die Antwort verfasst und sie nach eigenen Bedingungen für begrenzte Zeit aufbewahren kann. Ihre Unterhaltungen werden nur in Ihrem eigenen Browser gespeichert, wo Sie sie löschen können; wir speichern sie nicht. Ihre IP-Adresse verwenden wir kurzzeitig, um Missbrauch zu begrenzen. Bitte geben Sie keine vertraulichen oder personenbezogenen Informationen ein. Rechtsgrundlage: unser berechtigtes Interesse an der Beantwortung von Fragen zu unserem Produkt.",
                         "<b>Technische Daten.</b> Wenn Sie die Website besuchen oder die Software nutzen, zeichnen unsere Server automatisch technische Daten auf, etwa Ihre IP-Adresse, Ihren Browser, Ihr Gerät sowie Datum und Uhrzeit der Anfragen. Wir verwenden sie, um die Seiten auszuliefern, Website und Software sicher zu halten und Fehler zu beheben. Rechtsgrundlage: unser berechtigtes Interesse am Betrieb eines sicheren Dienstes.",
-                        "<b>Produktneuheiten.</b> Wir können Kunden und Personen, die eine Demo angefragt haben, per E-Mail über neue Funktionen und Updates von Carat Logic informieren. Sie können sich jederzeit über den Link in jeder E-Mail oder durch eine Nachricht an uns abmelden. Rechtsgrundlage: unser berechtigtes Interesse oder, soweit gesetzlich erforderlich, Ihre Einwilligung."
+                        "<b>Produktneuheiten.</b> Wir können Kunden und Personen, die eine Demo angefragt haben, per E-Mail über neue Funktionen und Updates von CaratLogic informieren. Sie können sich jederzeit über den Link in jeder E-Mail oder durch eine Nachricht an uns abmelden. Rechtsgrundlage: unser berechtigtes Interesse oder, soweit gesetzlich erforderlich, Ihre Einwilligung."
                     ],
                     "Wir verkaufen keine personenbezogenen Daten und verwenden sie nicht für automatisierte Entscheidungen, die Ihnen gegenüber rechtliche Wirkung entfalten oder Sie in ähnlicher Weise erheblich beeinträchtigen."
                 ]
@@ -47,21 +47,21 @@
             "cookies": {
                 "title": "Cookies",
                 "body": [
-                    "Unsere Website verwendet keine Analyse-, Werbe- oder sonstigen Tracking-Cookies. Die Software Carat Logic verwendet nur Cookies und ähnliche Technologien, die für Ihre Anmeldung und die Sicherheit Ihrer Sitzung unbedingt erforderlich sind und keiner Einwilligung bedürfen. Sollten wir künftig weitere Cookies einsetzen, werden wir diese Erklärung aktualisieren und, soweit gesetzlich erforderlich, Ihre Einwilligung einholen."
+                    "Unsere Website verwendet keine Analyse-, Werbe- oder sonstigen Tracking-Cookies. Die Software CaratLogic verwendet nur Cookies und ähnliche Technologien, die für Ihre Anmeldung und die Sicherheit Ihrer Sitzung unbedingt erforderlich sind und keiner Einwilligung bedürfen. Sollten wir künftig weitere Cookies einsetzen, werden wir diese Erklärung aktualisieren und, soweit gesetzlich erforderlich, Ihre Einwilligung einholen."
                 ]
             },
             "sharing": {
                 "title": "An wen wir Daten weitergeben",
                 "body": [
-                    "Wir geben personenbezogene Daten nur an Dienstleister weiter, die uns beim Betrieb von Carat Logic unterstützen, und nur in dem Umfang, in dem sie diese benötigen: unsere Hosting-Anbieter Amazon Web Services und MongoDB Atlas, unseren E-Mail-Anbieter sowie Zahlungs- und Buchhaltungsdienstleister. Sie handeln auf unsere Weisung und sind durch Auftragsverarbeitungsverträge gebunden.",
-                    "Wenn ein Kunde Carat Logic mit einem Drittanbieterdienst verbindet, etwa einem Diamantmarktplatz, einem E-Rechnungsnetzwerk oder WhatsApp, werden Daten auf Veranlassung des Kunden an diesen Dienst übermittelt und dort nach dessen eigenen Bedingungen und Datenschutzbestimmungen verarbeitet.",
+                    "Wir geben personenbezogene Daten nur an Dienstleister weiter, die uns beim Betrieb von CaratLogic unterstützen, und nur in dem Umfang, in dem sie diese benötigen: unsere Hosting-Anbieter Amazon Web Services und MongoDB Atlas, unseren E-Mail-Anbieter sowie Zahlungs- und Buchhaltungsdienstleister. Sie handeln auf unsere Weisung und sind durch Auftragsverarbeitungsverträge gebunden.",
+                    "Wenn ein Kunde CaratLogic mit einem Drittanbieterdienst verbindet, etwa einem Diamantmarktplatz, einem E-Rechnungsnetzwerk oder WhatsApp, werden Daten auf Veranlassung des Kunden an diesen Dienst übermittelt und dort nach dessen eigenen Bedingungen und Datenschutzbestimmungen verarbeitet.",
                     "Wir können personenbezogene Daten außerdem offenlegen, wenn das Gesetz dies verlangt, zum Schutz unserer Rechte oder gegenüber einem Käufer oder Rechtsnachfolger, falls unser Unternehmen umstrukturiert oder verkauft wird."
                 ]
             },
             "transfers": {
                 "title": "Internationale Datenübermittlungen",
                 "body": [
-                    "Die Daten von Carat Logic werden im Europäischen Wirtschaftsraum gehostet und gespeichert. Werden personenbezogene Daten außerhalb des Europäischen Wirtschaftsraums abgerufen oder verarbeitet, stellen wir sicher, dass die Übermittlung geschützt ist, zum Beispiel durch einen Angemessenheitsbeschluss der Europäischen Kommission oder die Standardvertragsklauseln der Europäischen Kommission."
+                    "Die Daten von CaratLogic werden im Europäischen Wirtschaftsraum gehostet und gespeichert. Werden personenbezogene Daten außerhalb des Europäischen Wirtschaftsraums abgerufen oder verarbeitet, stellen wir sicher, dass die Übermittlung geschützt ist, zum Beispiel durch einen Angemessenheitsbeschluss der Europäischen Kommission oder die Standardvertragsklauseln der Europäischen Kommission."
                 ]
             },
             "retention": {
@@ -93,7 +93,7 @@
             "children": {
                 "title": "Kinder",
                 "body": [
-                    "Carat Logic ist ein Dienst für den professionellen Einsatz und nicht für Kinder bestimmt. Wir erheben wissentlich keine personenbezogenen Daten von Personen unter 16 Jahren."
+                    "CaratLogic ist ein Dienst für den professionellen Einsatz und nicht für Kinder bestimmt. Wir erheben wissentlich keine personenbezogenen Daten von Personen unter 16 Jahren."
                 ]
             },
             "changes": {
@@ -106,32 +106,32 @@
     },
     "terms": {
         "meta": {
-            "title": "Allgemeine Geschäftsbedingungen | Carat Logic",
-            "description": "Die Bedingungen für jedes Carat Logic Abonnement: Tarife und Abrechnung, Support, Datenschutz, Integrationen, Haftung und Kündigung."
+            "title": "Allgemeine Geschäftsbedingungen | CaratLogic",
+            "description": "Die Bedingungen für jedes CaratLogic Abonnement: Tarife und Abrechnung, Support, Datenschutz, Integrationen, Haftung und Kündigung."
         },
-        "title": "Allgemeine Geschäftsbedingungen von Carat Logic",
+        "title": "Allgemeine Geschäftsbedingungen von CaratLogic",
         "updated": "30. November 2026",
-        "lead": "Diese Bedingungen gelten für jedes Abonnement von Carat Logic, der Software für Bestandsverwaltung und KYC für Diamanten- und Edelsteinunternehmen. Indem Sie ein Konto erstellen oder die Software nutzen, stimmen Sie diesen Bedingungen zu. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst bitte nicht.",
+        "lead": "Diese Bedingungen gelten für jedes Abonnement von CaratLogic, der Software für Bestandsverwaltung und KYC für Diamanten- und Edelsteinunternehmen. Indem Sie ein Konto erstellen oder die Software nutzen, stimmen Sie diesen Bedingungen zu. Wenn Sie nicht einverstanden sind, nutzen Sie den Dienst bitte nicht.",
         "contactTopic": "diesen Bedingungen",
         "sections": {
             "who-we-are": {
                 "title": "Wer wir sind",
                 "body": [
-                    "Carat Logic ist ein Produkt der {entity}. In diesen Bedingungen bezeichnen „Carat Logic“, „wir“ und „uns“ die KevalAI BV.",
-                    "„Kunde“ oder „Sie“ bezeichnet das Unternehmen, das Carat Logic abonniert. „Benutzer“ sind die Personen, denen der Kunde Zugang zur Software gewährt. Der Dienst ist ausschließlich für die berufliche Nutzung bestimmt."
+                    "CaratLogic ist ein Produkt der {entity}. In diesen Bedingungen bezeichnen „CaratLogic“, „wir“ und „uns“ die KevalAI BV.",
+                    "„Kunde“ oder „Sie“ bezeichnet das Unternehmen, das CaratLogic abonniert. „Benutzer“ sind die Personen, denen der Kunde Zugang zur Software gewährt. Der Dienst ist ausschließlich für die berufliche Nutzung bestimmt."
                 ]
             },
             "service": {
                 "title": "Der Dienst",
                 "body": [
-                    "Carat Logic ist Software as a Service für Diamanten- und Edelsteinunternehmen: Wir hosten die Software und stellen Ihnen den Zugang über das Internet bereit. Sie umfasst Carat Logic Inventory mit Modulen für natürliche Diamanten, im Labor gezüchtete Diamanten und Edelsteine sowie die Anwendung Carat Logic KYC für das Onboarding von Kunden und Lieferanten. Die Funktionen der einzelnen Pakete sind auf unserer Website beschrieben und können sich im Zuge der Weiterentwicklung des Produkts ändern.",
+                    "CaratLogic ist Software as a Service für Diamanten- und Edelsteinunternehmen: Wir hosten die Software und stellen Ihnen den Zugang über das Internet bereit. Sie umfasst CaratLogic Inventory mit Modulen für natürliche Diamanten, im Labor gezüchtete Diamanten und Edelsteine sowie die Anwendung CaratLogic KYC für das Onboarding von Kunden und Lieferanten. Die Funktionen der einzelnen Pakete sind auf unserer Website beschrieben und können sich im Zuge der Weiterentwicklung des Produkts ändern.",
                     "Wir können Funktionen hinzufügen, ändern oder einstellen. Eine Funktion, die für Ihre Nutzung der Software wesentlich ist, entfernen wir nicht ohne vorherige Mitteilung gemäß Abschnitt 16."
                 ]
             },
             "trial": {
                 "title": "Kostenlose Testphase",
                 "body": [
-                    "Wir können Ihnen, in der Regel nach einer Demo, für eine begrenzte Testphase kostenlosen Zugang zu Carat Logic gewähren. Eine Testphase dient der Erprobung der Software und wird ohne Gewähr („wie besehen“) bereitgestellt, ohne Zusagen zu Verfügbarkeit oder Support. Der Testzugang kann in Funktionen, Benutzern oder Dauer eingeschränkt sein, und wir können ihn jederzeit beenden. Wenn Sie am Ende der Testphase kein Abonnement abschließen, können die während der Testphase eingegebenen Daten gelöscht werden."
+                    "Wir können Ihnen, in der Regel nach einer Demo, für eine begrenzte Testphase kostenlosen Zugang zu CaratLogic gewähren. Eine Testphase dient der Erprobung der Software und wird ohne Gewähr („wie besehen“) bereitgestellt, ohne Zusagen zu Verfügbarkeit oder Support. Der Testzugang kann in Funktionen, Benutzern oder Dauer eingeschränkt sein, und wir können ihn jederzeit beenden. Wenn Sie am Ende der Testphase kein Abonnement abschließen, können die während der Testphase eingegebenen Daten gelöscht werden."
                 ]
             },
             "account": {
@@ -160,7 +160,7 @@
             "onboarding": {
                 "title": "Onboarding, Schulung und individuelle Leistungen",
                 "body": [
-                    "Wir unterstützen Sie beim Einstieg in Carat Logic, und unsere <guides>Produktanleitungen</guides> stehen allen Kunden zur Verfügung. Leistungen über das Standard-Onboarding hinaus, etwa individuelle Entwicklungen, individuelle Integrationen, zusätzliche Schulungen oder komplexe Datenmigrationen, werden gesondert angeboten und erst in Rechnung gestellt, nachdem Sie das Angebot schriftlich angenommen haben."
+                    "Wir unterstützen Sie beim Einstieg in CaratLogic, und unsere <guides>Produktanleitungen</guides> stehen allen Kunden zur Verfügung. Leistungen über das Standard-Onboarding hinaus, etwa individuelle Entwicklungen, individuelle Integrationen, zusätzliche Schulungen oder komplexe Datenmigrationen, werden gesondert angeboten und erst in Rechnung gestellt, nachdem Sie das Angebot schriftlich angenommen haben."
                 ]
             },
             "support": {
@@ -182,9 +182,9 @@
                 "body": [
                     "Alle Daten, die Sie in die Software eingeben, darin erzeugen oder speichern, gehören jederzeit Ihnen. Dazu zählen Bestands- und Steindaten, Bilder, Videos und Zertifikate, Geschäftskontakte, KYC-Formulare und -Dokumente, Rechnungen und Finanzunterlagen. Sie können Ihre Bestandsdaten jederzeit aus der Software exportieren, und Ihre übrigen Daten stellen wir Ihnen auf Anfrage als Export bereit.",
                     "Wir verwenden Ihre Daten ausschließlich, um den Dienst, den von Ihnen angeforderten Support und die von Ihnen aktivierten Integrationen bereitzustellen und unsere gesetzlichen Pflichten zu erfüllen. Wir verkaufen sie nicht, nutzen sie nicht für eigene Zwecke und verwenden sie nicht zum Training von Modellen künstlicher Intelligenz.",
-                    "Sie bestätigen, dass Sie berechtigt sind, die in Carat Logic gespeicherten Inhalte wie Bilder, Videos und Zertifikate hochzuladen und über die Software zu teilen.",
-                    "Für die personenbezogenen Daten in Ihrem Konto sind Sie der Verantwortliche, und Carat Logic handelt als Ihr Auftragsverarbeiter im Einklang mit der Verordnung (EU) 2016/679 (DSGVO) und dem belgischen Gesetz vom 30. Juli 2018. Wir verarbeiten diese Daten ausschließlich, um Ihnen den Dienst bereitzustellen, behandeln sie vertraulich und schützen sie durch geeignete technische und organisatorische Maßnahmen. Erlangen wir Kenntnis von einer Verletzung des Schutzes personenbezogener Daten, die Ihre Daten betrifft, informieren wir Sie unverzüglich und innerhalb von 72 Stunden.",
-                    "Wenn Sie Carat Logic KYC nutzen, erheben Sie personenbezogene Daten sowie Identitäts- oder Unternehmensdokumente Ihrer Kunden und Lieferanten. Sie entscheiden, was Sie erheben und zu welchem Zweck, und sind dafür verantwortlich, dass hierfür eine Rechtsgrundlage besteht, die betroffenen Personen informiert werden und die Daten nur so lange wie erforderlich gespeichert werden. Carat Logic stellt die Werkzeuge bereit, um diese Informationen zu erfassen, zu prüfen und nachzuverfolgen. Carat Logic verifiziert keine Identitäten, führt keinen Abgleich mit Sanktionslisten durch und erteilt keine Rechts- oder Compliance-Beratung; die Nutzung allein macht Ihr Unternehmen nicht konform mit Vorschriften zur Bekämpfung der Geldwäsche oder sonstigen Vorschriften.",
+                    "Sie bestätigen, dass Sie berechtigt sind, die in CaratLogic gespeicherten Inhalte wie Bilder, Videos und Zertifikate hochzuladen und über die Software zu teilen.",
+                    "Für die personenbezogenen Daten in Ihrem Konto sind Sie der Verantwortliche, und CaratLogic handelt als Ihr Auftragsverarbeiter im Einklang mit der Verordnung (EU) 2016/679 (DSGVO) und dem belgischen Gesetz vom 30. Juli 2018. Wir verarbeiten diese Daten ausschließlich, um Ihnen den Dienst bereitzustellen, behandeln sie vertraulich und schützen sie durch geeignete technische und organisatorische Maßnahmen. Erlangen wir Kenntnis von einer Verletzung des Schutzes personenbezogener Daten, die Ihre Daten betrifft, informieren wir Sie unverzüglich und innerhalb von 72 Stunden.",
+                    "Wenn Sie CaratLogic KYC nutzen, erheben Sie personenbezogene Daten sowie Identitäts- oder Unternehmensdokumente Ihrer Kunden und Lieferanten. Sie entscheiden, was Sie erheben und zu welchem Zweck, und sind dafür verantwortlich, dass hierfür eine Rechtsgrundlage besteht, die betroffenen Personen informiert werden und die Daten nur so lange wie erforderlich gespeichert werden. CaratLogic stellt die Werkzeuge bereit, um diese Informationen zu erfassen, zu prüfen und nachzuverfolgen. CaratLogic verifiziert keine Identitäten, führt keinen Abgleich mit Sanktionslisten durch und erteilt keine Rechts- oder Compliance-Beratung; die Nutzung allein macht Ihr Unternehmen nicht konform mit Vorschriften zur Bekämpfung der Geldwäsche oder sonstigen Vorschriften.",
                     "Obwohl wir regelmäßig Backups erstellen, empfehlen wir Ihnen, zusätzlich eigene Exporte aufzubewahren. Weitere Informationen finden Sie in unserer <privacy>Datenschutzerklärung</privacy>."
                 ]
             },
@@ -201,8 +201,8 @@
             "ip": {
                 "title": "Geistiges Eigentum und Feedback",
                 "body": [
-                    "Die Software, der Quellcode, das Design, die Dokumentation und alle zugehörigen Rechte des geistigen Eigentums gehören Carat Logic. Ihr Abonnement gewährt Ihnen ein nicht ausschließliches, nicht übertragbares Recht, die Software für die Dauer Ihres aktiven Abonnements für Ihr Unternehmen zu nutzen. Es überträgt keinerlei Eigentum an der Software.",
-                    "Neue Funktionen und individuelle Entwicklungen bleiben Eigentum von Carat Logic, auch wenn sie auf Ihren Wunsch oder auf Grundlage Ihrer Vorschläge entwickelt wurden. Sie erklären sich damit einverstanden, dass wir Ihr Feedback und Ihre Ideen zur Verbesserung der Software nutzen dürfen, ohne dass uns daraus Ihnen gegenüber eine Verpflichtung oder eine Vergütungspflicht entsteht."
+                    "Die Software, der Quellcode, das Design, die Dokumentation und alle zugehörigen Rechte des geistigen Eigentums gehören CaratLogic. Ihr Abonnement gewährt Ihnen ein nicht ausschließliches, nicht übertragbares Recht, die Software für die Dauer Ihres aktiven Abonnements für Ihr Unternehmen zu nutzen. Es überträgt keinerlei Eigentum an der Software.",
+                    "Neue Funktionen und individuelle Entwicklungen bleiben Eigentum von CaratLogic, auch wenn sie auf Ihren Wunsch oder auf Grundlage Ihrer Vorschläge entwickelt wurden. Sie erklären sich damit einverstanden, dass wir Ihr Feedback und Ihre Ideen zur Verbesserung der Software nutzen dürfen, ohne dass uns daraus Ihnen gegenüber eine Verpflichtung oder eine Vergütungspflicht entsteht."
                 ]
             },
             "confidentiality": {
@@ -237,7 +237,7 @@
             "law": {
                 "title": "Anwendbares Recht und Streitigkeiten",
                 "body": [
-                    "Diese Bedingungen unterliegen belgischem Recht. Wir werden stets zunächst versuchen, eine Meinungsverschiedenheit mit Ihnen gütlich beizulegen. Gelingt dies nicht, sind die Gerichte des Gerichtsbezirks, in dem Carat Logic seinen Sitz hat, ausschließlich zuständig."
+                    "Diese Bedingungen unterliegen belgischem Recht. Wir werden stets zunächst versuchen, eine Meinungsverschiedenheit mit Ihnen gütlich beizulegen. Gelingt dies nicht, sind die Gerichte des Gerichtsbezirks, in dem CaratLogic seinen Sitz hat, ausschließlich zuständig."
                 ]
             }
         }

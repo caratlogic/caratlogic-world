@@ -5,6 +5,9 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
 import { EASE } from "./motion";
+import { CountUp, RevealWords } from "./hero-fx";
+import { HeroToasts } from "./HeroToasts";
+import "./hero.css";
 import "./hero-mobile.css";
 
 const PHONE_SHOT = "/design/dd0c33c162c5ffcd836fd0c11b18e95c.png";
@@ -69,18 +72,28 @@ export function HeroMobile() {
         <div className="lp-hero-m">
             <section style={{ position: "relative", margin: "0 8px", padding: "44px 16px 0", boxSizing: "border-box" }}>
                 <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 760, borderRadius: "24px 24px 0 0", background: "#ffffff" }} />
+                <div aria-hidden="true" className="hx-grid hx-grid-m" />
+                <div aria-hidden="true" className="hx-aura hx-aura-a hx-aura-m" />
 
                 <div style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 18 }}>
-                    <MotionLink {...rise(0)} href="/inventory" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 999, fontSize: 12, fontWeight: 600, color: "#111114", border: "1.5px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
+                    <MotionLink {...rise(0)} href="/inventory" className="hx-pill" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 999, fontSize: 12, fontWeight: 600, color: "#111114" }}>
+                        <span className="hx-pill-dot" aria-hidden="true" />
                         {t("pill")}
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
                     </MotionLink>
-                    <motion.h1 {...rise(1)} style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
-                        {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
-                    </motion.h1>
-                    <motion.p {...rise(2)} style={{ margin: 0, fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
+                    <h1 style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
+                        <RevealWords text={t("title")} style={{ display: "inline" }} />{" "}
+                        <motion.span
+                            className="hx-shine"
+                            {...(reduce ? {} : { initial: { opacity: 0, y: 14, filter: "blur(8px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { duration: 0.9, ease: EASE, delay: 0.55 } })}
+                            style={{ display: "inline-block" }}
+                        >
+                            {t("titleMuted")}
+                        </motion.span>
+                    </h1>
+                    <motion.p {...rise(3)} style={{ margin: 0, fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
                         {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                     </motion.p>
                 </div>
@@ -97,13 +110,22 @@ export function HeroMobile() {
                             </div>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src={PHONE_SHOT} alt={t("phoneAlt")} style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            {/* live activity, arriving like the phone's own notifications */}
+                            <motion.div
+                                {...(reduce ? {} : { initial: { opacity: 0, y: -16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, ease: EASE, delay: 1.4 } })}
+                                style={{ position: "absolute", left: 10, right: 10, top: 46, display: "flex", justifyContent: "center" }}
+                            >
+                                <HeroToasts width={232} compact />
+                            </motion.div>
                         </div>
                     </motion.div>
 
                     {/* floating chips */}
-                    <motion.div {...fade(0)} className="cl-bob" aria-hidden="true" style={{ position: "absolute", left: -48, top: 96, width: 150, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", flexDirection: "column", gap: 6, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
+                    <motion.div {...fade(0)} className="cl-bob" aria-hidden="true" style={{ position: "absolute", left: -48, top: 150, width: 150, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", flexDirection: "column", gap: 6, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
                         <span style={{ fontSize: 11, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
-                        <span style={{ fontSize: 20, fontWeight: 700, letterSpacing: "-0.02em", color: "#0c0c10", lineHeight: 1 }}>$2.1M</span>
+                        <span style={{ fontSize: 20, fontWeight: 700, letterSpacing: "-0.02em", color: "#0c0c10", lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>
+                            <CountUp to={2.1} prefix="$" suffix="M" decimals={1} delay={1} />
+                        </span>
                         <span style={{ display: "flex", alignItems: "flex-end", gap: 3, height: 22 }}>
                             {[
                                 ["40%", "#d3eadb"],
@@ -116,7 +138,7 @@ export function HeroMobile() {
                             ))}
                         </span>
                     </motion.div>
-                    <motion.div {...fade(1)} className="cl-bob2" aria-hidden="true" style={{ position: "absolute", right: -44, top: 250, width: 156, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", alignItems: "center", gap: 10, transform: "rotate(4deg)", boxSizing: "border-box" }}>
+                    <motion.div {...fade(1)} className="cl-bob2" aria-hidden="true" style={{ position: "absolute", right: -44, top: 310, width: 156, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", alignItems: "center", gap: 10, transform: "rotate(4deg)", boxSizing: "border-box" }}>
                         <span style={{ flex: "none", width: 30, height: 30, borderRadius: 9, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                                 <path d="m22 2-7 20-4-9-9-4z" />
@@ -125,7 +147,9 @@ export function HeroMobile() {
                         </span>
                         <span style={{ display: "flex", flexDirection: "column", gap: 1 }}>
                             <span style={{ fontSize: 11, color: "#5b6360" }}>{t("chips.outOnMemo")}</span>
-                            <span style={{ fontSize: 16, fontWeight: 700, color: "#0c0c10" }}>$1.2M</span>
+                            <span style={{ fontSize: 16, fontWeight: 700, color: "#0c0c10", fontVariantNumeric: "tabular-nums" }}>
+                                <CountUp to={1.2} prefix="$" suffix="M" decimals={1} delay={1.15} />
+                            </span>
                         </span>
                     </motion.div>
                 </div>

@@ -77,7 +77,7 @@ Prima di approvare, chiedi a una seconda persona di ripetere alcune verifiche da
 
 Fissa una versione approvata e prepara un riepilogo delle voci che richiedono azioni dopo la chiusura. Includi scostamenti non risolti, conferme mancanti e passaggi che richiedono un aggiornamento operativo. Se una verifica è stata rimandata, non lasciarla implicita nel verbale. Conserva il riferimento a chi ha accettato il rinvio e alla data in cui si tornerà sulla posizione.
 
-Le pagine [operazioni finanziarie](/it/features/invoicing-transactions) e [inventario diamanti](/it/features/diamond-inventory) di Carat Logic descrivono strumenti per collegare inventario, memo e operazioni come acquisti, spese e pagamenti. Per una [demo](/it/contact-us?tab=demo), porta tre record fittizi che rappresentino proprietà interna, memo in uscita e merci ricevute. Verifica viste, date e riferimenti usati nella riconciliazione. Il software supporta la raccolta e il controllo dei dati, ma non certifica la conformità contabile né sostituisce l’approvazione delle persone competenti.
+Le pagine [operazioni finanziarie](/it/features/invoicing-transactions) e [inventario diamanti](/it/features/diamond-inventory) di CaratLogic descrivono strumenti per collegare inventario, memo e operazioni come acquisti, spese e pagamenti. Per una [demo](/it/contact-us?tab=demo), porta tre record fittizi che rappresentino proprietà interna, memo in uscita e merci ricevute. Verifica viste, date e riferimenti usati nella riconciliazione. Il software supporta la raccolta e il controllo dei dati, ma non certifica la conformità contabile né sostituisce l’approvazione delle persone competenti.
 
 ## Domande frequenti
 

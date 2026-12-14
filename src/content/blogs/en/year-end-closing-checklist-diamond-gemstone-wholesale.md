@@ -73,7 +73,7 @@ For a stone physically elsewhere, specify whether the evidence is a confirmed me
 
 Before reopening normal changes, tell staff how to handle late documents related to the closed period and who may authorize adjustments. Preserve evidence of both dates when an invoice is received after close but relates to an earlier movement. Explain how an open memo, supplier credit, or inventory restriction carries forward. A new period should start from known balances and explicit unresolved items rather than an unexplained reset.
 
-[Carat Logic’s financial operations feature](/features/invoicing-transactions) documents purchase records, item expenses, memos, payment recording and allocations, and its [diamond inventory feature](/features/diamond-inventory) describes stock records, warehouses and exports. These can help retrieve operational evidence; they do not certify your close or substitute for applicable accounting judgment. A [Carat Logic demo](/contact-us?tab=demo) can use a fictional memo and a dated closing extract to test how your team locates references and prepares its own review records.
+[CaratLogic’s financial operations feature](/features/invoicing-transactions) documents purchase records, item expenses, memos, payment recording and allocations, and its [diamond inventory feature](/features/diamond-inventory) describes stock records, warehouses and exports. These can help retrieve operational evidence; they do not certify your close or substitute for applicable accounting judgment. A [CaratLogic demo](/contact-us?tab=demo) can use a fictional memo and a dated closing extract to test how your team locates references and prepares its own review records.
 
 ## Frequently asked questions
 

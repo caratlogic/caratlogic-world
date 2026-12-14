@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Formulaires KYC personnalisés | Carat Logic",
+        "title": "Formulaires KYC personnalisés | CaratLogic",
         "description": "Créez des formulaires KYC de plusieurs pages avec les questions et documents requis par votre processus : clients, fournisseurs, courtiers, partenaires."
     },
     "title": "Formulaires KYC personnalisés pour la bijouterie, le diamant et les pierres précieuses",
-    "intro": "Créez des formulaires KYC de plusieurs pages avec les questions et demandes de documents dont votre processus a besoin. Carat Logic KYC aide les équipes B2B, B2C et de fabrication à adapter l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
+    "intro": "Créez des formulaires KYC de plusieurs pages avec les questions et demandes de documents dont votre processus a besoin. CaratLogic KYC aide les équipes B2B, B2C et de fabrication à adapter l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
     "sections": [
         {
             "toc": "Formulaires standard et personnalisés",
@@ -36,7 +36,7 @@
     ],
     "faq": [
         [
-            "Que puis-je personnaliser dans un formulaire Carat Logic KYC ?",
+            "Que puis-je personnaliser dans un formulaire CaratLogic KYC ?",
             "Vous pouvez répartir un formulaire sur plusieurs pages, choisir parmi plus de 15 types de champs et configurer pour chaque champ le libellé, le texte indicatif, la description, le caractère obligatoire, la visibilité et la possibilité de modification."
         ],
         [
@@ -56,5 +56,5 @@
             "Non. Le formulaire recueille des informations que votre équipe examine. C’est votre équipe qui prend et consigne la décision KYC."
         ]
     ],
-    "ctaTitle": "Découvrez comment Carat Logic KYC s’adapte à votre processus d’entrée en relation"
+    "ctaTitle": "Découvrez comment CaratLogic KYC s’adapte à votre processus d’entrée en relation"
 }

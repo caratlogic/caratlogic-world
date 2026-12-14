@@ -4,7 +4,7 @@
         "description": "Cloud-based diamond ERP for wholesalers, jewellery manufacturers and gemstone traders. Manage inventory, memos, sales and KYC in one platform."
     },
     "brand": {
-        "home": "Carat Logic home"
+        "home": "CaratLogic home"
     },
     "cta": {
         "getStarted": "Get started",
@@ -26,8 +26,8 @@
         "contact": "Contact Us"
     },
     "links": {
-        "inventory": "Carat Logic Inventory",
-        "kyc": "Carat Logic KYC",
+        "inventory": "CaratLogic Inventory",
+        "kyc": "CaratLogic KYC",
         "pricing": "Pricing",
         "demo": "Book a Demo",
         "contact": "Contact Us",
@@ -85,7 +85,7 @@
             "kycKicker": "KYC features",
             "exploreAll": "Explore all features",
             "viewAllIntegrations": "View all integrations",
-            "banner": "Every package includes all platform features. Add KYC to any package for €50 per month.",
+            "banner": "Every package includes all platform features. Add KYC to any package for €79 per month.",
             "compare": "Compare packages →"
         },
         "resources": {
@@ -97,9 +97,9 @@
             "viewAllArticles": "View all articles",
             "minRead": "{minutes} min read",
             "featured": "Featured",
-            "featuredAlt": "Carat Logic business overview dashboard",
+            "featuredAlt": "CaratLogic business overview dashboard",
             "featuredBadge": "Inventory · KYC",
-            "featuredTitle": "See how Carat Logic fits your business",
+            "featuredTitle": "See how CaratLogic fits your business",
             "featuredText": "A short product walkthrough of stock, memos, payments and KYC.",
             "watch": "Watch walkthrough"
         },
@@ -129,7 +129,8 @@
         "replyTime": "We usually reply within one business day.",
         "emailUs": "Email us",
         "callUs": "Call us",
-        "copyright": "© 2026 Carat Logic",
+        "copyright": "© 2026 CaratLogic",
+        "backToTop": "Back to top",
         "cols": {
             "products": "Products",
             "inventoryFeatures": "Inventory Features",
@@ -140,12 +141,12 @@
     },
     "notFound": {
         "meta": {
-            "title": "Page Not Found | Carat Logic"
+            "title": "Page Not Found | CaratLogic"
         },
         "pill": "Error 404",
         "title": "This Page Isn’t in Our Inventory.",
         "titleMuted": "Let’s Get You Back on Track.",
-        "lead": "The page you’re looking for may have moved, or the link may be out of date. Head back home or explore the rest of Carat Logic below.",
+        "lead": "The page you’re looking for may have moved, or the link may be out of date. Head back home or explore the rest of CaratLogic below.",
         "home": "Back to home",
         "contact": "Contact us",
         "popular": "Popular pages"
@@ -158,7 +159,7 @@
         "invoicing": "Invoicing walkthrough video",
         "transactions": "Quotations, proforma invoices, credit notes and debit notes walkthrough video",
         "customisations": "Settings and customisations walkthrough video",
-        "kyc": "Carat Logic KYC walkthrough video"
+        "kyc": "CaratLogic KYC walkthrough video"
     },
     "video": {
         "mute": "Mute video",
@@ -167,7 +168,7 @@
     "integrations": {
         "rapnet": {
             "category": "Diamond Marketplace",
-            "desc": "Send stock to Rapaport Trade / RapNet and bring marketplace updates back into Carat Logic."
+            "desc": "Send stock to Rapaport Trade / RapNet and bring marketplace updates back into CaratLogic."
         },
         "vdb": {
             "category": "Diamond Marketplace",
@@ -175,15 +176,15 @@
         },
         "nivoda": {
             "category": "Diamond Marketplace",
-            "desc": "List stock on Nivoda and keep updates flowing back into your Carat Logic inventory."
+            "desc": "List stock on Nivoda and keep updates flowing back into your CaratLogic inventory."
         },
         "idex": {
             "category": "Diamond Marketplace",
-            "desc": "Send stock to IDEX and receive trading updates back into Carat Logic."
+            "desc": "Send stock to IDEX and receive trading updates back into CaratLogic."
         },
         "peppol": {
             "category": "E-Invoicing · Europe",
-            "desc": "Send e-invoices to European trading partners and receive their incoming e-invoices directly in Carat Logic."
+            "desc": "Send e-invoices to European trading partners and receive their incoming e-invoices directly in CaratLogic."
         },
         "ksef": {
             "category": "E-Invoicing · Poland",
@@ -200,13 +201,13 @@
         "faqTitle": "Frequently asked questions"
     },
     "screens": {
-        "diamondInventory": "Carat Logic Diamond Inventory screen listing diamonds with image, shape, available carat and in stock or memo out status",
-        "gemInventory": "Carat Logic Gem Inventory screen listing gemstones with shape, image, gem type and cost price per carat",
-        "layoutDetails": "Carat Logic Layout Details screen showing an earring layout with sapphires and diamonds, its specifications and value",
-        "inventoryTally": "Carat Logic Inventory Tally screen with a barcode scan field, tally progress and a list of pending stones by stock ID, stock type and shape",
-        "kycDashboard": "Carat Logic KYC dashboard with contact counts by status and a list of business contacts with their contact types",
-        "kycForms": "Carat Logic KYC Forms Management screen listing KYC forms with their latest version, version history, creator and last update",
-        "kycActivityLog": "Carat Logic KYC Activity Log showing a timeline of events for a business contact: invite sent, OTP requested and verified, and KYC form submitted",
-        "kycReview": "Carat Logic Review KYC screen showing a submitted customer KYC form by section, with an uploaded identity document and Review Actions"
+        "diamondInventory": "CaratLogic Diamond Inventory screen listing diamonds with image, shape, available carat and in stock or memo out status",
+        "gemInventory": "CaratLogic Gem Inventory screen listing gemstones with shape, image, gem type and cost price per carat",
+        "layoutDetails": "CaratLogic Layout Details screen showing an earring layout with sapphires and diamonds, its specifications and value",
+        "inventoryTally": "CaratLogic Inventory Tally screen with a barcode scan field, tally progress and a list of pending stones by stock ID, stock type and shape",
+        "kycDashboard": "CaratLogic KYC dashboard with contact counts by status and a list of business contacts with their contact types",
+        "kycForms": "CaratLogic KYC Forms Management screen listing KYC forms with their latest version, version history, creator and last update",
+        "kycActivityLog": "CaratLogic KYC Activity Log showing a timeline of events for a business contact: invite sent, OTP requested and verified, and KYC form submitted",
+        "kycReview": "CaratLogic Review KYC screen showing a submitted customer KYC form by section, with an uploaded identity document and Review Actions"
     }
 }

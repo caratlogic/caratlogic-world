@@ -63,11 +63,11 @@ Assign someone to review the first eligible upload and the next change, not just
 
 Plan how to communicate a discrepancy without giving buyers either a guess or all of your internal records. Sales needs to know whether the stock is confirmed, intentionally unavailable, or waiting on review. The inventory team needs enough detail to distinguish a commercial hold from a report mismatch. You may need a second check before sending another quote. Keep those signals in the normal workflow, using authorized business contacts when required rather than sharing entire validation logs externally.
 
-## Fit the preparation workflow into Carat Logic
+## Fit the preparation workflow into CaratLogic
 
-[Carat Logic’s site](/) names Nivoda in its marketplace connections. Its [Diamond Inventory page](/features/diamond-inventory) describes stock attributes, report details, status, configurable fields, and export options. Those pages do not establish the exact Nivoda fields, sync directions, preprocessing rules, or controls available for your account. Verify the supported route with your team and the current supplier documentation. Keep the business’s stock release and evidence review in place even when software handles a transfer.
+[CaratLogic’s site](/) names Nivoda in its marketplace connections. Its [Diamond Inventory page](/features/diamond-inventory) describes stock attributes, report details, status, configurable fields, and export options. Those pages do not establish the exact Nivoda fields, sync directions, preprocessing rules, or controls available for your account. Verify the supported route with your team and the current supplier documentation. Keep the business’s stock release and evidence review in place even when software handles a transfer.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring an anonymized stock record and a file with one deliberate mismatch like the fictional D-060 example. Ask to see the stock-to-listing mapping, who approves a corrected value, how current availability is represented, and what operations staff can compare after an upload. Include a case that should not go live and a case where a replacement media attachment is allowed. It is more useful to verify the decision process than to see a bulk upload of already perfect data.
+For a [CaratLogic demo](/contact-us?tab=demo), bring an anonymized stock record and a file with one deliberate mismatch like the fictional D-060 example. Ask to see the stock-to-listing mapping, who approves a corrected value, how current availability is represented, and what operations staff can compare after an upload. Include a case that should not go live and a case where a replacement media attachment is allowed. It is more useful to verify the decision process than to see a bulk upload of already perfect data.
 
 ## Frequently asked questions
 

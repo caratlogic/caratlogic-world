@@ -65,9 +65,9 @@ Deja documentados los movimientos entre el corte y la reapertura. Si hubo una ve
 
 Conserva las copias y el registro acorde a la política de tu empresa. Apunta tanto la hora del archivo de destino como los criterios usados para extraerlo. Una diferencia de última hora no debe corregirse con ajustes sin respaldo. Si la información no basta, mantén en pausa lo afectado y repite la verificación cuando aparezca la evidencia.
 
-## Qué papel puede tener Carat Logic
+## Qué papel puede tener CaratLogic
 
-El [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) admite la importación de listas mediante CSV con correspondencia de columnas. Permite gestionar especificaciones y disponibilidad y exportar con una selección de columnas. Antes de pasar un inventario real, prueba con un conjunto que represente los formatos y estados que maneja tu empresa. Compara después los campos seleccionados de la exportación con la copia del origen. Incluye en tu prueba el modo en que se conserva el identificador de partida, incluso si usas otra clave en destino.
+El [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) admite la importación de listas mediante CSV con correspondencia de columnas. Permite gestionar especificaciones y disponibilidad y exportar con una selección de columnas. Antes de pasar un inventario real, prueba con un conjunto que represente los formatos y estados que maneja tu empresa. Compara después los campos seleccionados de la exportación con la copia del origen. Incluye en tu prueba el modo en que se conserva el identificador de partida, incluso si usas otra clave en destino.
 
 No presupongas que un proceso de importación lee directamente un libro XLSX con varias hojas, incorpora archivos históricos de memo, migra imágenes arbitrarias o detecta y concilia automáticamente cada duplicado. Si quieres evaluar la carga y la revisión, [solicita una demo](/es/contact-us?tab=demo) con un CSV ficticio y una lista de comprobaciones. Un buen ejemplo incluye un número con cero inicial y estados que obliguen a distinguir la custodia de la disponibilidad.
 

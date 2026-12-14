@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Contactos comerciales y stock compartido | Carat Logic",
+        "title": "Contactos comerciales y stock compartido | CaratLogic",
         "description": "Reúna clientes, proveedores y socios en un solo lugar, divida y fusione piedras sin perder ni un quilate y controle la parte de cada socio en el stock."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Registros comerciales",
                 "title": "Reúna sus registros comerciales",
                 "paragraphs": [
-                    "Carat Logic ofrece a su equipo un lugar centralizado para sus contactos comerciales. Organice los registros por tipo de contacto y guarde los datos de la empresa junto con el nombre y los datos de contacto de la persona con la que trabaja. Añada información comercial relevante y el estado KYC para que su equipo entienda cada relación."
+                    "CaratLogic ofrece a su equipo un lugar centralizado para sus contactos comerciales. Organice los registros por tipo de contacto y guarde los datos de la empresa junto con el nombre y los datos de contacto de la persona con la que trabaja. Añada información comercial relevante y el estado KYC para que su equipo entienda cada relación."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "¿Qué contactos comerciales puedo gestionar en Carat Logic?",
+                "¿Qué contactos comerciales puedo gestionar en CaratLogic?",
                 "Puede organizar registros de clientes, proveedores, brókeres y socios, con los datos de la empresa y de la persona de contacto."
             ],
             [
@@ -95,12 +95,12 @@
                 "Sí. Cada división y fusión se registra con la piedra de origen, las nuevas piezas y los quilates restantes."
             ],
             [
-                "¿Cómo gestiona Carat Logic las piedras en copropiedad con socios?",
+                "¿Cómo gestiona CaratLogic las piedras en copropiedad con socios?",
                 "Añada socios a una piedra y defina la participación y la aportación de capital de cada uno. La página de socios de la piedra muestra el coste total y la participación de cada socio, y el panel de análisis de socios muestra la exposición de cada socio en todo su inventario."
             ]
         ],
         "cta": {
-            "title": "Descubra cómo Carat Logic puede apoyar las operaciones de su negocio"
+            "title": "Descubra cómo CaratLogic puede apoyar las operaciones de su negocio"
         }
     }
 }

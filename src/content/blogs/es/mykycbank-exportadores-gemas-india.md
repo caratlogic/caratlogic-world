@@ -55,13 +55,13 @@ Ensaya qué pasa si cambia la contraparte a mitad del pedido. Puede aparecer una
 
 Al comprobar el proceso, usa expedientes ficticios con problemas distintos. En uno, la conexión está aceptada pero no hay acceso completo. En otro, el acceso fue concedido, pero el documento que importa no está actualizado. En un tercero, el revisor terminó su análisis y faltaba registrar la decisión de quien tiene autoridad para tomarla. Si todos aparecen como «verificados», la clasificación no ayuda al equipo. Pide a otra persona que reconstruya la secuencia con las referencias conservadas y comprueba si llega a la misma conclusión.
 
-## MyKYCBank, otras plataformas y Carat Logic
+## MyKYCBank, otras plataformas y CaratLogic
 
 No conviertas una coincidencia de nombres institucionales en una afirmación sobre cómo se conectan los sistemas. Que el nombre de una entidad sectorial aparezca en MyKYCBank no convierte el portal en el servicio KYCP de AWDC, ni demuestra que un perfil se transfiera entre ambos. Consulta la documentación del servicio concreto y las condiciones de quien concede el acceso. Si hay que referenciar fuera del portal un resultado obtenido en él, usa únicamente el canal permitido por tu empresa y no copies documentos por defecto.
 
-La [revisión KYC de Carat Logic](/es/features/kyc-review) permite examinar información aportada, seguir el estado y solicitar lo que falta. Ese trabajo puede formar parte del circuito interno de una empresa, pero las fuentes citadas no acreditan que exista un conector con MyKYCBank ni que las solicitudes o documentos pasen de una plataforma a otra. Las [condiciones de Carat Logic](/es/terms) distinguen la recogida, revisión y seguimiento de la verificación de identidades y la comprobación contra listas de sanciones, tareas que el producto no realiza. Conserva la responsabilidad en tu propio procedimiento y no uses un estado de software como afirmación de cumplimiento.
+La [revisión KYC de CaratLogic](/es/features/kyc-review) permite examinar información aportada, seguir el estado y solicitar lo que falta. Ese trabajo puede formar parte del circuito interno de una empresa, pero las fuentes citadas no acreditan que exista un conector con MyKYCBank ni que las solicitudes o documentos pasen de una plataforma a otra. Las [condiciones de CaratLogic](/es/terms) distinguen la recogida, revisión y seguimiento de la verificación de identidades y la comprobación contra listas de sanciones, tareas que el producto no realiza. Conserva la responsabilidad en tu propio procedimiento y no uses un estado de software como afirmación de cumplimiento.
 
-Si quieres evaluar el traspaso en una [demostración de Carat Logic](/es/contact-us?tab=demo), prepara una proforma inventada y tres notas ficticias: perfil básico consultado, justificación de titularidad pendiente y decisión interna registrada. Pide que se muestre cómo dar seguimiento a esas situaciones sin emplear documentos reales, qué ve cada función y cómo se distingue la decisión de las gestiones previas. Si el expediente depende de un permiso externo, confirma cómo sabe el revisor que sigue pudiendo consultar la referencia cuando la necesita.
+Si quieres evaluar el traspaso en una [demostración de CaratLogic](/es/contact-us?tab=demo), prepara una proforma inventada y tres notas ficticias: perfil básico consultado, justificación de titularidad pendiente y decisión interna registrada. Pide que se muestre cómo dar seguimiento a esas situaciones sin emplear documentos reales, qué ve cada función y cómo se distingue la decisión de las gestiones previas. Si el expediente depende de un permiso externo, confirma cómo sabe el revisor que sigue pudiendo consultar la referencia cuando la necesita.
 
 ## Preguntas frecuentes
 
@@ -93,7 +93,7 @@ No automáticamente. Contrasta los datos de la entidad que figura en el perfil c
 
 La entidad, la fecha, la fuente, el nivel de acceso, las pruebas revisadas y lo que deba aclararse. Conserva solo la información que corresponda a la finalidad y los permisos.
 
-### ¿Se comparten documentos de MyKYCBank con Carat Logic automáticamente?
+### ¿Se comparten documentos de MyKYCBank con CaratLogic automáticamente?
 
 Las fuentes citadas no confirman un conector ni sincronización. No diseñes el flujo ni concedas permisos suponiendo que existe ese intercambio.
 

@@ -71,7 +71,7 @@ Decide qué campos deben compartirse según la relación concreta. Un proveedor 
 
 Haz la prueba abriendo el archivo con el perfil receptor o mediante un ejemplo aislado. Elimina hojas auxiliares que contengan otras operaciones y utiliza identificadores adecuados para distinguir piezas sin exponer datos innecesarios. Si alguien solicita mayor detalle, comprueba qué autorización lo cubre y facilita solo la información pertinente. No crees un nuevo esquema de acceso por comodidad cada vez que un socio pide una actualización.
 
-La página de [contactos y socios de Carat Logic](/es/features/business-contacts) describe registros de socios, cajas fuertes de socios y visibilidad del inventario compartido. No da por garantizado que se contabilicen automáticamente participaciones fraccionarias o se dividan cobros. Si solicitas una [demo de Carat Logic](/es/contact-us?tab=demo), lleva PART-086 con cifras inventadas y muestra qué debería ver cada socio. Prueba la custodia, las aprobaciones y el archivo de conciliación antes de interpretar que una función cubre tu acuerdo concreto.
+La página de [contactos y socios de CaratLogic](/es/features/business-contacts) describe registros de socios, cajas fuertes de socios y visibilidad del inventario compartido. No da por garantizado que se contabilicen automáticamente participaciones fraccionarias o se dividan cobros. Si solicitas una [demo de CaratLogic](/es/contact-us?tab=demo), lleva PART-086 con cifras inventadas y muestra qué debería ver cada socio. Prueba la custodia, las aprobaciones y el archivo de conciliación antes de interpretar que una función cubre tu acuerdo concreto.
 
 ## Preguntas frecuentes
 

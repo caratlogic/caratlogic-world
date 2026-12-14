@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Tour del prodotto | Carat Logic",
-        "description": "Un breve tour di Carat Logic per aziende di diamanti, gemme e gioielli: legga la descrizione di ogni funzionalità, poi la guardi in azione."
+        "title": "Tour del prodotto | CaratLogic",
+        "description": "Un breve tour di CaratLogic per aziende di diamanti, gemme e gioielli: legga la descrizione di ogni funzionalità, poi la guardi in azione."
     },
     "hero": {
         "pill": "{count} brevi video",
-        "title": "Tour del prodotto Carat Logic",
-        "lead": "Un breve tour di tutto ciò che Carat Logic fa per le aziende di diamanti, gemme e gioielli, una funzionalità alla volta. Legga una breve descrizione di ogni funzionalità, poi la guardi in azione."
+        "title": "Tour del prodotto CaratLogic",
+        "lead": "Un breve tour di tutto ciò che CaratLogic fa per le aziende di diamanti, gemme e gioielli, una funzionalità alla volta. Legga una breve descrizione di ogni funzionalità, poi la guardi in azione."
     },
     "chaptersNav": "Capitoli del tour",
     "chapters": {
@@ -20,7 +20,7 @@
                 "Certificati, prezzi e immagini per ogni pietra",
                 "Ubicazioni, etichette con codice a barre e inventari fisici"
             ],
-            "link": "Scopri Carat Logic Inventory"
+            "link": "Scopri CaratLogic Inventory"
         },
         "memo": {
             "nav": "Memo",
@@ -62,7 +62,7 @@
             "nav": "Fatturazione",
             "kicker": "05 · Fatturazione",
             "title": "Fatturazione senza fogli di calcolo",
-            "text": "Scelga un cliente, imposti la valuta, aggiunga pietre da una lista, da un memo o tramite scansione del codice a barre, e lasci che Carat Logic calcoli imposte, sconti e totali. Poi segua ogni fattura e invii un PDF con il Suo marchio.",
+            "text": "Scelga un cliente, imposti la valuta, aggiunga pietre da una lista, da un memo o tramite scansione del codice a barre, e lasci che CaratLogic calcoli imposte, sconti e totali. Poi segua ogni fattura e invii un PDF con il Suo marchio.",
             "points": [
                 "Qualsiasi valuta e tasso di cambio",
                 "Vendita di parte di un lotto, con prezzo calcolato",
@@ -86,7 +86,7 @@
             "nav": "Personalizzazioni",
             "kicker": "07 · Personalizzazioni",
             "title": "Impostazioni su misura per la Sua attività",
-            "text": "Adatti Carat Logic al Suo modo di lavorare: anagrafiche di gemme e diamanti, layout delle etichette, numerazione dei documenti, modelli per area geografica, colonne di esportazione, modelli e-mail e registro di audit.",
+            "text": "Adatti CaratLogic al Suo modo di lavorare: anagrafiche di gemme e diamanti, layout delle etichette, numerazione dei documenti, modelli per area geografica, colonne di esportazione, modelli e-mail e registro di audit.",
             "points": [
                 "Anagrafiche di gemme e diamanti",
                 "Etichette con codice a barre, numerazione e modelli di documento",
@@ -97,18 +97,18 @@
         "kyc": {
             "nav": "KYC",
             "kicker": "08 · KYC",
-            "title": "Carat Logic KYC",
+            "title": "CaratLogic KYC",
             "text": "Crei un modulo KYC, lo invii a un cliente o fornitore, raccolga i documenti ed esamini l’invio fino alla verifica del contatto commerciale.",
             "points": [
                 "Moduli KYC personalizzati",
                 "Onboarding dei contatti commerciali e raccolta documenti",
                 "Verifica e monitoraggio dello stato"
             ],
-            "link": "Scopri Carat Logic KYC"
+            "link": "Scopri CaratLogic KYC"
         }
     },
     "closing": {
-        "title": "Veda Carat Logic con il Suo stock",
+        "title": "Veda CaratLogic con il Suo stock",
         "text": "Prenoti una demo e Le mostreremo le funzionalità più importanti per la Sua attività."
     }
 }

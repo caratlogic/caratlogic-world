@@ -59,11 +59,11 @@ Werk met een status die de inhoud weergeeft. ‘Ontvangen’ zegt dat een docume
 
 Test het dossier met een eenvoudige overdrachtsoefening. Laat een collega die niet bij het eerste klantgesprek aanwezig was de fictieve zaak openen en uitleggen waarom het bevoegdheidspunt nog openstaat. Laat die collega vervolgens het bewijs vinden waarop de eerdere vaststelling over de rechtspersoon steunt. Lukt dat niet, verbeter dan de betekenis van de status, de plaats van de bronverwijzing of de toewijzing van de taak. Doe de proef zonder echte identiteitsgegevens.
 
-## Waar ondersteunt Carat Logic het werk?
+## Waar ondersteunt CaratLogic het werk?
 
-De [KYC-review van Carat Logic](/nl/features/kyc-review) beschrijft functies voor het verzamelen en beoordelen van dossierinformatie, notities, statusopvolging en gerichte vervolgvragen. Daarmee kan een team bijvoorbeeld tijdens een demonstratie bekijken hoe het een onbeantwoorde vraag over bevoegdheid noteert en hoe een collega na ontvangst van een aanvulling verder werkt. Gebruik fictieve informatie uit dossier KYC-078 om te testen of reviewer en verkoop het verschil kunnen zien tussen ontvangen stukken en een vastgelegd besluit.
+De [KYC-review van CaratLogic](/nl/features/kyc-review) beschrijft functies voor het verzamelen en beoordelen van dossierinformatie, notities, statusopvolging en gerichte vervolgvragen. Daarmee kan een team bijvoorbeeld tijdens een demonstratie bekijken hoe het een onbeantwoorde vraag over bevoegdheid noteert en hoe een collega na ontvangst van een aanvulling verder werkt. Gebruik fictieve informatie uit dossier KYC-078 om te testen of reviewer en verkoop het verschil kunnen zien tussen ontvangen stukken en een vastgelegd besluit.
 
-De [voorwaarden van Carat Logic](/nl/terms) maken in sectie 10 duidelijk dat de dienst geen identiteiten verifieert en niet tegen sanctielijsten screent. De software biedt geen juridisch of complianceadvies en maakt een handelaar niet automatisch compliant. Ga er evenmin van uit dat een dossierstatus automatisch een wettelijke bewaartermijn bewaakt, een melding indient of een order blokkeert. Verifieer instellingen en afgesproken werkwijzen voordat je erop vertrouwt. In een [Carat Logic-demo](/nl/contact-us?tab=demo) kun je bij de fictieve klant laten zien welke informatie is beoordeeld, wie eigenaar is van de open taak en waar een bevoegd medewerker het relatiebesluit vastlegt.
+De [voorwaarden van CaratLogic](/nl/terms) maken in sectie 10 duidelijk dat de dienst geen identiteiten verifieert en niet tegen sanctielijsten screent. De software biedt geen juridisch of complianceadvies en maakt een handelaar niet automatisch compliant. Ga er evenmin van uit dat een dossierstatus automatisch een wettelijke bewaartermijn bewaakt, een melding indient of een order blokkeert. Verifieer instellingen en afgesproken werkwijzen voordat je erop vertrouwt. In een [CaratLogic-demo](/nl/contact-us?tab=demo) kun je bij de fictieve klant laten zien welke informatie is beoordeeld, wie eigenaar is van de open taak en waar een bevoegd medewerker het relatiebesluit vastlegt.
 
 ## Veelgestelde vragen
 
@@ -103,6 +103,6 @@ Er is geen algemene termijn die dit artikel voor alle situaties kan vaststellen.
 
 Ja, volg de goedgekeurde werkwijze en noteer wat gewijzigd is, wanneer je het vernam en waarom een nieuw besluit wel of niet nodig is. Overschrijf een oude conclusie niet zonder dat de wijziging en herbeoordeling traceerbaar blijven.
 
-### Verifieert Carat Logic identiteit of voert het wettelijk vereiste controles uit?
+### Verifieert CaratLogic identiteit of voert het wettelijk vereiste controles uit?
 
 Nee. Sectie 10 van de voorwaarden sluit identiteitsverificatie en sanctiescreening uit. De KYC-review ondersteunt verzameling, beoordeling en opvolging; de handelaar moet toepasselijke controles en beslissingen afzonderlijk inrichten.

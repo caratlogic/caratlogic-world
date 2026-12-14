@@ -1,12 +1,12 @@
 ## Summary
 
-Choose the Carat Logic package that meets your stock, user, and media requirements at the lowest complete cost. Start with the inventory type you need, count the people who will actively use the software, and check how many images and videos a typical stone record needs. Then add any additional inventory module, KYC application, active user, or API key. A lower base price is not the better choice if the plan cannot support the required media or operating roles.
+Choose the CaratLogic package that meets your stock, user, and media requirements at the lowest complete cost. Start with the inventory type you need, count the people who will actively use the software, and check how many images and videos a typical stone record needs. Then add any additional inventory module, KYC application, active user, or API key. A lower base price is not the better choice if the plan cannot support the required media or operating roles.
 
 In the December 1, 2026 pricing snapshot, Standard is EUR 150 per month, Premium is EUR 200, and Enterprise is EUR 250, before applicable taxes. Each paid package includes one inventory module of your choice and one API key. Check the live pricing and terms before purchase, and test your actual workflow with fictional records in a demo rather than assuming every limit or add-on will match your situation.
 
 ## Start with what your business trades
 
-An inventory module is the workspace for an inventory type. The [Carat Logic pricing page](/pricing) lists natural diamond, lab-grown diamond, and gem inventory as the three choices. Each paid tier includes one module of your choice. A dealer that only trades natural diamonds can start their comparison with that module alone. A wholesaler that runs both natural diamond and gemstone stock may need a second module, depending on whether both categories will be managed in Carat Logic. Do not assume the higher tiers include every inventory module.
+An inventory module is the workspace for an inventory type. The [CaratLogic pricing page](/pricing) lists natural diamond, lab-grown diamond, and gem inventory as the three choices. Each paid tier includes one module of your choice. A dealer that only trades natural diamonds can start their comparison with that module alone. A wholesaler that runs both natural diamond and gemstone stock may need a second module, depending on whether both categories will be managed in CaratLogic. Do not assume the higher tiers include every inventory module.
 
 Write a shortlist of what must be recorded and shared for each stock type. A loose diamond workflow may depend on reports, carat and quality fields, memo transactions, and availability. A gemstone wholesaler may also want to track parcels, matched pairs, or distinctive media. Ask for a demo using the types of records you actually hold. A packaged example built for a different inventory type may not answer whether your users can perform an essential task.
 
@@ -30,7 +30,7 @@ Look at the typical stock record and the demanding cases. A dealer may keep a fa
 
 Start with the people who need to log in and complete work: purchasing, stock operations, sales, finance, and customer-review staff as applicable. Count named users, not “departments.” In some firms one person already covers two roles; in others two people perform the same job on different shifts. A spare seat can matter when onboarding a colleague, but reserve it as a deliberate scenario rather than treating it as a mandatory purchase. Confirm how the service counts active users when quoting your configuration.
 
-Do not estimate user needs on the assumption that people can share an account. The published [Carat Logic terms](/terms) prohibit account sharing, and using separate logins is part of knowing who entered a price or approved a transaction. In the demo, assign test users the roles they would actually hold. Check that stock staff can see the information they need, that sales has the intended stock and pricing view, and that access to sensitive material is limited to authorized roles. A successful demonstration with an administrator account does not tell you what those staff roles can do.
+Do not estimate user needs on the assumption that people can share an account. The published [CaratLogic terms](/terms) prohibit account sharing, and using separate logins is part of knowing who entered a price or approved a transaction. In the demo, assign test users the roles they would actually hold. Check that stock staff can see the information they need, that sales has the intended stock and pricing view, and that access to sensitive material is limited to authorized roles. A successful demonstration with an administrator account does not tell you what those staff roles can do.
 
 Include a joiner or role-change case in the test. What happens when a temporary employee no longer needs access, or a salesperson moves into a role that needs a different set of records? Ask which administrator controls the changes and how the business can verify them. The pricing page lists custom roles and permissions across the paid tiers. It does not establish that the exact policy you want is already configured. Test the operating outcome directly.
 
@@ -60,7 +60,7 @@ Change one assumption at a time to make the comparison useful. If a low-volume n
 
 ## Confirm what the demo, trial, and final quote cover
 
-Arrange a [Carat Logic demo](/contact-us?tab=demo) with fictional stock records and sample account roles. Run a typical stock search, representative memo or quote workflow, and one media-heavy record. Confirm which inventory types the workspace can handle in the proposed configuration. If you are evaluating the KYC add-on, ask to follow a customer or supplier case from intake to review using synthetic data, with sales and review permissions tested separately.
+Arrange a [CaratLogic demo](/contact-us?tab=demo) with fictional stock records and sample account roles. Run a typical stock search, representative memo or quote workflow, and one media-heavy record. Confirm which inventory types the workspace can handle in the proposed configuration. If you are evaluating the KYC add-on, ask to follow a customer or supplier case from intake to review using synthetic data, with sales and review permissions tested separately.
 
 The public pricing material describes a limited trial arranged after a demo. Confirm availability, duration, users, data, and which features or modules a trial includes before depending on it. Do not infer paid-package contents from a demonstration or trial account. Use fictional records rather than production stock or customer documents while assessing the workspace. Ask what happens to test data when access ends and verify any further testing agreement in writing.
 
@@ -76,7 +76,7 @@ Recheck the estimate if ownership of a workflow changes. For example, if finance
 
 ## Frequently asked questions
 
-### Which Carat Logic package has the lowest published base price?
+### Which CaratLogic package has the lowest published base price?
 
 Standard is the lowest paid base tier in the December 1, 2026 comparison at EUR 150 per month before applicable taxes. Check the live price before buying.
 

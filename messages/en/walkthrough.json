@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Product Walkthrough | Carat Logic",
-        "description": "A short tour of Carat Logic for diamond, gemstone and jewellery businesses: read about each feature, then watch it in action."
+        "title": "Product Walkthrough | CaratLogic",
+        "description": "A short tour of CaratLogic for diamond, gemstone and jewellery businesses: read about each feature, then watch it in action."
     },
     "hero": {
         "pill": "{count} short videos",
-        "title": "Carat Logic Product Walkthrough",
-        "lead": "A short tour of everything Carat Logic does for diamond, gemstone and jewellery businesses, one feature at a time. Read a little about each feature, then watch it in action."
+        "title": "CaratLogic Product Walkthrough",
+        "lead": "A short tour of everything CaratLogic does for diamond, gemstone and jewellery businesses, one feature at a time. Read a little about each feature, then watch it in action."
     },
     "chaptersNav": "Walkthrough chapters",
     "chapters": {
@@ -20,7 +20,7 @@
                 "Certificates, pricing and images on every stone",
                 "Stock locations, barcode labels and physical stock checks"
             ],
-            "link": "Explore Carat Logic Inventory"
+            "link": "Explore CaratLogic Inventory"
         },
         "memo": {
             "nav": "Memo",
@@ -62,7 +62,7 @@
             "nav": "Invoicing",
             "kicker": "05 · Invoicing",
             "title": "Invoicing Without Spreadsheets",
-            "text": "Pick a customer, set the currency, add stones from a list, a memo or a barcode scan, and let Carat Logic calculate tax, discounts and totals. Then track every invoice and send a branded PDF.",
+            "text": "Pick a customer, set the currency, add stones from a list, a memo or a barcode scan, and let CaratLogic calculate tax, discounts and totals. Then track every invoice and send a branded PDF.",
             "points": [
                 "Any currency and exchange rate",
                 "Sell part of a parcel, priced for you",
@@ -86,7 +86,7 @@
             "nav": "Customisations",
             "kicker": "07 · Customisations",
             "title": "Settings That Fit Your Business",
-            "text": "Shape Carat Logic around the way you work: your own gem and diamond master data, label layouts, document numbering, templates per region, export columns, email templates and audit logging.",
+            "text": "Shape CaratLogic around the way you work: your own gem and diamond master data, label layouts, document numbering, templates per region, export columns, email templates and audit logging.",
             "points": [
                 "Gem and diamond master data",
                 "Barcode labels, numbering and document templates",
@@ -97,18 +97,18 @@
         "kyc": {
             "nav": "KYC",
             "kicker": "08 · KYC",
-            "title": "Carat Logic KYC",
+            "title": "CaratLogic KYC",
             "text": "Build a KYC form, send it to a customer or supplier, collect their documents and review the submission until the business contact is verified.",
             "points": [
                 "Custom KYC forms",
                 "Business contact onboarding and document collection",
                 "Review and status tracking"
             ],
-            "link": "Explore Carat Logic KYC"
+            "link": "Explore CaratLogic KYC"
         }
     },
     "closing": {
-        "title": "See Carat Logic with your own stock",
+        "title": "See CaratLogic with your own stock",
         "text": "Book a demo and we will walk you through the features that matter most to your business."
     }
 }

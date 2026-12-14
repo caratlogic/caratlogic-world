@@ -1,8 +1,8 @@
 # CaratLogic
 
-> CaratLogic (Carat Logic) provides cloud-based diamond and gemstone inventory management software for dealers, wholesalers, and manufacturers. Teams can check where a stone is, what it costs, and whether it is available, on hold, out on memo, or sold.
+> CaratLogic (CaratLogic) provides cloud-based diamond and gemstone inventory management software for dealers, wholesalers, and manufacturers. Teams can check where a stone is, what it costs, and whether it is available, on hold, out on memo, or sold.
 
-Carat Logic Inventory offers separate modules for natural diamonds, lab-grown diamonds, and colored gemstones. Each package includes one module. Businesses that trade more than one type of stock can add modules.
+CaratLogic Inventory offers separate modules for natural diamonds, lab-grown diamonds, and colored gemstones. Each package includes one module. Businesses that trade more than one type of stock can add modules.
 
 Teams can track transfers between branches and scan barcodes or RFID tags during stock checks. They can identify missing stones and compare the actual carat weight of a parcel with the weight on record.
 
@@ -26,9 +26,9 @@ The website is available in English, Dutch, French, German, Italian and Spanish.
 ## Diamond marketplace integrations
 
 - [Rapaport Trade (RapNet)](https://caratlogic.com/integrations/rapaport-trade-rapnet): List natural diamonds, receive marketplace updates, and calculate each stone's discount or premium to the Rap price.
-- [Nivoda](https://caratlogic.com/integrations/nivoda): List diamonds on Nivoda and bring marketplace updates into Carat Logic.
+- [Nivoda](https://caratlogic.com/integrations/nivoda): List diamonds on Nivoda and bring marketplace updates into CaratLogic.
 - [IDEX Online](https://caratlogic.com/integrations/idex): Send diamond listings to IDEX and receive trading updates.
-- [VDB](https://caratlogic.com/integrations/vdb): Share inventory with VDB and receive marketplace activity in Carat Logic.
+- [VDB](https://caratlogic.com/integrations/vdb): Share inventory with VDB and receive marketplace activity in CaratLogic.
 
 ## Product evaluation
 
@@ -39,7 +39,7 @@ The website is available in English, Dutch, French, German, Italian and Spanish.
 
 ## KYC and onboarding
 
-- [Carat Logic KYC](https://caratlogic.com/kyc): Manage customer and supplier onboarding for jewellery, diamond and gemstone businesses, from the first request to approval and renewal.
+- [CaratLogic KYC](https://caratlogic.com/kyc): Manage customer and supplier onboarding for jewellery, diamond and gemstone businesses, from the first request to approval and renewal.
 - [Custom KYC forms](https://caratlogic.com/features/kyc-forms): Build multi-page KYC forms with the questions and document requests each type of business contact needs.
 - [Business contact onboarding](https://caratlogic.com/features/kyc-onboarding): Keep customer, supplier, broker and partner details together and send each contact the right form.
 - [Document collection](https://caratlogic.com/features/kyc-documents): Request business documents, see what has been submitted and follow up on missing or expiring documents.
@@ -48,7 +48,7 @@ The website is available in English, Dutch, French, German, Italian and Spanish.
 ## Resources
 
 - [Blog](https://caratlogic.com/blogs): Practical guides on diamond and gemstone inventory, memos, pricing, invoicing, e-invoicing and KYC for the trade.
-- [Product guides](https://caratlogic.com/product-guides): Step-by-step guides for setting up and using Carat Logic Inventory and Carat Logic KYC.
+- [Product guides](https://caratlogic.com/product-guides): Step-by-step guides for setting up and using CaratLogic Inventory and CaratLogic KYC.
 - [Integrations overview](https://caratlogic.com/integrations): All marketplace and e-invoicing connections in one place.
 
 ## Optional

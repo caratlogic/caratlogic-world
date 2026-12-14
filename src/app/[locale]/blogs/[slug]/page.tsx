@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
     const { entry, meta } = found;
     const alt = alternates(entry, locale);
     // the writers' meta titles are sized for search results; add the brand only while it still fits (~60 chars)
-    const branded = `${meta.metaTitle} | Carat Logic`;
+    const branded = `${meta.metaTitle} | CaratLogic`;
     return {
         title: branded.length <= 60 ? branded : meta.metaTitle,
         description: meta.description,

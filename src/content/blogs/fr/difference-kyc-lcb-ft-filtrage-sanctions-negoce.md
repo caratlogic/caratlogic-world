@@ -56,9 +56,9 @@ Consignez les éléments qui comptent pour reproduire le raisonnement : la date,
 
 Lors de l’évaluation d’un logiciel, demandez à voir la différence entre un résultat fourni par un autre processus, une note interne qui y renvoie et un contrôle réellement effectué par l’outil présenté. Une case « sanctions » n’est pas la preuve d’un moteur de filtrage, de sa couverture ni de ses mises à jour. Si ces fonctions sont indispensables, vérifiez-les séparément avec le prestataire qui les fournit et déterminez comment votre entreprise garde la maîtrise de l’examen et de l’issue.
 
-La page [Carat Logic sur la revue et le suivi KYC](/fr/features/kyc-review) décrit l’examen des pièces soumises, le suivi des statuts, les notes et les demandes de complément. La [section 10 des conditions de Carat Logic](/fr/terms) précise que le logiciel ne vérifie pas les identités et n’effectue pas de filtrage des listes de sanctions. Il ne fournit pas de conseil juridique ou de conformité. Une équipe peut utiliser le suivi documentaire dans le périmètre décrit sans que cela transforme le produit en outil de vérification ou de filtrage.
+La page [CaratLogic sur la revue et le suivi KYC](/fr/features/kyc-review) décrit l’examen des pièces soumises, le suivi des statuts, les notes et les demandes de complément. La [section 10 des conditions de CaratLogic](/fr/terms) précise que le logiciel ne vérifie pas les identités et n’effectue pas de filtrage des listes de sanctions. Il ne fournit pas de conseil juridique ou de conformité. Une équipe peut utiliser le suivi documentaire dans le périmètre décrit sans que cela transforme le produit en outil de vérification ou de filtrage.
 
-Apportez les données fictives de KYC-075 à une [démonstration Carat Logic](/fr/contact-us?tab=demo). Demandez comment une équipe retrouverait la pièce examinée et consignerait une demande ciblée. Identifiez ensuite ce qui reste dans votre circuit de filtrage, où l’alerte est évaluée et qui prend la décision. Le test est réussi si les deux traces restent compréhensibles sans qu’un formulaire complet donne l’impression qu’une alerte a été levée.
+Apportez les données fictives de KYC-075 à une [démonstration CaratLogic](/fr/contact-us?tab=demo). Demandez comment une équipe retrouverait la pièce examinée et consignerait une demande ciblée. Identifiez ensuite ce qui reste dans votre circuit de filtrage, où l’alerte est évaluée et qui prend la décision. Le test est réussi si les deux traces restent compréhensibles sans qu’un formulaire complet donne l’impression qu’une alerte a été levée.
 
 ## Questions fréquentes
 
@@ -94,7 +94,7 @@ Pas à lui seul. C’est un fait à examiner dans son contexte selon le processu
 
 Non. Les ressources européennes illustrent des sources et régimes de l’Union. L’autorité compétente et les actes applicables dépendent de la situation. Déterminez quels contrôles s’appliquent au lieu de recopier un scénario.
 
-### Carat Logic contrôle-t-il l’identité ou les listes de sanctions ?
+### CaratLogic contrôle-t-il l’identité ou les listes de sanctions ?
 
 Non. Ses conditions précisent que le logiciel ne vérifie pas les identités et ne filtre pas les listes de sanctions. La collecte de documents, leur revue par l’équipe et le suivi sont des fonctions distinctes.
 

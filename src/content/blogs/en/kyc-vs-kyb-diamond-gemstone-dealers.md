@@ -60,9 +60,9 @@ For one limited UK example, [HMRC guidance on linked transactions](https://www.g
 
 ## Where onboarding software can help
 
-Software helps when it keeps requests, evidence, review outcomes and follow-up connected. [Carat Logic KYC Document Collection](/features/kyc-documents) documents configurable uploads, required or optional fields, recorded expiry dates, reminders for incomplete or expiring documents, and team review of submissions before an outcome is recorded. An upload alone does not verify its contents. The company remains responsible for the review, decision, and safeguards.
+Software helps when it keeps requests, evidence, review outcomes and follow-up connected. [CaratLogic KYC Document Collection](/features/kyc-documents) documents configurable uploads, required or optional fields, recorded expiry dates, reminders for incomplete or expiring documents, and team review of submissions before an outcome is recorded. An upload alone does not verify its contents. The company remains responsible for the review, decision, and safeguards.
 
-Test one realistic case in a [Carat Logic demo](/contact-us?tab=demo). Ask to keep the trading name separate from the contracting entity, identify a missing authority confirmation, record an unresolved third-party payment request, and see who can view the resulting information. Ask how your approved procedure would tell stock staff to wait; do not assume form completion automatically stops dispatch or that the platform runs official registry or sanctions checks on your behalf. A usable workflow should make the next action clear without forcing sales to read confidential supporting documents.
+Test one realistic case in a [CaratLogic demo](/contact-us?tab=demo). Ask to keep the trading name separate from the contracting entity, identify a missing authority confirmation, record an unresolved third-party payment request, and see who can view the resulting information. Ask how your approved procedure would tell stock staff to wait; do not assume form completion automatically stops dispatch or that the platform runs official registry or sanctions checks on your behalf. A usable workflow should make the next action clear without forcing sales to read confidential supporting documents.
 
 ## Frequently asked questions
 
@@ -106,6 +106,6 @@ Explain what practical confirmation is missing and give the buyer an appropriate
 
 Consider a refresh when ownership or key contacts change, when new shipping or payment instructions conflict with the file, or when your policy or applicable rules call for periodic review. Recheck the facts most affected.
 
-### Does collecting documents in Carat Logic prove compliance?
+### Does collecting documents in CaratLogic prove compliance?
 
 No. Document collection and follow-up support the workflow; your team must verify evidence and follow applicable rules and internal approval procedures.

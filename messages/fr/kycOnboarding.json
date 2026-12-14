@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Entrée en relation des contacts | Carat Logic",
+        "title": "Entrée en relation des contacts | CaratLogic",
         "description": "Organisez les données de vos clients, fournisseurs, courtiers et partenaires et envoyez à chaque contact professionnel le bon formulaire KYC à remplir."
     },
     "title": "Entrée en relation avec les contacts professionnels pour la bijouterie, le diamant et les pierres précieuses",
-    "intro": "Organisez les données de vos clients, fournisseurs, courtiers et partenaires, puis associez chaque contact professionnel au bon formulaire KYC. Carat Logic KYC accompagne l’entrée en relation pour les équipes B2B, B2C et de fabrication.",
+    "intro": "Organisez les données de vos clients, fournisseurs, courtiers et partenaires, puis associez chaque contact professionnel au bon formulaire KYC. CaratLogic KYC accompagne l’entrée en relation pour les équipes B2B, B2C et de fabrication.",
     "sections": [
         {
             "toc": "Rechercher les contacts existants",
@@ -35,12 +35,12 @@
     ],
     "faq": [
         [
-            "Qu’est-ce qu’un contact professionnel dans Carat Logic KYC ?",
+            "Qu’est-ce qu’un contact professionnel dans CaratLogic KYC ?",
             "Un contact professionnel est la fiche d’une société avec laquelle votre équipe travaille, accompagnée des coordonnées de votre interlocuteur."
         ],
         [
             "Quelles relations d’affaires puis-je enregistrer ?",
-            "Carat Logic KYC prend en charge les fiches de clients, fournisseurs, courtiers et partenaires."
+            "CaratLogic KYC prend en charge les fiches de clients, fournisseurs, courtiers et partenaires."
         ],
         [
             "Quelles informations une fiche de contact professionnel peut-elle contenir ?",
@@ -55,5 +55,5 @@
             "Non. L’enregistrement crée la fiche contact. Le KYC se poursuit lorsque le contact soumet le formulaire attribué et que votre équipe examine les informations."
         ]
     ],
-    "ctaTitle": "Découvrez comment Carat Logic KYC facilite l’entrée en relation"
+    "ctaTitle": "Découvrez comment CaratLogic KYC facilite l’entrée en relation"
 }

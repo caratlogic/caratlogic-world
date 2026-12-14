@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Compositions de bijoux et de pierres | Carat Logic",
+        "title": "Compositions de bijoux et de pierres | CaratLogic",
         "description": "Assemblez les pierres de votre inventaire en colliers, bracelets, boucles d’oreilles ou sélections client, voyez leur valeur totale et partagez en un clic."
     },
     "doc": {
         "key": "layouts",
         "title": "Gestion des compositions pour bijoux, diamants et pierres précieuses",
-        "intro": "Assemblez les pierres de votre inventaire en collier, bracelet, paire de boucles d’oreilles ou sélection pour un client. Carat Logic affiche chaque composition (layout) avec son image, ses pierres et sa valeur totale, et vous permet de la partager avec qui vous voulez en un clic.",
+        "intro": "Assemblez les pierres de votre inventaire en collier, bracelet, paire de boucles d’oreilles ou sélection pour un client. CaratLogic affiche chaque composition (layout) avec son image, ses pierres et sa valeur totale, et vous permet de la partager avec qui vous voulez en un clic.",
         "video": "layouts",
         "sections": [
             {
@@ -64,7 +64,7 @@
                 "toc": "Une vue publique pour vos clients",
                 "title": "Une vue publique pour vos destinataires",
                 "paragraphs": [
-                    "Les personnes avec qui vous partagez une composition accèdent à une vue publique épurée, avec l’image de la pièce et chacune des pierres qui la composent. Aucun compte Carat Logic n’est nécessaire pour la consulter."
+                    "Les personnes avec qui vous partagez une composition accèdent à une vue publique épurée, avec l’image de la pièce et chacune des pierres qui la composent. Aucun compte CaratLogic n’est nécessaire pour la consulter."
                 ]
             }
         ],
@@ -75,7 +75,7 @@
         },
         "faq": [
             [
-                "Qu’est-ce qu’une composition dans Carat Logic ?",
+                "Qu’est-ce qu’une composition dans CaratLogic ?",
                 "Une composition (layout) est un ensemble de pierres de votre inventaire, assemblées sous forme de pièce ou de sélection : un collier, un bracelet, une paire de boucles d’oreilles ou un assortiment choisi pour un client."
             ],
             [

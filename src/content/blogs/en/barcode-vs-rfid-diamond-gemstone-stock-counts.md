@@ -78,11 +78,11 @@ Write down the rule by which a count is closed. For example, a team might requir
 
 Keep the initial observations even after correction. If a neighboring tray was initially detected, a later clean run does not mean the first observation never happened. Store the original expected set, observations and follow-up alongside the agreed final count. That gives the next operator a way to tell a recurring tag problem from a real movement or an incorrectly assigned identifier.
 
-## What to verify in a Carat Logic demo
+## What to verify in a CaratLogic demo
 
-[Carat Logic Gem Inventory](/features/gem-inventory) and [Diamond Inventory](/features/diamond-inventory) document stock tallies scoped by warehouse, safe, stock type or ownership and scanning with barcode or RFID. The Gem Inventory page describes matching, pending records and discrepancies, including a parcel carat-weight difference. The Diamond Inventory page describes configurable barcode or QR labels. These are reasons to ask for a test based on your own workflow, not to assume that any third-party device, encoding or placement is supported.
+[CaratLogic Gem Inventory](/features/gem-inventory) and [Diamond Inventory](/features/diamond-inventory) document stock tallies scoped by warehouse, safe, stock type or ownership and scanning with barcode or RFID. The Gem Inventory page describes matching, pending records and discrepancies, including a parcel carat-weight difference. The Diamond Inventory page describes configurable barcode or QR labels. These are reasons to ask for a test based on your own workflow, not to assume that any third-party device, encoding or placement is supported.
 
-[Book a Carat Logic demo](/contact-us?tab=demo) and bring a sample manifest, a tagged tray and one deliberately out-of-scope packet. Ask to see how the intended scope is defined, how repeat readings and missing IDs appear, and how a fallback maps to the same record. Verify hardware compatibility, supported formats, offline and reconnect behavior, movement cutoffs, exception exports and the approval process in your planned configuration. Do not assume a stock adjustment posts automatically or that tag orientation is handled by software alone.
+[Book a CaratLogic demo](/contact-us?tab=demo) and bring a sample manifest, a tagged tray and one deliberately out-of-scope packet. Ask to see how the intended scope is defined, how repeat readings and missing IDs appear, and how a fallback maps to the same record. Verify hardware compatibility, supported formats, offline and reconnect behavior, movement cutoffs, exception exports and the approval process in your planned configuration. Do not assume a stock adjustment posts automatically or that tag orientation is handled by software alone.
 
 ## Frequently asked questions
 

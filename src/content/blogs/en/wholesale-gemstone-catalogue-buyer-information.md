@@ -80,7 +80,7 @@ The seller can then reply against the exact item, attach approved evidence and f
 
 Before sharing, preview what the buyer can open or download. Include only approved catalogue fields; exclude internal cost, margin, supplier account details and information about other customers. Do not use a full workbook with hidden columns as a buyer copy. Export a clean selection and inspect it, including document attachments and hidden sheets if relevant. A password can restrict access to a link, but it does not decide which fields belong in the catalogue.
 
-Carat Logic documents gemstone stock fields, selected details in client-facing stock links and open or password-protected sharing. For a [Carat Logic demo](/contact-us?tab=demo), bring three anonymized stock records and ask to reproduce the buyer’s view. Check which details, prices, images and reports a buyer can see, what remains private, and how your team would reconfirm availability, issue a quote or handle a reservation. Confirm those steps in your configuration before relying on them.
+CaratLogic documents gemstone stock fields, selected details in client-facing stock links and open or password-protected sharing. For a [CaratLogic demo](/contact-us?tab=demo), bring three anonymized stock records and ask to reproduce the buyer’s view. Check which details, prices, images and reports a buyer can see, what remains private, and how your team would reconfirm availability, issue a quote or handle a reservation. Confirm those steps in your configuration before relying on them.
 
 ## Frequently asked questions
 

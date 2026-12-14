@@ -67,11 +67,11 @@ Begin met een dossierindex die onderdeel, eigenaar, datum of versie en erkende o
 
 Volg de voor de onderneming geldende regels en een goedgekeurd intern beleid voor toegang, bewaring en verwijdering. Laat daarnaast iemand die het programma niet heeft opgesteld een oefening doen: kan die met de index de geldende versie vinden en nagaan waar een recent herstelpunt is gesloten? Als de route niet werkt wanneer de oorspronkelijke auteur afwezig is, verbeter dan de dossierstructuur. Zo test je de vindbaarheid zonder dat je die praktische oefening als vervanging voor onafhankelijke toetsing presenteert.
 
-## Welke rol kan Carat Logic spelen?
+## Welke rol kan CaratLogic spelen?
 
-Met [de KYC-review van Carat Logic](/nl/features/kyc-review) kun je het verzamelen en beoordelen van tegenpartij-informatie en de opvolging van openstaande vragen ondersteunen. De verwijzing naar een leveranciersreview kan nuttig zijn bij een programmatoets, maar het gegevensscherm neemt de plaats van het schriftelijke beleid, de beoordeling door bevoegde medewerkers of het bewijs van onafhankelijke toetsing niet in.
+Met [de KYC-review van CaratLogic](/nl/features/kyc-review) kun je het verzamelen en beoordelen van tegenpartij-informatie en de opvolging van openstaande vragen ondersteunen. De verwijzing naar een leveranciersreview kan nuttig zijn bij een programmatoets, maar het gegevensscherm neemt de plaats van het schriftelijke beleid, de beoordeling door bevoegde medewerkers of het bewijs van onafhankelijke toetsing niet in.
 
-[Sectie 10 van de voorwaarden](/nl/terms) maakt duidelijk dat het platform geen identiteitsverificatie of sanctiescreening uitvoert en geen complianceadvies of automatische naleving biedt. Het bedrijf bepaalt zelf welke controles nodig zijn, wie die uitvoert en waar het resultaat wordt vastgelegd. Gebruik een [demo van Carat Logic](/nl/contact-us?tab=demo) bijvoorbeeld om met fictieve gegevens na te gaan welke dossierinformatie het team in zijn dagelijkse workflow kan vastleggen en welke programmaonderdelen apart beheerd blijven.
+[Sectie 10 van de voorwaarden](/nl/terms) maakt duidelijk dat het platform geen identiteitsverificatie of sanctiescreening uitvoert en geen complianceadvies of automatische naleving biedt. Het bedrijf bepaalt zelf welke controles nodig zijn, wie die uitvoert en waar het resultaat wordt vastgelegd. Gebruik een [demo van CaratLogic](/nl/contact-us?tab=demo) bijvoorbeeld om met fictieve gegevens na te gaan welke dossierinformatie het team in zijn dagelijkse workflow kan vastleggen en welke programmaonderdelen apart beheerd blijven.
 
 ## Veelgestelde vragen
 
@@ -111,6 +111,6 @@ Nee. De programmaregel verlangt dat het programma op verzoek beschikbaar kan wor
 
 Gebruik geen uniforme termijn voor alle programma- en transactiestukken op basis van deze gids. Laat de bevoegde persoon de toepasselijke grondslag, het type stuk, het startmoment en mogelijke uitzonderingen beoordelen. In de dossierindex kan die persoon verwijzen naar het beleid dat voor het betreffende onderdeel geldt.
 
-### Kan Carat Logic het programma toetsen of certificeren?
+### Kan CaratLogic het programma toetsen of certificeren?
 
 Nee. Het platform kan intake en review opvolgbaar helpen maken, maar biedt geen onafhankelijke toets en vervangt geen juridische beoordeling. De handelaar blijft verantwoordelijk voor de opzet, uitvoering en toetsing van zijn eigen programma en voor beslissingen die daaruit volgen.

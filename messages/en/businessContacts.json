@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Business Contacts and Shared Stock | Carat Logic",
+        "title": "Business Contacts and Shared Stock | CaratLogic",
         "description": "Keep customer, supplier and partner records together, split and merge stones without losing a carat, and track each partner’s share of co-owned stock."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Business records",
                 "title": "Keep business records together",
                 "paragraphs": [
-                    "Carat Logic gives your team a central place for business contacts. Organize records by contact type and keep company details alongside the name and contact information of the person you work with. Add relevant business details, KYC status and commercial information to help your team understand each relationship."
+                    "CaratLogic gives your team a central place for business contacts. Organize records by contact type and keep company details alongside the name and contact information of the person you work with. Add relevant business details, KYC status and commercial information to help your team understand each relationship."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "What business contacts can I manage in Carat Logic?",
+                "What business contacts can I manage in CaratLogic?",
                 "You can organize records for customers, suppliers, brokers and partners, with company and contact-person details."
             ],
             [
@@ -95,12 +95,12 @@
                 "Yes. Every split and merge is logged with the source stone, the new pieces and the carats remaining."
             ],
             [
-                "How does Carat Logic handle stones co-owned with partners?",
+                "How does CaratLogic handle stones co-owned with partners?",
                 "Add partners to a stone and set each partner’s share and capital contribution. The stone’s partner page shows the total cost and every partner’s share, and the Partner Analytics dashboard shows each partner’s exposure across your inventory."
             ]
         ],
         "cta": {
-            "title": "See how Carat Logic can support your business operations"
+            "title": "See how CaratLogic can support your business operations"
         }
     }
 }

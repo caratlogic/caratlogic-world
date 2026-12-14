@@ -59,9 +59,9 @@ Bestätigen Sie Verfügbarkeit und Reservierung getrennt vom Plattformangebot. E
 
 In der Praxis hilft ein kurzes Abnahmeprotokoll. Es hält die eigene Referenz, die vorgesehene Angebotsreferenz, die erwartete Preisart, den erwarteten Status und die beobachtete Ansicht fest. Führen Sie außerdem auf, welche Positionen absichtlich nicht übermittelt werden dürfen. Eine Liste aus ausschließlich erfolgreichen Fällen prüft nicht, ob eine nicht genehmigte Position korrekt ausgeschlossen bleibt. Lassen Sie einen zweiten Mitarbeitenden den tatsächlichen Ausgabestand anhand dieses Protokolls beurteilen. Wenn die Kontrolle nur mit mündlichem Zusatzwissen zum Beispieldatensatz gelingt, fehlen wichtige Angaben für den Regelbetrieb.
 
-## Vorbereitung auf eine Carat-Logic-Demo
+## Vorbereitung auf eine CaratLogic-Demo
 
-Die [Carat-Logic-Website](/de) nennt das Senden und Empfangen von Rapaport-Trade-Bestand. Die [Übersicht zum Diamantenbestand](/de/features/diamond-inventory) beschreibt Bestandsfelder und Preisreferenzen. Das ist kein Nachweis, dass jeder gewünschte Datenweg, jedes Feld oder jede Rücknahme für Ihr Konto in derselben Form unterstützt wird. Bringen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) eine anonymisierte Feldzuordnung und die drei vorbereiteten Statusfälle mit. Fragen Sie nach der zugelassenen Richtung, dem Umfang der Übergabe und dem Ablauf, mit dem die Empfängeransicht anschließend geprüft wird.
+Die [CaratLogic-Website](/de) nennt das Senden und Empfangen von Rapaport-Trade-Bestand. Die [Übersicht zum Diamantenbestand](/de/features/diamond-inventory) beschreibt Bestandsfelder und Preisreferenzen. Das ist kein Nachweis, dass jeder gewünschte Datenweg, jedes Feld oder jede Rücknahme für Ihr Konto in derselben Form unterstützt wird. Bringen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) eine anonymisierte Feldzuordnung und die drei vorbereiteten Statusfälle mit. Fragen Sie nach der zugelassenen Richtung, dem Umfang der Übergabe und dem Ablauf, mit dem die Empfängeransicht anschließend geprüft wird.
 
 Lassen Sie bei der Probe zeigen, wo die Bestandsnummer erfasst, wie sie einem Plattformangebot zugeordnet und wo der Preis vor der Freigabe kontrolliert wird. Halten Sie offene Fragen ausdrücklich fest, auch wenn ein allgemeiner Anbindungshinweis auf der Website steht. Prüfen Sie möglichst separat den Veröffentlichungsweg, die Anzeige und die Rücknahme. So können Lager, Vertrieb und technische Ansprechpartner beurteilen, welche Schritte später automatisch ablaufen, welche ausdrücklich genehmigt werden und an welcher Stelle die reale Käuferansicht zu kontrollieren ist. Maßgeblich bleibt der tatsächlich unterstützte und freigegebene Ablauf.
 
@@ -107,6 +107,6 @@ Der zuständige Konto-Administrator entscheidet über die Freigabe. Verwenden Si
 
 Nein. Prüfen Sie Preis, Status und die richtige Position in der tatsächlichen Empfängeransicht. Reservierung und verbindliche Zusage bleiben gesonderte Schritte.
 
-### Was nehme ich am besten zur Carat-Logic-Demo mit?
+### Was nehme ich am besten zur CaratLogic-Demo mit?
 
 Eine anonymisierte Feldzuordnung und genehmigte Beispiele für verfügbare, reservierte und zurückgezogene Ware. Lassen Sie deren Übermittlung und Anzeige getrennt prüfen.

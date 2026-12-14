@@ -1,14 +1,43 @@
 "use client";
 
-import { useRef, type CSSProperties, type ReactNode } from "react";
-import { motion, useAnimationFrame, useInView, useReducedMotion } from "motion/react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import {
+    animate,
+    motion,
+    useAnimationFrame,
+    useInView,
+    useMotionTemplate,
+    useMotionValue,
+    useMotionValueEvent,
+    useReducedMotion,
+    useScroll,
+    useSpring,
+    useTransform,
+    type Variants,
+} from "motion/react";
 import { useTranslations } from "next-intl";
-import { EASE, Reveal, Stagger, StaggerItem, REVEAL_VIEWPORT } from "./motion";
+import { EASE, Reveal } from "./motion";
+import { ScrubHeading, TiltCard, spotlightMove } from "./section2-fx";
 import "./section2.css";
 
 
+/** Where the strands start and the tube ends, far beyond the screen edges, so the pipe runs off both sides. */
+const OFF_LEFT = -1800;
+const OFF_RIGHT = 3000;
 const RIBBON_PATH =
     "M 200 162 C 280 160, 300 110, 380 110 C 460 110, 500 190, 560 190 C 650 190, 660 70, 600 70 C 540 70, 545 185, 640 185 C 720 185, 760 120, 840 118 C 920 116, 960 175, 1030 172 C 1090 170, 1120 120, 1240 118";
+/** The tube carried on past the right edge of the screen (the pulses use the on-screen part only). */
+/** The three incoming strands (they meet at the tube's start, 200,162). */
+const STRANDS = [
+    `M ${OFF_LEFT} 60 L -40 60 C 60 60, 110 150, 200 160`,
+    `M ${OFF_LEFT} 160 L -40 160 C 40 160, 120 165, 200 162`,
+    `M ${OFF_LEFT} 240 L -40 240 C 60 240, 120 180, 200 165`,
+];
+/** The tube from its start, carried on past the right edge of the screen. */
+const TUBE_REST = `${RIBBON_PATH.replace(/^M 200 162 /, "")} C 1340 116, 1420 152, 1540 152 C 1680 152, 1760 132, 1900 132 L ${OFF_RIGHT} 132`;
+/** The pulses' routes: in along each strand from far left, through the whole tube, out far right. */
+const PULSE_ROUTES = STRANDS.map((strand) => `${strand} ${TUBE_REST}`);
+const RIBBON_FULL = `${RIBBON_PATH} ${TUBE_REST.slice(TUBE_REST.indexOf(" C 1340"))}`;
 
 const card: CSSProperties = {
     width: "100%",
@@ -36,19 +65,34 @@ function Pill({ bg, color, children }: { bg: string; color: string; children: Re
     return <span style={{ padding: "2px 8px", borderRadius: 999, background: bg, color, fontWeight: 600, fontSize: 11 }}>{children}</span>;
 }
 
-function Step({ n, padTop, title, text, active, children }: { n: number; padTop: number; title: string; text: string; active?: boolean; children: ReactNode }) {
+/** How far (in % of a column row) past a column's left edge the line's head must be for its card to drop in. */
+const STEP_COUNT = 5;
+const STEP_LEAD = 6;
+
+const cardIn = { opacity: 1, y: 0, rotateX: 0, scale: 1, filter: "blur(0px)" };
+const cardOut = { opacity: 0, y: -28, rotateX: 38, scale: 0.94, filter: "blur(6px)" };
+const cardTransition = { default: { type: "spring", stiffness: 240, damping: 21 }, opacity: { duration: 0.35 }, filter: { duration: 0.45 } } as const;
+
+function Step({ n, padTop, title, text, on, current, children }: { n: number; padTop: number; title: string; text: string; on: boolean; current: boolean; children: ReactNode }) {
     return (
-        <StaggerItem style={{ display: "flex", flexDirection: "column", gap: 28 }}>
-            <div style={{ height: 230, display: "flex", alignItems: "flex-start", paddingTop: padTop, boxSizing: "border-box" }}>{children}</div>
+        <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
+            <div style={{ height: 230, display: "flex", alignItems: "flex-start", paddingTop: padTop, boxSizing: "border-box", perspective: 900 }}>
+                <motion.div style={{ width: "100%", transformOrigin: "50% 0%" }} initial={false} animate={on ? cardIn : cardOut} transition={cardTransition}>
+                    <TiltCard data-cursor="tilt">{children}</TiltCard>
+                </motion.div>
+            </div>
             <div style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
-                <span
+                <motion.span
+                    className={current ? "s2-badge s2-badge-now" : "s2-badge"}
+                    initial={false}
+                    animate={on ? { backgroundColor: "#317a51", color: "#ffffff", scale: [1, 1.25, 1] } : { backgroundColor: "#eef4f0", color: "#245c3e", scale: 1 }}
+                    transition={{ duration: 0.45, ease: EASE }}
                     style={{
+                        position: "relative",
                         flex: "none",
                         width: 26,
                         height: 26,
                         borderRadius: 999,
-                        background: active ? "#317a51" : "#eef4f0",
-                        color: active ? "#ffffff" : "#245c3e",
                         fontSize: 12,
                         fontWeight: 600,
                         display: "flex",
@@ -57,13 +101,13 @@ function Step({ n, padTop, title, text, active, children }: { n: number; padTop:
                     }}
                 >
                     {n}
-                </span>
-                <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                </motion.span>
+                <motion.div style={{ display: "flex", flexDirection: "column", gap: 6 }} initial={false} animate={{ opacity: on ? 1 : 0.38 }} transition={{ duration: 0.5 }}>
                     <h3 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "#0c0c10", lineHeight: 1.3 }}>{title}</h3>
                     <p style={{ margin: 0, fontSize: 14, lineHeight: 1.5, color: "#5f6663" }}>{text}</p>
-                </div>
+                </motion.div>
             </div>
-        </StaggerItem>
+        </div>
     );
 }
 
@@ -102,9 +146,17 @@ const BENEFIT_ICONS: ReactNode[] = [
 
 type Copy = { title: string; text: string };
 
-/** Pulse phase offsets in ms (design: begin 0s, -2s, -4s on a 6s loop). */
-const PULSE_OFFSETS = [0, 2000, 4000];
-const PULSE_DUR = 6000;
+/** White pulses flowing through the pipe: how many ride each strand, and their speed in viewBox units per ms. */
+const PULSES_PER_ROUTE = 2;
+const PULSE_SPEED = 0.22;
+const PULSE_COUNT = PULSE_ROUTES.length * PULSES_PER_ROUTE;
+
+/** Benefit cards rise out of a slight backwards lean, one after another. */
+const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
+const benefitIn: Variants = {
+    hidden: { opacity: 0, y: 40, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
+    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.75, ease: EASE } },
+};
 
 export function Section2() {
     const reduce = useReducedMotion();
@@ -113,54 +165,132 @@ export function Section2() {
     const steps = t.raw("steps") as Copy[];
     const benefits = t.raw("benefits") as Copy[];
     const graphicRef = useRef<HTMLDivElement>(null);
-    const ribRef = useRef<SVGPathElement>(null);
+    const routeRefs = useRef<(SVGPathElement | null)[]>([]);
     const pulseRefs = useRef<(SVGCircleElement | null)[]>([]);
-    // Observe the wrapper, not the clipped SVG: a fully clipped element never registers as in view.
-    const graphicInView = useInView(graphicRef, { once: true, amount: 0.3 });
-
     const graphicOnScreen = useInView(graphicRef);
-    const ribLen = useRef(0);
+    // Part of each route between the screen's two edges (in path length), found once per screen size.
+    const pulseSpans = useRef<[number, number][] | null>(null);
 
-    // Data pulses travel along the tube at constant speed (same as SVG animateMotion's paced mode);
-    // skipped while the graphic is off screen.
+    // The ribbon draws itself as the reader scrolls through the graphic; each step's card drops onto it
+    // when the line's head reaches its column (cards stay once they are in).
+    // Scroll can push the line ahead, and once the graphic is properly on screen the line finishes its
+    // whole run on its own, so it is always complete while it is being looked at (never filling up
+    // behind the reader as they leave). It never draws backwards.
+    const { scrollYProgress } = useScroll({ target: graphicRef, offset: ["start 0.85", "start 0.35"] });
+    const auto = useMotionValue(0);
+    const graphicSeen = useInView(graphicRef, { once: true, amount: 0.45 });
+    useEffect(() => {
+        if (!graphicSeen) return;
+        const controls = animate(auto, 1, { duration: 1.5, ease: [0.45, 0, 0.2, 1] });
+        return () => controls.stop();
+    }, [graphicSeen, auto]);
+    const furthest = useRef(0);
+    const target = useTransform(() => (furthest.current = Math.max(furthest.current, scrollYProgress.get(), auto.get())));
+    const draw = useSpring(target, { stiffness: 170, damping: 30, restDelta: 0.001 });
+    // The line runs from the screen's left edge to its right edge. `overhang` is how far each screen edge
+    // sits beyond the graphic, in % of the graphic's width; `edge` is where the line's head is, in the same unit.
+    const overhang = useMotionValue(12);
+    useEffect(() => {
+        const el = graphicRef.current;
+        if (!el) return;
+        const measure = () => overhang.set(((document.documentElement.clientWidth - el.offsetWidth) / 2 / el.offsetWidth) * 100 + 3);
+        measure();
+        const ro = new ResizeObserver(measure);
+        ro.observe(el);
+        window.addEventListener("resize", measure);
+        return () => {
+            ro.disconnect();
+            window.removeEventListener("resize", measure);
+        };
+    }, [overhang]);
+    const edgeAt = (p: number) => -overhang.get() + p * (100 + 2 * overhang.get());
+    const edge = useTransform(() => edgeAt(draw.get()));
+    const clipRight = useTransform(() => 100 - edge.get());
+    const clipLeft = useTransform(() => -overhang.get() - 5);
+    const ribbonClip = useMotionTemplate`inset(-50% ${clipRight}% -50% ${clipLeft}%)`;
+    const headLeft = useMotionTemplate`${edge}%`;
+    const headOpacity = useTransform(draw, [0, 0.04, 0.9, 1], [0, 1, 1, 0]);
+    const [lit, setLit] = useState(0);
+    const sync = (v: number) => {
+        const head = edgeAt(v);
+        let n = 0;
+        while (n < STEP_COUNT && head >= (n * 100) / STEP_COUNT + STEP_LEAD) n++;
+        setLit((prev) => (n > prev ? n : prev));
+    };
+    useMotionValueEvent(draw, "change", sync);
+    // Arriving already scrolled past (reload, anchor link): show what the scroll position has reached.
+    useEffect(() => {
+        const id = requestAnimationFrame(() => sync(scrollYProgress.get()));
+        return () => cancelAnimationFrame(id);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+    const shownSteps = reduce ? STEP_COUNT : lit;
+
+    // Pulses enter at the screen's left edge along all three strands, run the whole pipe and leave at the
+    // right edge, then loop round while out of sight. They share one period (each route's speed is nudged
+    // to fit it), so they stay evenly spaced in the tube. Small on the thin strands, full size in the tube.
+    // Skipped while the graphic is off screen.
+    useMotionValueEvent(overhang, "change", () => (pulseSpans.current = null));
     useAnimationFrame((t) => {
-        const path = ribRef.current;
-        if (reduce || !path || !graphicOnScreen) return;
-        const len = ribLen.current || (ribLen.current = path.getTotalLength());
-        PULSE_OFFSETS.forEach((off, i) => {
+        const paths = routeRefs.current;
+        if (reduce || !graphicOnScreen || paths.some((p) => !p)) return;
+        if (!pulseSpans.current) {
+            const beyond = (overhang.get() / 100) * 1200 + 16;
+            // The routes always run left to right, so the screen edges are found by binary search (a dozen
+            // point lookups per edge; stepping along the long paths cost a visible stall on first sight).
+            const firstAt = (p: SVGPathElement, total: number, x: number) => {
+                let lo = 0;
+                let hi = total;
+                while (hi - lo > 4) {
+                    const mid = (lo + hi) / 2;
+                    if (p.getPointAtLength(mid).x >= x) hi = mid;
+                    else lo = mid;
+                }
+                return hi;
+            };
+            pulseSpans.current = paths.map((path) => {
+                const p = path!;
+                const total = p.getTotalLength();
+                return [firstAt(p, total, -beyond), Math.max(0, firstAt(p, total, 1200 + beyond) - 4)];
+            });
+        }
+        const spans = pulseSpans.current;
+        const period = Math.max(...spans.map(([a, b]) => b - a)) / PULSE_SPEED;
+        for (let i = 0; i < PULSE_COUNT; i++) {
             const c = pulseRefs.current[i];
-            if (!c) return;
-            const pt = path.getPointAtLength((((t + off) % PULSE_DUR) / PULSE_DUR) * len);
+            if (!c) continue;
+            const route = i % PULSE_ROUTES.length;
+            const [from, to] = spans[route];
+            const phase = ((t + (i * period) / PULSE_COUNT) % period) / period;
+            const pt = paths[route]!.getPointAtLength(from + phase * (to - from));
+            const r = 3 + 2 * Math.min(1, Math.max(0, (pt.x - 120) / 120));
             c.setAttribute("cx", String(pt.x));
             c.setAttribute("cy", String(pt.y));
-        });
+            c.setAttribute("r", String(r));
+        }
     });
-    const hidden = "inset(-50% 110% -50% -10%)";
-    const shown = "inset(-50% -10% -50% -10%)";
 
     return (
-        <section className="lp-section2" style={{ color: "#111114", background: "#ffffff", padding: "120px 24px 120px", boxSizing: "border-box" }}>
+        <section className="lp-section2" style={{ color: "#111114", background: "#ffffff", padding: "72px 24px 64px", boxSizing: "border-box", overflowX: "clip" }}>
             {/* heading */}
-            <Reveal style={{ maxWidth: 980, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", gap: 18 }}>
-                <h2 style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 60px)", lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>
-                    {t("title")}
-                </h2>
-                <p style={{ margin: "0 auto", maxWidth: 760, fontSize: "clamp(17px, 1.5vw, 20px)", lineHeight: 1.55, color: "#5f6663" }}>
-                    {t("lead")}
-                </p>
-            </Reveal>
+            <div style={{ maxWidth: 980, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", gap: 18 }}>
+                <ScrubHeading
+                    text={t("title")}
+                    style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 60px)", lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}
+                />
+                <Reveal delay={0.1}>
+                    <p style={{ margin: "0 auto", maxWidth: 760, fontSize: "clamp(17px, 1.5vw, 20px)", lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
+                </Reveal>
+            </div>
 
             {/* connected graphic */}
-            <div ref={graphicRef} style={{ position: "relative", maxWidth: 1200, margin: "88px auto 0" }}>
-                {/* Ribbon wipe-in on the wrapper; the blurred tube (static) and the moving pulses live in
+            <div ref={graphicRef} style={{ position: "relative", maxWidth: 1200, margin: "64px auto 0" }}>
+                {/* Ribbon drawn by scroll (clip on the wrapper); the blurred tube (static) and the moving pulses live in
                     separate SVG layers so the pulses don't force the blur filter to repaint every frame. */}
                 <motion.div
                     className="cl-ribbon"
                     aria-hidden="true"
-                    style={{ position: "absolute", left: 0, top: 0, width: "100%", height: 250, pointerEvents: "none" }}
-                    initial={reduce ? false : { clipPath: hidden, opacity: 0 }}
-                    animate={reduce || graphicInView ? { clipPath: shown, opacity: 1 } : { clipPath: hidden, opacity: 0 }}
-                    transition={{ duration: 1.6, ease: EASE, delay: 0.2 }}
+                    style={{ position: "absolute", left: 0, top: 0, width: "100%", height: 250, pointerEvents: "none", clipPath: reduce ? "none" : ribbonClip }}
                 >
                     <svg viewBox="0 0 1200 250" preserveAspectRatio="none" style={{ position: "absolute", inset: 0, width: "100%", height: 250, overflow: "visible" }}>
                         <defs>
@@ -175,35 +305,55 @@ export function Section2() {
                             </filter>
                         </defs>
                         {/* incoming strands: information arriving from different places */}
-                        <path d="M -40 60 C 60 60, 110 150, 200 160" fill="none" stroke="#cfe6d5" strokeWidth="7" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-                        <path d="M -40 240 C 60 240, 120 180, 200 165" fill="none" stroke="#cfe6d5" strokeWidth="7" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-                        <path d="M -40 160 C 40 160, 120 165, 200 162" fill="none" stroke="#bfe0c9" strokeWidth="9" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                        <path d={STRANDS[0]} fill="none" stroke="#cfe6d5" strokeWidth="7" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                        <path d={STRANDS[2]} fill="none" stroke="#cfe6d5" strokeWidth="7" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                        <path d={STRANDS[1]} fill="none" stroke="#bfe0c9" strokeWidth="9" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
                         {/* main tube */}
-                        <path d={RIBBON_PATH} fill="none" stroke="rgba(44,111,75,0.22)" strokeWidth="30" strokeLinecap="round" filter="url(#lps2Soft)" transform="translate(0 12)" vectorEffect="non-scaling-stroke" />
-                        <path ref={ribRef} d={RIBBON_PATH} fill="none" stroke="url(#lps2Tube)" strokeWidth="28" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-                        <path d={RIBBON_PATH} fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth="7" strokeLinecap="round" transform="translate(0 -6)" vectorEffect="non-scaling-stroke" />
+                        <path d={RIBBON_FULL} fill="none" stroke="rgba(44,111,75,0.22)" strokeWidth="30" strokeLinecap="round" filter="url(#lps2Soft)" transform="translate(0 12)" vectorEffect="non-scaling-stroke" />
+                        <path d={RIBBON_FULL} fill="none" stroke="url(#lps2Tube)" strokeWidth="28" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
+                        {/* the routes the pulses travel (not drawn) */}
+                        {PULSE_ROUTES.map((d, i) => (
+                            <path
+                                key={i}
+                                ref={(el) => {
+                                    routeRefs.current[i] = el;
+                                }}
+                                d={d}
+                                fill="none"
+                                stroke="none"
+                            />
+                        ))}
+                        <path d={RIBBON_FULL} fill="none" stroke="rgba(255,255,255,0.45)" strokeWidth="7" strokeLinecap="round" transform="translate(0 -6)" vectorEffect="non-scaling-stroke" />
                     </svg>
                     <svg viewBox="0 0 1200 250" preserveAspectRatio="none" style={{ position: "absolute", inset: 0, width: "100%", height: 250, overflow: "visible", willChange: "transform" }}>
                         {/* data pulses travelling along the tube */}
-                        {PULSE_OFFSETS.map((off, i) => (
+                        {Array.from({ length: PULSE_COUNT }, (_, i) => (
                             <circle
-                                key={off}
+                                key={i}
                                 ref={(el) => {
                                     pulseRefs.current[i] = el;
                                 }}
                                 className="cl-pulse"
                                 r="5"
-                                cx="200"
+                                cx="-100"
                                 cy="162"
                                 fill="#ffffff"
                             />
                         ))}
                     </svg>
                 </motion.div>
+                {/* the glowing head of the line while it draws */}
+                {!reduce && (
+                    <motion.div
+                        className="cl-ribbon s2-head"
+                        aria-hidden="true"
+                        style={{ position: "absolute", top: 40, left: headLeft, opacity: headOpacity, width: 180, height: 200, marginLeft: -90, pointerEvents: "none" }}
+                    />
+                )}
 
-                <Stagger className="cl-steps" style={{ position: "relative" }} stagger={0.1}>
+                <div className="cl-steps" style={{ position: "relative" }}>
                     {/* 1 Inventory */}
-                    <Step n={1} padTop={64} title={steps[0].title} text={steps[0].text}>
+                    <Step n={1} padTop={64} on={shownSteps >= 1} current={shownSteps === 1} title={steps[0].title} text={steps[0].text}>
                         <div style={card}>
                             <div style={cardHead}>
                                 <span style={cardTitle}>{t("cards.inventory")}</span>
@@ -225,7 +375,7 @@ export function Section2() {
                     </Step>
 
                     {/* 2 KYC */}
-                    <Step n={2} padTop={6} title={steps[1].title} text={steps[1].text}>
+                    <Step n={2} padTop={6} on={shownSteps >= 2} current={shownSteps === 2} title={steps[1].title} text={steps[1].text}>
                         <div style={card}>
                             <div style={cardHead}>
                                 <span style={cardTitle}>{t("cards.kycReview")}</span>
@@ -254,9 +404,8 @@ export function Section2() {
                                     <motion.span
                                         style={{ width: "80%", borderRadius: 999, background: "#317a51", transformOrigin: "0 50%" }}
                                         initial={reduce ? false : { scaleX: 0 }}
-                                        whileInView={{ scaleX: 1 }}
-                                        viewport={REVEAL_VIEWPORT}
-                                        transition={{ duration: 1, ease: EASE, delay: 0.5 }}
+                                        animate={{ scaleX: shownSteps >= 2 ? 1 : 0 }}
+                                        transition={{ duration: 1, ease: EASE, delay: 0.35 }}
                                     />
                                 </span>
                             </div>
@@ -264,7 +413,7 @@ export function Section2() {
                     </Step>
 
                     {/* 3 Memos */}
-                    <Step n={3} padTop={52} title={steps[2].title} text={steps[2].text}>
+                    <Step n={3} padTop={52} on={shownSteps >= 3} current={shownSteps === 3} title={steps[2].title} text={steps[2].text}>
                         <div style={card}>
                             <div style={cardHead}>
                                 <span style={cardTitle}>{t("cards.memos")}</span>
@@ -288,7 +437,7 @@ export function Section2() {
                     </Step>
 
                     {/* 4 Orders */}
-                    <Step n={4} padTop={0} title={steps[3].title} text={steps[3].text}>
+                    <Step n={4} padTop={0} on={shownSteps >= 4} current={shownSteps === 4} title={steps[3].title} text={steps[3].text}>
                         <div style={card}>
                             <div style={cardHead}>
                                 <span style={cardTitle}>{t("cards.orders")}</span>
@@ -310,7 +459,7 @@ export function Section2() {
                     </Step>
 
                     {/* 5 Financial overview */}
-                    <Step n={5} padTop={40} active title={steps[4].title} text={steps[4].text}>
+                    <Step n={5} padTop={40} on={shownSteps >= 5} current={shownSteps === 5} title={steps[4].title} text={steps[4].text}>
                         <div style={{ ...card, boxShadow: "0 14px 30px rgba(28,72,48,0.14), 0 0 0 4px rgba(49,122,81,0.12)", gap: 10 }}>
                             <div style={cardHead}>
                                 <span style={cardTitle}>{t("cards.receivables")}</span>
@@ -324,9 +473,8 @@ export function Section2() {
                             <motion.span
                                 style={{ display: "flex", height: 8, borderRadius: 999, overflow: "hidden", gap: 2, transformOrigin: "0 50%" }}
                                 initial={reduce ? false : { clipPath: "inset(0 100% 0 0)" }}
-                                whileInView={{ clipPath: "inset(0 0% 0 0)" }}
-                                viewport={REVEAL_VIEWPORT}
-                                transition={{ duration: 1.1, ease: EASE, delay: 0.6 }}
+                                animate={{ clipPath: shownSteps >= 5 ? "inset(0 0% 0 0)" : "inset(0 100% 0 0)" }}
+                                transition={{ duration: 1.1, ease: EASE, delay: 0.35 }}
                             >
                                 <span style={{ width: "58%", background: "#317a51" }} />
                                 <span style={{ width: "30%", background: "#e0a53a" }} />
@@ -348,27 +496,31 @@ export function Section2() {
                             </span>
                         </div>
                     </Step>
-                </Stagger>
+                </div>
             </div>
 
             {/* benefit cards */}
-            <Stagger className="cl-cards" style={{ maxWidth: 1200, margin: "104px auto 0" }} stagger={0.1}>
+            <motion.div
+                className="cl-cards"
+                style={{ maxWidth: 1200, margin: "80px auto 0" }}
+                variants={benefitGroup}
+                initial={reduce ? false : "hidden"}
+                whileInView="show"
+                viewport={{ once: true, amount: 0.25 }}
+            >
                 {benefits.map((b, i) => (
-                    <StaggerItem key={i} style={benefitCard}>
-                        <span style={{ width: 44, height: 44, borderRadius: 12, background: "#eef6f0", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <motion.div key={i} className="s2-spot" style={benefitCard} variants={benefitIn} whileHover={reduce ? undefined : { y: -6 }} onPointerMove={spotlightMove}>
+                        <span className="s2-icon" style={{ width: 44, height: 44, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                 {BENEFIT_ICONS[i]}
                             </svg>
                         </span>
                         <h3 style={{ margin: "8px 0 0", fontSize: 26, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{b.title}</h3>
                         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{b.text}</p>
-                        <span
-                            aria-hidden="true"
-                            style={{ position: "absolute", left: 32, right: 32, bottom: 18, height: 2, background: "repeating-linear-gradient(90deg, rgba(36,92,62,0.22) 0 6px, rgba(36,92,62,0) 6px 12px)" }}
-                        />
-                    </StaggerItem>
+                        <span aria-hidden="true" className="s2-dash" style={{ position: "absolute", left: 32, right: 32, bottom: 18, height: 2 }} />
+                    </motion.div>
                 ))}
-            </Stagger>
+            </motion.div>
         </section>
     );
 }

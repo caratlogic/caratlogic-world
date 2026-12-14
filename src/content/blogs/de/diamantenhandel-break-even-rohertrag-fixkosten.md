@@ -85,7 +85,7 @@ Speichern Sie Quelle, Datum und Annahmen für jede Fassung. Stimmen Sie mit der 
 
 Vergleichen Sie nach Monatsende nicht nur Zielumsatz und tatsächlichen Umsatz. Zerlegen Sie die Abweichung nach Verkaufsmix, Rohmarge, zusätzlichen variablen Ausgaben und fixen Kosten. Ermitteln Sie, welche Annahme unzutreffend war, statt die gesamte Abweichung einem einzigen niedrigen Umsatz zuzuschreiben. Wenn ein Fehler aus einer fehlenden Kostenzuordnung stammt, klären Sie zuerst Daten und Zuständigkeit. Wenn der Betrieb bewusst mehr niedrigmargige Ware verkauft hat, sollte das im neuen Modell sichtbar werden.
 
-Die [Carat-Logic-Funktionen für Finanzabläufe](/de/features/invoicing-transactions) beschreiben unter anderem Ausgabenverfolgung, Kostenverteilung und die Kostenbasis von Artikeln. Solche Aufzeichnungen können die Eingaben einer eigenen Planung unterstützen. Fragen Sie in einer [Carat-Logic-Demo](/de/contact-us?tab=demo), welche Felder und Ansichten zu Ihrer Kalkulation passen. Leiten Sie daraus keinen automatisch berechneten Break-even oder eine geprüfte Buchhaltung ab. Das betriebliche Modell, seine Abgrenzung und die Freigabe bleiben beim Unternehmen.
+Die [CaratLogic-Funktionen für Finanzabläufe](/de/features/invoicing-transactions) beschreiben unter anderem Ausgabenverfolgung, Kostenverteilung und die Kostenbasis von Artikeln. Solche Aufzeichnungen können die Eingaben einer eigenen Planung unterstützen. Fragen Sie in einer [CaratLogic-Demo](/de/contact-us?tab=demo), welche Felder und Ansichten zu Ihrer Kalkulation passen. Leiten Sie daraus keinen automatisch berechneten Break-even oder eine geprüfte Buchhaltung ab. Das betriebliche Modell, seine Abgrenzung und die Freigabe bleiben beim Unternehmen.
 
 ## Häufige Fragen
 
@@ -125,6 +125,6 @@ Setzen Sie Bestandskäufe nicht allein wegen der Zahlung als Wareneinsatz der Pe
 
 Nein. Forderungen, Auszahlungen und Bestandskäufe können zu anderen Zeiten anfallen. Prüfen Sie die Liquidität in einer eigenen Planung.
 
-### Berechnet Carat Logic die Gewinnschwelle automatisch?
+### Berechnet CaratLogic die Gewinnschwelle automatisch?
 
 Dieser Leitfaden behauptet das nicht. Veröffentlichte Finanzfunktionen können Eingabedaten unterstützen. Prüfen Sie den Umfang für Ihre Konfiguration und verantworten Sie die Modellrechnung getrennt.

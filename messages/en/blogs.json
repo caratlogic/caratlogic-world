@@ -1,7 +1,7 @@
 {
     "meta": {
-        "title": "Blogs | Carat Logic",
-        "description": "Articles on diamond and gemstone inventory, memo management, KYC, invoicing and running a trading team with Carat Logic."
+        "title": "Blogs | CaratLogic",
+        "description": "Articles on diamond and gemstone inventory, memo management, KYC, invoicing and running a trading team with CaratLogic."
     },
     "title": "Blogs",
     "search": "Search blogs",
@@ -12,9 +12,9 @@
     "article": {
         "breadcrumb": "Breadcrumb",
         "onThisPage": "On this page",
-        "demoTitle": "See how Carat Logic KYC organises customer and supplier onboarding",
+        "demoTitle": "See how CaratLogic KYC organises customer and supplier onboarding",
         "more": "More articles",
         "allBlogs": "All blogs",
-        "demoTitleInventory": "See how Carat Logic Inventory keeps your stones, memos and invoices in one place"
+        "demoTitleInventory": "See how CaratLogic Inventory keeps your stones, memos and invoices in one place"
     }
 }

@@ -61,11 +61,11 @@ Testez enfin un échantillon avec des données fictives. Faites examiner une éc
 
 Vérifiez aussi que les changements de politique n’effacent pas la justification d’une décision antérieure. Datez la nouvelle règle, indiquez les catégories concernées et confirmez le traitement des dossiers déjà clos. Une mise à jour mal délimitée risque de prolonger ou d’écourter un délai sans raison documentée.
 
-## Vérifier la configuration dans Carat Logic
+## Vérifier la configuration dans CaratLogic
 
-La page [Collecte de justificatifs de Carat Logic](/fr/features/kyc-documents) décrit la demande et la collecte de documents liés à un dossier KYC. Cela aide à organiser la réception, mais ne prouve pas que votre matrice de droits, vos exceptions ou votre calendrier de suppression sont exécutés automatiquement. Vérifiez les droits, les exports, la visibilité des versions, les traces et les mécanismes de suppression de l’environnement réellement utilisé, en tenant aussi compte des autres systèmes.
+La page [Collecte de justificatifs de CaratLogic](/fr/features/kyc-documents) décrit la demande et la collecte de documents liés à un dossier KYC. Cela aide à organiser la réception, mais ne prouve pas que votre matrice de droits, vos exceptions ou votre calendrier de suppression sont exécutés automatiquement. Vérifiez les droits, les exports, la visibilité des versions, les traces et les mécanismes de suppression de l’environnement réellement utilisé, en tenant aussi compte des autres systèmes.
 
-Lors d’une [démonstration de Carat Logic](/fr/contact-us?tab=demo), reprenez KYC-072 et demandez ce que voient trois comptes de test : le commercial, le responsable de revue et la personne désignée pour la conservation. Demandez où sont enregistrés les événements qui déclenchent la revue ou le calcul de la durée, et quelles opérations nécessitent une procédure externe. N’utilisez ni document réel ni numéro personnel pour cet essai. Le résultat attendu est un partage clair des responsabilités, pas une affirmation générale de conformité.
+Lors d’une [démonstration de CaratLogic](/fr/contact-us?tab=demo), reprenez KYC-072 et demandez ce que voient trois comptes de test : le commercial, le responsable de revue et la personne désignée pour la conservation. Demandez où sont enregistrés les événements qui déclenchent la revue ou le calcul de la durée, et quelles opérations nécessitent une procédure externe. N’utilisez ni document réel ni numéro personnel pour cet essai. Le résultat attendu est un partage clair des responsabilités, pas une affirmation générale de conformité.
 
 ## Questions fréquentes
 
@@ -105,6 +105,6 @@ Consignez le motif validé, les documents concernés, le responsable et la condi
 
 Ne le supposez pas. Vérifiez les limites et règles de rétention dans votre configuration, les accès aux sauvegardes et le traitement des données lors d’une restauration.
 
-### Carat Logic applique-t-il automatiquement cette politique ?
+### CaratLogic applique-t-il automatiquement cette politique ?
 
 Sa documentation décrit la collecte de justificatifs. Il faut vérifier en démonstration les fonctions nécessaires, leur configuration et les procédures complémentaires avant d’affirmer que l’ensemble de la politique est appliqué.

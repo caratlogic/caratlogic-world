@@ -65,13 +65,13 @@ Le lendemain, joignez la nouvelle pièce au même dossier. S’il apparaît que 
 
 Pour un salon à l’étranger, ajoutez une colonne ou un registre douanier séparé si des marchandises relèvent de l’admission temporaire. Reliez chaque référence à la ligne correspondante de la liste du carnet ATA et conservez la preuve de réexportation ou d’une autre issue approuvée par les autorités. La [Chambre de commerce internationale](https://iccwbo.org/business-solutions/ata-carnet/) indique qu’une vente ou une cession de marchandises sous carnet requiert l’autorisation de la douane pour mettre fin à l’admission temporaire. La facture et la mise à jour du stock ne suffisent pas. Confirmez les conditions de votre trajet auprès de l’organisme émetteur ou de votre représentant en douane avant toute disposition. Ce contrôle ne relève pas du logiciel de stock.
 
-## Tester le parcours dans Carat Logic
+## Tester le parcours dans CaratLogic
 
 La documentation de l’[inventaire des pierres précieuses](/fr/features/gem-inventory) décrit l’affectation de pierres à un salon, l’enregistrement des ventes réalisées sur place et le transfert des invendus. Celle des [opérations financières](/fr/features/invoicing-transactions) présente les confiés sortants et entrants, les retours partiels, la facturation des lignes approuvées et l’affectation des règlements. Utilisez ces mécanismes pour relier les pièces nécessaires au lieu de ressaisir un même événement dans trois fichiers qui dérivent séparément.
 
 Lors de l’essai, préparez des références fictives. Faites ressortir ensemble une vente remise mais non soldée, un confié qui se termine partiellement et un retour en cours de transport. Demandez qui peut afficher les marchandises réservées ou bloquées avant toute réaffectation. Contrôlez la distinction entre la pièce de vente et l’affectation du montant ; vérifiez également de quelle façon votre équipe peut conserver et retrouver une preuve de réception ou une fiche d’écart. Pour que la comparaison soit utile, gardez l’exemple non résolu dans le dossier jusqu’à la dernière étape de l’essai.
 
-Pour rejouer ce retour avec votre équipe stock et finance, [demandez une démonstration de Carat Logic](/fr/contact-us?tab=demo). Apportez un manifeste sans données sensibles et deux écarts types à tester : une remise confirmée qui n’a pas été payée intégralement et une prise en charge transporteur sans réception au coffre. Le test est concluant si chaque équipe sait quelle pièce manque et où elle devra l’inscrire.
+Pour rejouer ce retour avec votre équipe stock et finance, [demandez une démonstration de CaratLogic](/fr/contact-us?tab=demo). Apportez un manifeste sans données sensibles et deux écarts types à tester : une remise confirmée qui n’a pas été payée intégralement et une prise en charge transporteur sans réception au coffre. Le test est concluant si chaque équipe sait quelle pièce manque et où elle devra l’inscrire.
 
 ## Questions fréquentes
 

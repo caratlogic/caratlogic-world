@@ -6,7 +6,7 @@ Im fiktiven Beispiel PLAN-090 braucht ein Händler fünf aktive Nutzer, natürli
 
 ## Was die drei bezahlten Basispakete unterscheiden
 
-Die [öffentliche Carat-Logic-Preisseite](/de/pricing) stellt drei monatlich bepreiste Pakete dar. Die folgenden Werte geben den veröffentlichten Stand vom 1. Dezember 2026 wieder. Sie ersetzen kein individuell bestätigtes Angebot. Abschnitt 5 der [Nutzungsbedingungen](/de/terms) beschreibt die Paketlogik sowie Preise in Euro vor Umsatzsteuer und weiteren anwendbaren Steuern. Prüfen Sie beide Quellen vor dem Abschluss und lassen Sie offene Punkte schriftlich klären.
+Die [öffentliche CaratLogic-Preisseite](/de/pricing) stellt drei monatlich bepreiste Pakete dar. Die folgenden Werte geben den veröffentlichten Stand vom 1. Dezember 2026 wieder. Sie ersetzen kein individuell bestätigtes Angebot. Abschnitt 5 der [Nutzungsbedingungen](/de/terms) beschreibt die Paketlogik sowie Preise in Euro vor Umsatzsteuer und weiteren anwendbaren Steuern. Prüfen Sie beide Quellen vor dem Abschluss und lassen Sie offene Punkte schriftlich klären.
 
 | **Paket** | **Monatlicher Basispreis vor Steuern** | **Aktive Nutzer bis** | **Medien je Stein** |
 |---|---|---|---|
@@ -66,7 +66,7 @@ Premium enthält bis zu fünf aktive Nutzer und bis zu fünf Bilder je Stein. Mi
 
 ## Vor der Entscheidung einen typischen Grenzfall zeigen lassen
 
-Vereinbaren Sie eine [Carat-Logic-Demo](/de/contact-us?tab=demo) mit einer kurzen Liste Ihrer Muss-Kriterien. Geben Sie an, welche Bestandsarten Sie führen, wie viele Personen Zugriff brauchen, welche Medien gespeichert werden und ob Sie KYC oder zusätzliche Schnittstellen benötigen. Bringen Sie erfundene oder sorgfältig anonymisierte Daten mit. Lassen Sie sich einen typischen Auftrag sowohl aus Sicht einer Verkaufsrolle als auch aus Sicht der zuständigen internen Rolle zeigen. Mehr Benutzer sind nur dann wertvoll, wenn die Benutzer den vorgesehenen Vorgang mit den richtigen Rechten bearbeiten können.
+Vereinbaren Sie eine [CaratLogic-Demo](/de/contact-us?tab=demo) mit einer kurzen Liste Ihrer Muss-Kriterien. Geben Sie an, welche Bestandsarten Sie führen, wie viele Personen Zugriff brauchen, welche Medien gespeichert werden und ob Sie KYC oder zusätzliche Schnittstellen benötigen. Bringen Sie erfundene oder sorgfältig anonymisierte Daten mit. Lassen Sie sich einen typischen Auftrag sowohl aus Sicht einer Verkaufsrolle als auch aus Sicht der zuständigen internen Rolle zeigen. Mehr Benutzer sind nur dann wertvoll, wenn die Benutzer den vorgesehenen Vorgang mit den richtigen Rechten bearbeiten können.
 
 Prüfen Sie etwa einen Stein mit vier Bildern, einen internen Zugriff auf geschützte Angaben und ein Käuferangebot ohne diese Angaben. Wenn ein weiterer Schlüssel für eine Verbindung vorgesehen ist, klären Sie, wer ihn verwaltet und welcher Dienst ihn benötigt. Wenn KYC Teil Ihrer Konfiguration ist, testen Sie die Übergabe der für den Geschäftsschritt benötigten Informationen; eine separat ausgewiesene Anwendung beantwortet nicht automatisch alle Fragen zur Datenverarbeitung und zur internen Prüfverantwortung. Schreiben Sie für jede Prüfung auf, was tatsächlich gezeigt wurde und was noch offen ist.
 
@@ -86,7 +86,7 @@ Notieren Sie auch, wer die laufende Konfiguration überprüft. Wenn ein Mitarbei
 
 ## Häufige Fragen
 
-### Was kostet Carat Logic pro Monat?
+### Was kostet CaratLogic pro Monat?
 
 Die am 1. Dezember 2026 geprüfte Seite nennt 150 EUR Standard, 200 EUR Premium und 250 EUR Enterprise je Monat vor anwendbaren Steuern. Zusätze werden separat berechnet.
 

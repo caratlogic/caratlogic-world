@@ -53,13 +53,13 @@ Een zakelijke referentie kan voldoende zijn. Denk aan ‘KYC-076, resultaat beke
 
 Wanneer een bestaande klant zijn naam, eigendom of contactgegevens wijzigt, sluit je de oude notitie niet stilzwijgend af met een nieuwe naam. Leg vast welk feitenpatroon veranderd is en waarom je het dossier opnieuw bekijkt. Een herinnering kan dat werk aanjagen. De organisatie bepaalt echter aan de hand van de geldende procedure wat er moet worden herzien en wie het resultaat mag aftekenen. Gebruik de actuele sectorinformatie en geef geen universele herbeoordelingstermijn aan alle klanten op basis van een algemene platformbeschrijving.
 
-## Hoe past een afzonderlijke Carat Logic-workflow hierbij?
+## Hoe past een afzonderlijke CaratLogic-workflow hierbij?
 
-Heb je naast het sectorplatform een eigen proces voor het opvragen van gegevens, beoordelen van dossiers en volgen van open taken, dan kun je eerst die stappen ontwerpen zonder technische koppeling te veronderstellen. De [KYC-review van Carat Logic](/nl/features/kyc-review) beschrijft onder meer dossierbeoordeling, notities, statusopvolging en gerichte vragen om ontbrekende informatie. Gebruik dat als het onderwerp van een demonstratie: kan een collega zien wat onderzocht is, wie vervolgt en wanneer een menselijke beoordeling klaar is? Verifieer hoe je organisatie de gewenste verwijzing naar een externe beoordeling zou vastleggen voordat je het proces definitief maakt.
+Heb je naast het sectorplatform een eigen proces voor het opvragen van gegevens, beoordelen van dossiers en volgen van open taken, dan kun je eerst die stappen ontwerpen zonder technische koppeling te veronderstellen. De [KYC-review van CaratLogic](/nl/features/kyc-review) beschrijft onder meer dossierbeoordeling, notities, statusopvolging en gerichte vragen om ontbrekende informatie. Gebruik dat als het onderwerp van een demonstratie: kan een collega zien wat onderzocht is, wie vervolgt en wanneer een menselijke beoordeling klaar is? Verifieer hoe je organisatie de gewenste verwijzing naar een externe beoordeling zou vastleggen voordat je het proces definitief maakt.
 
-Sectie 10 van de [voorwaarden van Carat Logic](/nl/terms) zegt expliciet dat de dienst geen identiteiten verifieert en niet tegen sanctielijsten screent. Carat Logic biedt ook geen juridisch of complianceadvies en maakt een onderneming niet automatisch compliant. Schrijf daarom geen intern proces waarin verscheidene producten samen stilzwijgend als één controle worden gezien. Zet bij elke stap wie handelt, wat de bron is en welk resultaat de stap oplevert. Dat voorkomt bijvoorbeeld dat een statuswijziging bij een verzoek om documenten wordt aangezien voor de uitkomst van een screening.
+Sectie 10 van de [voorwaarden van CaratLogic](/nl/terms) zegt expliciet dat de dienst geen identiteiten verifieert en niet tegen sanctielijsten screent. CaratLogic biedt ook geen juridisch of complianceadvies en maakt een onderneming niet automatisch compliant. Schrijf daarom geen intern proces waarin verscheidene producten samen stilzwijgend als één controle worden gezien. Zet bij elke stap wie handelt, wat de bron is en welk resultaat de stap oplevert. Dat voorkomt bijvoorbeeld dat een statuswijziging bij een verzoek om documenten wordt aangezien voor de uitkomst van een screening.
 
-Neem naar een [Carat Logic-demo](/nl/contact-us?tab=demo) een fictieve versie van KYC-076 mee, zonder echte persoonsgegevens. Laat eerst zien hoe het interne team een open vraag noteert en daarna hoe het besluit van de aangewezen medewerker kan worden vastgelegd binnen de beschikbare werkwijze. Vraag welke stap handmatig blijft en hoe je die controleert. Als een technische koppeling belangrijk is, laat de leveranciers afzonderlijk bevestigen welke koppelingen daadwerkelijk bestaan en onder welke voorwaarden. De hier beschreven werkwijze vraagt niet om automatische synchronisatie of export uit AWDC KYCP.
+Neem naar een [CaratLogic-demo](/nl/contact-us?tab=demo) een fictieve versie van KYC-076 mee, zonder echte persoonsgegevens. Laat eerst zien hoe het interne team een open vraag noteert en daarna hoe het besluit van de aangewezen medewerker kan worden vastgelegd binnen de beschikbare werkwijze. Vraag welke stap handmatig blijft en hoe je die controleert. Als een technische koppeling belangrijk is, laat de leveranciers afzonderlijk bevestigen welke koppelingen daadwerkelijk bestaan en onder welke voorwaarden. De hier beschreven werkwijze vraagt niet om automatische synchronisatie of export uit AWDC KYCP.
 
 ## Veelgestelde vragen
 
@@ -95,10 +95,10 @@ Wijs een verantwoordelijke aan, noteer waarom herbeoordeling nodig is en beschri
 
 Niet automatisch. Onderzoek welke informatie intern noodzakelijk is, wat je mag delen en wie erbij moet kunnen. Soms volstaat een vindplaats of een toegestane dossierverwijzing met datum en status. Volg de eigen goedgekeurde procedure voor toegang en bewaring.
 
-### Is AWDC KYCP gekoppeld aan Carat Logic?
+### Is AWDC KYCP gekoppeld aan CaratLogic?
 
 Dit artikel gaat uit van twee afzonderlijke omgevingen en bevestigt geen koppeling. Verifieer technische mogelijkheden bij de leveranciers zelf. De inhoudelijke overdracht tussen collega’s moet ook zonder synchronisatie duidelijk zijn: wie heeft gecontroleerd, waar staat het resultaat en wie mag beslissen?
 
-### Doet Carat Logic zelf identiteitsverificatie of sanctiescreening?
+### Doet CaratLogic zelf identiteitsverificatie of sanctiescreening?
 
 Nee. Sectie 10 van de gepubliceerde voorwaarden sluit identiteitsverificatie en screening tegen sanctielijsten uit. De productinformatie over KYC-review gaat over beoordeling, dossierstatus en opvolging. Dat zijn ondersteunende onderdelen, geen vervanging voor een externe screening of het eigen acceptatiebesluit.

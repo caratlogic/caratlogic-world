@@ -1,9 +1,9 @@
 {
-    "launcher": "Pregunte a Carat Logic",
-    "open": "Abrir el asistente de Carat Logic",
-    "close": "Cerrar el asistente",
-    "title": "Asistente de Carat Logic",
-    "subtitle": "Asistente de IA",
+    "launcher": "Pregunte a Emmy",
+    "open": "Abrir Emmy, la asistente de CaratLogic",
+    "close": "Cerrar Emmy",
+    "title": "Emmy",
+    "subtitle": "Asistente de IA de CaratLogic",
     "greeting": "¿Preguntas sobre Inventory, KYC o precios?",
     "greetingClose": "Cerrar",
     "back": "Volver",
@@ -16,7 +16,7 @@
         "explore": "Explorar"
     },
     "home": {
-        "hello": "Hola. ¿Cómo podemos ayudarle?",
+        "hello": "Hola, soy Emmy. ¿En qué puedo ayudarle?",
         "placeholder": "Pregunte por Inventory, KYC o precios",
         "quick": {
             "findPackage": "Encontrar mi paquete",
@@ -45,7 +45,7 @@
         "title": "Explorar",
         "search": "Buscar preguntas",
         "noResults": "No hay preguntas que coincidan",
-        "askInstead": "Preguntar al asistente",
+        "askInstead": "Preguntar a Emmy",
         "topics": {
             "inventory": {
                 "label": "Inventario",
@@ -65,14 +65,14 @@
             },
             "start": {
                 "label": "Primeros pasos",
-                "questions": ["¿Qué hace Carat Logic?", "¿Es adecuado para una empresa pequeña?", "¿Qué ocurre en una demo?", "¿Puedo mejorar mi paquete más adelante?"]
+                "questions": ["¿Qué hace CaratLogic?", "¿Es adecuado para una empresa pequeña?", "¿Qué ocurre en una demo?", "¿Puedo mejorar mi paquete más adelante?"]
             }
         }
     },
     "placeholder": "Haga otra pregunta…",
     "inputLabel": "Su pregunta",
     "send": "Enviar",
-    "typing": "El asistente está escribiendo…",
+    "typing": "Emmy está escribiendo…",
     "disclaimer": "Las respuestas de la IA pueden contener errores.",
     "readMore": "Más información",
     "readArticle": "Leer el artículo",
@@ -106,8 +106,8 @@
         "all": "Ver todas las integraciones"
     },
     "notice": {
-        "unavailableTitle": "Asistente no disponible",
-        "unavailableText": "El asistente está temporalmente fuera de línea. Puede contactar directamente con nuestro equipo.",
+        "unavailableTitle": "Emmy no disponible",
+        "unavailableText": "Emmy está temporalmente fuera de línea. Puede contactar directamente con nuestro equipo.",
         "limitTitle": "Límite diario alcanzado",
         "limitText": "Ha alcanzado el límite de preguntas de hoy. Reserve una demo o escriba a nuestro equipo para continuar.",
         "tooFastTitle": "Un momento, por favor",

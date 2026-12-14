@@ -83,11 +83,11 @@ Voici une feuille de contrôle à reproduire dans votre outil de suivi. Commence
 
 Commencez votre revue par les erreurs susceptibles de se propager : une valeur source sans correspondance, un rapport absent ou un export qui ne représente pas le statut de disponibilité. Comptez ces exceptions et désignez un responsable pour chacune avant d’élargir l’import. Une semaine plus tard, reprenez l’un de ces dossiers et demandez à un collègue de retrouver la pièce source et la décision sans ouvrir toutes les pièces jointes du mois.
 
-## Ce qu’une démonstration Carat Logic doit établir
+## Ce qu’une démonstration CaratLogic doit établir
 
-La page [Diamond Inventory de Carat Logic](/fr/features/diamond-inventory) présente les fiches pour diamants naturels et synthétiques, le suivi des caractéristiques, rapports, emplacements et statuts de stock. La page [d’intégration Rapaport Trade](/fr/integrations/rapaport-trade-rapnet) décrit une connexion centrée sur l’inventaire de diamants naturels. Ces descriptions donnent des points de départ pour une démonstration ; elles ne prouvent pas que votre configuration inclut un blocage automatique par champ, un aperçu particulier ou une publication autorisée.
+La page [Diamond Inventory de CaratLogic](/fr/features/diamond-inventory) présente les fiches pour diamants naturels et synthétiques, le suivi des caractéristiques, rapports, emplacements et statuts de stock. La page [d’intégration Rapaport Trade](/fr/integrations/rapaport-trade-rapnet) décrit une connexion centrée sur l’inventaire de diamants naturels. Ces descriptions donnent des points de départ pour une démonstration ; elles ne prouvent pas que votre configuration inclut un blocage automatique par champ, un aperçu particulier ou une publication autorisée.
 
-Pour une démonstration utile, venez avec trois lignes fictives inspirées du tableau, une demande de devis indiquant l’origine naturelle et un exemple de libellé français. Vérifiez la recherche, l’identification physique et ce que montre l’aperçu de préparation de données. Demandez où une valeur non résolue est retenue, qui peut la réviser et comment l’équipe constate qu’aucune donnée n’a été transmise. [Demandez une démonstration de Carat Logic](/fr/contact-us?tab=demo) pour comparer ce scénario à votre configuration.
+Pour une démonstration utile, venez avec trois lignes fictives inspirées du tableau, une demande de devis indiquant l’origine naturelle et un exemple de libellé français. Vérifiez la recherche, l’identification physique et ce que montre l’aperçu de préparation de données. Demandez où une valeur non résolue est retenue, qui peut la réviser et comment l’équipe constate qu’aucune donnée n’a été transmise. [Demandez une démonstration de CaratLogic](/fr/contact-us?tab=demo) pour comparer ce scénario à votre configuration.
 
 ## Questions fréquentes
 

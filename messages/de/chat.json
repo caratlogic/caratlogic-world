@@ -1,9 +1,9 @@
 {
-    "launcher": "Fragen Sie Carat Logic",
-    "open": "Carat Logic-Assistenten öffnen",
-    "close": "Assistenten schließen",
-    "title": "Carat Logic-Assistent",
-    "subtitle": "KI-Assistent",
+    "launcher": "Fragen Sie Emmy",
+    "open": "Emmy, die CaratLogic-Assistentin, öffnen",
+    "close": "Emmy schließen",
+    "title": "Emmy",
+    "subtitle": "KI-Assistentin von CaratLogic",
     "greeting": "Fragen zu Inventory, KYC oder Preisen?",
     "greetingClose": "Schließen",
     "back": "Zurück",
@@ -16,7 +16,7 @@
         "explore": "Entdecken"
     },
     "home": {
-        "hello": "Hallo. Wie können wir helfen?",
+        "hello": "Hallo, ich bin Emmy. Wie kann ich Ihnen helfen?",
         "placeholder": "Inventory, KYC oder Preise",
         "quick": {
             "findPackage": "Paket finden",
@@ -45,7 +45,7 @@
         "title": "Entdecken",
         "search": "Fragen durchsuchen",
         "noResults": "Keine passenden Fragen",
-        "askInstead": "Den Assistenten fragen",
+        "askInstead": "Emmy fragen",
         "topics": {
             "inventory": {
                 "label": "Inventory",
@@ -65,14 +65,14 @@
             },
             "start": {
                 "label": "Erste Schritte",
-                "questions": ["Was macht Carat Logic?", "Eignet es sich für ein kleines Unternehmen?", "Wie läuft eine Demo ab?", "Kann ich mein Paket später upgraden?"]
+                "questions": ["Was macht CaratLogic?", "Eignet es sich für ein kleines Unternehmen?", "Wie läuft eine Demo ab?", "Kann ich mein Paket später upgraden?"]
             }
         }
     },
     "placeholder": "Stellen Sie eine weitere Frage…",
     "inputLabel": "Ihre Frage",
     "send": "Senden",
-    "typing": "Der Assistent schreibt…",
+    "typing": "Emmy schreibt…",
     "disclaimer": "KI-Antworten können Fehler enthalten.",
     "readMore": "Mehr erfahren",
     "readArticle": "Artikel lesen",
@@ -106,8 +106,8 @@
         "all": "Alle Integrationen ansehen"
     },
     "notice": {
-        "unavailableTitle": "Assistent nicht verfügbar",
-        "unavailableText": "Der Assistent ist vorübergehend offline. Sie erreichen unser Team weiterhin direkt.",
+        "unavailableTitle": "Emmy nicht verfügbar",
+        "unavailableText": "Emmy ist vorübergehend offline. Sie erreichen unser Team weiterhin direkt.",
         "limitTitle": "Tageslimit erreicht",
         "limitText": "Sie haben das heutige Fragenlimit erreicht. Buchen Sie eine Demo oder schreiben Sie unserem Team, um fortzufahren.",
         "tooFastTitle": "Bitte einen Moment Geduld",

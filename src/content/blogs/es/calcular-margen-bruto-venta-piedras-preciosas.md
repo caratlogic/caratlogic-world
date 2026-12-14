@@ -89,11 +89,11 @@ Una devolución posterior a la venta tampoco se resuelve con borrar el precio y 
 
 En un cierre mensual, revisa primero las líneas con coste pendiente, descuentos sin reparto o devoluciones aún sin cotejar. Son errores que pueden cambiar la decisión sobre qué gema volver a comprar o qué presupuesto aprobar. Conserva las correcciones con fecha, base y responsable. Si presentas datos consolidados provisionales, identifica qué líneas están excluidas o sin verificar para que el lector no tome esa cifra por un total definitivo.
 
-## Cómo probar el flujo con Carat Logic
+## Cómo probar el flujo con CaratLogic
 
-Las [operaciones financieras de Carat Logic](/es/features/invoicing-transactions) vinculan compras a inventario, permiten asignar gastos directos a piedras o lotes y utilizan la base de coste del artículo para revisar el beneficio bruto al venderlo. Eso ayuda a conectar la venta que ve el comercial con el coste que revisa contabilidad. La clasificación de cada gasto, el criterio de reparto y el momento de reconocimiento siguen requiriendo la política de tu empresa.
+Las [operaciones financieras de CaratLogic](/es/features/invoicing-transactions) vinculan compras a inventario, permiten asignar gastos directos a piedras o lotes y utilizan la base de coste del artículo para revisar el beneficio bruto al venderlo. Eso ayuda a conectar la venta que ve el comercial con el coste que revisa contabilidad. La clasificación de cada gasto, el criterio de reparto y el momento de reconocimiento siguen requiriendo la política de tu empresa.
 
-Para la [demostración de Carat Logic](/es/contact-us?tab=demo), trae una línea anonimizada con su ficha de inventario, importe neto, descuento y un gasto adicional. Pide ver de qué registro sale cada importe, cómo queda documentado un descuento y qué dato utiliza el informe para calcular el beneficio bruto. Si necesitas avisos de margen mínimo, el efecto de un abono en el informe o una medida de contribución, comprueba esas necesidades en la demostración en lugar de presuponerlas.
+Para la [demostración de CaratLogic](/es/contact-us?tab=demo), trae una línea anonimizada con su ficha de inventario, importe neto, descuento y un gasto adicional. Pide ver de qué registro sale cada importe, cómo queda documentado un descuento y qué dato utiliza el informe para calcular el beneficio bruto. Si necesitas avisos de margen mínimo, el efecto de un abono en el informe o una medida de contribución, comprueba esas necesidades en la demostración en lugar de presuponerlas.
 
 ## Preguntas frecuentes
 

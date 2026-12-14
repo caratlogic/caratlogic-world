@@ -69,11 +69,11 @@ In a small trading office, sales and finance might be two people rather than two
 
 When sharing the balance with the buyer, show the two applications separately. That makes the original invoice amount and the remaining amount due easier to verify without exposing internal payment details.
 
-## How this fits in Carat Logic
+## How this fits in CaratLogic
 
-[Carat Logic Financial Operations](/features/invoicing-transactions) describes customer wallets that associate deposits, credits and refunds with a customer account. It also describes applying available balances to invoices and reviewing debit and credit history. Use those documented capabilities as the starting point for a live test rather than assuming your terms will be enforced automatically. Check whether your team can separately see the receipt, the prior credit source, the invoice applications and the remaining balance.
+[CaratLogic Financial Operations](/features/invoicing-transactions) describes customer wallets that associate deposits, credits and refunds with a customer account. It also describes applying available balances to invoices and reviewing debit and credit history. Use those documented capabilities as the starting point for a live test rather than assuming your terms will be enforced automatically. Check whether your team can separately see the receipt, the prior credit source, the invoice applications and the remaining balance.
 
-Bring the worked case to a [Carat Logic demo](/contact-us?tab=demo) or substitute a redacted example from your business. Then test one exception: try to apply a credit already reflected in the new invoice, or ask what happens if a source is restricted to another order. Confirm how your controls, permissions and finance rules fit the product setup. Wallet history can help staff trace the events; it is not a claim about bank segregation, automatic tax compliance or a universal right to refund.
+Bring the worked case to a [CaratLogic demo](/contact-us?tab=demo) or substitute a redacted example from your business. Then test one exception: try to apply a credit already reflected in the new invoice, or ask what happens if a source is restricted to another order. Confirm how your controls, permissions and finance rules fit the product setup. Wallet history can help staff trace the events; it is not a claim about bank segregation, automatic tax compliance or a universal right to refund.
 
 ## Frequently asked questions
 

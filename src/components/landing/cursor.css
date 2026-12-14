@@ -1,0 +1,110 @@
+/* Home page cursor (DiamondCursor). The system cursor is hidden only while it is running. */
+html.dc-on,
+html.dc-on * {
+    cursor: none !important;
+}
+html.dc-on :is(input, textarea, select, [contenteditable="true"]) {
+    cursor: auto !important;
+}
+/* data-cursor="system" (the header): the normal arrow and pointing hand come back */
+html.dc-on [data-cursor="system"],
+html.dc-on [data-cursor="system"] * {
+    cursor: default !important;
+}
+html.dc-on [data-cursor="system"] :is(a[href], button, [role="button"]),
+html.dc-on [data-cursor="system"] :is(a[href], button, [role="button"]) * {
+    cursor: pointer !important;
+}
+
+.dc-follow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2147483000;
+    pointer-events: none;
+}
+/* at rest the diamond and dot invert what is under them, so they read on light and dark sections */
+.dc-blend {
+    mix-blend-mode: difference;
+}
+
+.dc-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: -50% -50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border: 1.5px solid transparent;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    transition: border-color 0.2s ease;
+}
+.dc-shape-rest {
+    border-color: #ffffff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+.dc-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.dc-icon-gem svg {
+    animation: dcGem 2.4s ease-in-out infinite;
+}
+@keyframes dcGem {
+    0%,
+    100% {
+        transform: rotate(-8deg) scale(1);
+    }
+    50% {
+        transform: rotate(8deg) scale(1.08);
+    }
+}
+
+.dc-dot {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 6px;
+    margin: -3px 0 0 -3px;
+    border-radius: 999px;
+    background: #ffffff;
+}
+
+/* click sparkles: small four-point stars flying out and fading */
+.dc-burst {
+    position: fixed;
+    z-index: 2147483001;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+}
+.dc-burst i {
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    width: 8px;
+    height: 8px;
+    background: linear-gradient(135deg, #7fc88f, #317a51);
+    clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+    animation: dcSpark 0.65s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+@keyframes dcSpark {
+    0% {
+        transform: rotate(var(--a)) translateX(4px) scale(0.4);
+        opacity: 1;
+    }
+    70% {
+        opacity: 1;
+    }
+    100% {
+        transform: rotate(var(--a)) translateX(var(--d)) scale(1) rotate(90deg);
+        opacity: 0;
+    }
+}

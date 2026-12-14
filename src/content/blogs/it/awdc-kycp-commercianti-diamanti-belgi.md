@@ -1,6 +1,6 @@
 **In breve.** Il portale Know Your Customer Platform (KYCP) dell’Antwerp World Diamond Centre aiuta i commercianti belgi di diamanti a raccogliere e riesaminare informazioni sulla clientela. L’AWDC descrive funzionalità come gli inviti per completare il dossier, la consultazione di dati societari, il controllo automatico dei rischi e le notifiche per aggiornare il fascicolo. L’azienda commerciante resta responsabile della valutazione e della decisione di accettare o rifiutare. Non equiparare un controllo completato sul portale a un via libera alla vendita.
 
-Per rendere questa distinzione operativa, registra due elementi: il risultato esterno riferito al soggetto corretto e la decisione interna, con responsabile, motivazione e ambito. Se per la tua azienda è disponibile il portale, verifica canale d’accesso e perimetro direttamente con l’AWDC. Se usi Carat Logic per raccogliere evidenze e seguirne l’esame, non dare per scontato che i due ambienti siano collegati. Definisci come passare informazioni in modo autorizzato e come permettere al commerciale di vedere la decisione pertinente senza divulgare l’intero dossier.
+Per rendere questa distinzione operativa, registra due elementi: il risultato esterno riferito al soggetto corretto e la decisione interna, con responsabile, motivazione e ambito. Se per la tua azienda è disponibile il portale, verifica canale d’accesso e perimetro direttamente con l’AWDC. Se usi CaratLogic per raccogliere evidenze e seguirne l’esame, non dare per scontato che i due ambienti siano collegati. Definisci come passare informazioni in modo autorizzato e come permettere al commerciale di vedere la decisione pertinente senza divulgare l’intero dossier.
 
 ## Che cos’è AWDC KYCP e a chi si rivolge
 
@@ -47,7 +47,7 @@ Quando si usano più strumenti, scegli prima il registro di riferimento per cias
 
 Per ogni passaggio indica chi lo esegue, quando e con quale controllo. Se il revisore riporta manualmente un riferimento, deve verificare che sia associato allo stesso soggetto e alla versione corrente. Se serve riportare una sintesi, usa parole che non amplino la portata dell’esito. «Controllo consultato in data X, valutazione interna in corso» comunica più precisamente la situazione di «pratica chiusa». Per consultare il materiale originale, indirizza il revisore autorizzato all’ambiente corretto.
 
-La documentazione considerata non dimostra l’esistenza di un connettore AWDC KYCP per Carat Logic. Non promettere importazioni, aggiornamenti di stato o trasmissioni automatiche fra i due ambienti. Non presentare neppure un passaggio manuale come permesso in tutti i casi: verifica se esportare, copiare o collegare i dati è consentito dalle condizioni applicabili e dalle regole della tua impresa. Se una persona non ha accesso all’evidenza, deve sapere chi può consultarla e chi può rispondere.
+La documentazione considerata non dimostra l’esistenza di un connettore AWDC KYCP per CaratLogic. Non promettere importazioni, aggiornamenti di stato o trasmissioni automatiche fra i due ambienti. Non presentare neppure un passaggio manuale come permesso in tutti i casi: verifica se esportare, copiare o collegare i dati è consentito dalle condizioni applicabili e dalle regole della tua impresa. Se una persona non ha accesso all’evidenza, deve sapere chi può consultarla e chi può rispondere.
 
 ## Notifiche, aggiornamenti e riesame
 
@@ -63,11 +63,11 @@ Usa una pratica chiusa, una aperta e una con decisione limitata per verificare c
 
 Fai anche verificare quale riferimento rimane consultabile quando chi ha seguito il fascicolo è assente. Non basta che sul suo computer esista un file: il sostituto autorizzato deve poter ricostruire fonte, soggetto, esito e data seguendo l’iter previsto. Se una nota breve non consente di capire se l’accettazione riguardava il cliente o un singolo ordine, chiariscine l’ambito prima che diventi un precedente per i casi successivi.
 
-## Dove si inserisce Carat Logic
+## Dove si inserisce CaratLogic
 
-La pagina [KYC Review & Status Tracking di Carat Logic](/it/features/kyc-review) descrive il riesame di informazioni e documenti, le note, le richieste mirate e il monitoraggio dello stato. La sezione 10 dei [termini di Carat Logic](/it/terms) delimita il servizio: raccoglie e organizza informazioni per il riesame e il monitoraggio, ma non verifica l’identità e non svolge screening contro liste di sanzioni. Un’applicazione usata per seguire un fascicolo non sostituisce né il controllo eseguito tramite un servizio appropriato né il giudizio aziendale.
+La pagina [KYC Review & Status Tracking di CaratLogic](/it/features/kyc-review) descrive il riesame di informazioni e documenti, le note, le richieste mirate e il monitoraggio dello stato. La sezione 10 dei [termini di CaratLogic](/it/terms) delimita il servizio: raccoglie e organizza informazioni per il riesame e il monitoraggio, ma non verifica l’identità e non svolge screening contro liste di sanzioni. Un’applicazione usata per seguire un fascicolo non sostituisce né il controllo eseguito tramite un servizio appropriato né il giudizio aziendale.
 
-Prova i passaggi con un caso inventato in una [demo di Carat Logic](/it/contact-us?tab=demo). Porta una denominazione fittizia, il riferimento di un controllo esterno e una decisione ancora pendente. Chiedi dove riaprire il fascicolo quando cambia un dato, come annotare la richiesta mancante e in che modo comunicare lo stato senza esporre l’allegato. Non usare veri documenti personali nella prova. Verifica le funzioni disponibili nel tuo assetto anziché dedurle dall’esempio.
+Prova i passaggi con un caso inventato in una [demo di CaratLogic](/it/contact-us?tab=demo). Porta una denominazione fittizia, il riferimento di un controllo esterno e una decisione ancora pendente. Chiedi dove riaprire il fascicolo quando cambia un dato, come annotare la richiesta mancante e in che modo comunicare lo stato senza esporre l’allegato. Non usare veri documenti personali nella prova. Verifica le funzioni disponibili nel tuo assetto anziché dedurle dall’esempio.
 
 Il risultato utile è che un collega possa capire tre fatti senza chiedere a chi ha originato il dossier: quale soggetto è stato esaminato, quale controllo è stato effettuato e chi ha preso l’ultima decisione valida. Se uno di questi dati manca, il fascicolo non è pronto per essere usato come autorizzazione interna. Un sistema può rendere visibile il passaggio, ma non riscrive la responsabilità del commerciante.
 
@@ -105,9 +105,9 @@ Non attribuire automaticamente a entrambe le evidenze relative a una sola societ
 
 L’avviso segnala un elemento da esaminare. Se occorra rivedere una decisione dipende dal dato cambiato, dalla sua rilevanza e dalla procedura applicabile. Nomina chi deve verificare l’aggiornamento.
 
-### AWDC KYCP e Carat Logic sono integrati?
+### AWDC KYCP e CaratLogic sono integrati?
 
-Le fonti consultate non dimostrano un connettore o una sincronizzazione. Tratta i due ambienti come distinti e verifica che eventuali passaggi di dati siano autorizzati. Carat Logic non verifica identità e non esegue screening di liste di sanzioni.
+Le fonti consultate non dimostrano un connettore o una sincronizzazione. Tratta i due ambienti come distinti e verifica che eventuali passaggi di dati siano autorizzati. CaratLogic non verifica identità e non esegue screening di liste di sanzioni.
 
 ### AWDC KYCP è lo stesso servizio di MyKYCBank?
 

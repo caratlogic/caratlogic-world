@@ -67,9 +67,9 @@ Per ogni esito, verifica che una persona non coinvolta possa ricostruire il tipo
 
 Un indicatore semplice è il numero di pratiche aperte senza decisore identificato. Un altro è il numero di decisioni per le quali non è possibile rintracciare il perimetro di autorità applicato. Se cresce la seconda misura, non è detto che manchino controlli: potrebbe mancare la traccia che ne dimostra lo svolgimento. Correggi l’istruzione e riesamina un campione, invece di limitarti a chiedere al personale di chiudere più in fretta.
 
-La [pagina Carat Logic sull’onboarding dei contatti](/it/features/kyc-onboarding) descrive il lavoro con clienti, fornitori, intermediari e partner. La [documentazione sulla revisione KYC](/it/features/kyc-review) descrive stati, note di riesame, esiti registrati e richieste di informazioni specifiche. Queste capacità aiutano il team a seguire la pratica, ma non dimostrano la disponibilità di una doppia autorizzazione nativa, un inoltro automatico al ruolo definito nella tua matrice o un blocco commerciale imposto dal prodotto.
+La [pagina CaratLogic sull’onboarding dei contatti](/it/features/kyc-onboarding) descrive il lavoro con clienti, fornitori, intermediari e partner. La [documentazione sulla revisione KYC](/it/features/kyc-review) descrive stati, note di riesame, esiti registrati e richieste di informazioni specifiche. Queste capacità aiutano il team a seguire la pratica, ma non dimostrano la disponibilità di una doppia autorizzazione nativa, un inoltro automatico al ruolo definito nella tua matrice o un blocco commerciale imposto dal prodotto.
 
-Porta KYC-074 a una [demo di Carat Logic](/it/contact-us?tab=demo) con nomi e allegati fittizi. Simula l’istruttoria senza attribuire all’addetto un potere di decisione. Chiedi come distinguere il parere del revisore dall’esito registrato dal responsabile, e come rappresentare una delega quando manca il titolare. Confronta quanto osservato con le istruzioni interne: se un passaggio deve essere attestato fuori dall’applicazione, stabilisci chi se ne occupa e dove si trova il relativo riferimento.
+Porta KYC-074 a una [demo di CaratLogic](/it/contact-us?tab=demo) con nomi e allegati fittizi. Simula l’istruttoria senza attribuire all’addetto un potere di decisione. Chiedi come distinguere il parere del revisore dall’esito registrato dal responsabile, e come rappresentare una delega quando manca il titolare. Confronta quanto osservato con le istruzioni interne: se un passaggio deve essere attestato fuori dall’applicazione, stabilisci chi se ne occupa e dove si trova il relativo riferimento.
 
 ## Domande frequenti
 
@@ -109,6 +109,6 @@ Registra evidenza di riferimento, ruolo e decisore, limite di autorità o delega
 
 Sì. La completezza segnala che il materiale atteso è arrivato. Il riesame può rivelare incongruenze o dubbi che richiedono un chiarimento o una decisione ulteriore.
 
-### Carat Logic applica automaticamente la mia matrice?
+### CaratLogic applica automaticamente la mia matrice?
 
 Le pagine pubbliche descrivono il riesame, le note, gli stati e le richieste d’integrazione. Senza verifica specifica non presumere doppia firma nativa, inoltro automatico per ruolo o un blocco operativo imposto dal software.

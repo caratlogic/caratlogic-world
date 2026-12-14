@@ -71,11 +71,11 @@ Un registro delle eccezioni utile comprende l’identificativo, i valori messi a
 
 Prima del rilascio, una persona prepara il confronto e una seconda riesamina l’esito e le anomalie significative. Stabilisci quale versione viene firmata e chi può abilitare feed o canali a valle. Se la prova non passa, conserva la modalità di lavoro temporanea, i riferimenti alla base congelata e il giornale dei movimenti. Una riapertura deliberata è meno rischiosa di un’attivazione basata su un totale parziale che nessuno ha collegato alla fonte.
 
-## Come provare questo flusso con Carat Logic
+## Come provare questo flusso con CaratLogic
 
-L’[inventario diamanti di Carat Logic](/it/features/diamond-inventory) supporta l’importazione CSV e la mappatura delle colonne per gli elenchi esistenti, oltre a specifiche, disponibilità ed esportazione con colonne selezionabili. L’importazione e l’esportazione aiutano a costruire la prova. Non implicano che un file XLSX sia importato direttamente, che tutti gli allegati storici vengano migrati o che il sistema risolva autonomamente i conflitti.
+L’[inventario diamanti di CaratLogic](/it/features/diamond-inventory) supporta l’importazione CSV e la mappatura delle colonne per gli elenchi esistenti, oltre a specifiche, disponibilità ed esportazione con colonne selezionabili. L’importazione e l’esportazione aiutano a costruire la prova. Non implicano che un file XLSX sia importato direttamente, che tutti gli allegati storici vengano migrati o che il sistema risolva autonomamente i conflitti.
 
-Per una [demo di Carat Logic](/it/contact-us?tab=demo), prepara un piccolo CSV fittizio con un codice con zero iniziale, una pietra in memo, un lotto e un prezzo per carato. Scegli in anticipo quali colonne devono essere confrontabili in uscita. Prova un primo passaggio, annota le differenze e ripetilo con il mapping corretto. Il criterio utile è la possibilità di individuare rapidamente ciò che non coincide, non la semplice velocità del caricamento.
+Per una [demo di CaratLogic](/it/contact-us?tab=demo), prepara un piccolo CSV fittizio con un codice con zero iniziale, una pietra in memo, un lotto e un prezzo per carato. Scegli in anticipo quali colonne devono essere confrontabili in uscita. Prova un primo passaggio, annota le differenze e ripetilo con il mapping corretto. Il criterio utile è la possibilità di individuare rapidamente ciò che non coincide, non la semplice velocità del caricamento.
 
 ## Domande frequenti
 
@@ -115,6 +115,6 @@ Non automaticamente. Prima individua i record interessati, gli effetti del tenta
 
 Dopo il controllo dei dati e delle eccezioni con effetti operativi, una volta verificata la disponibilità esportata e ottenuta l’approvazione prevista. Una pietra trovata in un conteggio non è necessariamente vendibile sul canale esterno.
 
-### Carat Logic può riconciliare automaticamente i dati al posto del team?
+### CaratLogic può riconciliare automaticamente i dati al posto del team?
 
 La funzione descritta supporta import CSV, mapping ed export; il team deve definire il perimetro, confrontare le evidenze e approvare il risultato. Un caricamento completato indica che il passaggio tecnico è avvenuto, non che tutti i valori siano corretti.

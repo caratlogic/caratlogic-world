@@ -52,15 +52,15 @@ Do not duplicate the full file for every team that needs a status. A warehouse c
 
 Consider workflow changes from the customer's perspective. A consumer who is asked for more information should know what action is expected, how to provide it safely and whom to ask about the process, subject to any limits on what can be disclosed. A trade applicant should know whether an application is incomplete or simply still under review. A store should also address corrections: if it discovers it used the wrong form, record the error, stop using unnecessary information and follow the applicable retention or deletion procedure rather than silently treating the original answers as a new submission.
 
-## How to test the workflow with Carat Logic
+## How to test the workflow with CaratLogic
 
-[Carat Logic custom KYC forms](/features/kyc-forms) describes creating forms with document requests and settings for required, visible or editable fields. It also documents the use of published form versions. [Carat Logic business contact onboarding](/features/kyc-onboarding) describes searching existing business contacts, classifying the relationship, assigning a relevant published form and version, and reviewing submissions. These functions support forms and review. They do not establish that a store's checkout routes orders automatically, that screening happens in the background, or that approval automatically lifts a shipment hold.
+[CaratLogic custom KYC forms](/features/kyc-forms) describes creating forms with document requests and settings for required, visible or editable fields. It also documents the use of published form versions. [CaratLogic business contact onboarding](/features/kyc-onboarding) describes searching existing business contacts, classifying the relationship, assigning a relevant published form and version, and reviewing submissions. These functions support forms and review. They do not establish that a store's checkout routes orders automatically, that screening happens in the background, or that approval automatically lifts a shipment hold.
 
 For a demo, set up three records using fictional data. Run the ordinary order without sending a trade form. Assign the right form version to the company, then ask whether a reviewer can clearly distinguish an inbound submission from permission to use a commercial feature. For the personal commission, test how the team configures or handles the narrower review path and where the relevant decision is recorded. Verify rather than assume whether your checkout, payment provider and fulfillment tools can exchange the statuses your staff needs. If a task remains manual, identify the human handoff and the signal that control passed to the right person.
 
 One test catches a surprisingly common problem: put Maya's personal and trade roles side by side and ask two colleagues to find who the customer is on each record. Then ask them to identify who can change the result and what action the current status permits. If they give different answers, simplify the record labels before adding another field. Try the same exercise after a contact changes or a form is updated. A policy is much easier to maintain when ordinary users can tell which version was applied and when they are looking at old evidence.
 
-[Book a Carat Logic demo](/contact-us?tab=demo) and bring one ordinary order, one trade account scenario and one individual review scenario, all using test data. Aim to leave with a clear account of where each decision is made and what happens when payment, review and fulfillment do not line up.
+[Book a CaratLogic demo](/contact-us?tab=demo) and bring one ordinary order, one trade account scenario and one individual review scenario, all using test data. Aim to leave with a clear account of where each decision is made and what happens when payment, review and fulfillment do not line up.
 
 ## Frequently asked questions
 
@@ -96,7 +96,7 @@ Pause the affected action under the store's applicable procedure and explain the
 
 Only share personal information where allowed and needed for the defined purpose. Often a team can act on a status or a permitted action without seeing the evidence itself. Document access and retention for each kind of record, including evidence about representatives.
 
-### 9. Can Carat Logic use different KYC form versions?
+### 9. Can CaratLogic use different KYC form versions?
 
 The public documentation describes creating, publishing and assigning different versions of forms, and reviewing collected information before recording an outcome. Check the specific contact types and integrations you plan to use during a demonstration.
 

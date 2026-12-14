@@ -1,9 +1,9 @@
 {
-    "launcher": "Demandez à Carat Logic",
-    "open": "Ouvrir l'assistant Carat Logic",
-    "close": "Fermer l'assistant",
-    "title": "Assistant Carat Logic",
-    "subtitle": "Assistant IA",
+    "launcher": "Demandez à Emmy",
+    "open": "Ouvrir Emmy, l'assistante CaratLogic",
+    "close": "Fermer Emmy",
+    "title": "Emmy",
+    "subtitle": "Assistante IA de CaratLogic",
     "greeting": "Des questions sur l'inventaire, le KYC ou les tarifs ?",
     "greetingClose": "Fermer",
     "back": "Retour",
@@ -16,7 +16,7 @@
         "explore": "Explorer"
     },
     "home": {
-        "hello": "Bonjour. Comment pouvons-nous vous aider ?",
+        "hello": "Bonjour, je suis Emmy. Comment puis-je vous aider ?",
         "placeholder": "Inventaire, KYC, tarifs…",
         "quick": {
             "findPackage": "Trouver ma formule",
@@ -45,7 +45,7 @@
         "title": "Explorer",
         "search": "Rechercher une question",
         "noResults": "Aucune question correspondante",
-        "askInstead": "Demander à l'assistant",
+        "askInstead": "Demander à Emmy",
         "topics": {
             "inventory": {
                 "label": "Inventaire",
@@ -65,14 +65,14 @@
             },
             "start": {
                 "label": "Premiers pas",
-                "questions": ["Que fait Carat Logic ?", "Est-ce adapté à une petite entreprise ?", "Comment se déroule une démo ?", "Puis-je changer de formule plus tard ?"]
+                "questions": ["Que fait CaratLogic ?", "Est-ce adapté à une petite entreprise ?", "Comment se déroule une démo ?", "Puis-je changer de formule plus tard ?"]
             }
         }
     },
     "placeholder": "Posez une autre question…",
     "inputLabel": "Votre question",
     "send": "Envoyer",
-    "typing": "L'assistant rédige…",
+    "typing": "Emmy rédige…",
     "disclaimer": "Les réponses de l'IA peuvent contenir des erreurs.",
     "readMore": "En savoir plus",
     "readArticle": "Lire l'article",
@@ -106,8 +106,8 @@
         "all": "Voir toutes les intégrations"
     },
     "notice": {
-        "unavailableTitle": "Assistant indisponible",
-        "unavailableText": "L'assistant est momentanément hors ligne. Vous pouvez toujours contacter notre équipe directement.",
+        "unavailableTitle": "Emmy indisponible",
+        "unavailableText": "Emmy est momentanément hors ligne. Vous pouvez toujours contacter notre équipe directement.",
         "limitTitle": "Limite du jour atteinte",
         "limitText": "Vous avez atteint la limite de questions du jour. Réservez une démo ou écrivez à notre équipe pour continuer.",
         "tooFastTitle": "Un instant, s'il vous plaît",

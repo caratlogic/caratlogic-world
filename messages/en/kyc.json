@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "KYC Management Software | Carat Logic",
+        "title": "KYC Management Software | CaratLogic",
         "description": "Manage forms, documents and reviews for B2B, B2C and manufacturing teams across the jewellery, diamond and gemstone industries."
     },
     "hero": {
@@ -37,7 +37,7 @@
         "submission": "Submission"
     },
     "overview": {
-        "kicker": "Carat Logic KYC",
+        "kicker": "CaratLogic KYC",
         "title": "Keep Every KYC Request Moving",
         "lead": "Manage KYC for B2B, B2C and manufacturing workflows across jewellery, diamond and gemstone businesses.",
         "cards": [
@@ -146,14 +146,14 @@
     },
     "faq": {
         "kicker": "FAQ",
-        "title": "FAQs About Carat Logic KYC",
+        "title": "FAQs About CaratLogic KYC",
         "items": [
             [
-                "What does Carat Logic KYC software do?",
-                "Carat Logic KYC helps jewellery, diamond and gemstone businesses collect KYC information and documents, review submissions, and keep contact records organised."
+                "What does CaratLogic KYC software do?",
+                "CaratLogic KYC helps jewellery, diamond and gemstone businesses collect KYC information and documents, review submissions, and keep contact records organised."
             ],
             [
-                "Can Carat Logic KYC support B2B, B2C and manufacturing workflows?",
+                "Can CaratLogic KYC support B2B, B2C and manufacturing workflows?",
                 "Yes. Teams can manage KYC requests for customers, suppliers, brokers and partners across B2B, B2C and manufacturing workflows."
             ],
             [

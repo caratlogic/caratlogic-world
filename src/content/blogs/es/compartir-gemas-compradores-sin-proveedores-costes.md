@@ -70,11 +70,11 @@ Si detectas una salida incorrecta, identifica qué datos se mostraron, por qué 
 
 Al cerrar la revisión, comprueba si el problema afecta también a otras entregas creadas con la misma plantilla o lote de archivos. Corregir la ficha de D-057 no resuelve una plantilla que vuelca los mismos campos restringidos en otras exportaciones. Registra qué cambió en la plantilla, repite la prueba con ambas cuentas y valida los formatos que usa el equipo. Un cambio pequeño y bien comprobado suele ser más útil que añadir una segunda capa de ocultación sobre la misma salida.
 
-## Qué verificar en Carat Logic
+## Qué verificar en CaratLogic
 
-La [página de inventario de Carat Logic](/es/inventory) describe enlaces de stock con marca para compartir selecciones sin mostrar costes internos ni datos del proveedor. La página de [gestión de inventario de gemas](/es/features/gem-inventory) describe opciones de enlaces abiertos o protegidos por contraseña. Estas funciones dan un punto de partida para revisar el flujo; no sustituyen la comprobación de los campos, precios, adjuntos, exportaciones ni el comportamiento de un enlace reenviado en tu configuración.
+La [página de inventario de CaratLogic](/es/inventory) describe enlaces de stock con marca para compartir selecciones sin mostrar costes internos ni datos del proveedor. La página de [gestión de inventario de gemas](/es/features/gem-inventory) describe opciones de enlaces abiertos o protegidos por contraseña. Estas funciones dan un punto de partida para revisar el flujo; no sustituyen la comprobación de los campos, precios, adjuntos, exportaciones ni el comportamiento de un enlace reenviado en tu configuración.
 
-Para una [demostración de Carat Logic](/es/contact-us?tab=demo), prepara una piedra ficticia con coste y proveedor internos y dos cuentas con selecciones distintas. Pide ver la ficha de A, luego la de B y cualquier descarga que se permita. Comprueba que ambas salidas parten del mismo inventario sin convertirse en copias del registro interno. El criterio de aceptación es que cada comprador reciba solo lo que se autorizó para él y que el equipo pueda identificar la versión que aprobó.
+Para una [demostración de CaratLogic](/es/contact-us?tab=demo), prepara una piedra ficticia con coste y proveedor internos y dos cuentas con selecciones distintas. Pide ver la ficha de A, luego la de B y cualquier descarga que se permita. Comprueba que ambas salidas parten del mismo inventario sin convertirse en copias del registro interno. El criterio de aceptación es que cada comprador reciba solo lo que se autorizó para él y que el equipo pueda identificar la versión que aprobó.
 
 ## Preguntas frecuentes
 

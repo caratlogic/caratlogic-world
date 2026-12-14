@@ -1,9 +1,9 @@
 {
-    "launcher": "Ask Carat Logic",
-    "open": "Open the Carat Logic assistant",
-    "close": "Close the assistant",
-    "title": "Carat Logic Assistant",
-    "subtitle": "AI assistant",
+    "launcher": "Ask Emmy",
+    "open": "Open Emmy, the CaratLogic assistant",
+    "close": "Close Emmy",
+    "title": "Emmy",
+    "subtitle": "CaratLogic AI assistant",
     "greeting": "Questions about Inventory, KYC or pricing?",
     "greetingClose": "Dismiss",
     "back": "Back",
@@ -16,7 +16,7 @@
         "explore": "Explore"
     },
     "home": {
-        "hello": "Hello. How can we help?",
+        "hello": "Hi, I'm Emmy. How can I help?",
         "placeholder": "Ask about Inventory, KYC or pricing",
         "quick": {
             "findPackage": "Find my package",
@@ -45,7 +45,7 @@
         "title": "Explore",
         "search": "Search questions",
         "noResults": "No matching questions",
-        "askInstead": "Ask the assistant instead",
+        "askInstead": "Ask Emmy instead",
         "topics": {
             "inventory": {
                 "label": "Inventory",
@@ -65,14 +65,14 @@
             },
             "start": {
                 "label": "Getting started",
-                "questions": ["What does Carat Logic do?", "Is it suitable for a small business?", "What happens in a demo?", "Can I upgrade my package later?"]
+                "questions": ["What does CaratLogic do?", "Is it suitable for a small business?", "What happens in a demo?", "Can I upgrade my package later?"]
             }
         }
     },
     "placeholder": "Ask a follow-up question…",
     "inputLabel": "Your question",
     "send": "Send",
-    "typing": "The assistant is writing…",
+    "typing": "Emmy is writing…",
     "disclaimer": "AI answers can contain mistakes.",
     "readMore": "Read more",
     "readArticle": "Read the article",
@@ -106,8 +106,8 @@
         "all": "See all integrations"
     },
     "notice": {
-        "unavailableTitle": "Assistant unavailable",
-        "unavailableText": "The assistant is temporarily offline. You can still reach our team directly.",
+        "unavailableTitle": "Emmy is unavailable",
+        "unavailableText": "Emmy is temporarily offline. You can still reach our team directly.",
         "limitTitle": "Daily limit reached",
         "limitText": "You have reached today's question limit. Book a demo or email our team to continue.",
         "tooFastTitle": "Please wait a moment",

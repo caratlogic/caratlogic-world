@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Logiciel de facturation et transactions | Carat Logic",
+        "title": "Logiciel de facturation et transactions | CaratLogic",
         "description": "Créez factures, devis, factures pro forma, notes de crédit et de débit pour vos ventes de diamants et de pierres, avec totaux calculés et paiements suivis."
     },
     "doc": {
         "key": "invoicing",
         "title": "Logiciel de facturation et de transactions pour le diamant et les pierres précieuses",
-        "intro": "Créez factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses. Carat Logic calcule les totaux au fil de la saisie, lie chaque document à sa facture et indique ce qui a été payé et ce qui reste dû.",
+        "intro": "Créez factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses. CaratLogic calcule les totaux au fil de la saisie, lie chaque document à sa facture et indique ce qui a été payé et ce qui reste dû.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Vendre une partie d’un lot",
                 "title": "Vendez une partie d’un lot",
                 "paragraphs": [
-                    "Lorsqu’un acheteur ne prend qu’une partie d’un lot, saisissez la portion vendue : Carat Logic calcule le prix pour vous."
+                    "Lorsqu’un acheteur ne prend qu’une partie d’un lot, saisissez la portion vendue : CaratLogic calcule le prix pour vous."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Gestion des frais",
                 "title": "Affectez les frais aux pierres et aux lots",
                 "paragraphs": [
-                    "Affectez les frais directs à la pierre ou au lot concerné, notamment la certification, la retaille ou le polissage et l’expédition. Carat Logic ajoute ces coûts au coût de revient de l’article, ce qui aide l’équipe à suivre son investissement et à calculer la marge brute lors de la vente."
+                    "Affectez les frais directs à la pierre ou au lot concerné, notamment la certification, la retaille ou le polissage et l’expédition. CaratLogic ajoute ces coûts au coût de revient de l’article, ce qui aide l’équipe à suivre son investissement et à calculer la marge brute lors de la vente."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "Que puis-je créer avec la facturation Carat Logic ?",
+                "Que puis-je créer avec la facturation CaratLogic ?",
                 "Vous pouvez créer factures, devis, factures pro forma, notes de crédit et notes de débit pour vos ventes de diamants et de pierres précieuses, et télécharger chacun de ces documents en PDF à vos couleurs."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "Puis-je vendre une partie d’un lot ?",
-                "Oui. Saisissez la portion du lot vendue et Carat Logic calcule le prix."
+                "Oui. Saisissez la portion du lot vendue et CaratLogic calcule le prix."
             ],
             [
                 "Comment sont gérés les retours et les commissions de courtage ?",

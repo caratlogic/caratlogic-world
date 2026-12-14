@@ -125,7 +125,7 @@ export async function POST(request: NextRequest) {
         `;
 
         await transporter.sendMail({
-            from: `"Carat Logic Website" <${process.env.SMTP_FROM || process.env.SMTP_USER}>`,
+            from: `"CaratLogic Website" <${process.env.SMTP_FROM || process.env.SMTP_USER}>`,
             to: process.env.CONTACT_EMAIL_TO,
             replyTo: email,
             subject: headerText(`${inquiryType || "Contact Form"} — ${name}`),

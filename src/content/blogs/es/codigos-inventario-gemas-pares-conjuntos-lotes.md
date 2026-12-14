@@ -61,9 +61,9 @@ Otro punto de control es la devolución. Si vuelve un solo miembro de un par ven
 
 ## Cómo aplicar el criterio en un sistema de inventario
 
-La [gestión de inventario de gemas de Carat Logic](/es/features/gem-inventory) contempla gemas individuales, lotes, pares, conjuntos y composiciones, e incluye miembros reservados de una composición y pesos combinados en ese contexto. Esos elementos permiten plantear cómo representar las unidades de tu negocio. No des por hecho que la mera creación de un código evitará todos los casos de disponibilidad duplicada, reconstruirá el historial de cualquier división o asignará automáticamente costes a los registros resultantes. Comprueba el flujo real y documenta los controles que necesitan el equipo y sus canales.
+La [gestión de inventario de gemas de CaratLogic](/es/features/gem-inventory) contempla gemas individuales, lotes, pares, conjuntos y composiciones, e incluye miembros reservados de una composición y pesos combinados en ese contexto. Esos elementos permiten plantear cómo representar las unidades de tu negocio. No des por hecho que la mera creación de un código evitará todos los casos de disponibilidad duplicada, reconstruirá el historial de cualquier división o asignará automáticamente costes a los registros resultantes. Comprueba el flujo real y documenta los controles que necesitan el equipo y sus canales.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva un ejemplo de un par ofrecido junto, un conjunto que lo contiene y un lote que deba dividirse. Pide ver el registro del movimiento y la lista que usa ventas tras cada cambio. El resultado que buscas es sencillo: cada piedra o cantidad se reconoce en inventario, cada compromiso tiene un alcance inequívoco y los recuentos y pesos se pueden conciliar sin contar dos veces lo mismo.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva un ejemplo de un par ofrecido junto, un conjunto que lo contiene y un lote que deba dividirse. Pide ver el registro del movimiento y la lista que usa ventas tras cada cambio. El resultado que buscas es sencillo: cada piedra o cantidad se reconoce en inventario, cada compromiso tiene un alcance inequívoco y los recuentos y pesos se pueden conciliar sin contar dos veces lo mismo.
 
 ## Preguntas frecuentes
 

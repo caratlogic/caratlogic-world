@@ -53,11 +53,11 @@ Insérez la recherche dans le flux qui précède réellement la première créat
 
 Suivez les erreurs sur un échantillon : créations sans recherche, fiches avec références d’immatriculation en conflit et regroupements annulés parce qu’ils mélangeaient deux entités. Vérifiez aussi les faux blocages, par exemple une filiale refusée parce que sa maison mère utilise déjà l’adresse de groupe. Le nombre de fiches supprimées n’est pas un bon indicateur seul. Posez plutôt une question de travail : combien de recherches aboutissent à une décision que deux personnes peuvent expliquer de la même manière ? Utilisez les écarts de réponse pour modifier les critères de recherche ou améliorer les consignes.
 
-## Mettre à l’épreuve le parcours Carat Logic
+## Mettre à l’épreuve le parcours CaratLogic
 
-La page [d’intégration des contacts professionnels de Carat Logic](/fr/features/kyc-onboarding) recommande de rechercher l’entreprise par son nom et, quand cela aide, par le nom de l’interlocuteur ou son adresse électronique avant de créer une fiche. Elle présente l’utilisation du contact existant, puis l’affectation du formulaire KYC approprié. Cette étape aide à prévenir une création redondante. Elle ne garantit ni une comparaison automatique des registres ni une opération de fusion qui réconcilie automatiquement stock, factures et historique KYC.
+La page [d’intégration des contacts professionnels de CaratLogic](/fr/features/kyc-onboarding) recommande de rechercher l’entreprise par son nom et, quand cela aide, par le nom de l’interlocuteur ou son adresse électronique avant de créer une fiche. Elle présente l’utilisation du contact existant, puis l’affectation du formulaire KYC approprié. Cette étape aide à prévenir une création redondante. Elle ne garantit ni une comparaison automatique des registres ni une opération de fusion qui réconcilie automatiquement stock, factures et historique KYC.
 
-En [démonstration Carat Logic](/fr/contact-us?tab=demo), présentez les trois noms fictifs de KYC-069 et faites contrôler le même groupe avec deux identifiants. Demandez à voir comment une seconde personne trouve l’alias, confirme le bon dossier, affecte un formulaire adapté et évite de mélanger les historiques. Faites vérifier à part les étapes de correction, les droits et les liens externes dont votre entreprise dépend. Le test porte sur la décision qui mène à la bonne fiche avant d’agir, pas sur la capacité à faire disparaître des résultats d’une liste.
+En [démonstration CaratLogic](/fr/contact-us?tab=demo), présentez les trois noms fictifs de KYC-069 et faites contrôler le même groupe avec deux identifiants. Demandez à voir comment une seconde personne trouve l’alias, confirme le bon dossier, affecte un formulaire adapté et évite de mélanger les historiques. Faites vérifier à part les étapes de correction, les droits et les liens externes dont votre entreprise dépend. Le test porte sur la décision qui mène à la bonne fiche avant d’agir, pas sur la capacité à faire disparaître des résultats d’une liste.
 
 ## Questions fréquentes
 
@@ -97,6 +97,6 @@ Cherchez les autres preuves appropriées et consignez le point non résolu selon
 
 Recensez les factures, dépôts, soldes, mouvements, dossiers KYC et autres liens. Désignez la fiche de référence, découpez les validations nécessaires et vérifiez après modification que rien n’a été perdu ou transféré à une autre entité.
 
-### Carat Logic fusionne-t-il automatiquement les contacts en double ?
+### CaratLogic fusionne-t-il automatiquement les contacts en double ?
 
 La documentation citée décrit la recherche avant création et la réutilisation du contact existant. Elle ne confirme pas une fusion automatique des contacts. Faites vérifier en démonstration le déroulement exact dont vous auriez besoin.

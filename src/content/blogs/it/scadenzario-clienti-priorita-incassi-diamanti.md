@@ -63,11 +63,11 @@ Quando cambia il responsabile di una pratica, trasmetti l’ultima fotografia ri
 
 Un modo semplice per controllare il passaggio consiste nel chiedere al nuovo referente di ripetere, in una frase, saldo, motivo e azione. «Ci sono 1.200 euro scaduti e mi spetta recuperare la prova della consegna» è più utile di «cliente da sollecitare». Il primo appunto indica un esito verificabile e impedisce che il caso venga trattato con un seguito ordinario mentre la contestazione è ancora aperta.
 
-## Come verificare il flusso in Carat Logic
+## Come verificare il flusso in CaratLogic
 
-La pagina [Carat Logic sulle operazioni finanziarie](/it/features/invoicing-transactions) descrive fatture, note di credito, saldi clienti, pagamenti attribuibili alle fatture e registri per la merce gestita con memo. Sono dati utili per impostare un riesame dei saldi. La pagina non basta a concludere che la configurazione in uso produca automaticamente le fasce illustrate o faccia partire solleciti: verifica come ottenere i campi necessari e chi mantiene aggiornato ciascuno stato.
+La pagina [CaratLogic sulle operazioni finanziarie](/it/features/invoicing-transactions) descrive fatture, note di credito, saldi clienti, pagamenti attribuibili alle fatture e registri per la merce gestita con memo. Sono dati utili per impostare un riesame dei saldi. La pagina non basta a concludere che la configurazione in uso produca automaticamente le fasce illustrate o faccia partire solleciti: verifica come ottenere i campi necessari e chi mantiene aggiornato ciascuno stato.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo), porta un’esportazione anonimizzata e le quattro righe AR-044. Chiedi come risalire dalla riga aperta al documento, come distinguere il pagamento parziale da un incasso ancora da imputare, e come rappresentare le eccezioni senza alterare i saldi. Il test è riuscito se chi gestisce l’incasso e chi gestisce le contestazioni trovano gli stessi importi, ma vedono con chiarezza azioni e responsabilità diverse.
+In una [demo di CaratLogic](/it/contact-us?tab=demo), porta un’esportazione anonimizzata e le quattro righe AR-044. Chiedi come risalire dalla riga aperta al documento, come distinguere il pagamento parziale da un incasso ancora da imputare, e come rappresentare le eccezioni senza alterare i saldi. Il test è riuscito se chi gestisce l’incasso e chi gestisce le contestazioni trovano gli stessi importi, ma vedono con chiarezza azioni e responsabilità diverse.
 
 ## Domande frequenti
 

@@ -81,7 +81,7 @@ Una verifica utile al responsabile è ripetere il calcolo a partire da una sola 
 
 ## Come valutare il flusso in una demo
 
-La pagina ufficiale [Carat Logic Manufacturing](/it/features/manufacturing) descrive il tracciamento del lotto lungo le fasi, la registrazione di operatori o terzisti e costi, il confronto tra input grezzo e output lucidato, e il passaggio delle pietre finite in inventario. In una [demo di Carat Logic](/it/contact-us?tab=demo) chiedi di riprodurre l’esempio con dati inventati: due uscite accettate, un residuo riutilizzabile, controllo qualità in attesa su un altro lotto e differenza di 0,07 ct. Verifica come il prodotto gestisce quei collegamenti e quali calcoli o decisioni richiedono configurazione o un controllo manuale. Non dedurre dal confronto dei pesi che il software possa certificare l’origine di una differenza o approvare da solo una commessa.
+La pagina ufficiale [CaratLogic Manufacturing](/it/features/manufacturing) descrive il tracciamento del lotto lungo le fasi, la registrazione di operatori o terzisti e costi, il confronto tra input grezzo e output lucidato, e il passaggio delle pietre finite in inventario. In una [demo di CaratLogic](/it/contact-us?tab=demo) chiedi di riprodurre l’esempio con dati inventati: due uscite accettate, un residuo riutilizzabile, controllo qualità in attesa su un altro lotto e differenza di 0,07 ct. Verifica come il prodotto gestisce quei collegamenti e quali calcoli o decisioni richiedono configurazione o un controllo manuale. Non dedurre dal confronto dei pesi che il software possa certificare l’origine di una differenza o approvare da solo una commessa.
 
 ## Domande frequenti
 

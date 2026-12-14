@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Gestione memo per commercianti di diamanti | Carat Logic",
+        "title": "Gestione memo per commercianti di diamanti | CaratLogic",
         "description": "Segua le pietre in conto visione, quelle ricevute in visione dai fornitori o riservate a un cliente, dal primo movimento fino al rientro o alla vendita."
     },
     "doc": {
         "key": "memo",
         "title": "Gestione memo",
-        "intro": "Non ogni pietra che esce dalla cassaforte è venduta. Carat Logic segue le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si spostano fino al rientro o alla vendita.",
+        "intro": "Non ogni pietra che esce dalla cassaforte è venduta. CaratLogic segue le pietre affidate ai clienti in conto visione, quelle ricevute dai fornitori in visione e quelle riservate per un cliente, dal momento in cui si spostano fino al rientro o alla vendita.",
         "video": "memo",
         "sections": [
             {
@@ -66,7 +66,7 @@
                 "toc": "Numerazione ed esportazioni",
                 "title": "Numeri dei memo ed esportazioni nel suo formato",
                 "paragraphs": [
-                    "Imposti il suo formato di numerazione dei memo, con segnaposto per anno, mese e numero progressivo. Quando esporta un memo in Excel, il foglio contiene solo le colonne scelte, così i dati interni come i prezzi di costo restano in Carat Logic."
+                    "Imposti il suo formato di numerazione dei memo, con segnaposto per anno, mese e numero progressivo. Quando esporta un memo in Excel, il foglio contiene solo le colonne scelte, così i dati interni come i prezzi di costo restano in CaratLogic."
                 ]
             }
         ],
@@ -77,7 +77,7 @@
         },
         "faq": [
             [
-                "Cos’è la gestione memo in Carat Logic?",
+                "Cos’è la gestione memo in CaratLogic?",
                 "Segue le pietre che si spostano senza essere vendute: Memo in uscita per le pietre affidate ai clienti in conto visione, Memo in entrata per quelle ricevute dai fornitori in visione, e Riserva per le pietre messe da parte per un cliente."
             ],
             [

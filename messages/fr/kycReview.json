@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Revue KYC et suivi des statuts | Carat Logic",
+        "title": "Revue KYC et suivi des statuts | CaratLogic",
         "description": "Visualisez l’état de chaque dossier KYC, examinez les informations et documents fournis et relancez lorsqu’il manque un élément."
     },
     "title": "Examinez les dossiers KYC et suivez leur statut",
-    "intro": "Visualisez l’état de chaque dossier KYC, examinez les informations et documents fournis et relancez lorsqu’il manque un élément. Carat Logic KYC aide les entreprises de la bijouterie, du diamant et des pierres précieuses à gérer l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
+    "intro": "Visualisez l’état de chaque dossier KYC, examinez les informations et documents fournis et relancez lorsqu’il manque un élément. CaratLogic KYC aide les entreprises de la bijouterie, du diamant et des pierres précieuses à gérer l’entrée en relation avec leurs clients, fournisseurs, courtiers et partenaires.",
     "sections": [
         {
             "toc": "Statut des dossiers",
@@ -29,7 +29,7 @@
         {
             "toc": "Votre équipe décide",
             "title": "La décision reste entre les mains de votre équipe",
-            "body": "Carat Logic KYC organise les dossiers, les mises à jour de statut et les relances. Votre équipe examine les informations et consigne la décision ; la soumission d’un formulaire n’approuve pas automatiquement une entreprise."
+            "body": "CaratLogic KYC organise les dossiers, les mises à jour de statut et les relances. Votre équipe examine les informations et consigne la décision ; la soumission d’un formulaire n’approuve pas automatiquement une entreprise."
         }
     ],
     "faq": [
@@ -43,12 +43,12 @@
         ],
         [
             "Les contacts peuvent-ils recevoir des e-mails sur l’avancement de leur dossier KYC ?",
-            "Carat Logic KYC inclut des modèles d’e-mails pour les invitations, le suivi des dossiers, les demandes d’informations complémentaires et les décisions. Le contenu des messages est modifiable et prévisualisable."
+            "CaratLogic KYC inclut des modèles d’e-mails pour les invitations, le suivi des dossiers, les demandes d’informations complémentaires et les décisions. Le contenu des messages est modifiable et prévisualisable."
         ],
         [
-            "Carat Logic KYC approuve-t-il automatiquement un dossier ?",
+            "CaratLogic KYC approuve-t-il automatiquement un dossier ?",
             "Non. Votre équipe examine les informations soumises et consigne la décision KYC."
         ]
     ],
-    "ctaTitle": "Découvrez comment Carat Logic KYC facilite la revue et le suivi"
+    "ctaTitle": "Découvrez comment CaratLogic KYC facilite la revue et le suivi"
 }

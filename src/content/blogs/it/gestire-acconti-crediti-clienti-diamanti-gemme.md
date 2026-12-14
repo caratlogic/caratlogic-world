@@ -69,7 +69,7 @@ Tieni distinta anche una riserva temporanea da un’applicazione definitiva. Una
 
 ## Cosa verificare nella demo del gestionale
 
-La pagina [Financial Operations di Carat Logic](/it/features/invoicing-transactions) descrive i saldi cliente, con acconti, crediti, rimborsi, imputazione alle fatture e cronologia dei movimenti a debito e a credito. Nella [demo di Carat Logic](/it/contact-us?tab=demo) porta i riferimenti DEP-039, R-039, CRE-039 e INV-039. Chiedi di vedere come si trova l’origine di ciascun importo, come si legge ciò che è disponibile e come si ricostruiscono le due imputazioni sulla fattura.
+La pagina [Financial Operations di CaratLogic](/it/features/invoicing-transactions) descrive i saldi cliente, con acconti, crediti, rimborsi, imputazione alle fatture e cronologia dei movimenti a debito e a credito. Nella [demo di CaratLogic](/it/contact-us?tab=demo) porta i riferimenti DEP-039, R-039, CRE-039 e INV-039. Chiedi di vedere come si trova l’origine di ciascun importo, come si legge ciò che è disponibile e come si ricostruiscono le due imputazioni sulla fattura.
 
 Prova anche una prenotazione annullata e due ordini in corso per il medesimo cliente. Verifica permessi, stato prima del riutilizzo, modalità di esportazione e riscontro del rimborso. Chiedi cosa succede se un operatore tenta di applicare una fonte interamente consumata. Sono verifiche da fare nella configurazione reale: la descrizione pubblica non è garanzia che tutte le decisioni siano automatiche, che vi siano conti segregati o che il processo soddisfi le regole fiscali di un determinato caso.
 

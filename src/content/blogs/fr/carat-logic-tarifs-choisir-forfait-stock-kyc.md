@@ -14,7 +14,7 @@ Faites enfin un échantillon des médias. Les pierres qui nécessitent quatre vu
 
 ## Lire les différences de base entre les forfaits
 
-La [page des tarifs Carat Logic](/fr/pricing) présente les forfaits Standard, Premium et Enterprise. Le tableau ci-dessous reprend les éléments en euros vérifiés le 1er décembre 2026, avant les taxes applicables. La section 5 des [conditions de Carat Logic](/fr/terms) décrit le traitement des taxes. Les prix, les modalités et les limites affichés doivent être revérifiés au moment de choisir ; ce guide n’est pas un devis.
+La [page des tarifs CaratLogic](/fr/pricing) présente les forfaits Standard, Premium et Enterprise. Le tableau ci-dessous reprend les éléments en euros vérifiés le 1er décembre 2026, avant les taxes applicables. La section 5 des [conditions de CaratLogic](/fr/terms) décrit le traitement des taxes. Les prix, les modalités et les limites affichés doivent être revérifiés au moment de choisir ; ce guide n’est pas un devis.
 
 | **Forfait** | **Prix de base mensuel** | **Utilisateurs actifs inclus** | **Médias par pierre** |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Enfin, si votre organisation prévoit un changement de taille rapide, calculez u
 
 Apportez une grille courte avec vos modules, comptes, médias et besoins de revue. Pour chaque exigence, désignez la personne qui la vérifiera, le résultat attendu et la pièce qu’elle conservera. N’envoyez pas de vraies pièces clients, de données de prix confidentielles ou de secrets API pour obtenir une démonstration. Un dossier fictif et un exemple redimensionné suffisent souvent. Utilisez le même exemple si vous comparez deux configurations ou souhaitez vérifier la formule inférieure et la formule supérieure.
 
-Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), demandez à confirmer les conditions correspondant à votre pays et à votre compte, le périmètre d’un éventuel essai limité organisé après la démonstration, puis les différences avec l’offre payante. Demandez également comment reconnaître les éléments affichés qui ne sont présents que pour l’essai. Si l’équipe doit payer une option pour reproduire le test en production, inscrivez-la dans la ligne de calcul en face du besoin. Ne concluez pas à une couverture à partir de la seule disponibilité temporaire d’une fonction.
+Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), demandez à confirmer les conditions correspondant à votre pays et à votre compte, le périmètre d’un éventuel essai limité organisé après la démonstration, puis les différences avec l’offre payante. Demandez également comment reconnaître les éléments affichés qui ne sont présents que pour l’essai. Si l’équipe doit payer une option pour reproduire le test en production, inscrivez-la dans la ligne de calcul en face du besoin. Ne concluez pas à une couverture à partir de la seule disponibilité temporaire d’une fonction.
 
 Avant de décider, faites relire la grille et la proposition par une autre personne. Demandez-lui de retrouver le module compris, les suppléments et les droits attribués aux comptes. Si elle ne peut pas dire pourquoi la configuration choisie couvre la quatrième photo, par exemple, écrivez le raisonnement. Conservez le lien et la date de la grille utilisée. Cette trace aide à distinguer une évolution des besoins d’un changement dans les conditions publiées lorsque l’équipe revoit son abonnement.
 
@@ -70,7 +70,7 @@ Vérifiez enfin ce que le document commercial résume : nom du forfait, module d
 
 ## Questions fréquentes
 
-### Quel est le tarif de base de Carat Logic ?
+### Quel est le tarif de base de CaratLogic ?
 
 La grille vérifiée le 1er décembre 2026 indique 150 EUR par mois pour Standard, 200 EUR pour Premium et 250 EUR pour Enterprise, avant taxes applicables.
 

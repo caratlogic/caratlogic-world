@@ -65,7 +65,7 @@ Maak een korte periodieke steekproef om fouten te herkennen voordat zij een doss
 
 Een verkoopbeslissing kan later worden teruggelezen zonder dat verkoop toegang krijgt tot een archief met identiteitsdocumenten. Leg vast welke referentie, status en tijd relevant waren voor de handeling en naar welk kanaal een bevoegde collega kan gaan voor verdere beoordeling. Bewaar geen onnodige gevoelige kopieën om de overdracht ‘voor de zekerheid’ te documenteren. De aangewezen gegevensbeheerder bepaalt welke bron en bewaartermijn op de informatie van toepassing zijn.
 
-Controleer in gesprekken met leveranciers welke rechten, handoff en actuele status werkelijk ondersteund worden. [Carat Logic Inventory](/nl/inventory) en [Carat Logic KYC](/nl/kyc) zijn publieke productroutes voor voorraad en beoordeling. [Paragraaf 10 van de voorwaarden](/nl/terms) sluit identiteitsverificatie en screening tegen sanctielijsten uit. Veronderstel dus geen dergelijke functies of specifieke koppeling op basis van de namen van de producten. Neem KYC-088 mee naar een [Carat Logic-demo](/nl/contact-us?tab=demo) en vraag naar bewijs voor de benodigde rechten en procedure.
+Controleer in gesprekken met leveranciers welke rechten, handoff en actuele status werkelijk ondersteund worden. [CaratLogic Inventory](/nl/inventory) en [CaratLogic KYC](/nl/kyc) zijn publieke productroutes voor voorraad en beoordeling. [Paragraaf 10 van de voorwaarden](/nl/terms) sluit identiteitsverificatie en screening tegen sanctielijsten uit. Veronderstel dus geen dergelijke functies of specifieke koppeling op basis van de namen van de producten. Neem KYC-088 mee naar een [CaratLogic-demo](/nl/contact-us?tab=demo) en vraag naar bewijs voor de benodigde rechten en procedure.
 
 ## Maak de inrichting overdraagbaar naar een collega
 
@@ -113,7 +113,7 @@ Nee. Test rollen, schermen, downloads, links en andere uitvoer met de accounts d
 
 De aangewezen bevoegde beoordelaar. Verkoop kan een vraag doorgeven maar hoort een open beoordeling niet zelfstandig te overschrijven.
 
-### Voert Carat Logic identiteitsverificatie of sanctiescreening uit?
+### Voert CaratLogic identiteitsverificatie of sanctiescreening uit?
 
 Paragraaf 10 van de publieke voorwaarden sluit die diensten uit. Beoordeel de gepubliceerde functies en houd de verantwoordelijkheden apart.
 

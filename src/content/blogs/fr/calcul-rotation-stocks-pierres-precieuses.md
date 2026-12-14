@@ -64,7 +64,7 @@ Faites reproduire le calcul à partir des sources utilisées : état d’ouvertu
 
 Avant de comparer deux exercices, notez si les rapports utilisent la même durée et la même fréquence de relevé. Si la méthode change, présentez la différence ou recalculez la série lorsque les données le permettent. Gardez cette note avec les résultats plutôt que de laisser un lecteur interpréter le changement comme une accélération des ventes.
 
-La page [Stock de pierres précieuses de Carat Logic](/fr/features/gem-inventory) décrit notamment la gestion des pierres et des lots, la répartition des coûts lors d’une scission et la sélection des colonnes d’export du stock. En [démonstration Carat Logic](/fr/contact-us?tab=demo), demandez à retrouver le coût d’un lot et de ses fractions, puis à vérifier les champs de l’état utilisé pour TR-042. Examinez comment rapprocher la série des coûts de vente et les relevés, directement ou par un export contrôlé. La présence de champs de coût ou d’exports ne prouve pas qu’un taux de rotation est calculé nativement dans votre configuration.
+La page [Stock de pierres précieuses de CaratLogic](/fr/features/gem-inventory) décrit notamment la gestion des pierres et des lots, la répartition des coûts lors d’une scission et la sélection des colonnes d’export du stock. En [démonstration CaratLogic](/fr/contact-us?tab=demo), demandez à retrouver le coût d’un lot et de ses fractions, puis à vérifier les champs de l’état utilisé pour TR-042. Examinez comment rapprocher la série des coûts de vente et les relevés, directement ou par un export contrôlé. La présence de champs de coût ou d’exports ne prouve pas qu’un taux de rotation est calculé nativement dans votre configuration.
 
 ## Questions fréquentes
 

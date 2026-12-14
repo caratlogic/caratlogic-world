@@ -55,11 +55,11 @@ Une note de revue utile tient en quelques éléments : la référence, le fait d
 
 Testez la reprise avec des pièces fictives : une bonne copie pour la bonne société, une nouvelle pièce encore au nom de la société sœur, et une réponse confirmant le changement de cocontractant. Dans les trois cas, faites décrire à un collègue ce qu’il vérifie et qui décide. Ce test est plus utile qu’un exercice où chaque nouveau fichier est présumé correct. Aucun identifiant réel ou document client n’est nécessaire pour reproduire les écarts.
 
-## Ce qu’il faut vérifier dans Carat Logic
+## Ce qu’il faut vérifier dans CaratLogic
 
-La page [Revue et suivi KYC de Carat Logic](/fr/features/kyc-review) décrit l’examen des informations et justificatifs, les notes de suivi, les états de revue et la possibilité de demander un élément précis lorsqu’une soumission est incomplète. La page [Collecte de justificatifs](/fr/features/kyc-documents) décrit la collecte documentaire. La décision reste à l’équipe. Ces pages n’établissent pas une conservation immuable de toutes les révisions, une décision automatique ni le comportement exact d’une ancienne pièce lors d’un remplacement dans votre configuration.
+La page [Revue et suivi KYC de CaratLogic](/fr/features/kyc-review) décrit l’examen des informations et justificatifs, les notes de suivi, les états de revue et la possibilité de demander un élément précis lorsqu’une soumission est incomplète. La page [Collecte de justificatifs](/fr/features/kyc-documents) décrit la collecte documentaire. La décision reste à l’équipe. Ces pages n’établissent pas une conservation immuable de toutes les révisions, une décision automatique ni le comportement exact d’une ancienne pièce lors d’un remplacement dans votre configuration.
 
-Lors d’une [démonstration de Carat Logic](/fr/contact-us?tab=demo), reprenez KYC-070 et vérifiez que le responsable sait distinguer le document d’origine du complément, faire une demande ciblée et enregistrer la décision après l’examen. Demandez qui peut voir le document et comment traiter le cas si l’entité contractante change. Le test est réussi quand un collègue peut expliquer les deux résultats possibles et retrouver les références nécessaires, sans supposer la présence d’un contrôle que vous n’avez pas observé.
+Lors d’une [démonstration de CaratLogic](/fr/contact-us?tab=demo), reprenez KYC-070 et vérifiez que le responsable sait distinguer le document d’origine du complément, faire une demande ciblée et enregistrer la décision après l’examen. Demandez qui peut voir le document et comment traiter le cas si l’entité contractante change. Le test est réussi quand un collègue peut expliquer les deux résultats possibles et retrouver les références nécessaires, sans supposer la présence d’un contrôle que vous n’avez pas observé.
 
 ## Questions fréquentes
 
@@ -99,6 +99,6 @@ Suivez la règle prévue pour le dossier : relance, nouvelle date validée, tran
 
 Indiquez l’état de la demande, l’action nécessaire et les conséquences opérationnelles décidées selon la politique. Ne partagez pas les justificatifs ni des détails personnels dont l’équipe n’a pas besoin.
 
-### Carat Logic approuve-t-il le dossier à réception d’un document ?
+### CaratLogic approuve-t-il le dossier à réception d’un document ?
 
 La documentation décrit les demandes de complément, le suivi et la revue ; elle précise que la décision est prise par l’équipe. Vérifiez les permissions et le comportement de la configuration avant de compter sur une règle technique particulière.

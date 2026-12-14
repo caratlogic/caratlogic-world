@@ -83,7 +83,7 @@ Have one tester reserve a stock ID and a second tester attempt to reserve it thr
 
 Then test two file scopes: a limited update containing only changed stones, and a complete, approved snapshot for a scenario that calls for replacement. Copy the scenario's expected results into the worksheet, including valid rows that must remain visible and the reserved item that must not be available. Check what your process would do if yesterday's file arrived after today's. Identify the authority that can tell you which operation may be retried and when.
 
-[Carat Logic Diamond Inventory](/features/diamond-inventory) describes tracking availability, managing diamond records and mapping CSV columns. The [Carat Logic homepage](/) also describes marketplace connections for sending stock and bringing updates back. In a [Carat Logic demo](/contact-us?tab=demo), ask to see which fields travel in each direction for your exact connection, how issues surface, and what confirms the offer changed. Bring a redacted example. The existence of a connection is not proof of instant delisting, universal two-way behaviour or a connector guarantee.
+[CaratLogic Diamond Inventory](/features/diamond-inventory) describes tracking availability, managing diamond records and mapping CSV columns. The [CaratLogic homepage](/) also describes marketplace connections for sending stock and bringing updates back. In a [CaratLogic demo](/contact-us?tab=demo), ask to see which fields travel in each direction for your exact connection, how issues surface, and what confirms the offer changed. Bring a redacted example. The existence of a connection is not proof of instant delisting, universal two-way behaviour or a connector guarantee.
 
 ## Frequently asked questions
 

@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Productrondleiding | Carat Logic",
-        "description": "Een korte rondleiding door Carat Logic voor diamant-, edelsteen- en juwelenbedrijven: lees over elke functie en bekijk ze daarna in actie."
+        "title": "Productrondleiding | CaratLogic",
+        "description": "Een korte rondleiding door CaratLogic voor diamant-, edelsteen- en juwelenbedrijven: lees over elke functie en bekijk ze daarna in actie."
     },
     "hero": {
         "pill": "{count} korte video's",
-        "title": "Productrondleiding Carat Logic",
-        "lead": "Een korte rondleiding langs alles wat Carat Logic doet voor diamant-, edelsteen- en juwelenbedrijven, functie per functie. Lees kort over elke functie en bekijk ze daarna in actie."
+        "title": "Productrondleiding CaratLogic",
+        "lead": "Een korte rondleiding langs alles wat CaratLogic doet voor diamant-, edelsteen- en juwelenbedrijven, functie per functie. Lees kort over elke functie en bekijk ze daarna in actie."
     },
     "chaptersNav": "Hoofdstukken van de rondleiding",
     "chapters": {
@@ -20,7 +20,7 @@
                 "Certificaten, prijzen en afbeeldingen bij elke steen",
                 "Voorraadlocaties, barcodelabels en fysieke voorraadcontroles"
             ],
-            "link": "Ontdek Carat Logic Inventory"
+            "link": "Ontdek CaratLogic Inventory"
         },
         "memo": {
             "nav": "Memo",
@@ -62,7 +62,7 @@
             "nav": "Facturatie",
             "kicker": "05 · Facturatie",
             "title": "Facturatie zonder spreadsheets",
-            "text": "Kies een klant, stel de valuta in, voeg stenen toe uit een lijst, een memo of met een barcodescan, en laat Carat Logic btw, kortingen en totalen berekenen. Volg daarna elke factuur op en verstuur een PDF in uw huisstijl.",
+            "text": "Kies een klant, stel de valuta in, voeg stenen toe uit een lijst, een memo of met een barcodescan, en laat CaratLogic btw, kortingen en totalen berekenen. Volg daarna elke factuur op en verstuur een PDF in uw huisstijl.",
             "points": [
                 "Elke valuta en wisselkoers",
                 "Verkoop een deel van een partij, de prijs wordt voor u berekend",
@@ -86,7 +86,7 @@
             "nav": "Aanpassingen",
             "kicker": "07 · Aanpassingen",
             "title": "Instellingen die bij uw bedrijf passen",
-            "text": "Stem Carat Logic af op uw manier van werken: uw eigen stamgegevens voor edelstenen en diamanten, labelopmaak, documentnummering, sjablonen per regio, exportkolommen, e-mailsjablonen en auditlogging.",
+            "text": "Stem CaratLogic af op uw manier van werken: uw eigen stamgegevens voor edelstenen en diamanten, labelopmaak, documentnummering, sjablonen per regio, exportkolommen, e-mailsjablonen en auditlogging.",
             "points": [
                 "Stamgegevens voor edelstenen en diamanten",
                 "Barcodelabels, nummering en documentsjablonen",
@@ -97,18 +97,18 @@
         "kyc": {
             "nav": "KYC",
             "kicker": "08 · KYC",
-            "title": "Carat Logic KYC",
+            "title": "CaratLogic KYC",
             "text": "Stel een KYC-formulier op, stuur het naar een klant of leverancier, verzamel hun documenten en beoordeel de indiening tot het zakelijke contact geverifieerd is.",
             "points": [
                 "Eigen KYC-formulieren",
                 "Onboarding van zakelijke contacten en documenten verzamelen",
                 "Beoordeling en statusopvolging"
             ],
-            "link": "Ontdek Carat Logic KYC"
+            "link": "Ontdek CaratLogic KYC"
         }
     },
     "closing": {
-        "title": "Bekijk Carat Logic met uw eigen voorraad",
+        "title": "Bekijk CaratLogic met uw eigen voorraad",
         "text": "Plan een demo en wij tonen u de functies die voor uw bedrijf het belangrijkst zijn."
     }
 }

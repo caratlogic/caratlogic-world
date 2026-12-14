@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Geschäftskontakte und gemeinsamer Bestand | Carat Logic",
+        "title": "Geschäftskontakte und gemeinsamer Bestand | CaratLogic",
         "description": "Kunden, Lieferanten und Partner an einem Ort: Steine teilen und vereinen, ohne ein Karat zu verlieren, und den Anteil jedes Partners am Bestand verfolgen."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Geschäftskontakte",
                 "title": "Alle Geschäftskontakte an einem Ort",
                 "paragraphs": [
-                    "Carat Logic bietet Ihrem Team einen zentralen Ort für alle Geschäftskontakte. Ordnen Sie Datensätze nach Kontaktart und führen Sie die Firmendaten zusammen mit Name und Kontaktdaten Ihres Ansprechpartners. Ergänzen Sie relevante Geschäftsangaben, KYC-Status und kaufmännische Informationen, damit Ihr Team jede Geschäftsbeziehung versteht."
+                    "CaratLogic bietet Ihrem Team einen zentralen Ort für alle Geschäftskontakte. Ordnen Sie Datensätze nach Kontaktart und führen Sie die Firmendaten zusammen mit Name und Kontaktdaten Ihres Ansprechpartners. Ergänzen Sie relevante Geschäftsangaben, KYC-Status und kaufmännische Informationen, damit Ihr Team jede Geschäftsbeziehung versteht."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "Welche Geschäftskontakte kann ich in Carat Logic verwalten?",
+                "Welche Geschäftskontakte kann ich in CaratLogic verwalten?",
                 "Sie können Datensätze für Kunden, Lieferanten, Makler und Partner führen – mit Firmendaten und Angaben zum Ansprechpartner."
             ],
             [
@@ -95,12 +95,12 @@
                 "Ja. Jedes Teilen und Vereinen wird mit Ausgangsstein, neuen Teilen und verbleibenden Karat protokolliert."
             ],
             [
-                "Wie geht Carat Logic mit Steinen um, die ich gemeinsam mit Partnern besitze?",
+                "Wie geht CaratLogic mit Steinen um, die ich gemeinsam mit Partnern besitze?",
                 "Fügen Sie einem Stein Partner hinzu und legen Sie Anteil und Kapitaleinlage jedes Partners fest. Die Partnerseite des Steins zeigt die Gesamtkosten und den Anteil jedes Partners, das Dashboard Partneranalysen das Engagement jedes Partners über Ihren gesamten Bestand."
             ]
         ],
         "cta": {
-            "title": "Sehen Sie, wie Carat Logic Ihre Geschäftsabläufe unterstützt"
+            "title": "Sehen Sie, wie CaratLogic Ihre Geschäftsabläufe unterstützt"
         }
     }
 }

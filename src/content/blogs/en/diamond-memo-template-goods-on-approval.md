@@ -60,13 +60,13 @@ If someone wants an extra day, have a defined method for seeking and documenting
 
 Local law illustrates why these distinctions matter. [New York UCC § 2-327](https://www.nysenate.gov/legislation/laws/UCC/2-327) distinguishes sale on approval from sale or return. In the former, unless otherwise agreed, accepting part of conforming goods can count as accepting the whole. The B2B example deliberately uses express terms permitting separate acceptance. The [UK Sale of Goods Act 1979, section 18 rule 4](https://www.legislation.gov.uk/ukpga/1979/54/section/18) illustrates a different framework for goods delivered on approval or similar terms, including the relevance of retained goods and notice; section 18 is a set of rules subject to a different intention appearing. Neither reference supplies the contract for every dealer. Get advice on what the arrangement and actual conduct mean in the governing jurisdiction. Where IFRS 15 applies, the [IFRS Foundation’s revenue overview](https://www.ifrs.org/issued-standards/list-of-standards/ifrs-15-revenue-from-contracts-with-customers/) explains its transfer-of-control principle. Do not infer accounting treatment merely from dispatch or a memo label.
 
-## How to check a memo system with Carat Logic
+## How to check a memo system with CaratLogic
 
-[Carat Logic Financial Operations](/features/invoicing-transactions) documents Memo Out and Memo In, tracking outstanding stones, handling partial returns and converting approved outgoing goods to an invoice. The documentation supports those workflows, not a blanket claim that every memo field, dual deadline or audit requirement is already configured for your business. Treat the differences as acceptance tests.
+[CaratLogic Financial Operations](/features/invoicing-transactions) documents Memo Out and Memo In, tracking outstanding stones, handling partial returns and converting approved outgoing goods to an invoice. The documentation supports those workflows, not a blanket claim that every memo field, dual deadline or audit requirement is already configured for your business. Treat the differences as acceptance tests.
 
 Ask a demo team to enter MO-020 with three items. Have them keep separate notice and return cutoffs visible, or show who owns the steps if only one field is available. Record two written acceptances and one return. Try the wrong-packet variation and ask where the team can record an exception without automatically returning the stone to available stock. Compare the outgoing document, return evidence and two resulting invoice lines. Finally, ask how a previously signed version is recovered and what the system records when someone approves an extension. A working demo should show what can be done in the configured product and what needs a separate procedure.
 
-[Book a Carat Logic demo](/contact-us?tab=demo) and bring a blank memo and the fictional MO-020 case. Use test data, not buyer documents or real grading report numbers. The result you want is a clear line from the packet that left your desk to the decision that closed it.
+[Book a CaratLogic demo](/contact-us?tab=demo) and bring a blank memo and the fictional MO-020 case. Use test data, not buyer documents or real grading report numbers. The result you want is a clear line from the packet that left your desk to the decision that closed it.
 
 ## Frequently asked questions
 
@@ -106,6 +106,6 @@ Bill it when your actual process and terms support billing and the relevant cont
 
 Capture what was received, when, by whom and how it differs from the dispatch record. Keep the affected line unresolved while an authorized reviewer decides what happens next. Do not overwrite original custody evidence.
 
-### Can Carat Logic handle partial memo returns?
+### Can CaratLogic handle partial memo returns?
 
 Its public documentation describes tracking outstanding stones, partial returns and converting approved items to an invoice. Test inspection, alternate deadlines, version history and exception settings in your implementation rather than assuming the default workflow does all of them.

@@ -62,11 +62,11 @@ Antes de ampliar la integración, pon el piloto por escrito: ejemplos autorizado
 
 También conviene revisar qué sucede cuando termina la relación con una cuenta, cambia el proveedor técnico o se deja de usar un flujo autorizado. Identifica quién debe confirmar la retirada del acceso y quién comprueba que las fichas ya no se ofrecen cuando no corresponde. Conserva la correspondencia histórica sin reutilizar credenciales ni asumir que desactivar una conexión borra de inmediato lo que ya se publicó. Esta revisión separa el cierre del acceso técnico del cierre comercial de las referencias.
 
-## Qué verificar en una demostración de Carat Logic
+## Qué verificar en una demostración de CaratLogic
 
-La [página principal de Carat Logic](/es) anuncia envío y recepción de stock con Rapaport Trade. Su página de [inventario de diamantes](/es/features/diamond-inventory) muestra datos de fichas, especificaciones y referencias para precios. Estas páginas orientan sobre qué evaluar; no confirman todos los campos de una versión, los permisos de tu cuenta ni cómo se ejecuta cada publicación o retirada. Valida el mecanismo exacto con la documentación y con responsables autorizados antes de poner inventario real en circulación.
+La [página principal de CaratLogic](/es) anuncia envío y recepción de stock con Rapaport Trade. Su página de [inventario de diamantes](/es/features/diamond-inventory) muestra datos de fichas, especificaciones y referencias para precios. Estas páginas orientan sobre qué evaluar; no confirman todos los campos de una versión, los permisos de tu cuenta ni cómo se ejecuta cada publicación o retirada. Valida el mecanismo exacto con la documentación y con responsables autorizados antes de poner inventario real en circulación.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva el caso RAP-059 y pide la correspondencia entre la referencia interna y la ficha receptora. Comprueba cómo se conserva el precio de 4.000 USD por quilate, cómo se presenta el total de 5.000 USD antes de extras y qué resultado se puede verificar para una piedra disponible, reservada y retirada. La prueba debe permitir que inventario y ventas entiendan el resultado sin depender de suposiciones sobre la conexión.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva el caso RAP-059 y pide la correspondencia entre la referencia interna y la ficha receptora. Comprueba cómo se conserva el precio de 4.000 USD por quilate, cómo se presenta el total de 5.000 USD antes de extras y qué resultado se puede verificar para una piedra disponible, reservada y retirada. La prueba debe permitir que inventario y ventas entiendan el resultado sin depender de suposiciones sobre la conexión.
 
 ## Preguntas frecuentes
 

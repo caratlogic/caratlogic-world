@@ -78,7 +78,7 @@ Le [calendrier publié par la DGFiP](https://www.impots.gouv.fr/professionnel/qu
 
 ## Ce qu’il est utile de demander en démonstration
 
-La [connexion Peppol de Carat Logic](/fr/integrations/peppol-e-invoicing) documente l’envoi de factures électroniques vers des partenaires connectés et la réception de factures entrantes. La page ne prouve pas que chaque statut de l’acheteur, le contrôle d’un doublon, l’écriture comptable ou l’encaissement est automatiquement traité dans une configuration donnée. Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez vos deux exemples anonymisés et demandez où vérifier la quantité de base, l’unité, le montant et la référence de commande dans le fichier réellement transmis. Vérifiez séparément les retours disponibles, le chemin d’une facture entrante et la façon de rattacher une copie lisible à l’original.
+La [connexion Peppol de CaratLogic](/fr/integrations/peppol-e-invoicing) documente l’envoi de factures électroniques vers des partenaires connectés et la réception de factures entrantes. La page ne prouve pas que chaque statut de l’acheteur, le contrôle d’un doublon, l’écriture comptable ou l’encaissement est automatiquement traité dans une configuration donnée. Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez vos deux exemples anonymisés et demandez où vérifier la quantité de base, l’unité, le montant et la référence de commande dans le fichier réellement transmis. Vérifiez séparément les retours disponibles, le chemin d’une facture entrante et la façon de rattacher une copie lisible à l’original.
 
 ## Questions fréquentes
 

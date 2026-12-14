@@ -64,11 +64,11 @@ Guarda una versión de la correspondencia de campos y acuerda qué ocurre si la 
 
 También conviene definir a quién corresponde hacer el seguimiento. Las dudas sobre la asociación con un informe van al responsable de inventario o documentación; las diferencias de precio, a quien autoriza ese valor; y un estado de plataforma que no se entiende, al soporte de proveedores por la vía adecuada. Al escalar, conserva la referencia, el motivo y el resultado comprobado. No incluyas datos de compradores, costes internos ni credenciales en una consulta si no son necesarios para resolverla.
 
-## Qué confirmar en Carat Logic
+## Qué confirmar en CaratLogic
 
-La [página principal de Carat Logic](/es) incluye Nivoda entre los mercados que menciona. Su página de [inventario de diamantes](/es/features/diamond-inventory) describe campos configurables, detalles de informe, estados y exportaciones. Esa información sirve para preparar una evaluación, pero no confirma los campos exactos, el sentido de sincronización ni el comportamiento de tu cuenta en Nivoda. Verifica esas condiciones antes de trasladar un procedimiento de otro mercado o prometer una actualización automática.
+La [página principal de CaratLogic](/es) incluye Nivoda entre los mercados que menciona. Su página de [inventario de diamantes](/es/features/diamond-inventory) describe campos configurables, detalles de informe, estados y exportaciones. Esa información sirve para preparar una evaluación, pero no confirma los campos exactos, el sentido de sincronización ni el comportamiento de tu cuenta en Nivoda. Verifica esas condiciones antes de trasladar un procedimiento de otro mercado o prometer una actualización automática.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva el caso ficticio de D-060 y comprueba cómo se mantiene en revisión, dónde se registra la decisión y qué datos se preparan después de aprobar una corrección. Pide también que se explique quién puede verificar la vista publicada y cómo se anota el resultado si una referencia no aparece. La prueba es útil si otro miembro del equipo puede comprender por qué D-060 no debía publicarse con el peso inicial y qué respalda el valor corregido.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva el caso ficticio de D-060 y comprueba cómo se mantiene en revisión, dónde se registra la decisión y qué datos se preparan después de aprobar una corrección. Pide también que se explique quién puede verificar la vista publicada y cómo se anota el resultado si una referencia no aparece. La prueba es útil si otro miembro del equipo puede comprender por qué D-060 no debía publicarse con el peso inicial y qué respalda el valor corregido.
 
 ## Preguntas frecuentes
 

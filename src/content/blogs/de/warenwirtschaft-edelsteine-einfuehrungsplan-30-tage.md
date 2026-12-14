@@ -71,11 +71,11 @@ Ein kleiner fester Prüfsatz hilft bei späteren Änderungen. Halten Sie die Tes
 
 Die Einführung ist kein Anlass, sämtliche historisch unklaren Angaben neu zu interpretieren. Wenn eine alte Angabe zur Herkunft nicht belegt ist, prüfen Sie, ob sie in der ersten Gruppe überhaupt veröffentlichbar ist. Vermerken Sie, wer die Information klären muss. Dadurch kann ein ansonsten betriebsbereiter Teilprozess starten, ohne dass aus einer Datenlücke eine vermeintlich gesicherte Produktbeschreibung wird.
 
-## Wie sich Carat Logic im Pilot beurteilen lässt
+## Wie sich CaratLogic im Pilot beurteilen lässt
 
-[Gem Inventory von Carat Logic](/de/features/gem-inventory) beschreibt die Verwaltung von Einzelsteinen, Partien, Paaren und Sets sowie Felder zu Varietät, Herkunft und Behandlung. Die Produktseite nennt auch Dokument- und Medienbezüge, auswählbare Felder für Etiketten und Exporte sowie Beschränkungen für Kosten- und Lieferantenangaben. Daraus ergibt sich ein konkreter Testauftrag: Prüfen Sie, wie ein freigegebener Einkaufshinweis und ein gesperrter Einkaufswert in den verschiedenen Rollen und Ausgaben Ihrer Pilotkonfiguration erscheinen.
+[Gem Inventory von CaratLogic](/de/features/gem-inventory) beschreibt die Verwaltung von Einzelsteinen, Partien, Paaren und Sets sowie Felder zu Varietät, Herkunft und Behandlung. Die Produktseite nennt auch Dokument- und Medienbezüge, auswählbare Felder für Etiketten und Exporte sowie Beschränkungen für Kosten- und Lieferantenangaben. Daraus ergibt sich ein konkreter Testauftrag: Prüfen Sie, wie ein freigegebener Einkaufshinweis und ein gesperrter Einkaufswert in den verschiedenen Rollen und Ausgaben Ihrer Pilotkonfiguration erscheinen.
 
-Eine gespeicherte Angabe bestätigt nicht die Echtheit eines Herkunfts- oder Behandlungsbelegs. Ebenso lässt sich aus der Produktbeschreibung nicht ableiten, dass jede unternehmensspezifische Freigabe automatisch abläuft. Fragen Sie bei einer [Carat Logic Demo](/de/contact-us?tab=demo) nach einer Vorführung mit einem fiktiven Bestandssatz und unterschiedlichen Nutzern. Lassen Sie den Wareneingang, die Sichtbarkeit für den Verkauf und den kontrollierten Export anhand klarer Soll-Ergebnisse demonstrieren. So vergleichen Sie nicht nur Oberflächen, sondern prüfen den Arbeitsablauf, den Ihr Betrieb braucht.
+Eine gespeicherte Angabe bestätigt nicht die Echtheit eines Herkunfts- oder Behandlungsbelegs. Ebenso lässt sich aus der Produktbeschreibung nicht ableiten, dass jede unternehmensspezifische Freigabe automatisch abläuft. Fragen Sie bei einer [CaratLogic Demo](/de/contact-us?tab=demo) nach einer Vorführung mit einem fiktiven Bestandssatz und unterschiedlichen Nutzern. Lassen Sie den Wareneingang, die Sichtbarkeit für den Verkauf und den kontrollierten Export anhand klarer Soll-Ergebnisse demonstrieren. So vergleichen Sie nicht nur Oberflächen, sondern prüfen den Arbeitsablauf, den Ihr Betrieb braucht.
 
 ## Häufige Fragen
 

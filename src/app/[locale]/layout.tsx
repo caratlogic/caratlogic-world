@@ -1,3 +1,4 @@
+import { SmoothScroll } from "@/components/site/SmoothScroll";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -60,6 +61,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                     {children}
                     <SiteFooter />
                     <ChatWidget />
+                    <SmoothScroll />
                 </NextIntlClientProvider>
             </body>
         </html>

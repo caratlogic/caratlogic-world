@@ -64,11 +64,11 @@ Per un esempio operativo, immagina che il fornitore comunichi un cambio di refer
 
 Se la situazione non è chiara, registra la domanda in sospeso prima di scegliere una classificazione definitiva. Un fascicolo dove gli esiti restano leggibili riduce i solleciti ripetuti e permette al revisore di concentrarsi sull’elemento nuovo, anziché riaprire indiscriminatamente tutte le attività già documentate.
 
-## Dove si colloca Carat Logic
+## Dove si colloca CaratLogic
 
-La [documentazione di Carat Logic sulla revisione KYC](/it/features/kyc-review) descrive la consultazione delle informazioni e dei documenti, gli stati della pratica, le note di esito e le richieste mirate di chiarimento. La sezione 10 dei [Termini di Carat Logic](/it/terms) precisa che il prodotto supporta raccolta, riesame e tracciamento, ma non verifica le identità e non effettua screening contro liste di sanzioni. Non descriverlo come sostituto di presidi AML, di una soluzione di screening o della valutazione professionale dell’impresa. Le note del fascicolo possono sostenere la tracciabilità; non sono una prova che un controllo esterno sia stato effettuato.
+La [documentazione di CaratLogic sulla revisione KYC](/it/features/kyc-review) descrive la consultazione delle informazioni e dei documenti, gli stati della pratica, le note di esito e le richieste mirate di chiarimento. La sezione 10 dei [Termini di CaratLogic](/it/terms) precisa che il prodotto supporta raccolta, riesame e tracciamento, ma non verifica le identità e non effettua screening contro liste di sanzioni. Non descriverlo come sostituto di presidi AML, di una soluzione di screening o della valutazione professionale dell’impresa. Le note del fascicolo possono sostenere la tracciabilità; non sono una prova che un controllo esterno sia stato effettuato.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo) porta il caso KYC-075 privo di dati reali. Chiedi dove il revisore annota l’esame dell’estratto e come formulare una richiesta di integrazione nel fascicolo. Poi identifica il passaggio organizzativo che tiene distinto l’eventuale avviso di screening, senza presumere integrazioni, inoltri automatici o blocchi imposti dal software. Una dimostrazione riuscita chiarisce quali informazioni restano a disposizione del team e chi decide fuori da quel flusso.
+In una [demo di CaratLogic](/it/contact-us?tab=demo) porta il caso KYC-075 privo di dati reali. Chiedi dove il revisore annota l’esame dell’estratto e come formulare una richiesta di integrazione nel fascicolo. Poi identifica il passaggio organizzativo che tiene distinto l’eventuale avviso di screening, senza presumere integrazioni, inoltri automatici o blocchi imposti dal software. Una dimostrazione riuscita chiarisce quali informazioni restano a disposizione del team e chi decide fuori da quel flusso.
 
 ## Domande frequenti
 
@@ -108,6 +108,6 @@ Usa stati distinti per fascicolo, avviso e decisione finale. Indica l’oggetto 
 
 No. Il criterio è che si possano distinguere domanda, evidenza, stato e responsabile. Stabilire se basti un registro o servano strumenti distinti dipende dall’organizzazione e dai controlli previsti.
 
-### Carat Logic verifica identità o esegue lo screening delle sanzioni?
+### CaratLogic verifica identità o esegue lo screening delle sanzioni?
 
 No. I termini pubblici descrivono strumenti di raccolta, riesame e tracciamento, ed escludono la verifica delle identità e lo screening rispetto a liste di sanzioni.

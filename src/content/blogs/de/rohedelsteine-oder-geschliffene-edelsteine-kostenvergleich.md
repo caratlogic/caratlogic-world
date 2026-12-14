@@ -81,11 +81,11 @@ Der konservative Einkaufsvergleich kann den gesamten geplanten Mittelabfluss dur
 
 Der Zeitwert einer verspäteten Lieferung, erforderliche Anzahlungen und das Risiko eines Ersatzkaufs sind wichtige Entscheidungsgrößen. Sie sind damit nicht automatisch aktivierbare Kosten. Stellen Sie Ihrem Team daher keine einzelne Zahl als Einkaufskalkulation, Bestandswert und spätere Marge zugleich zur Verfügung. Halten Sie die Preisobergrenze, den genehmigten Auftrag, die gemessene Abnahme und die tatsächlich nach Richtlinie erfassten Kosten als getrennte Schritte fest.
 
-## Wie Carat Logic den tatsächlichen Verlauf nachvollziehbar macht
+## Wie CaratLogic den tatsächlichen Verlauf nachvollziehbar macht
 
-Die öffentlich beschriebene [Finanzfunktion von Carat Logic](/de/features/invoicing-transactions) verbindet Einkaufsvorgänge mit Bestandserfassung und dokumentiert Bezugskosten. Die [Fertigungsfunktion](/de/features/manufacturing) erfasst Lose, externe Bearbeiter und Bearbeitungsstufen bis zur Übernahme fertiger Steine in den Bestand. Im [Edelsteinbestand](/de/features/gem-inventory) können Unternehmen ihre Bestandsinformationen für Edelsteine organisieren. Damit lässt sich in einer Demo prüfen, welche Angaben aus dem Einkauf über die Bearbeitung bis zum fertigen Stein nachvollziehbar bleiben.
+Die öffentlich beschriebene [Finanzfunktion von CaratLogic](/de/features/invoicing-transactions) verbindet Einkaufsvorgänge mit Bestandserfassung und dokumentiert Bezugskosten. Die [Fertigungsfunktion](/de/features/manufacturing) erfasst Lose, externe Bearbeiter und Bearbeitungsstufen bis zur Übernahme fertiger Steine in den Bestand. Im [Edelsteinbestand](/de/features/gem-inventory) können Unternehmen ihre Bestandsinformationen für Edelsteine organisieren. Damit lässt sich in einer Demo prüfen, welche Angaben aus dem Einkauf über die Bearbeitung bis zum fertigen Stein nachvollziehbar bleiben.
 
-Bringen Sie einen anonymisierten Einkaufsfall mit zwei Angeboten mit. Fragen Sie, wie Rohlos, tatsächlich abgenommene Stücke und separat geführte abweichende Ware referenziert werden können. Prüfen Sie, wie Sie Ihre Einkaufsannahmen neben den späteren Istwerten dokumentieren. Eine solche Ablaufprüfung ist nicht dasselbe wie ein eingebauter Einkaufs- oder Ausbeutesimulator. [Carat-Logic-Demo anfragen](/de/contact-us?tab=demo).
+Bringen Sie einen anonymisierten Einkaufsfall mit zwei Angeboten mit. Fragen Sie, wie Rohlos, tatsächlich abgenommene Stücke und separat geführte abweichende Ware referenziert werden können. Prüfen Sie, wie Sie Ihre Einkaufsannahmen neben den späteren Istwerten dokumentieren. Eine solche Ablaufprüfung ist nicht dasselbe wie ein eingebauter Einkaufs- oder Ausbeutesimulator. [CaratLogic-Demo anfragen](/de/contact-us?tab=demo).
 
 ## Häufige Fragen
 

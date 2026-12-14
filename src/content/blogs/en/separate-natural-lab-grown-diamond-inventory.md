@@ -77,11 +77,11 @@ On a return, compare the stone and paperwork with the outgoing record before mar
 
 For reporting, start by showing quantities and costs separately by origin class and showing unresolved rows as their own exception group. Keep ownership and physical custody distinct. A supplier’s memo stone may be in your safe while not belonging in owned-stock valuation. A combined total may be useful for a count of packets or total insured stock, but the definition of that total is different from an origin-specific price or turnover report.
 
-## Test your live workflow with Carat Logic
+## Test your live workflow with CaratLogic
 
-[Carat Logic Diamond Inventory](/features/diamond-inventory) documents records for natural and lab-grown diamonds, including CVD and HPHT, alongside stone specifications, stock locations and status. The [Rapaport Trade integration page](/integrations/rapaport-trade-rapnet) describes the connection for natural diamond inventory. These capabilities make it possible to discuss both stock categories in the same demo without assuming every validation rule is automatic or available in every setup.
+[CaratLogic Diamond Inventory](/features/diamond-inventory) documents records for natural and lab-grown diamonds, including CVD and HPHT, alongside stone specifications, stock locations and status. The [Rapaport Trade integration page](/integrations/rapaport-trade-rapnet) describes the connection for natural diamond inventory. These capabilities make it possible to discuss both stock categories in the same demo without assuming every validation rule is automatic or available in every setup.
 
-[Book a Carat Logic demo](/contact-us?tab=demo) and bring three fictional rows with the same pattern: one evidenced natural stone, one evidenced synthetic stone, and one conflicting record. Ask the team to show where the supporting evidence lives, what the sales and stock views display, and how to review potential candidates for the natural-only channel. Verify actual configuration for permission to override a class, export exclusions, and approvals. Keep the preview as an acceptance test. It is not a promise that a stock row is published or that the marketplace has approved it.
+[Book a CaratLogic demo](/contact-us?tab=demo) and bring three fictional rows with the same pattern: one evidenced natural stone, one evidenced synthetic stone, and one conflicting record. Ask the team to show where the supporting evidence lives, what the sales and stock views display, and how to review potential candidates for the natural-only channel. Verify actual configuration for permission to override a class, export exclusions, and approvals. Keep the preview as an acceptance test. It is not a promise that a stock row is published or that the marketplace has approved it.
 
 ## Frequently asked questions
 

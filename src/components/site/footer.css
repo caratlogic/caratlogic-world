@@ -1,4 +1,4 @@
-/* Footer (from Carat Logic design canvas — Footer.dc.html) */
+/* Footer (from CaratLogic design canvas — Footer.dc.html) */
 .site-footer {
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
 }
@@ -9,27 +9,302 @@
 .site-footer a:hover {
     color: #8fe0a5;
 }
+/* everything but the wordmark sits in the 1240px column */
+.site-footer .ft-inner {
+    position: relative;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    box-sizing: content-box;
+}
+
+/* contact band */
+.site-footer .ft-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 48px;
+}
+.site-footer .ft-big {
+    margin: 0;
+    max-width: 620px;
+    font-size: clamp(36px, 4.2vw, 56px);
+    font-weight: 600;
+    line-height: 1.04;
+    letter-spacing: -0.04em;
+    color: #ffffff;
+}
+.site-footer .ft-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    height: 48px;
+    padding: 0 6px 0 20px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+.site-footer .ft-btn:hover {
+    transform: translateY(-2px);
+}
+.site-footer a.ft-btn-light {
+    background: #ffffff;
+    color: #0c0c10;
+}
+.site-footer a.ft-btn-light:hover {
+    color: #0c0c10;
+    background: #eaf6ee;
+}
+.site-footer .ft-btn-ic {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    background: #317a51;
+    color: #ffffff;
+}
+.site-footer a.ft-btn-ghost {
+    padding: 0 20px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+}
+.site-footer a.ft-btn-ghost:hover {
+    border-color: #8fe0a5;
+    color: #8fe0a5;
+}
+.site-footer .ft-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.site-footer a.ft-contact {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    color: #ffffff;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+.site-footer a.ft-contact:hover {
+    color: #ffffff;
+    background: rgba(143, 224, 165, 0.07);
+    border-color: rgba(143, 224, 165, 0.35);
+}
+.site-footer .ft-contact-ic {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+    background: rgba(95, 207, 134, 0.12);
+    color: #5fcf86;
+}
+.site-footer .ft-contact-k {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+}
+.site-footer .ft-contact-v {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.site-footer .ft-contact-go {
+    margin-left: auto;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: rgba(255, 255, 255, 0.7);
+    transition:
+        transform 0.25s ease,
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+.site-footer a.ft-contact:hover .ft-contact-go {
+    transform: rotate(-45deg);
+    background: #5fcf86;
+    border-color: #5fcf86;
+    color: #0c0c10;
+}
+.site-footer .ft-rule {
+    height: 1px;
+    margin: -8px 0;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.14) 50%, rgba(255, 255, 255, 0.04));
+}
+
+/* brand and link columns */
 .site-footer .cl-foot {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    column-gap: 48px;
-    row-gap: 56px;
+    grid-template-columns: minmax(0, 1.5fr) repeat(5, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 48px;
 }
-.site-footer .cl-legal {
+.site-footer .ft-col-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+}
+.site-footer .ft-logo {
+    position: relative;
+    align-self: flex-start;
+    display: block;
+}
+.site-footer .ft-logo img {
+    display: block;
+    height: 52px;
+    width: auto;
+}
+.site-footer .ft-logo-mark {
+    clip-path: inset(0 61.7% 0 0);
+}
+.site-footer .ft-logo-word {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 0 0 38.3%);
+    filter: brightness(0) invert(1);
+}
+
+/* bottom bar */
+.site-footer .ft-bar {
     display: flex;
-    gap: 28px;
-    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: -8px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
 }
-@media (max-width: 900px) {
+.site-footer .ft-top-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.75);
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+.site-footer .ft-top-btn:hover {
+    color: #8fe0a5;
+}
+.site-footer .ft-top-ic {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    transition:
+        transform 0.25s ease,
+        border-color 0.2s ease;
+}
+.site-footer .ft-top-btn:hover .ft-top-ic {
+    transform: translateY(-3px);
+    border-color: #8fe0a5;
+}
+.site-footer .ft-btn:focus-visible,
+.site-footer .ft-contact:focus-visible,
+.site-footer .ft-top-btn:focus-visible,
+.site-footer .ft-logo:focus-visible {
+    outline: 2px solid #8fe0a5;
+    outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
     .site-footer .cl-foot {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
     .site-footer .cl-brand {
         grid-column: 1 / -1;
     }
 }
-@media (max-width: 560px) {
-    .site-footer .cl-foot {
+@media (max-width: 900px) {
+    .site-footer .ft-top {
         grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+}
+
+/* a soft green glow along the top edge */
+.site-footer .ft-glow {
+    position: absolute;
+    left: 50%;
+    top: -220px;
+    width: min(1100px, 90vw);
+    height: 360px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(63, 148, 99, 0.32), rgba(63, 148, 99, 0));
+    filter: blur(10px);
+}
+.site-footer .ft-glow::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    right: 10%;
+    top: 220px;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(143, 224, 165, 0), rgba(143, 224, 165, 0.55), rgba(143, 224, 165, 0));
+}
+/* links shift a touch and grow an underline on hover */
+.site-footer .ft-link {
+    position: relative;
+    display: inline-block;
+    transition:
+        transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+        color 0.2s ease;
+}
+.site-footer .ft-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -3px;
+    height: 1px;
+    background: #8fe0a5;
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+    transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.site-footer .ft-link:hover {
+    transform: translateX(3px);
+}
+.site-footer .ft-link:hover::after {
+    transform: scaleX(1);
+}
+@media (prefers-reduced-motion: reduce) {
+    .site-footer .ft-link,
+    .site-footer .ft-link::after {
+        transition: none;
     }
 }

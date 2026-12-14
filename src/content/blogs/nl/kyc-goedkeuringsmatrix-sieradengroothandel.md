@@ -73,7 +73,7 @@ De openbare pagina over [KYC-onboarding voor zakelijke contacten](/nl/features/k
 
 De genoemde productpagina’s bevestigen geen automatische routering op basis van deze matrix, geen verplichte dubbele autorisatie en geen automatische handhaving van handelsbeperkingen. Neem dus niet aan dat een stap technisch onmogelijk is omdat deze volgens je beleid niet is toegestaan. Stel afzonderlijk vast welke instellingen en controles je daadwerkelijk hebt, welke aanvullende afspraken buiten de software nodig zijn en wie periodiek controleert of de uitvoering overeenkomt met de matrix. Automatiseer geen uitzondering zonder eerst te testen welke betekenis zij in de praktijk krijgt.
 
-Gebruik KYC-074 in een [Carat Logic-demo](/nl/contact-us?tab=demo). Vraag eerst waar je ziet dat de stukken ontvangen zijn maar er nog geen besluit is. Laat daarna aan de hand van de standaardleverancier zien wie de uitkomst noteert en welke onderbouwing zichtbaar blijft. Speel vervolgens de brokerafwijking, onbevoegde vervanging en terugkeer van de oorspronkelijke beoordelaar na. Noteer bij elk deel wat de applicatie ondersteunt en wat een interne afspraak blijft. Test met fictieve gegevens en laat twee deelnemers onafhankelijk uitleggen wie beslist. Kiezen ze verschillende routes, maak dan eerst de matrix duidelijker.
+Gebruik KYC-074 in een [CaratLogic-demo](/nl/contact-us?tab=demo). Vraag eerst waar je ziet dat de stukken ontvangen zijn maar er nog geen besluit is. Laat daarna aan de hand van de standaardleverancier zien wie de uitkomst noteert en welke onderbouwing zichtbaar blijft. Speel vervolgens de brokerafwijking, onbevoegde vervanging en terugkeer van de oorspronkelijke beoordelaar na. Noteer bij elk deel wat de applicatie ondersteunt en wat een interne afspraak blijft. Test met fictieve gegevens en laat twee deelnemers onafhankelijk uitleggen wie beslist. Kiezen ze verschillende routes, maak dan eerst de matrix duidelijker.
 
 ## Veelgestelde vragen
 
@@ -113,6 +113,6 @@ Noteer een eigenaar, versiedatum, ingangsdatum en reden voor belangrijke wijzigi
 
 Dat volgt niet uit deze voorbeeldmatrix. Bepaal per route of het eigen beleid een onafhankelijke beoordelaar, afzonderlijke beslisser of aanvullende controle vereist. Neem geen generieke dubbele goedkeuring aan op basis van een voorbeelddossier.
 
-### Dwingt Carat Logic deze goedkeuringsmatrix automatisch af?
+### Dwingt CaratLogic deze goedkeuringsmatrix automatisch af?
 
 De openbare documentatie beschrijft hulpmiddelen voor dossierbeoordeling, notities, opvolging en statussen. Ze bevestigt niet dat dit model automatisch wordt afgedwongen. Test het verschil tussen ondersteunde systeemhandelingen en interne beslisbevoegdheid in de eigen configuratie.

@@ -58,7 +58,7 @@ const CORE_SECTIONS = new Set(["00", "01", "02", "03"]);
 const REPLACED_BY_SITE = /^02\.[1-5]\s/;
 const AREA_PAGE: Record<KnowledgeArea, string> = { core: "/", inventory: "/inventory", kyc: "/kyc", integrations: "/integrations", context: "/" };
 
-/** "#### CORE-Q001 — What is Carat Logic?" and "##### INV-Q001: What does …?" */
+/** "#### CORE-Q001 — What is CaratLogic?" and "##### INV-Q001: What does …?" */
 const QUESTION_HEADING = /^([A-Z]+-Q\d+)\s*(?:—|:)\s*(.+)$/;
 /** The "other phrasings" line has three spellings in the file. */
 const VARIANTS_LINE = /^\*\*(?:Also asked as|Other ways customers may ask|Alternative customer phrasings):\*\*\s*/i;
