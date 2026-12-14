@@ -57,20 +57,6 @@
  * ---------------------------------------------------------------------------------------------- */
 
 /* Fine grid that fades out from the top centre */
-.hx-grid {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 1000px;
-    pointer-events: none;
-    background-image: linear-gradient(to right, rgba(16, 40, 28, 0.055) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(16, 40, 28, 0.055) 1px, transparent 1px);
-    background-size: 72px 72px;
-    background-position: center top;
-    -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 18%, #000 25%, transparent 72%);
-    mask-image: radial-gradient(ellipse 62% 62% at 50% 18%, #000 25%, transparent 72%);
-}
 
 /* Soft brand-green aura drifting behind the copy */
 .hx-aura {
@@ -214,53 +200,6 @@
     }
 }
 
-/* Pill: a light running around its border */
-@property --hx-angle {
-    syntax: "<angle>";
-    initial-value: 0deg;
-    inherits: false;
-}
-.cl-root .hx-pill,
-.lp-hero-m .hx-pill {
-    border: 1.5px solid transparent;
-    background: linear-gradient(#ffffff, #ffffff) padding-box,
-        conic-gradient(from var(--hx-angle), #d6eadc 0deg, #d6eadc 200deg, #7fc88f 260deg, #245c3e 300deg, #9fd8b0 330deg, #d6eadc 360deg) border-box;
-    box-shadow: 0 6px 20px -8px rgba(49, 122, 81, 0.35);
-    animation: hxSpin 4.5s linear infinite;
-}
-@keyframes hxSpin {
-    to {
-        --hx-angle: 360deg;
-    }
-}
-.hx-pill-dot {
-    width: 7px;
-    height: 7px;
-    border-radius: 999px;
-    background: #317a51;
-    box-shadow: 0 0 0 3px rgba(49, 122, 81, 0.18);
-}
-
-/* "All in One Place.": light sweeping through the muted line, now and then */
-.hx-shine {
-    color: transparent;
-    background-image: linear-gradient(100deg, #6b6b75 0%, #6b6b75 42%, #2f7a50 47%, #8fd3a6 50%, #2f7a50 53%, #6b6b75 58%, #6b6b75 100%);
-    background-size: 280% 100%;
-    background-position: 100% 0;
-    -webkit-background-clip: text;
-    background-clip: text;
-    animation: hxShine 7s ease-in-out 1.6s infinite;
-}
-@keyframes hxShine {
-    0% {
-        background-position: 100% 0;
-    }
-    38%,
-    100% {
-        background-position: 0% 0;
-    }
-}
-
 /* Buttons: a sheen crossing on hover, the arrow knob nudging forward */
 .cl-root .hx-cta {
     position: relative;
@@ -295,55 +234,82 @@
     color: #ffffff;
 }
 
-/* The 3D diamond: a soft green glow behind, a contact shadow below, a slow float */
-.hx-gem {
-    animation: clBob 7s ease-in-out -3s infinite;
-}
-.hx-gem-glow {
-    position: absolute;
-    inset: 18%;
-    border-radius: 999px;
-    background: radial-gradient(closest-side, rgba(127, 200, 143, 0.45), rgba(160, 220, 255, 0.18) 60%, transparent);
-    filter: blur(18px);
-}
-.hx-gem-shadow {
-    position: absolute;
-    left: 26%;
-    right: 26%;
-    bottom: 6px;
-    height: 16px;
-    border-radius: 50%;
-    background: radial-gradient(closest-side, rgba(16, 40, 28, 0.28), transparent);
-    filter: blur(4px);
-}
-
 @media (prefers-reduced-motion: reduce) {
     .hx-aura-a,
     .hx-aura-b,
     .hx-fire,
     .hx-live::after,
-    .hx-glint,
-    .cl-root .hx-pill,
-    .lp-hero-m .hx-pill,
-    .hx-shine,
-    .hx-gem {
+    .hx-glint {
         animation: none;
-    }
-    .hx-shine {
-        background-position: 100% 0;
     }
 }
 
 /* Mobile hero variants */
-.hx-grid-m {
-    height: 720px;
-    background-size: 44px 44px;
-    -webkit-mask-image: radial-gradient(ellipse 90% 55% at 50% 12%, #000 20%, transparent 75%);
-    mask-image: radial-gradient(ellipse 90% 55% at 50% 12%, #000 20%, transparent 75%);
-}
 .hx-aura-m {
     width: 320px;
     height: 260px;
     left: -40px;
     top: 20px;
+}
+
+/* The diamond-dot field behind the hero copy (HeroField.tsx) */
+.hx-field {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1080px;
+    pointer-events: none;
+    will-change: transform, opacity;
+}
+.hx-field-m {
+    height: 760px;
+}
+
+/* The hero's top pill: a dark gem badge, the line and a chevron, in a solid green outline */
+.hx-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 14px 5px 5px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1.5px solid #3f9463;
+    color: #0c0c10;
+    font-weight: 600;
+    box-shadow: 0 10px 28px -16px rgba(49, 122, 81, 0.7);
+    transition:
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+.hx-badge:hover {
+    color: #0c0c10;
+    box-shadow: 0 12px 32px -12px rgba(49, 122, 81, 0.8);
+    transform: translateY(-1px);
+}
+.hx-badge-gem {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background: #07140d;
+    display: grid;
+    place-items: center;
+}
+.hx-badge-gem img {
+    width: 14px;
+    height: auto;
+    display: block;
+}
+.hx-badge-chev {
+    transition: transform 0.3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+    .hx-badge,
+    .hx-badge-chev {
+        transition: none;
+    }
+}
+.hx-badge:hover .hx-badge-chev {
+    transform: translateX(2px);
 }

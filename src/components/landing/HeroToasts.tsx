@@ -26,7 +26,9 @@ const KINDS: Kind[] = [
     { bg: "#fdf0d8", fg: "#8a5300", icon: <><path d="M6 3h12l4 6-10 12L2 9z" /><path d="M2 9h20" /><path d="m10 3-2 6 4 12 4-12-2-6" /></> },
 ];
 
-const INTERVAL = 3400;
+/** A new notification every 2.2s; the first one arrives sooner, so the stack feels live right away. */
+const INTERVAL = 2200;
+const FIRST = 1200;
 /** Toasts kept on screen: the newest in front, one tucked behind it. */
 const VISIBLE = 2;
 
@@ -49,8 +51,15 @@ export function HeroToasts({ width = 300, compact = false }: { width?: number; c
                 return [{ id: next, kind: next % KINDS.length }, ...prev].slice(0, VISIBLE + 1);
             });
         };
-        const timer = setInterval(tick, INTERVAL);
-        return () => clearInterval(timer);
+        let timer = 0;
+        const first = window.setTimeout(() => {
+            tick();
+            timer = window.setInterval(tick, INTERVAL);
+        }, FIRST);
+        return () => {
+            window.clearTimeout(first);
+            window.clearInterval(timer);
+        };
     }, [reduce, inView]);
 
     const pad = compact ? "10px 12px" : "12px 14px";
@@ -72,7 +81,7 @@ export function HeroToasts({ width = 300, compact = false }: { width?: number; c
                                 filter: "blur(0px)",
                             }}
                             exit={{ opacity: 0, y: 26, scale: 0.88 }}
-                            transition={{ duration: 0.7, ease: EASE }}
+                            transition={{ duration: 0.45, ease: EASE }}
                             style={{
                                 position: "absolute",
                                 top: 0,

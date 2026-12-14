@@ -1,6 +1,6 @@
 import { SmoothScroll } from "@/components/site/SmoothScroll";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Plus_Jakarta_Sans } from "next/font/google";
+import { Geist, Geist_Mono, Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
@@ -21,6 +21,14 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
     variable: "--font-geist-mono",
     subsets: ["latin"],
+});
+
+/** The italic serif for one accent word in big headlines (e.g. "All in One *Place.*"). */
+const instrumentSerif = Instrument_Serif({
+    variable: "--font-accent",
+    subsets: ["latin", "latin-ext"],
+    weight: "400",
+    style: ["normal", "italic"],
 });
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -52,7 +60,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
     return (
         <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
-            <body className={`${geistSans.variable} ${geistMono.variable} ${plusJakartaSans.variable} antialiased`}>
+            <body className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} ${plusJakartaSans.variable} antialiased`}>
                 <GoogleTagManager />
                 {/* The header, footer and chat only need the shared and chat strings; each page adds its own namespace (see PageMessages). */}
                 <NextIntlClientProvider messages={{ common, chat }}>

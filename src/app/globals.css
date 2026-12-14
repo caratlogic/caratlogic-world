@@ -147,4 +147,25 @@
     }
 }
 
+@layer components {
+    /* One italic serif word in a headline ("Stop *Chasing*…", "All in One *Place.*"), see components/landing/accent.tsx */
+    .cl-accent {
+        font-family: var(--font-accent), "Instrument Serif", Georgia, serif;
+        font-style: italic;
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        padding-right: 0.06em;
+        background: linear-gradient(90deg, #245c3e 0%, #3f9463 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    /* on dark sections */
+    .cl-accent-light {
+        background: linear-gradient(90deg, #7fc29a 0%, #a8e0bd 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+    }
+}
+
 @source "../components";

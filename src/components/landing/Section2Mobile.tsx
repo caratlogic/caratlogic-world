@@ -242,6 +242,7 @@ export function Section2Mobile() {
             <div style={{ textAlign: "center", display: "flex", flexDirection: "column", gap: 14 }}>
                 <ScrubHeading
                     text={t("title")}
+                    accent={t("titleAccent")}
                     offset={["start 0.95", "start 0.55"]}
                     style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}
                 />

@@ -42,6 +42,16 @@
                 "title": "Piedra añadida",
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
+        ],
+        "field": [
+            "DM-2041 · Disponible",
+            "#M-1042 · En memo",
+            "#SO-2320 · Enviado",
+            "Factura pagada",
+            "KYC aprobado",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Vence pronto",
+            "OV 0.90ct · G · VVS2"
         ]
     },
     "logos": {
@@ -50,6 +60,7 @@
     "platform": {
         "pill": "La plataforma CaratLogic",
         "title": "Más control sobre cada piedra, venta y pago.",
+        "titleAccent": "cada",
         "lead": "Encuentre el stock disponible, gestione transacciones, manténgase en contacto con los compradores y supervise su negocio, todo dentro de CaratLogic.",
         "cards": [
             {
@@ -93,6 +104,7 @@
     },
     "section2": {
         "title": "Deje de perseguir actualizaciones de stock, memos y pagos.",
+        "titleAccent": "perseguir",
         "lead": "CaratLogic reúne su inventario, sus contactos comerciales y sus transacciones, para que sepa qué está disponible, qué está en memo y qué se le debe.",
         "steps": [
             {
@@ -157,6 +169,7 @@
     "products": {
         "inventory": {
             "title": "Gestione su stock, memos y ventas en un solo lugar.",
+            "titleAccent": "lugar.",
             "intro": "Mantenga organizados los registros de diamantes y gemas, los contactos comerciales y las transacciones, con una visión clara de su stock y de los pagos pendientes.",
             "features": [
                 {
@@ -175,6 +188,7 @@
         },
         "kyc": {
             "title": "Gestione el KYC desde la primera solicitud hasta la aprobación.",
+            "titleAccent": "aprobación.",
             "intro": "Cree formularios, recopile documentos y siga el alta de clientes y proveedores durante la revisión, la aprobación y la renovación.",
             "features": [
                 {
@@ -190,14 +204,11 @@
                     "desc": "Siga cada solicitud a lo largo de su flujo de revisión y aprobación. Use recordatorios para hacer el seguimiento de formularios incompletos y controlar las solicitudes de renovación."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Inventario de gemas",
-            "diamond": "Inventario de diamantes"
         }
     },
     "integrations": {
         "title": "Sus marketplaces y su facturación electrónica. Conectados en ambos sentidos.",
+        "titleAccent": "ambos sentidos.",
         "lead": "Envíe datos desde CaratLogic Inventory y reciba la información de vuelta. Comparta stock y facturas con marketplaces y redes de facturación electrónica, e incorpore las actualizaciones y las facturas electrónicas entrantes directamente a su flujo de trabajo.",
         "extra": {
             "moreMarketplaces": {
@@ -225,6 +236,7 @@
     },
     "pricing": {
         "title": "Precios sencillos.",
+        "titleAccent": "Precios",
         "titleMuted": "Elija lo que necesita su negocio.",
         "lead": "Todos los paquetes incluyen un módulo de inventario y 1 clave API gratuita. Añada más módulos por €50, o claves API y usuarios adicionales por €25 cada uno al mes.",
         "perMonth": "/ mes",
@@ -301,7 +313,6 @@
         ],
         "config": {
             "title": "Configure su plan",
-            "hint": "Elija los complementos que necesite: el precio de cada paquete se actualiza al instante.",
             "reset": "Restablecer",
             "breakdown": "{base} paquete + {extra} complementos",
             "less": "Quitar uno",
@@ -309,7 +320,20 @@
             "kyc": "Formularios de alta, documentos, revisiones y renovaciones",
             "users": "Más personas de las que incluye su paquete",
             "apiKeys": "Además de la clave API gratuita",
-            "short": {"kyc": "KYC", "module": "Módulo de inventario", "user": "Usuario", "apiKey": "Clave API"}
+            "added": {
+                "title": "Añadido a este paquete",
+                "kyc": "Aplicación KYC",
+                "modules": "{count, plural, =1 {# módulo de inventario adicional} other {# módulos de inventario adicionales}}",
+                "users": "{count, plural, =1 {# usuario adicional} other {# usuarios adicionales}}",
+                "apiKeys": "{count, plural, =1 {# clave API adicional} other {# claves API adicionales}}"
+            },
+            "upFrom": "antes {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Módulo de inventario",
+                "user": "Usuario",
+                "apiKey": "Clave API"
+            }
         },
         "unlimited": {
             "title": "Piedras y documentos ilimitados en todos los paquetes.",
@@ -323,6 +347,7 @@
     "faq": {
         "eyebrow": "Preguntas frecuentes",
         "title": "Preguntas frecuentes",
+        "titleAccent": "Preguntas",
         "lead": "Encuentre respuestas sobre el software de inventario de diamantes de CaratLogic, el KYC de clientes y proveedores, las integraciones y los precios.",
         "helpTitle": "¿Tiene alguna pregunta sobre su negocio?",
         "helpText": "Vea en una demo del producto los flujos de trabajo que importan a su equipo.",

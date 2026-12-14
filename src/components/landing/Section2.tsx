@@ -276,6 +276,7 @@ export function Section2() {
             <div style={{ maxWidth: 980, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", gap: 18 }}>
                 <ScrubHeading
                     text={t("title")}
+                    accent={t("titleAccent")}
                     style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 60px)", lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}
                 />
                 <Reveal delay={0.1}>

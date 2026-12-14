@@ -36,6 +36,7 @@
     line-height: 1.04;
     letter-spacing: -0.04em;
     color: #ffffff;
+    text-wrap: balance;
 }
 .site-footer .ft-btn {
     display: inline-flex;
@@ -199,6 +200,32 @@
     border-top: 1px solid rgba(255, 255, 255, 0.08);
     font-size: 13px;
     color: rgba(255, 255, 255, 0.5);
+}
+/* copyright, then the quiet "powered by Keval AI" credit */
+.site-footer .ft-legal {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+}
+.site-footer .ft-powered,
+.site-footer-m .ft-powered {
+    color: rgba(255, 255, 255, 0.42);
+}
+.site-footer .ft-powered a,
+.site-footer-m .ft-powered a {
+    color: rgba(255, 255, 255, 0.62);
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.22);
+    text-underline-offset: 3px;
+    transition:
+        color 0.15s ease,
+        text-decoration-color 0.15s ease;
+}
+.site-footer .ft-powered a:hover,
+.site-footer-m .ft-powered a:hover {
+    color: #ffffff;
+    text-decoration-color: rgba(255, 255, 255, 0.6);
 }
 .site-footer .ft-top-btn {
     display: inline-flex;

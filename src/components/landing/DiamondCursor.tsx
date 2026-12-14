@@ -7,8 +7,8 @@ import "./cursor.css";
 /*
  * The home page cursor (mouse and trackpad only; touch screens and reduced motion keep the system cursor).
  *
- * - At rest it is a small diamond outline with a dot at its heart. It trails the pointer on a spring and
- *   leans into fast movements. It inverts against what is under it, so it reads on light and dark sections.
+ * - At rest it is a small diamond outline with a dot at its heart. It sits exactly on the pointer (no
+ *   trailing, so it never feels late) and leans a little into fast movements. It inverts against what is under it, so it reads on light and dark sections.
  * - It changes into an icon for what is under it: an arrow over links and buttons, or whatever an element
  *   asks for with data-cursor="view | gem | pause | tilt" (see ICONS).
  * - Over form fields and iframes it steps aside and the system cursor comes back.
@@ -78,10 +78,9 @@ export function DiamondCursor() {
 
     const x = useMotionValue(-100);
     const y = useMotionValue(-100);
-    const sx = useSpring(x, { stiffness: 520, damping: 40, mass: 0.6 });
-    const sy = useSpring(y, { stiffness: 520, damping: 40, mass: 0.6 });
-    // Lean into horizontal speed.
-    const lean = useTransform(useVelocity(sx), [-2400, 0, 2400], [-28, 0, 28], { clamp: true });
+    // Lean into horizontal speed: only the rotation is smoothed, the position follows the pointer exactly.
+    const rawLean = useTransform(useVelocity(x), [-2400, 0, 2400], [-24, 0, 24], { clamp: true });
+    const lean = useSpring(rawLean, { stiffness: 380, damping: 32 });
 
     // Only for a real mouse or trackpad.
     useEffect(() => {
@@ -147,8 +146,8 @@ export function DiamondCursor() {
     const visible = shown && mode !== "native";
     return (
         <div aria-hidden="true">
-            {/* the trailing shape: diamond at rest, an icon bubble over things */}
-            <motion.div className={look ? "dc-follow" : "dc-follow dc-blend"} style={{ x: sx, y: sy, rotate: look ? 0 : lean }}>
+            {/* the shape on the pointer: diamond at rest, an icon bubble over things */}
+            <motion.div className={look ? "dc-follow" : "dc-follow dc-blend"} style={{ x, y, rotate: look ? 0 : lean }}>
                 <motion.div
                     className={look ? "dc-shape" : "dc-shape dc-shape-rest"}
                     initial={false}

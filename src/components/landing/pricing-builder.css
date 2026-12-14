@@ -1,142 +1,190 @@
 /*
- * "Build your plan" (PricingBuilder.tsx): one slim bar of add-on pills above the pricing packages.
- * Dark green like the nav pill so it reads as the control strip over the white package cards.
+ * "Build your plan" (PricingBuilder.tsx): one slim light bar. Add-ons that aren't picked are small chips;
+ * picked ones turn green (KYC shows a check, the others open into an inline stepper). Total at the end.
  */
 .pb {
-    --pb-mint: #8fe0a5;
-    --pb-line: rgba(255, 255, 255, 0.07);
-    position: relative;
-    display: grid;
-    /* label, then KYC, inventory module, user and API key (never narrower than their content), then the total */
-    grid-template-columns: auto repeat(4, minmax(max-content, 1fr)) auto;
+    --pb-green: #245c3e;
+    --pb-mid: #317a51;
+    display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
     width: 100%;
-    padding: 7px;
-    border-radius: 20px;
-    background:
-        radial-gradient(120% 140% at 100% 0%, rgba(143, 224, 165, 0.1), transparent 46%),
-        linear-gradient(180deg, #17271f 0%, #101c16 100%);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    min-height: 60px;
+    padding: 7px 8px 7px 18px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #e6e9e8;
     box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.06),
-        0 2px 4px rgba(16, 40, 28, 0.08),
-        0 18px 40px rgba(16, 40, 28, 0.18);
-    color: #ffffff;
+        0 1px 2px rgba(16, 24, 20, 0.04),
+        0 14px 34px -18px rgba(16, 24, 20, 0.16);
+    color: #0c0c10;
     box-sizing: border-box;
-    isolation: isolate;
 }
 .pb-label {
+    flex: none;
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 0 10px 0 12px;
-    font-size: 13.5px;
+    padding-right: 6px;
+    font-size: 14.5px;
     font-weight: 600;
-    color: #ffffff;
+    color: #0c0c10;
     white-space: nowrap;
 }
 .pb-label svg {
-    color: var(--pb-mint);
+    color: var(--pb-mid);
 }
 
-/* a pill: icon, name and price on the left, its control on the right */
-.pb-opt {
-    position: relative;
+/* ---- the chips */
+.pb-chips {
+    flex: 1;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
-    gap: 10px;
+    justify-content: center;
+    gap: 8px;
     min-width: 0;
-    height: 54px;
-    padding: 0 9px;
-    border-radius: 14px;
-    border: 1px solid var(--pb-line);
-    background: rgba(255, 255, 255, 0.04);
+}
+.pb-chip,
+.pb-chip-add {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 14px 0 6px;
+    border-radius: 999px;
+    border: 1px dashed #cdd6d1;
+    background: #ffffff;
     font: inherit;
-    text-align: left;
-    color: inherit;
+    color: #2b302e;
+    white-space: nowrap;
     box-sizing: border-box;
+    cursor: pointer;
     transition:
         background-color 0.2s ease,
         border-color 0.2s ease,
+        color 0.2s ease,
         box-shadow 0.2s ease;
 }
-button.pb-opt {
-    cursor: pointer;
+/* a stepper chip is a wrapper: its "add" button fills it until picked, then it holds the stepper */
+.pb-chip-step {
+    padding: 0;
+    cursor: default;
 }
-.pb-opt:hover {
-    background-color: rgba(255, 255, 255, 0.07);
-    border-color: rgba(255, 255, 255, 0.12);
+.pb-chip-step:not(.pb-chip-on) {
+    border: none;
+    background: none;
 }
-.pb-on,
-.pb-on:hover {
-    background: linear-gradient(180deg, rgba(143, 224, 165, 0.16), rgba(143, 224, 165, 0.07));
-    border-color: rgba(143, 224, 165, 0.42);
-    box-shadow: 0 0 0 3px rgba(143, 224, 165, 0.06);
+.pb-chip-step.pb-chip-on {
+    padding: 0 4px 0 6px;
 }
-
-.pb-head {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-width: 0;
+.pb-chip:not(.pb-chip-step):hover,
+.pb-chip-add:hover {
+    border-color: var(--pb-mid);
+    border-style: solid;
+    background: #f6faf7;
 }
-/* the icon tile turns solid mint once the add-on is picked */
-.pb-ic {
+.pb-chip-on,
+.pb-chip-on:hover {
+    border: 1px solid #9fd0b0;
+    background: #eef6f0;
+    color: var(--pb-green);
+    box-shadow: 0 0 0 3px rgba(49, 122, 81, 0.07);
+}
+.pb-chip-ic {
     flex: none;
     display: grid;
     place-items: center;
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: rgba(143, 224, 165, 0.1);
-    box-shadow: inset 0 0 0 1px rgba(143, 224, 165, 0.16);
-    color: var(--pb-mint);
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #eef6f0;
+    color: var(--pb-mid);
     transition:
         background-color 0.2s ease,
-        color 0.2s ease,
-        box-shadow 0.2s ease,
-        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        color 0.2s ease;
 }
-.pb-on .pb-ic {
-    background: var(--pb-mint);
-    color: #103020;
-    box-shadow:
-        inset 0 0 0 1px rgba(255, 255, 255, 0.4),
-        0 4px 14px rgba(143, 224, 165, 0.3);
-    transform: scale(1.04);
+.pb-chip-on .pb-chip-ic {
+    background: var(--pb-mid);
+    color: #ffffff;
 }
-.pb-text {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    min-width: 0;
-}
-.pb-name {
-    font-size: 13.5px;
+.pb-chip-name {
+    font-size: 14px;
     font-weight: 600;
-    line-height: 1.2;
-    color: rgba(255, 255, 255, 0.94);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
 }
-.pb-price {
-    font-size: 12.5px;
+.pb-chip-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: #8a918d;
+    font-variant-numeric: tabular-nums;
+}
+.pb-chip-on .pb-chip-price {
+    color: var(--pb-mid);
+}
+
+/* ---- the total */
+.pb-total {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 46px;
+    padding: 0 9px 0 16px;
+    border-radius: 999px;
+    background: #f4f6f5;
+    font-variant-numeric: tabular-nums;
+    transition: background-color 0.25s ease;
+}
+.pb-total-on {
+    background: var(--pb-green);
+}
+.pb-total-n {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    padding-right: 7px;
+    font-size: 18px;
     font-weight: 700;
-    line-height: 1.2;
-    color: var(--pb-mint);
+    letter-spacing: -0.02em;
+    color: #a6ada9;
     white-space: nowrap;
+    transition: color 0.2s ease;
 }
-.pb-price small {
-    font-size: 11px;
+.pb-total-n small {
+    font-size: 12px;
     font-weight: 500;
-    color: rgba(255, 255, 255, 0.45);
+    letter-spacing: 0;
+    color: #8a918d;
+    transition: color 0.2s ease;
 }
-/* the bar's total already says "/ month"; only the roomier phone layout repeats it per option */
-.pb:not(.pb-compact) .pb-price small {
-    display: none;
+.pb-total-on .pb-total-n {
+    color: #ffffff;
+}
+.pb-total-on .pb-total-n small {
+    color: rgba(255, 255, 255, 0.7);
+}
+.pb-reset {
+    flex: none;
+    display: grid;
+    place-items: center;
+    height: 28px;
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+.pb-reset:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+.pb-chip:focus-visible,
+.pb-chip-add:focus-visible,
+.pb-reset:focus-visible {
+    outline: 2px solid var(--pb-mid);
+    outline-offset: 2px;
 }
 
 /* stepper: − n + */
@@ -146,33 +194,31 @@ button.pb-opt {
     align-items: center;
     padding: 2px;
     border-radius: 999px;
-    background: rgba(0, 0, 0, 0.28);
-    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    background: #ffffff;
+    box-shadow: inset 0 0 0 1px #e1e7e3;
 }
 .pb-step-btn {
     display: grid;
     place-items: center;
-    width: 26px;
-    height: 26px;
+    width: 28px;
+    height: 28px;
     border: none;
     border-radius: 999px;
     background: transparent;
-    color: rgba(255, 255, 255, 0.88);
+    color: var(--pb-green);
     cursor: pointer;
     transition:
         background-color 0.15s ease,
-        color 0.15s ease,
         transform 0.15s ease;
 }
 .pb-step-btn:hover:not(:disabled) {
-    background: rgba(143, 224, 165, 0.18);
-    color: var(--pb-mint);
+    background: #e3f1e7;
 }
 .pb-step-btn:active:not(:disabled) {
     transform: scale(0.88);
 }
 .pb-step-btn:disabled {
-    color: rgba(255, 255, 255, 0.22);
+    color: #c6ccc9;
     cursor: default;
 }
 /* a one-digit window the numbers roll through */
@@ -183,9 +229,9 @@ button.pb-opt {
     width: 20px;
     height: 22px;
     overflow: hidden;
-    font-size: 13.5px;
+    font-size: 14px;
     font-weight: 700;
-    color: #ffffff;
+    color: #0c0c10;
     font-variant-numeric: tabular-nums;
 }
 .pb-step-n > span {
@@ -193,96 +239,7 @@ button.pb-opt {
     grid-area: 1 / 1;
 }
 
-/* the KYC pill's switch (the pill itself is the button) */
-.pb-switch {
-    flex: none;
-    display: flex;
-    align-items: center;
-    width: 40px;
-    height: 24px;
-    margin-right: 2px;
-    padding: 3px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.14);
-    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
-    box-sizing: border-box;
-    transition: background-color 0.2s ease;
-}
-.pb-switch-on {
-    justify-content: flex-end;
-    background: linear-gradient(180deg, #4cc07a, #2f8a55);
-}
-.pb-knob {
-    width: 18px;
-    height: 18px;
-    border-radius: 999px;
-    background: #ffffff;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
-}
-
-/* running total and reset */
-.pb-sum {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0 3px 0 12px;
-}
-.pb-total {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    min-width: 62px;
-    line-height: 1.1;
-    font-variant-numeric: tabular-nums;
-}
-.pb-total-n {
-    font-size: 19px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: rgba(255, 255, 255, 0.4);
-    transition: color 0.2s ease;
-}
-.pb-total small {
-    font-size: 11px;
-    font-weight: 500;
-    color: rgba(255, 255, 255, 0.45);
-}
-.pb-total-on .pb-total-n {
-    color: var(--pb-mint);
-}
-.pb-reset {
-    display: grid;
-    place-items: center;
-    width: 34px;
-    height: 34px;
-    border: none;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.08);
-    color: rgba(255, 255, 255, 0.88);
-    cursor: pointer;
-    transition:
-        background-color 0.15s ease,
-        opacity 0.15s ease,
-        transform 0.3s ease;
-}
-.pb-reset:hover:not(:disabled) {
-    background: rgba(143, 224, 165, 0.18);
-    color: var(--pb-mint);
-    transform: rotate(-60deg);
-}
-.pb-reset:disabled {
-    opacity: 0.3;
-    cursor: default;
-}
-
-.pb-opt:focus-visible,
-.pb-step-btn:focus-visible,
-.pb-reset:focus-visible {
-    outline: 2px solid var(--pb-mint);
-    outline-offset: 2px;
-}
-
-/* the line under a plan's price */
+/* ---- the line under a plan's price */
 .pb-break {
     display: block;
     min-height: 18px;
@@ -300,75 +257,140 @@ button.pb-opt {
     transform: none;
 }
 
-/* narrower desktops drop the label, then the icon tiles; tablets go two by two with the total on its own row */
-@media (max-width: 1180px) {
-    .pb {
-        grid-template-columns: repeat(4, minmax(max-content, 1fr)) auto;
-    }
+/* ---- in each package: what Build your plan added (a compact list, rows tight together) */
+.pb-added {
+    overflow: hidden;
+}
+.pb-added-in {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #f1f8f3;
+    border: 1px solid #d6eadc;
+}
+.pb-added-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #317a51;
+}
+.pb-added ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.pb-added li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13.5px;
+    line-height: 1.35;
+    color: #2b302e;
+}
+.pb-added li svg {
+    flex: none;
+    width: 12px;
+    height: 12px;
+    color: #317a51;
+}
+.pb-added-label {
+    flex: 1;
+    min-width: 0;
+}
+.pb-added-price {
+    flex: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #245c3e;
+    font-variant-numeric: tabular-nums;
+}
+.pb-added-compact li {
+    font-size: 13px;
+}
+
+/* ---- narrower desktops: the label gives way. Phones (PricingMobile): label and total on top, chips below */
+@media (max-width: 1080px) {
     .pb-label {
         display: none;
     }
-}
-@media (max-width: 960px) {
-    .pb-ic {
-        display: none;
-    }
-    .pb-opt {
-        padding-left: 14px;
-    }
-}
-@media (max-width: 860px) {
     .pb {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    .pb-ic {
-        display: grid;
-    }
-    .pb-opt {
-        padding-left: 9px;
-    }
-    .pb-sum {
-        grid-column: 1 / -1;
-        justify-content: flex-end;
-        padding: 2px 4px;
+        padding-left: 8px;
     }
 }
-
-/* phones (PricingMobile): label on top, one pill per row, total under them */
 .pb-compact {
-    grid-template-columns: minmax(0, 1fr);
-    padding: 7px;
-}
-.pb-compact .pb-opt {
-    height: 52px;
-    padding: 0 8px 0 9px;
-}
-.pb-compact .pb-ic {
-    display: grid;
-    width: 32px;
-    height: 32px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 22px;
 }
 .pb-compact .pb-label {
     display: inline-flex;
-    grid-column: 1 / -1;
-    padding: 8px 8px 4px;
 }
-.pb-compact .pb-sum {
-    grid-column: 1 / -1;
-    justify-content: space-between;
-    padding: 6px 4px 2px 10px;
+.pb-compact .pb-chips {
+    order: 3;
+    flex: 1 1 100%;
+    justify-content: flex-start;
 }
 .pb-compact .pb-total {
-    flex-direction: row;
-    align-items: baseline;
-    gap: 4px;
+    height: 40px;
+}
+/* smaller chips on phones, so they sit two to a row */
+.pb-compact .pb-chips {
+    gap: 6px;
+}
+.pb-compact .pb-chip,
+.pb-compact .pb-chip-add {
+    height: 38px;
+    gap: 6px;
+    padding: 0 10px 0 5px;
+}
+.pb-compact .pb-chip-step {
+    padding: 0;
+}
+.pb-compact .pb-chip-step.pb-chip-on {
+    padding: 0 3px 0 5px;
+}
+.pb-compact .pb-chip-ic {
+    width: 27px;
+    height: 27px;
+}
+.pb-compact .pb-chip-name {
+    font-size: 13px;
+}
+.pb-compact .pb-chip-price {
+    font-size: 12px;
+}
+.pb-compact .pb-step-btn {
+    width: 24px;
+    height: 24px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .pb-break,
+    .pb-chip,
+    .pb-chip-add,
+    .pb-chip-ic,
+    .pb-total,
+    .pb-total-n,
     .pb-reset,
-    .pb-ic,
+    .pb-break,
     .pb-step-btn {
         transition: none;
     }
+}
+
+/* in each package: the users line while Build your plan has added users ("Up to 5 active users") */
+.pc-feat-live span {
+    color: #245c3e;
+    font-weight: 600;
+}
+.pc-feat-live .pc-upfrom {
+    color: #6b736f;
+    font-weight: 500;
 }

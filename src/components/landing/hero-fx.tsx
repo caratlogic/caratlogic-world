@@ -61,3 +61,14 @@ export function Glint({ size, style, delay, duration = 5.5 }: { size: number; st
         </span>
     );
 }
+
+/** A line whose last word is set in the italic serif accent: "All in One *Place.*" (works in every language). */
+export function AccentLast({ text }: { text: string }) {
+    const cut = text.trimEnd().lastIndexOf(" ");
+    if (cut < 0) return <em className="cl-accent">{text}</em>;
+    return (
+        <>
+            {text.slice(0, cut)} <em className="cl-accent">{text.slice(cut + 1)}</em>
+        </>
+    );
+}

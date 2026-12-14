@@ -1,5 +1,6 @@
 "use client";
 
+import { AccentText } from "@/components/landing/accent";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { motion } from "motion/react";
@@ -35,7 +36,9 @@ export function Footer() {
                 {/* contact band */}
                 <Stagger className="ft-top" stagger={0.08}>
                     <motion.div variants={itemVariants} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-                        <h2 className="ft-big">{t("footer.questions")}</h2>
+                        <h2 className="ft-big">
+                            <AccentText text={t("footer.questions")} accent={t("footer.questionsAccent")} light />
+                        </h2>
                         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "rgba(255,255,255,0.62)" }}>{t("footer.replyTime")}</p>
                         <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 14 }}>
                             <Link href={ROUTES.demo} className="ft-btn ft-btn-light">
@@ -116,7 +119,18 @@ export function Footer() {
 
                 {/* bottom bar */}
                 <div className="ft-bar">
-                    <span>{t("footer.copyright")}</span>
+                    <span className="ft-legal">
+                        <span>{t("footer.copyright")}</span>
+                        <span className="ft-powered">
+                            {t.rich("footer.poweredBy", {
+                                link: (c) => (
+                                    <a href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
+                                        {c}
+                                    </a>
+                                ),
+                            })}
+                        </span>
+                    </span>
                     <button type="button" className="ft-top-btn" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
                         {t("footer.backToTop")}
                         <span className="ft-top-ic">

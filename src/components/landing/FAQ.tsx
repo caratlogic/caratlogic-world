@@ -135,7 +135,7 @@ export function FAQ() {
                 <div className="cl-faq" style={{ position: "relative", padding: "72px 40px 0" }}>
                     {/* left */}
                     <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
-                        <ScrubHeading text={t("title")} style={{ margin: 0, fontSize: "clamp(34px, 4vw, 54px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
+                        <ScrubHeading text={t("title")} accent={t("titleAccent")} style={{ margin: 0, fontSize: "clamp(34px, 4vw, 54px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
                         <Reveal delay={0.08}>
                             <p style={{ margin: 0, maxWidth: 440, fontSize: 18, lineHeight: 1.6, color: "#5f6663" }}>
                                 {t("lead")}

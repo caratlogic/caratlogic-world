@@ -126,10 +126,12 @@
     "footer": {
         "tagline": "Inventory management and KYC software for diamond and gemstone businesses.",
         "questions": "Have questions? Let’s talk.",
+        "questionsAccent": "talk.",
         "replyTime": "We usually reply within one business day.",
         "emailUs": "Email us",
         "callUs": "Call us",
         "copyright": "© 2026 CaratLogic",
+        "poweredBy": "CaratLogic is powered by <link>Keval AI</link>",
         "backToTop": "Back to top",
         "cols": {
             "products": "Products",

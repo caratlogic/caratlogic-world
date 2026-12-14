@@ -126,10 +126,12 @@
     "footer": {
         "tagline": "Bestandsverwaltung und KYC-Software für Diamanten- und Edelsteinunternehmen.",
         "questions": "Fragen? Sprechen wir darüber.",
+        "questionsAccent": "darüber.",
         "replyTime": "Wir antworten in der Regel innerhalb eines Werktags.",
         "emailUs": "E-Mail senden",
         "callUs": "Anrufen",
         "copyright": "© 2026 CaratLogic",
+        "poweredBy": "CaratLogic wird betrieben von <link>Keval AI</link>",
         "backToTop": "Nach oben",
         "cols": {
             "products": "Produkte",

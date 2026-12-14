@@ -126,10 +126,12 @@
     "footer": {
         "tagline": "Software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven.",
         "questions": "Vragen? Laten we praten.",
+        "questionsAccent": "praten.",
         "replyTime": "We antwoorden meestal binnen één werkdag.",
         "emailUs": "Mail ons",
         "callUs": "Bel ons",
         "copyright": "© 2026 CaratLogic",
+        "poweredBy": "CaratLogic wordt mogelijk gemaakt door <link>Keval AI</link>",
         "backToTop": "Terug naar boven",
         "cols": {
             "products": "Producten",

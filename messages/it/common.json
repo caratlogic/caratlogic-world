@@ -126,10 +126,12 @@
     "footer": {
         "tagline": "Software di gestione dell’inventario e KYC per aziende di diamanti e gemme.",
         "questions": "Ha domande? Parliamone.",
+        "questionsAccent": "Parliamone.",
         "replyTime": "Di norma rispondiamo entro un giorno lavorativo.",
         "emailUs": "Scriveteci",
         "callUs": "Chiamateci",
         "copyright": "© 2026 CaratLogic",
+        "poweredBy": "CaratLogic è realizzato da <link>Keval AI</link>",
         "backToTop": "Torna su",
         "cols": {
             "products": "Prodotti",

@@ -42,6 +42,16 @@
                 "title": "Stein hinzugefügt",
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
+        ],
+        "field": [
+            "DM-2041 · Verfügbar",
+            "#M-1042 · In Memo",
+            "#SO-2320 · Versandt",
+            "Rechnung bezahlt",
+            "KYC genehmigt",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Bald fällig",
+            "OV 0.90ct · G · VVS2"
         ]
     },
     "logos": {
@@ -50,6 +60,7 @@
     "platform": {
         "pill": "Die CaratLogic Plattform",
         "title": "Mehr Kontrolle über jeden Stein, jeden Verkauf und jede Zahlung.",
+        "titleAccent": "jeden",
         "lead": "Verfügbaren Bestand finden, Transaktionen verwalten, mit Käufern in Kontakt bleiben und Ihr Geschäft im Blick behalten – alles in CaratLogic.",
         "cards": [
             {
@@ -93,6 +104,7 @@
     },
     "section2": {
         "title": "Schluss mit dem Hinterherlaufen bei Bestand, Memos und Zahlungen.",
+        "titleAccent": "Hinterherlaufen",
         "lead": "CaratLogic bringt Bestand, Geschäftskontakte und Transaktionen zusammen – so wissen Sie, was verfügbar ist, was in Memo ist und was offen ist.",
         "steps": [
             {
@@ -157,6 +169,7 @@
     "products": {
         "inventory": {
             "title": "Bestand, Memos und Verkäufe an einem Ort verwalten.",
+            "titleAccent": "Ort",
             "intro": "Halten Sie Diamant- und Edelsteindaten, Geschäftskontakte und Transaktionen geordnet – mit klarem Blick auf Ihren Bestand und offene Zahlungen.",
             "features": [
                 {
@@ -175,6 +188,7 @@
         },
         "kyc": {
             "title": "KYC von der ersten Anfrage bis zur Genehmigung.",
+            "titleAccent": "Genehmigung.",
             "intro": "Erstellen Sie Formulare, sammeln Sie Dokumente und begleiten Sie das Onboarding von Kunden und Lieferanten durch Prüfung, Genehmigung und Erneuerung.",
             "features": [
                 {
@@ -190,14 +204,11 @@
                     "desc": "Begleiten Sie jede Einreichung durch Ihren Prüf- und Genehmigungsablauf. Erinnerungen helfen beim Nachfassen unvollständiger Formulare und beim Verfolgen von Erneuerungsanfragen."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Edelsteinbestand",
-            "diamond": "Diamantbestand"
         }
     },
     "integrations": {
         "title": "Ihre Marktplätze und E-Rechnungen. In beide Richtungen verbunden.",
+        "titleAccent": "beide Richtungen",
         "lead": "Senden Sie Daten aus CaratLogic Inventory und empfangen Sie sie zurück. Teilen Sie Bestand und Rechnungen mit Marktplätzen und E-Rechnungsnetzwerken und übernehmen Sie Updates und eingehende E-Rechnungen direkt in Ihren Ablauf.",
         "extra": {
             "moreMarketplaces": {
@@ -225,6 +236,7 @@
     },
     "pricing": {
         "title": "Einfache Preise.",
+        "titleAccent": "Preise.",
         "titleMuted": "Wählen Sie, was Ihr Unternehmen braucht.",
         "lead": "Jedes Paket enthält ein Bestandsmodul und 1 kostenlosen API-Schlüssel. Weitere Module für €50, zusätzliche API-Schlüssel und Benutzer für je €25 pro Monat.",
         "perMonth": "/ Monat",
@@ -301,7 +313,6 @@
         ],
         "config": {
             "title": "Stellen Sie Ihr Paket zusammen",
-            "hint": "Wählen Sie die Erweiterungen, die Sie brauchen. Jeder Paketpreis unten wird sofort aktualisiert.",
             "reset": "Zurücksetzen",
             "breakdown": "{base} Paket + {extra} Erweiterungen",
             "less": "Eins weniger",
@@ -309,7 +320,20 @@
             "kyc": "Onboarding-Formulare, Dokumente, Prüfungen und Erneuerungen",
             "users": "Mehr Personen, als Ihr Paket enthält",
             "apiKeys": "Zusätzlich zum 1 kostenlosen API-Schlüssel",
-            "short": {"kyc": "KYC", "module": "Bestandsmodul", "user": "Benutzer", "apiKey": "API-Schlüssel"}
+            "added": {
+                "title": "Zu diesem Paket hinzugefügt",
+                "kyc": "KYC-Anwendung",
+                "modules": "{count, plural, =1 {# zusätzliches Bestandsmodul} other {# zusätzliche Bestandsmodule}}",
+                "users": "{count, plural, =1 {# zusätzlicher Benutzer} other {# zusätzliche Benutzer}}",
+                "apiKeys": "{count, plural, =1 {# zusätzlicher API-Schlüssel} other {# zusätzliche API-Schlüssel}}"
+            },
+            "upFrom": "statt {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Bestandsmodul",
+                "user": "Benutzer",
+                "apiKey": "API-Schlüssel"
+            }
         },
         "unlimited": {
             "title": "Unbegrenzt Steine und Dokumente in jedem Paket.",
@@ -323,6 +347,7 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Häufig gestellte Fragen",
+        "titleAccent": "Fragen",
         "lead": "Antworten zur Diamantbestandssoftware von CaratLogic, zu KYC für Kunden und Lieferanten, Integrationen und Preisen.",
         "helpTitle": "Eine Frage zu Ihrem Unternehmen?",
         "helpText": "Sehen Sie in einer Produktdemo die Abläufe, die für Ihr Team wichtig sind.",

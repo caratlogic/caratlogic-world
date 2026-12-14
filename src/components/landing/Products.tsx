@@ -1,12 +1,12 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import { AnimatePresence, motion, useMotionValue, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
+import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, StaggerItem } from "./motion";
 import { ScrubHeading } from "./section2-fx";
-import { SCREENS, ScreenImage, type ScreenKey } from "@/components/site/ScreenShot";
+import { SCREENS, ScreenImage } from "@/components/site/ScreenShot";
 import "./products.css";
 
 /*
@@ -49,46 +49,18 @@ function useFeatures(product: "inventory" | "kyc", icons: ReactNode[], regions: 
 /** Which feature is being read: -1 before the list, then 0..n-1 as it scrolls up the screen. */
 /** Where the desktop screenshot pins (px from the top of the viewport), and how much longer the pin lasts. */
 const PIN_TOP = 120;
-const PIN_EXTRA = 200;
+// a little room under the features so the last step still plays while the screenshot is pinned
+const PIN_EXTRA = 180;
 
 /**
- * Desktop: the tour runs while the screenshot is pinned. Progress goes from the story rising into view to the
- * moment the pin lets go; every step turns on inside that stretch and the last one keeps the final ~20%, so no
- * step ever plays while the screenshot is leaving.
+ * Which feature is being read: the steps follow the feature list itself as it scrolls up the screen, so the
+ * tour paces with the reading (about a third of a screen per step) and needs no empty space beside it.
+ * Desktop (pinned screenshot) finishes a little lower on the screen, while the screenshot is still pinned.
  */
-function usePinnedTour(storyRef: React.RefObject<HTMLElement | null>, visualRef: React.RefObject<HTMLElement | null>, count: number, enabled: boolean) {
-    const { scrollY } = useScroll();
-    const progress = useMotionValue(0);
-    const fill = useSpring(progress, { stiffness: 220, damping: 32, restDelta: 0.001 });
-    const [active, setActive] = useState(-1);
-    const sync = () => {
-        const story = storyRef.current;
-        const visual = visualRef.current;
-        if (!enabled || !story || !visual) return;
-        const top = story.getBoundingClientRect().top;
-        const start = window.innerHeight * 0.42;
-        const end = PIN_TOP - (story.offsetHeight - visual.offsetHeight);
-        const p = Math.min(1, Math.max(0, (start - top) / Math.max(1, start - end)));
-        progress.set(p);
-        setActive(p <= 0 ? -1 : Math.min(count - 1, Math.floor((p / 0.8) * count)));
-    };
-    useMotionValueEvent(scrollY, "change", sync);
-    useEffect(() => {
-        if (!enabled) return;
-        const id = requestAnimationFrame(sync);
-        window.addEventListener("resize", sync);
-        return () => {
-            cancelAnimationFrame(id);
-            window.removeEventListener("resize", sync);
-        };
-        // eslint-disable-next-line react-hooks/exhaustive-deps
-    }, [enabled]);
-    return { fill, active };
-}
-
-/** Phones: no pinning, so the steps simply follow the list as it is read. */
-function useActiveFeature(ref: React.RefObject<HTMLElement | null>, count: number) {
-    const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.72", "end 0.5"] });
+function useActiveFeature(ref: React.RefObject<HTMLElement | null>, count: number, pinned: boolean) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- motion's offset type is a template-literal union
+    const offset: any = pinned ? ["start 0.78", "end 0.6"] : ["start 0.72", "end 0.5"];
+    const { scrollYProgress } = useScroll({ target: ref, offset });
     const fill = useSpring(scrollYProgress, { stiffness: 220, damping: 32, restDelta: 0.001 });
     const [active, setActive] = useState(-1);
     const sync = (v: number) => setActive(v <= 0.001 ? -1 : Math.min(count - 1, Math.floor(v * count)));
@@ -122,7 +94,7 @@ function FeatureList({ items, fill, active, onHover, compact }: { items: Feature
                             initial={false}
                             animate={{ opacity: on || active === -1 ? 1 : 0.42, x: on && !reduce ? 4 : 0 }}
                             transition={{ duration: 0.45, ease: EASE }}
-                            style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : `4px 0 ${compact ? 26 : 34}px 22px` }}
+                            style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : `4px 0 ${compact ? 26 : 56}px 22px` }}
                         >
                             <motion.span
                                 initial={false}
@@ -144,14 +116,14 @@ function FeatureList({ items, fill, active, onHover, compact }: { items: Feature
     );
 }
 
-function TextColumn({ tag, title, intro, href, compact, children }: { tag: string; title: string; intro: string; href: string; compact: boolean; children: ReactNode }) {
+function TextColumn({ tag, title, accent, intro, href, compact, children }: { tag: string; title: string; accent?: string; intro: string; href: string; compact: boolean; children: ReactNode }) {
     const tc = useTranslations("common.cta");
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
             <Reveal as="span" style={badge}>
                 {tag}
             </Reveal>
-            <ScrubHeading text={title} style={h2Style(compact)} offset={compact ? ["start 0.95", "start 0.55"] : ["start 0.9", "start 0.45"]} />
+            <ScrubHeading text={title} accent={accent} style={h2Style(compact)} offset={compact ? ["start 0.95", "start 0.55"] : ["start 0.9", "start 0.45"]} />
             <Reveal delay={0.1}>
                 <p style={lead}>{intro}</p>
             </Reveal>
@@ -194,8 +166,9 @@ function FocusFrame({ side, aspect, focus, label, compact, children, below }: { 
     return (
         <div ref={ref} style={{ perspective: 1800 }}>
             <motion.div style={reduce ? undefined : { rotateY, rotateX, scale, opacity, transformOrigin: side === "right" ? "100% 50%" : "0% 50%" }}>
-                <div style={{ position: "relative", borderRadius: compact ? 16 : 18, padding: compact ? 6 : 8, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 50px rgba(16,24,20,0.14)" }}>
-                    <div style={{ position: "relative", borderRadius: compact ? 11 : 12, overflow: "hidden", background: "#ffffff", aspectRatio: aspect }}>
+                {/* the screenshot alone, no frame lines: just rounded corners and a soft shadow */}
+                <div style={{ position: "relative", borderRadius: compact ? 14 : 16, boxShadow: "0 0 0 1px rgba(16,24,20,0.05), 0 30px 70px -24px rgba(16,24,20,0.3), 0 12px 24px -16px rgba(16,24,20,0.16)" }}>
+                    <div style={{ position: "relative", borderRadius: compact ? 14 : 16, overflow: "hidden", background: "#ffffff", aspectRatio: aspect }}>
                         <motion.div
                             style={{ position: "absolute", inset: 0, originX: 0, originY: 0 }}
                             initial={false}
@@ -261,12 +234,13 @@ const INVENTORY_ICONS: ReactNode[] = [
         </>
     ),
 ];
-/** Inventory screenshot regions: the stock table, the actions and filters bar, the price column. */
+/** Inventory screenshot regions (Gem Inventory): the stock table, the actions and filters bar, the Cost Price/Carat column. */
 const INVENTORY_REGIONS: Region[] = [
     { x: 0.25, y: 0.345, w: 0.745, h: 0.565 },
     { x: 0.25, y: 0.08, w: 0.745, h: 0.235 },
     { x: 0.762, y: 0.345, w: 0.155, h: 0.565 },
 ];
+
 
 /** Feature icons; titles and descriptions are home.products.kyc.features (same order). */
 const KYC_ICONS: ReactNode[] = [
@@ -298,63 +272,13 @@ const KYC_REGIONS: Region[] = [
     { x: 0.168, y: 0.405, w: 0.83, h: 0.51 },
 ];
 
-/* ---------- inventory slider (gem + diamond inventory screenshots) ---------- */
+/* ---------- inventory screenshot ---------- */
 
-const SLIDES: { id: "gem" | "diamond"; shot: ScreenKey }[] = [
-    { id: "gem", shot: "gemInventory" },
-    { id: "diamond", shot: "diamondInventory" },
-];
-
-function InventoryVisual({ autoplay, focus, label, compact }: { autoplay: boolean; focus: Region | null; label?: string; compact: boolean }) {
-    const reduce = useReducedMotion();
-    const t = useTranslations("home.products.slides");
-    const [slide, setSlide] = useState(0);
-    const [paused, setPaused] = useState(false);
-    // The slides change on their own only while no feature is spotlit (the spotlight is the story then).
-    const rolling = autoplay && !paused && !(focus && !compact);
-    useEffect(() => {
-        if (!rolling) return;
-        const timer = setInterval(() => setSlide((s) => (s + 1) % SLIDES.length), 5000);
-        return () => clearInterval(timer);
-    }, [rolling]);
-    const fast = reduce ? { duration: 0 } : { duration: 0.45, ease: EASE };
-    const first = SCREENS[SLIDES[0].shot];
-    const dots = (
-        <div style={{ display: "flex", justifyContent: "center", gap: 2, marginTop: 18 }}>
-            {SLIDES.map((s, i) => {
-                const on = i === slide;
-                return (
-                    <button
-                        key={s.id}
-                        type="button"
-                        aria-label={t(s.id)}
-                        aria-pressed={on}
-                        onClick={() => {
-                            setSlide(i);
-                            setPaused(true);
-                        }}
-                        style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: compact ? 44 : 32, height: compact ? 32 : 24, padding: "0 4px", border: "none", background: "transparent", cursor: "pointer" }}
-                    >
-                        <motion.span initial={false} animate={{ width: on ? 24 : 8, backgroundColor: on ? "#111827" : "#c9cfcc" }} transition={fast} style={{ display: "block", height: 8, borderRadius: 999 }} />
-                    </button>
-                );
-            })}
-        </div>
-    );
+function InventoryVisual({ focus, label, compact }: { focus: Region | null; label?: string; compact: boolean }) {
+    const s = SCREENS.gemInventory;
     return (
-        <FocusFrame side="right" aspect={`${first.w} / ${first.h}`} focus={focus} label={label} compact={compact} below={dots}>
-            <AnimatePresence initial={false}>
-                <motion.div
-                    key={slide}
-                    initial={{ opacity: 0, scale: 1.02 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0 }}
-                    transition={fast}
-                    style={{ position: "absolute", inset: 0, transformOrigin: "left top" }}
-                >
-                    <ScreenImage k={SLIDES[slide].shot} style={{ height: "100%", objectFit: "cover", objectPosition: "left top" }} />
-                </motion.div>
-            </AnimatePresence>
+        <FocusFrame side="right" aspect={`${s.w} / ${s.h}`} focus={focus} label={label} compact={compact}>
+            <ScreenImage k="gemInventory" style={{ position: "absolute", inset: 0, height: "100%", objectFit: "cover", objectPosition: "left top" }} />
         </FocusFrame>
     );
 }
@@ -374,32 +298,26 @@ function Story({
     product,
     reverse,
     compact,
-    autoplay,
     tag,
     href,
 }: {
     product: "inventory" | "kyc";
     reverse: boolean;
     compact: boolean;
-    autoplay: boolean;
     tag: string;
     href: string;
 }) {
     const t = useTranslations("home.products");
     const features = useFeatures(product, product === "inventory" ? INVENTORY_ICONS : KYC_ICONS, product === "inventory" ? INVENTORY_REGIONS : KYC_REGIONS);
     const listRef = useRef<HTMLDivElement>(null);
-    const storyRef = useRef<HTMLDivElement>(null);
-    const visualRef = useRef<HTMLDivElement>(null);
-    const byList = useActiveFeature(listRef, features.length);
-    const pinned = usePinnedTour(storyRef, visualRef, features.length, !compact);
-    const { fill, active } = compact ? byList : pinned;
+    const { fill, active } = useActiveFeature(listRef, features.length, !compact);
     const [hover, setHover] = useState<number | null>(null);
     const shown = hover ?? active;
     const focus = shown >= 0 ? features[shown].region : null;
     const label = shown >= 0 ? features[shown].title : undefined;
 
     const text = (
-        <TextColumn tag={tag} title={t(`${product}.title`)} intro={t(`${product}.intro`)} href={href} compact={compact}>
+        <TextColumn tag={tag} title={t(`${product}.title`)} accent={t(`${product}.titleAccent`)} intro={t(`${product}.intro`)} href={href} compact={compact}>
             <div ref={listRef}>
                 <FeatureList items={features} fill={fill} active={shown} onHover={setHover} compact={compact} />
             </div>
@@ -407,12 +325,12 @@ function Story({
     );
     // Desktop: the screenshot stays pinned beside the features while they are read.
     const visual = (
-        <div ref={visualRef} className={compact ? undefined : "cl-pin"} style={compact ? undefined : { top: PIN_TOP }}>
-            {product === "inventory" ? <InventoryVisual autoplay={autoplay} focus={focus} label={label} compact={compact} /> : <KycVisual focus={focus} label={label} compact={compact} />}
+        <div className={compact ? undefined : "cl-pin"} style={compact ? undefined : { top: PIN_TOP }}>
+            {product === "inventory" ? <InventoryVisual focus={focus} label={label} compact={compact} /> : <KycVisual focus={focus} label={label} compact={compact} />}
         </div>
     );
     return (
-        <div ref={storyRef} className={reverse ? "cl-prod cl-prod-rev" : "cl-prod"} style={compact ? undefined : { ["--pin-extra" as string]: `${PIN_EXTRA}px` }}>
+        <div className={reverse ? "cl-prod cl-prod-rev" : "cl-prod"} style={compact ? undefined : { ["--pin-extra" as string]: `${PIN_EXTRA}px` }}>
             {reverse ? visual : text}
             {reverse ? text : visual}
         </div>
@@ -421,18 +339,18 @@ function Story({
 
 /* ---------- section ---------- */
 
-export function ProductsView({ autoplay = true, compact = false }: { autoplay?: boolean; compact?: boolean }) {
+export function ProductsView({ compact = false }: { compact?: boolean }) {
     const tl = useTranslations("common.links");
     return (
         <section className={compact ? "lp-products-m" : "lp-products"} style={{ padding: compact ? "48px 20px 56px" : "40px 24px 72px" }}>
-            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: compact ? 80 : 24 }}>
-                <Story product="inventory" reverse={false} compact={compact} autoplay={autoplay} tag={tl("inventory")} href="/inventory" />
-                <Story product="kyc" reverse compact={compact} autoplay={autoplay} tag={tl("kyc")} href="/kyc" />
+            <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", flexDirection: "column", gap: compact ? 80 : 24 }}>
+                <Story product="inventory" reverse={false} compact={compact} tag={tl("inventory")} href="/inventory" />
+                <Story product="kyc" reverse compact={compact} tag={tl("kyc")} href="/kyc" />
             </div>
         </section>
     );
 }
 
-export function Products({ autoplay = true }: { autoplay?: boolean }) {
-    return <ProductsView autoplay={autoplay} />;
+export function Products() {
+    return <ProductsView />;
 }

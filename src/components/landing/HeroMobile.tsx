@@ -1,11 +1,13 @@
 "use client";
 
+import { useRef } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
 import { EASE } from "./motion";
-import { CountUp, RevealWords } from "./hero-fx";
+import { AccentLast, CountUp, RevealWords } from "./hero-fx";
+import { HeroField } from "./HeroField";
 import { HeroToasts } from "./HeroToasts";
 import "./hero.css";
 import "./hero-mobile.css";
@@ -63,6 +65,8 @@ export function MobileActionBar() {
 export function HeroMobile() {
     const reduce = useReducedMotion();
     const t = useTranslations("home.hero");
+    const copyRef = useRef<HTMLDivElement>(null);
+    const phoneRef = useRef<HTMLDivElement>(null);
     const rise = (i: number) =>
         reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.1 + i * 0.1 } };
     const fade = (i: number) =>
@@ -72,25 +76,27 @@ export function HeroMobile() {
         <div className="lp-hero-m">
             <section style={{ position: "relative", margin: "0 8px", padding: "44px 16px 0", boxSizing: "border-box" }}>
                 <div aria-hidden="true" style={{ position: "absolute", top: 0, left: 0, right: 0, height: 760, borderRadius: "24px 24px 0 0", background: "#ffffff" }} />
-                <div aria-hidden="true" className="hx-grid hx-grid-m" />
                 <div aria-hidden="true" className="hx-aura hx-aura-a hx-aura-m" />
+                <HeroField clearRef={copyRef} stopRef={phoneRef} labels={[]} compact />
 
-                <div style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 18 }}>
-                    <MotionLink {...rise(0)} href="/inventory" className="hx-pill" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "7px 14px", borderRadius: 999, fontSize: 12, fontWeight: 600, color: "#111114" }}>
-                        <span className="hx-pill-dot" aria-hidden="true" />
+                <div ref={copyRef} style={{ position: "relative", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 18 }}>
+                    <MotionLink {...rise(0)} href="/inventory" className="hx-badge" style={{ gap: 6, maxWidth: "100%", padding: "4px 10px 4px 4px", fontSize: 11.5, lineHeight: 1.25, textAlign: "left", boxSizing: "border-box" }}>
+                        <span className="hx-badge-gem" aria-hidden="true" style={{ width: 22, height: 22 }}>
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img src="/design/logo-mark-96.png" alt="" style={{ width: 12 }} />
+                        </span>
                         {t("pill")}
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <svg className="hx-badge-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
                     </MotionLink>
-                    <h1 style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>
+                    <h1 style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.034em", color: "#0c0c10", textWrap: "balance" }}>
                         <RevealWords text={t("title")} style={{ display: "inline" }} />{" "}
                         <motion.span
-                            className="hx-shine"
                             {...(reduce ? {} : { initial: { opacity: 0, y: 14, filter: "blur(8px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { duration: 0.9, ease: EASE, delay: 0.55 } })}
-                            style={{ display: "inline-block" }}
+                            style={{ display: "inline-block", color: "#7a817e", paddingBottom: "0.08em" }}
                         >
-                            {t("titleMuted")}
+                            <AccentLast text={t("titleMuted")} />
                         </motion.span>
                     </h1>
                     <motion.p {...rise(3)} style={{ margin: 0, fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
@@ -99,7 +105,7 @@ export function HeroMobile() {
                 </div>
 
                 {/* phone mockup with mobile dashboard */}
-                <div style={{ position: "relative", margin: "48px auto 0", width: 272 }}>
+                <div ref={phoneRef} style={{ position: "relative", margin: "48px auto 0", width: 272 }}>
                     <motion.div
                         {...(reduce ? {} : { initial: { opacity: 0, y: 60 }, animate: { opacity: 1, y: 0 }, transition: { duration: 1, ease: EASE, delay: 0.4 } })}
                         style={{ height: 520, padding: "10px 10px 0", borderRadius: "46px 46px 0 0", background: "linear-gradient(160deg, #2a2e2c 0%, #0c0f0e 100%)", boxShadow: "inset 0 0 0 2px #3a3f3c, 0 30px 60px rgba(16,24,20,0.22)", boxSizing: "border-box" }}
@@ -112,7 +118,7 @@ export function HeroMobile() {
                             <img src={PHONE_SHOT} alt={t("phoneAlt")} style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
                             {/* live activity, arriving like the phone's own notifications */}
                             <motion.div
-                                {...(reduce ? {} : { initial: { opacity: 0, y: -16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.8, ease: EASE, delay: 1.4 } })}
+                                {...(reduce ? {} : { initial: { opacity: 0, y: -16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, ease: EASE, delay: 1.0 } })}
                                 style={{ position: "absolute", left: 10, right: 10, top: 46, display: "flex", justifyContent: "center" }}
                             >
                                 <HeroToasts width={232} compact />

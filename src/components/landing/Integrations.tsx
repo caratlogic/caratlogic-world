@@ -333,7 +333,7 @@ export function Integrations() {
             <div style={{ position: "relative", maxWidth: 1100, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", gap: 56 }}>
                 {/* heading */}
                 <div style={{ position: "relative", zIndex: 5, maxWidth: 780, textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
-                    <ScrubHeading text={t("title")} style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 56px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
+                    <ScrubHeading text={t("title")} accent={t("titleAccent")} style={{ margin: 0, fontSize: "clamp(34px, 4.4vw, 56px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
                     <Reveal delay={0.1}>
                         <p style={{ margin: 0, maxWidth: 600, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                     </Reveal>

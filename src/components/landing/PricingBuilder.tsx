@@ -131,12 +131,30 @@ function Stepper({ value, max, name, onChange }: { value: number; max: number; n
     );
 }
 
+/**
+ * One slim bar: a label, four option pills (name, price, control) and the running add-on total.
+ * Full add-on names and descriptions live in each pill's tooltip and accessible name.
+ */
+/** The add-ons picked so far, as lines with their monthly price (KYC, modules, users, API keys). */
+function useAddedRows(counts: AddonCounts) {
+    const t = useTranslations("home.pricing");
+    return [
+        { key: "kyc", n: counts[KYC], label: t("config.added.kyc"), price: counts[KYC] * ADDON_UNIT[KYC] },
+        { key: "modules", n: counts[0], label: t("config.added.modules", { count: counts[0] }), price: counts[0] * ADDON_UNIT[0] },
+        { key: "users", n: counts[2], label: t("config.added.users", { count: counts[2] }), price: counts[2] * ADDON_UNIT[2] },
+        { key: "apiKeys", n: counts[1], label: t("config.added.apiKeys", { count: counts[1] }), price: counts[1] * ADDON_UNIT[1] },
+    ].filter((r) => r.n > 0);
+}
+
+const EASE_OUT = [0.22, 1, 0.36, 1] as const;
+
 type ShortKey = "kyc" | "module" | "user" | "apiKey";
 const SHORT: ShortKey[] = ["module", "apiKey", "user", "kyc"]; // by add-on index
 
 /**
- * One slim bar: a label, four option pills (name, price, control) and the running add-on total.
- * Full add-on names and descriptions live in each pill's tooltip and accessible name.
+ * Build your plan, as one slim bar. An add-on that isn't picked is just a small chip ("+ API key · €25");
+ * a click adds it. Picked, the chip turns green: KYC shows a check (click again to remove), the others open
+ * into an inline − n + stepper and fold back up at 0. The running add-ons total sits at the end.
  */
 export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<typeof usePlanBuilder>; compact?: boolean }) {
     const t = useTranslations("home.pricing");
@@ -145,6 +163,7 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
     const modules = t.raw("modules") as string[];
     const desc = [modules.join(" · "), t("config.apiKeys"), t("config.users"), t("config.kyc")];
     const { counts, extra, set, reset } = builder;
+    const spring = reduce ? { duration: 0 } : { type: "spring" as const, stiffness: 520, damping: 38 };
 
     return (
         <div className={compact ? "pb pb-compact" : "pb"} role="group" aria-label={t("config.title")} data-cursor="system">
@@ -154,57 +173,140 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
                 </svg>
                 {t("config.title")}
             </span>
-            {SHOWN.map((i) => {
-                const on = counts[i] > 0;
-                const name = addons[i].name;
-                const tip = `${name}: ${desc[i]}`;
-                const head = (
-                    <span className="pb-head">
-                        <span className="pb-ic" aria-hidden="true">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                                {ICONS[i]}
+
+            <div className="pb-chips">
+                {SHOWN.map((i) => {
+                    const n = counts[i];
+                    const on = n > 0;
+                    const name = addons[i].name;
+                    const short = t(`config.short.${SHORT[i]}`);
+                    const tip = `${name}: ${desc[i]}`;
+                    const icon = (
+                        <span className="pb-chip-ic" aria-hidden="true">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                                {on && i === KYC ? <path d="m5 12 5 5L20 7" /> : ICONS[i]}
                             </svg>
                         </span>
-                        <span className="pb-text">
-                            <span className="pb-name">{t(`config.short.${SHORT[i]}`)}</span>
-                            <span className="pb-price">
-                                +{euro(ADDON_UNIT[i])} <small>{t("perMonth")}</small>
-                            </span>
-                        </span>
-                    </span>
-                );
-                if (i === KYC) {
-                    return (
-                        <button key={i} type="button" role="switch" aria-checked={on} aria-label={name} title={tip} className={on ? "pb-opt pb-on" : "pb-opt"} onClick={() => set(KYC, on ? 0 : 1)}>
-                            {head}
-                            <span className={on ? "pb-switch pb-switch-on" : "pb-switch"} aria-hidden="true">
-                                <motion.span className="pb-knob" layout transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 700, damping: 38 }} />
-                            </span>
-                        </button>
                     );
-                }
-                return (
-                    <div key={i} title={tip} className={on ? "pb-opt pb-on" : "pb-opt"}>
-                        {head}
-                        <Stepper value={counts[i]} max={ADDON_MAX[i]} name={name} onChange={(n) => set(i, n)} />
-                    </div>
-                );
-            })}
-            <span className="pb-sum">
-                <span className={extra > 0 ? "pb-total pb-total-on" : "pb-total"}>
-                    <span className="pb-total-n">
+                    // KYC is on/off: the whole chip is the switch
+                    if (i === KYC) {
+                        return (
+                            <motion.button
+                                key={i}
+                                layout={!reduce}
+                                transition={spring}
+                                type="button"
+                                role="switch"
+                                aria-checked={on}
+                                aria-label={name}
+                                title={tip}
+                                className={on ? "pb-chip pb-chip-on" : "pb-chip"}
+                                onClick={() => set(KYC, on ? 0 : 1)}
+                            >
+                                {icon}
+                                <span className="pb-chip-name">{short}</span>
+                                <span className="pb-chip-price">+{euro(ADDON_UNIT[i])}</span>
+                            </motion.button>
+                        );
+                    }
+                    // the others: a plain "add" chip until picked, then an inline stepper
+                    return (
+                        <motion.div key={i} layout={!reduce} transition={spring} title={tip} className={on ? "pb-chip pb-chip-on pb-chip-step" : "pb-chip pb-chip-step"}>
+                            {on ? (
+                                <>
+                                    {icon}
+                                    <span className="pb-chip-name">{short}</span>
+                                    <Stepper value={n} max={ADDON_MAX[i]} name={name} onChange={(v) => set(i, v)} />
+                                </>
+                            ) : (
+                                <button type="button" className="pb-chip-add" aria-label={`${t("config.more")}: ${name}`} onClick={() => set(i, 1)}>
+                                    {icon}
+                                    <span className="pb-chip-name">{short}</span>
+                                    <span className="pb-chip-price">+{euro(ADDON_UNIT[i])}</span>
+                                </button>
+                            )}
+                        </motion.div>
+                    );
+                })}
+            </div>
+
+            <span className={extra > 0 ? "pb-total pb-total-on" : "pb-total"} aria-live="polite">
+                <span className="pb-total-n">
+                    <span>
                         +<Euro value={extra} run intro={false} />
                     </span>
                     <small>{t("perMonth")}</small>
                 </span>
-                <button type="button" className="pb-reset" onClick={reset} disabled={extra === 0} aria-label={t("config.reset")} title={t("config.reset")}>
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
-                        <path d="M3 3v5h5" />
-                    </svg>
-                </button>
+                <AnimatePresence initial={false}>
+                    {extra > 0 && (
+                        <motion.button
+                            key="reset"
+                            type="button"
+                            className="pb-reset"
+                            onClick={reset}
+                            aria-label={t("config.reset")}
+                            title={t("config.reset")}
+                            initial={reduce ? false : { opacity: 0, scale: 0.6, width: 0 }}
+                            animate={{ opacity: 1, scale: 1, width: 28 }}
+                            exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.6, width: 0 }}
+                            transition={{ duration: 0.22 }}
+                        >
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true">
+                                <path d="M6 6l12 12M18 6 6 18" />
+                            </svg>
+                        </motion.button>
+                    )}
+                </AnimatePresence>
             </span>
         </div>
+    );
+}
+
+/**
+ * Under a package's features: what Build your plan has added to it, line by line with its monthly price.
+ * Lines slide in and out as the options change.
+ */
+export function AddedList({ counts, compact = false }: { counts: AddonCounts; compact?: boolean }) {
+    const t = useTranslations("home.pricing");
+    const reduce = useReducedMotion();
+    const rows = useAddedRows(counts);
+    return (
+        <AnimatePresence initial={false}>
+            {rows.length > 0 && (
+                <motion.div
+                    key="added"
+                    className={compact ? "pb-added pb-added-compact" : "pb-added"}
+                    initial={reduce ? false : { opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: "auto" }}
+                    exit={reduce ? { opacity: 0 } : { opacity: 0, height: 0 }}
+                    transition={{ duration: 0.35, ease: EASE_OUT }}
+                >
+                    <div className="pb-added-in">
+                        <span className="pb-added-title">{t("config.added.title")}</span>
+                        <ul>
+                            <AnimatePresence initial={false}>
+                                {rows.map((r) => (
+                                    <motion.li
+                                        key={r.key}
+                                        layout={!reduce}
+                                        initial={reduce ? false : { opacity: 0, x: -8 }}
+                                        animate={{ opacity: 1, x: 0 }}
+                                        exit={reduce ? { opacity: 0 } : { opacity: 0, x: 8 }}
+                                        transition={{ duration: 0.3, ease: EASE_OUT }}
+                                    >
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                            <path d="M12 5v14M5 12h14" />
+                                        </svg>
+                                        <span className="pb-added-label">{r.label}</span>
+                                        <span className="pb-added-price">+{euro(r.price)}</span>
+                                    </motion.li>
+                                ))}
+                            </AnimatePresence>
+                        </ul>
+                    </div>
+                </motion.div>
+            )}
+        </AnimatePresence>
     );
 }
 

@@ -94,7 +94,7 @@ export function FAQMobile() {
                     <Reveal as="span" style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>
                         {t("eyebrow")}
                     </Reveal>
-                    <ScrubHeading text={t("title")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
+                    <ScrubHeading text={t("title")} accent={t("titleAccent")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
                     <Reveal delay={0.1}>
                         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                     </Reveal>

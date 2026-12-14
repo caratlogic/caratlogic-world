@@ -42,6 +42,16 @@
                 "title": "Steen toegevoegd",
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
+        ],
+        "field": [
+            "DM-2041 · Beschikbaar",
+            "#M-1042 · In memo",
+            "#SO-2320 · Verzonden",
+            "Factuur betaald",
+            "KYC goedgekeurd",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Bijna te retourneren",
+            "OV 0.90ct · G · VVS2"
         ]
     },
     "logos": {
@@ -50,6 +60,7 @@
     "platform": {
         "pill": "Het CaratLogic-platform",
         "title": "Meer grip op elke steen, verkoop en betaling.",
+        "titleAccent": "elke",
         "lead": "Vind beschikbare voorraad, beheer transacties, blijf in contact met kopers en volg uw bedrijf op, allemaal binnen CaratLogic.",
         "cards": [
             {
@@ -93,6 +104,7 @@
     },
     "section2": {
         "title": "Nooit meer achter voorraadupdates, memo's en betalingen aanlopen.",
+        "titleAccent": "aanlopen.",
         "lead": "CaratLogic brengt uw voorraad, zakelijke contacten en transacties samen, zodat u weet wat beschikbaar is, wat in memo staat en wat nog openstaat.",
         "steps": [
             {
@@ -157,6 +169,7 @@
     "products": {
         "inventory": {
             "title": "Beheer uw voorraad, memo's en verkoop op één plek.",
+            "titleAccent": "plek.",
             "intro": "Houd gegevens van diamanten en edelstenen, zakelijke contacten en transacties overzichtelijk, met een helder beeld van uw voorraad en openstaande betalingen.",
             "features": [
                 {
@@ -175,6 +188,7 @@
         },
         "kyc": {
             "title": "Beheer KYC van eerste aanvraag tot goedkeuring.",
+            "titleAccent": "goedkeuring.",
             "intro": "Maak formulieren, verzamel documenten en volg de onboarding van klanten en leveranciers via beoordeling, goedkeuring en verlenging.",
             "features": [
                 {
@@ -190,14 +204,11 @@
                     "desc": "Volg elke indiening door uw beoordelings- en goedkeuringsproces. Gebruik herinneringen voor onvolledige formulieren en volg verlengingsaanvragen op."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Edelsteenvoorraad",
-            "diamond": "Diamantvoorraad"
         }
     },
     "integrations": {
         "title": "Uw marktplaatsen en e-facturatie. In beide richtingen gekoppeld.",
+        "titleAccent": "beide richtingen",
         "lead": "Stuur gegevens vanuit CaratLogic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
         "extra": {
             "moreMarketplaces": {
@@ -225,6 +236,7 @@
     },
     "pricing": {
         "title": "Eenvoudige prijzen.",
+        "titleAccent": "prijzen.",
         "titleMuted": "Kies wat uw bedrijf nodig heeft.",
         "lead": "Elk pakket bevat één voorraadmodule en 1 gratis API-sleutel. Voeg extra modules toe voor €50, of extra API-sleutels en gebruikers voor €25 per stuk per maand.",
         "perMonth": "/ maand",
@@ -301,7 +313,6 @@
         ],
         "config": {
             "title": "Stel uw abonnement samen",
-            "hint": "Kies de uitbreidingen die u nodig hebt. Elke pakketprijs hieronder wordt meteen bijgewerkt.",
             "reset": "Opnieuw",
             "breakdown": "{base} pakket + {extra} uitbreidingen",
             "less": "Eén minder",
@@ -309,7 +320,20 @@
             "kyc": "Onboardingformulieren, documenten, beoordelingen en verlengingen",
             "users": "Meer mensen dan uw pakket bevat",
             "apiKeys": "Naast de 1 gratis API-sleutel",
-            "short": {"kyc": "KYC", "module": "Voorraadmodule", "user": "Gebruiker", "apiKey": "API-sleutel"}
+            "added": {
+                "title": "Toegevoegd aan dit pakket",
+                "kyc": "KYC-applicatie",
+                "modules": "{count, plural, =1 {# extra voorraadmodule} other {# extra voorraadmodules}}",
+                "users": "{count, plural, =1 {# extra gebruiker} other {# extra gebruikers}}",
+                "apiKeys": "{count, plural, =1 {# extra API-sleutel} other {# extra API-sleutels}}"
+            },
+            "upFrom": "was {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Voorraadmodule",
+                "user": "Gebruiker",
+                "apiKey": "API-sleutel"
+            }
         },
         "unlimited": {
             "title": "Onbeperkt stenen en documenten in elk pakket.",
@@ -323,6 +347,7 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Veelgestelde vragen",
+        "titleAccent": "vragen",
         "lead": "Antwoorden over de diamantvoorraadsoftware van CaratLogic, KYC voor klanten en leveranciers, integraties en prijzen.",
         "helpTitle": "Een vraag over uw bedrijf?",
         "helpText": "Bekijk in een productdemo de werkwijzen die voor uw team belangrijk zijn.",

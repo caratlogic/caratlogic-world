@@ -14,12 +14,13 @@
 }
 .lp-products .cl-prod {
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: 64px;
+    /* the screenshot gets the larger share so the app reads at a real size */
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: 56px;
     align-items: center;
 }
 .lp-products .cl-prod-rev {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.72fr);
 }
 /* the screenshot pins beside the features; the extra room at the foot lets the last step play while pinned */
 /* (inside the row: a sticky grid item is held by its own grid area, not the container's padding) */
@@ -50,15 +51,12 @@
     }
 }
 
-/* spotlight on the part of the app the active feature is about (dims the rest of the screenshot) */
+/* spotlight on the part of the app the active feature is about: the rest of the screenshot dims slightly,
+   no outline (the zoom and the label already point at it) */
 .pr-focus {
     position: absolute;
     border-radius: 10px;
-    border: 2px solid #317a51;
-    box-shadow:
-        0 0 0 9999px rgba(12, 22, 16, 0.3),
-        0 0 0 6px rgba(49, 122, 81, 0.18),
-        0 0 40px rgba(127, 200, 143, 0.35);
+    box-shadow: 0 0 0 9999px rgba(12, 22, 16, 0.14);
     pointer-events: none;
     box-sizing: border-box;
 }

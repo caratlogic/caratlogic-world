@@ -11,7 +11,6 @@ import type * as THREE_NS from "three";
  */
 
 /** The mark traced from public/logo.png (1428 × 1351): the "C" and the "L" that together make the diamond. */
-const MARK_W = 1428;
 const MARK_H = 1351;
 /** The mark's base point (between the C and the L at the bottom): it stands on the pedestal's centre. */
 const MARK_BASE_X = (866 + 903) / 2;
@@ -44,36 +43,10 @@ function radialTexture(THREE: typeof THREE_NS, stops: [number, string][]) {
     return tex;
 }
 
-/** The glass streak painted on the mark's faces: a broad soft band and a thin sharp one, on the diagonal. */
-function streakTexture(THREE: typeof THREE_NS) {
-    const c = document.createElement("canvas");
-    c.width = c.height = 512;
-    const g = c.getContext("2d")!;
-    g.fillStyle = "#000";
-    g.fillRect(0, 0, 512, 512);
-    g.translate(256, 256);
-    g.rotate(-0.95);
-    const band = (x: number, w: number, a: number) => {
-        const grad = g.createLinearGradient(x - w / 2, 0, x + w / 2, 0);
-        grad.addColorStop(0, "rgba(255,255,255,0)");
-        grad.addColorStop(0.5, `rgba(255,255,255,${a})`);
-        grad.addColorStop(1, "rgba(255,255,255,0)");
-        g.fillStyle = grad;
-        g.fillRect(x - w / 2, -400, w, 800);
-    };
-    band(-40, 150, 0.55);
-    band(70, 26, 0.85);
-    band(-170, 60, 0.25);
-    const tex = new THREE.CanvasTexture(c);
-    tex.colorSpace = THREE.SRGBColorSpace;
-    tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
-    return tex;
-}
-
 /**
- * A small studio for reflections: a deep green-grey room (so the glossy faces stay saturated), a long
- * diagonal light strip behind the camera that the front face catches as a white streak, a soft overhead
- * box for the top edges and a mint bounce from below.
+ * A small studio for reflections (the pedestal's glossy surfaces; the mark itself is satin and barely
+ * reflects): a deep green-grey room, a long diagonal light strip behind the camera, a soft overhead box for
+ * the top edges and a mint bounce from below.
  */
 function studioEnvironment(THREE: typeof THREE_NS, renderer: THREE_NS.WebGLRenderer, camDir: THREE_NS.Vector3) {
     const scene = new THREE.Scene();
@@ -132,7 +105,8 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
             }
             // supersampled: the canvas is small, so render it at 1.25× the screen's density for crisp edges
             renderer.setPixelRatio(Math.min((window.devicePixelRatio || 1) * 1.25, 2.5));
-            renderer.toneMapping = THREE.ACESFilmicToneMapping;
+            // neutral tone mapping keeps the logo's own green true (filmic mapping shifts and greys it)
+            renderer.toneMapping = THREE.NeutralToneMapping;
             renderer.toneMappingExposure = 1.05;
             renderer.localClippingEnabled = true;
             renderer.domElement.style.display = "block";
@@ -230,26 +204,11 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
             const depth = 0.3;
             const markGeo = keep(new THREE.ExtrudeGeometry(shapes, { depth, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.018, bevelSegments: 2 }));
             markGeo.translate(0, 0.02, -depth / 2);
-            // Extrusions carry two material groups: the faces (front and back) and the sides. The faces are a
-            // lighter glossy green with the streak glowing through (their UVs are the shape's own x / y, so
-            // the texture is fitted to the mark); the sides are a deeper green.
-            const streak = keep(streakTexture(THREE));
-            streak.repeat.set(1 / (MARK_W * scale), 1 / MARK_HEIGHT);
-            const STREAK_X = MARK_BASE_X / MARK_W;
-            streak.offset.set(STREAK_X, 0);
-            const faceMat = keep(
-                new THREE.MeshPhysicalMaterial({
-                    color: 0x1b9a4e,
-                    roughness: 0.16,
-                    clearcoat: 1,
-                    clearcoatRoughness: 0.02,
-                    envMapIntensity: 1.1,
-                    emissive: new THREE.Color(0xffffff),
-                    emissiveMap: streak,
-                    emissiveIntensity: 0.55,
-                }),
-            );
-            const sideMatMark = keep(new THREE.MeshPhysicalMaterial({ color: 0x0c6a33, roughness: 0.28, clearcoat: 0.8, clearcoatRoughness: 0.1, envMapIntensity: 0.9 }));
+            // Extrusions carry two material groups: the faces (front and back) and the sides. Both are the
+            // logo's own green (#1F874A, a deeper shade on the sides for depth) in a soft satin finish: no
+            // glossy streak or white reflections, so the mark reads in its true colour.
+            const faceMat = keep(new THREE.MeshStandardMaterial({ color: 0x1f874a, roughness: 0.55, metalness: 0, envMapIntensity: 0.3 }));
+            const sideMatMark = keep(new THREE.MeshStandardMaterial({ color: 0x135c32, roughness: 0.6, metalness: 0, envMapIntensity: 0.25 }));
             const edgeGeo = keep(new THREE.EdgesGeometry(markGeo, 28));
             const edgeMat = keep(new THREE.LineBasicMaterial({ color: 0x062312 }));
             const markBody = new THREE.Group();
@@ -259,8 +218,8 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
             mark.add(markBody);
             scene.add(mark);
 
-            // its reflection in the pedestal top: a mirrored copy in the mark's own materials (so the gloss and
-            // the streak show in it too), faint, inside the pedestal and cut off at its base
+            // its reflection in the pedestal top: a mirrored copy in the mark's own materials, faint, inside the
+            // pedestal and cut off at its base
             const clip = [new THREE.Plane(new THREE.Vector3(0, 1, 0), PEDESTAL_H - 0.02)];
             const mirrorFace = keep(faceMat.clone());
             const mirrorSide = keep(sideMatMark.clone());
@@ -302,7 +261,6 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
                 const hop = since >= 0 && since < 0.6 ? Math.sin((since / 0.6) * Math.PI) * 0.08 : 0;
                 const lift = 0.04 + Math.sin(t * 1.5) * 0.03 + hop;
                 mark.rotation.y = yaw;
-                streak.offset.x = STREAK_X + (yaw - FACE) * 0.6; // the streak slides as the mark turns
                 mark.position.y = lift;
                 mirror.rotation.y = yaw;
                 mirror.position.y = -lift;

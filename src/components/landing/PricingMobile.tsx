@@ -7,7 +7,7 @@ import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
 import { ScrubHeading } from "./section2-fx";
 import { PlatformPill } from "./Platform";
-import { Euro, PLAN_BASE, PlanBuilder, PriceBreakdown, euro, usePlanBuilder } from "./PricingBuilder";
+import { AddedList, type AddonCounts, Euro, euro, PLAN_BASE, PlanBuilder, PriceBreakdown, usePlanBuilder } from "./PricingBuilder";
 import "./pricing-mobile.css";
 
 type PlanInput = {
@@ -64,7 +64,7 @@ function btnStyle(featured: boolean): CSSProperties {
     };
 }
 
-function PlanCard({ plan, extra, extraUsers }: { plan: PlanInput; extra: number; extraUsers: number }) {
+function PlanCard({ plan, extra, extraUsers, counts }: { plan: PlanInput; extra: number; extraUsers: number; counts: AddonCounts }) {
     const featured = !!plan.featured;
     const t = useTranslations("home.pricing");
     const tc = useTranslations("common.cta");
@@ -99,15 +99,25 @@ function PlanCard({ plan, extra, extraUsers }: { plan: PlanInput; extra: number;
             </span>
 
             <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 12, flex: 1 }}>
-                {plan.features.map((f) => (
-                    <li key={f} style={{ display: "flex", alignItems: "flex-start", gap: 10, fontSize: 15, lineHeight: 1.45, color: "#2b302e" }}>
+                {plan.features.map((f, fi) => {
+                    // the users line follows Build your plan (extra users), shown in green while it differs
+                    const live = fi === 1 && extraUsers > 0;
+                    return (
+                    <li key={f} className={live ? "pc-feat-live" : undefined} style={{ display: "flex", alignItems: "flex-start", gap: 10, fontSize: 15, lineHeight: 1.45, color: "#2b302e" }}>
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#317a51" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flex: "none", marginTop: 1 }}>
                             <path d="m5 12 5 5L20 7" />
                         </svg>
-                        <span>{f}</span>
+                        <span>
+                            {live ? usersLabel : f}
+                            {live && <span className="pc-upfrom"> · {t("config.upFrom", { count: plan.users })}</span>}
+                        </span>
                     </li>
-                ))}
+                );
+                })}
             </ul>
+
+            {/* what Build your plan has added to this package */}
+            <AddedList counts={counts} compact />
 
             <Link className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
                 <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
@@ -143,6 +153,7 @@ export function PricingMobile() {
                     </Reveal>
                     <ScrubHeading
                         text={t("title")}
+                        accent={t("titleAccent")}
                         muted={t("titleMuted")}
                         offset={["start 0.95", "start 0.55"]}
                         style={{ margin: 0, fontSize: 34, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}
@@ -201,7 +212,7 @@ export function PricingMobile() {
                             exit={reduce ? { opacity: 0, transition: { duration: 0 } } : { opacity: 0, rotateY: dir * -22, x: dir * -18, transition: { duration: 0.2 } }}
                             transition={{ duration: 0.4, ease: EASE }}
                         >
-                            <PlanCard plan={plan} extra={builder.extra} extraUsers={builder.extraUsers} />
+                            <PlanCard plan={plan} extra={builder.extra} extraUsers={builder.extraUsers} counts={builder.counts} />
                         </motion.div>
                     </AnimatePresence>
                 </div>

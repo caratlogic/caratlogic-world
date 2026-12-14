@@ -1,5 +1,6 @@
 "use client";
 
+import { AccentText } from "@/components/landing/accent";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
@@ -41,7 +42,7 @@ export function FooterMobile() {
                 {/* contact */}
                 <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>{tc("footer.questions")}</span>
+                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}><AccentText text={tc("footer.questions")} accent={tc("footer.questionsAccent")} light /></span>
                         <span style={{ fontSize: 14, color: "rgba(255,255,255,0.6)" }}>{tc("footer.replyTime")}</span>
                     </Reveal>
                     <Stagger style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }} stagger={0.08}>
@@ -144,7 +145,18 @@ export function FooterMobile() {
 
                 {/* bottom */}
                 <Reveal y={12} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                    <span style={{ fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>{tc("footer.copyright")}</span>
+                    <span style={{ display: "flex", flexDirection: "column", gap: 4, fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>
+                        <span>{tc("footer.copyright")}</span>
+                        <span className="ft-powered">
+                            {tc.rich("footer.poweredBy", {
+                                link: (c) => (
+                                    <a href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
+                                        {c}
+                                    </a>
+                                ),
+                            })}
+                        </span>
+                    </span>
                 </Reveal>
                 <FooterWordmark compact />
             </div>

@@ -700,7 +700,7 @@ function LanguageMenu({ disabled }: { disabled: boolean }) {
                 aria-label={t("changeLanguage", { language: LOCALE_LABELS[locale] })}
                 onClick={() => setOpen((o) => !o)}
                 tabIndex={disabled ? -1 : undefined}
-                style={{ display: "flex", alignItems: "center", gap: 7, minHeight: 32, padding: "0 12px", borderRadius: 999, border: "1px solid rgba(255,255,255,0.35)", background: open ? "rgba(255,255,255,0.14)" : "transparent", fontFamily: "inherit", fontSize: 14, fontWeight: 600, color: "#ffffff", cursor: "pointer" }}
+                style={{ display: "flex", alignItems: "center", gap: 6, minHeight: 26, padding: "0 10px", borderRadius: 999, border: "1px solid rgba(255,255,255,0.35)", background: open ? "rgba(255,255,255,0.14)" : "transparent", fontFamily: "inherit", fontSize: 13, fontWeight: 600, color: "#ffffff", cursor: "pointer" }}
             >
                 <GlobeIcon />
                 <span>{LOCALE_LABELS[locale]}</span>
@@ -764,7 +764,7 @@ function AnnouncementBar({ show }: { show: boolean }) {
     return (
         <motion.div
             initial={false}
-            animate={{ height: show ? 44 : 0, opacity: show ? 1 : 0 }}
+            animate={{ height: show ? 36 : 0, opacity: show ? 1 : 0 }}
             transition={{ duration: reduce ? 0 : 0.4, ease: [0.32, 0.72, 0, 1] }}
             onAnimationStart={() => setSettled(false)}
             onAnimationComplete={() => setSettled(show)}
@@ -775,9 +775,9 @@ function AnnouncementBar({ show }: { show: boolean }) {
             style={{ position: "relative", zIndex: 30, overflow: show && settled ? "visible" : "hidden", background: "#245c3e", color: "#ffffff", pointerEvents: show ? undefined : "none" }}
         >
             {/* wide screens: book an appointment · announcement · language */}
-            <div className="cl-strip-full" style={{ maxWidth: 1280, margin: "0 auto", padding: "6px 24px", height: 44, gridTemplateColumns: "minmax(0,1fr) auto minmax(0,1fr)", alignItems: "center", gap: 24, boxSizing: "border-box" }}>
-                <Link href={ROUTES.demo} className="cl-sl" tabIndex={show ? undefined : -1} style={{ justifySelf: "start", display: "flex", alignItems: "center", gap: 8, fontSize: 14, fontWeight: 600, color: "#ffffff" }}>
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <div className="cl-strip-full" style={{ maxWidth: 1280, margin: "0 auto", padding: "4px 24px", height: 36, gridTemplateColumns: "minmax(0,1fr) auto minmax(0,1fr)", alignItems: "center", gap: 24, boxSizing: "border-box" }}>
+                <Link href={ROUTES.demo} className="cl-sl" tabIndex={show ? undefined : -1} style={{ justifySelf: "start", display: "flex", alignItems: "center", gap: 7, fontSize: 13, fontWeight: 600, color: "#ffffff" }}>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <rect x="3" y="5" width="18" height="16" rx="2" />
                         <path d="M16 3v4" />
                         <path d="M8 3v4" />
@@ -785,7 +785,7 @@ function AnnouncementBar({ show }: { show: boolean }) {
                     </svg>
                     {t("appointment")}
                 </Link>
-                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.4, color: "#ffffff", textAlign: "center", whiteSpace: "nowrap" }}>
+                <p style={{ margin: 0, fontSize: 13, lineHeight: 1.4, color: "#ffffff", textAlign: "center", whiteSpace: "nowrap" }}>
                     {t("announcement")}
                     {discover(show)}
                 </p>
@@ -793,7 +793,7 @@ function AnnouncementBar({ show }: { show: boolean }) {
             </div>
 
             {/* narrow screens: scrolling announcement (mobile design) */}
-            <div className="cl-strip-mq" style={{ height: 44, alignItems: "center", overflow: "hidden", whiteSpace: "nowrap" }}>
+            <div className="cl-strip-mq" style={{ height: 36, alignItems: "center", overflow: "hidden", whiteSpace: "nowrap" }}>
                 <motion.div
                     style={{ display: "flex", alignItems: "center", minWidth: "max-content" }}
                     animate={reduce ? undefined : { x: ["0%", "-50%"] }}
@@ -886,25 +886,22 @@ export function Header() {
         >
             <AnnouncementBar show={atTop && !mobileOpen} />
 
-            {/* the bar: one floating dark pill holding the logo, the tabs and the two calls to action */}
+            {/* the bar: a plain white strip holding the logo, the tabs and the two calls to action */}
             <div className="cl-shell">
+            {/* reading progress along the bar's bottom edge, across the full width of the window */}
+            <motion.div
+                aria-hidden="true"
+                className="cl-progress"
+                initial={false}
+                animate={{ opacity: mobileOpen ? 0 : 1 }}
+                transition={{ duration: 0.2 }}
+                style={{ scaleX: scrollYProgress }}
+            />
             <div ref={wrapRef} className="cl-wrap">
                 <div className="cl-bar">
-                    {/* reading progress along the pill's bottom edge */}
-                    <motion.div
-                        aria-hidden="true"
-                        className="cl-progress"
-                        initial={false}
-                        animate={{ opacity: mobileOpen ? 0 : 1 }}
-                        transition={{ duration: 0.2 }}
-                        style={{ scaleX: scrollYProgress }}
-                    />
                     <Link href="/" aria-label={tc("brand.home")} className="cl-logo-link" onMouseEnter={() => setOpen(null)}>
-                        {/* the logo twice: the mark in its own green, the wordmark turned white for the dark bar */}
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img className="cl-logo cl-logo-mark" src={LOGO} alt="CaratLogic" />
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img className="cl-logo cl-logo-word" src={LOGO} alt="" aria-hidden="true" />
+                        <img className="cl-logo" src={LOGO} alt="CaratLogic" />
                     </Link>
 
                     {/* one soft highlight slides to the tab under the pointer (or the open menu's) */}
@@ -976,9 +973,9 @@ export function Header() {
                         aria-label={tc("nav.openMenu")}
                         aria-expanded={mobileOpen}
                         onClick={() => setMobileOpen(true)}
-                        style={{ width: 42, height: 42, borderRadius: 12, border: "1px solid rgba(255,255,255,0.14)", background: "rgba(255,255,255,0.06)", alignItems: "center", justifyContent: "center", cursor: "pointer" }}
+                        style={{ width: 42, height: 42, borderRadius: 12, border: "1px solid #e3e6e5", background: "#ffffff", alignItems: "center", justifyContent: "center", cursor: "pointer" }}
                     >
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
                             <path d="M4 7h16" />
                             <path d="M4 12h16" />
                             <path d="M4 17h16" />
@@ -1002,7 +999,6 @@ export function Header() {
                                 exit={{ opacity: 0, y: reduce ? 0 : -6, transition: { duration: 0.16 } }}
                                 transition={{ ...spring, opacity: { duration: 0.18 } }}
                             >
-                                <motion.span aria-hidden="true" className="cl-caret" initial={false} animate={{ left: anchor.x - left - 7 }} transition={spring} />
                                 <motion.div className="cl-pop" initial={false} animate={{ height: panelH ?? "auto" }} transition={spring}>
                                     {/* switching menus: the new one slides in from the side it lies on (no overlapping exit) */}
                                     <motion.div

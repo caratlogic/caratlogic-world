@@ -42,6 +42,16 @@
                 "title": "Stone added",
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
+        ],
+        "field": [
+            "DM-2041 · Available",
+            "#M-1042 · Out on memo",
+            "#SO-2320 · Shipped",
+            "Invoice paid",
+            "KYC approved",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Due soon",
+            "OV 0.90ct · G · VVS2"
         ]
     },
     "logos": {
@@ -50,6 +60,7 @@
     "platform": {
         "pill": "The CaratLogic Platform",
         "title": "More Control Over Every Stone, Sale and Payment.",
+        "titleAccent": "Every",
         "lead": "Find available stock, manage transactions, stay connected with buyers and monitor your business—all within CaratLogic.",
         "cards": [
             {
@@ -93,6 +104,7 @@
     },
     "section2": {
         "title": "Stop Chasing Stock Updates, Memos and Payments.",
+        "titleAccent": "Chasing",
         "lead": "CaratLogic brings your inventory, business contacts and transactions together—so you know what’s available, what’s out on memo and what’s owed.",
         "steps": [
             {
@@ -157,6 +169,7 @@
     "products": {
         "inventory": {
             "title": "Manage Your Stock, Memos and Sales in One Place.",
+            "titleAccent": "Place.",
             "intro": "Keep diamond and gemstone records, business contacts and transactions organised, with a clear view of your stock and outstanding payments.",
             "features": [
                 {
@@ -175,6 +188,7 @@
         },
         "kyc": {
             "title": "Manage KYC From First Request to Approval.",
+            "titleAccent": "Approval.",
             "intro": "Create forms, collect documents and track customer and supplier onboarding through review, approval and renewal.",
             "features": [
                 {
@@ -190,14 +204,11 @@
                     "desc": "Follow each submission through your review and approval workflow. Use reminders to follow up on incomplete forms and track renewal requests."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Gem Inventory",
-            "diamond": "Diamond Inventory"
         }
     },
     "integrations": {
         "title": "Your Marketplaces and E-Invoicing. Connected Both Ways.",
+        "titleAccent": "Both Ways.",
         "lead": "Send data out from CaratLogic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.",
         "extra": {
             "moreMarketplaces": {
@@ -225,6 +236,7 @@
     },
     "pricing": {
         "title": "Simple Pricing.",
+        "titleAccent": "Pricing.",
         "titleMuted": "Choose What Your Business Needs.",
         "lead": "Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.",
         "perMonth": "/ month",
@@ -301,7 +313,6 @@
         ],
         "config": {
             "title": "Build your plan",
-            "hint": "Pick the add-ons you need. Every package price below updates as you choose.",
             "reset": "Reset",
             "breakdown": "{base} package + {extra} add-ons",
             "less": "Remove one",
@@ -309,7 +320,20 @@
             "kyc": "Onboarding forms, documents, reviews and renewals",
             "users": "More people than your package includes",
             "apiKeys": "On top of the 1 free API key",
-            "short": {"kyc": "KYC", "module": "Inventory module", "user": "User", "apiKey": "API key"}
+            "added": {
+                "title": "Added to this package",
+                "kyc": "KYC application",
+                "modules": "{count, plural, =1 {# extra inventory module} other {# extra inventory modules}}",
+                "users": "{count, plural, =1 {# extra user} other {# extra users}}",
+                "apiKeys": "{count, plural, =1 {# extra API key} other {# extra API keys}}"
+            },
+            "upFrom": "up from {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Inventory module",
+                "user": "User",
+                "apiKey": "API key"
+            }
         },
         "unlimited": {
             "title": "Unlimited Stones and Documents Across Every Package.",
@@ -323,6 +347,7 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Frequently Asked Questions",
+        "titleAccent": "Questions",
         "lead": "Find answers about CaratLogic’s diamond inventory software, customer and supplier KYC, integrations and pricing.",
         "helpTitle": "Have a Question About Your Business?",
         "helpText": "See the workflows that matter to your team in a product demo.",

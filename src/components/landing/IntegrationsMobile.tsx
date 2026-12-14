@@ -133,7 +133,7 @@ export function IntegrationsMobile() {
             <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
                 {/* heading */}
                 <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-                    <ScrubHeading text={t("title")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
+                    <ScrubHeading text={t("title")} accent={t("titleAccent")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
                     <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                 </Reveal>
 
