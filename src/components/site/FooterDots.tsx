@@ -7,7 +7,9 @@ import "./footer-gem.css";
 /*
  * The dotted background of the footer's contact band ("Have questions? Let's talk."): sparse, faint dots on a loose
  * grid, like a halftone screen, each twinkling slowly; thinner toward the band's edges. It never competes with what you
- * read or click: there are no dots behind the buttons and contact cards, and the dots clear away around the cursor. It covers the footer from its top to just below the contact band (desktop: .ft-top; phones: .ftm-contact).
+ * read or click: there are no dots behind the buttons and contact cards. Around the cursor the dots gather: finer dots
+ * fill in, the grid's own dots show more often, and those closest take on a soft brand-green glow. It covers the footer
+ * from its top to just below the contact band (desktop: .ft-top; phones: .ftm-contact).
  * Decorative (aria-hidden), a background layer that takes no space.
  */
 export function FooterDots({ compact = false }: { compact?: boolean }) {
@@ -61,7 +63,7 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
             seeds = dotSeeds(cols * rows);
         };
 
-        // where the cursor is over the band (in dots), for the clear patch that follows it
+        // where the cursor is over the band (in dots), for the gathering of dots that follows it
         const lens = { x: -999, y: -999, tx: -999, ty: -999, k: 0, tk: 0 };
 
         const draw = (t: number, dt: number) => {
@@ -74,7 +76,7 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
             lens.x += (lens.tx - lens.x) * Math.min(1, dt * 0.01);
             lens.y += (lens.ty - lens.y) * Math.min(1, dt * 0.01);
             lens.k += (lens.tk - lens.k) * Math.min(1, dt * 0.006);
-            const lensR = (compact ? 90 : 130) / cell;
+            const lensR = (compact ? 80 : 120) / cell;
             const edgeY = 70 / cell;
             const edgeX = cols * 0.06;
             const tw = t * TWINKLE;
@@ -85,20 +87,25 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                 const dy = y - lens.y;
                 for (let x = 0; x < cols; x++) {
                     const i = y * cols + x;
+                    const dx = x - lens.x;
+                    const near = lens.k > 0.01 ? lens.k * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
+                    const onGrid = x % 3 === 0 && y % 3 === 0;
+                    // the loose grid everywhere (like a halftone screen); near the cursor, finer dots fill in between
+                    const finer = !onGrid && near > 0.12 && (x + y) % 2 === 0;
                     let on = false;
-                    // dots sit on a loose grid (every third), like a halftone screen, never in clumps
-                    if (x % 3 === 0 && y % 3 === 0 && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
+                    if ((onGrid || finer) && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
                         const fx = Math.min(1, x / edgeX, (cols - 1 - x) / edgeX);
-                        const dx = x - lens.x;
-                        const near = lens.k > 0.01 ? lens.k * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
-                        // around the cursor the dots thin out to almost none
-                        const density = 0.12 * (1 - 0.95 * near) * Math.max(0, Math.min(fx, fy));
+                        const edge = Math.max(0, Math.min(fx, fy));
+                        // around the cursor the dots gather: the grid shows more of its dots, and finer ones appear
+                        const density = onGrid ? 0.12 * edge * (1 + 4.5 * near) : 0.5 * near * edge;
                         on = seed[i] < density * (0.6 + 0.4 * Math.sin(tw + phase[i]));
                     }
+                    // closest to the cursor, a soft brand-green glow
+                    const g = Math.min(1, near * 1.2);
                     const o = i * 4;
-                    px[o] = DOT_RGB[0];
-                    px[o + 1] = DOT_RGB[1];
-                    px[o + 2] = DOT_RGB[2];
+                    px[o] = DOT_RGB[0] + (111 - DOT_RGB[0]) * g;
+                    px[o + 1] = DOT_RGB[1] + (212 - DOT_RGB[1]) * g;
+                    px[o + 2] = DOT_RGB[2] + (148 - DOT_RGB[2]) * g;
                     px[o + 3] = on ? 255 : 0;
                 }
             }

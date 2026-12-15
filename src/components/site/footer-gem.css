@@ -40,9 +40,9 @@
 }
 /* desktop: in the top right corner of the footer, partly running off its edge */
 .site-footer .fg-gem {
-    width: clamp(380px, 37vw, 540px);
+    width: clamp(320px, 31vw, 450px);
     left: calc(100% - max(24px, 50% - 620px) + 20px);
-    top: 200px;
+    top: 150px;
     translate: -50% -52%;
 }
 /* phones: top right, beside the logo */
