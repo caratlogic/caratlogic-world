@@ -3,6 +3,7 @@
 import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useTranslations } from "next-intl";
+import { AccentLast } from "./hero-fx";
 import "./pricing-builder.css";
 
 /*
@@ -170,7 +171,10 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
     return (
         <div className={compact ? "pb pb-compact" : "pb"} role="group" aria-label={t("config.title")} data-cursor="system">
             <span className="pb-label">
-                <b>{t("config.title")}</b>
+                {/* the site's heading signature: the last word in the green serif */}
+                <b>
+                    <AccentLast text={t("config.title")} />
+                </b>
                 <span>{t("config.lead")}</span>
             </span>
 
