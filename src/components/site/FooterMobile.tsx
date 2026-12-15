@@ -154,9 +154,10 @@ export function FooterMobile() {
                         <span>{tc("footer.copyright")}</span>
                         <span className="ft-powered">
                             {tc.rich("footer.poweredBy", {
-                                link: (c) => (
-                                    <a href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
-                                        {c}
+                                link: () => (
+                                    <a className="ft-keval" href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
+                                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                                        <img src="/keval-ai-logo-white.png" alt="Keval AI" width={88} height={16} decoding="async" />
                                     </a>
                                 ),
                             })}

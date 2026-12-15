@@ -201,31 +201,61 @@
     font-size: 13px;
     color: rgba(255, 255, 255, 0.5);
 }
-/* copyright, then the quiet "powered by Keval AI" credit */
-.site-footer .ft-legal {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 14px;
+/* copyright on the left, the "powered by" credit with Keval AI's logo in the centre, back to top on the right */
+.site-footer .ft-bar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+}
+.site-footer .ft-bar .ft-top-btn {
+    justify-self: end;
 }
 .site-footer .ft-powered,
 .site-footer-m .ft-powered {
-    color: rgba(255, 255, 255, 0.42);
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: rgba(255, 255, 255, 0.6);
 }
-.site-footer .ft-powered a,
-.site-footer-m .ft-powered a {
-    color: rgba(255, 255, 255, 0.62);
-    text-decoration: underline;
-    text-decoration-color: rgba(255, 255, 255, 0.22);
-    text-underline-offset: 3px;
+.site-footer .ft-keval,
+.site-footer-m .ft-keval {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 6px;
+    margin: -4px -6px;
+    border-radius: 8px;
+    opacity: 0.85;
     transition:
-        color 0.15s ease,
-        text-decoration-color 0.15s ease;
+        opacity 0.15s ease,
+        background-color 0.15s ease;
 }
-.site-footer .ft-powered a:hover,
-.site-footer-m .ft-powered a:hover {
-    color: #ffffff;
-    text-decoration-color: rgba(255, 255, 255, 0.6);
+.site-footer .ft-keval img,
+.site-footer-m .ft-keval img {
+    display: block;
+    width: auto;
+    height: 18px;
+}
+.site-footer-m .ft-keval img {
+    height: 16px;
+}
+.site-footer .ft-keval:hover,
+.site-footer-m .ft-keval:hover {
+    opacity: 1;
+    background: rgba(255, 255, 255, 0.06);
+}
+.site-footer .ft-keval:focus-visible,
+.site-footer-m .ft-keval:focus-visible {
+    outline: 2px solid #8fe6aa;
+    outline-offset: 2px;
+}
+@media (max-width: 900px) {
+    .site-footer .ft-bar {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 12px;
+    }
+    .site-footer .ft-bar .ft-top-btn {
+        justify-self: center;
+    }
 }
 .site-footer .ft-top-btn {
     display: inline-flex;

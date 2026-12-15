@@ -123,18 +123,18 @@ export function Footer() {
                 </Stagger>
 
                 {/* bottom bar */}
+                {/* bottom bar: copyright · "powered by" with the Keval AI logo, centred · back to top */}
                 <div className="ft-bar">
-                    <span className="ft-legal">
-                        <span>{t("footer.copyright")}</span>
-                        <span className="ft-powered">
-                            {t.rich("footer.poweredBy", {
-                                link: (c) => (
-                                    <a href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
-                                        {c}
-                                    </a>
-                                ),
-                            })}
-                        </span>
+                    <span className="ft-legal">{t("footer.copyright")}</span>
+                    <span className="ft-powered">
+                        {t.rich("footer.poweredBy", {
+                            link: () => (
+                                <a className="ft-keval" href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
+                                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                                    <img src="/keval-ai-logo-white.png" alt="Keval AI" width={99} height={18} decoding="async" />
+                                </a>
+                            ),
+                        })}
                     </span>
                     <button type="button" className="ft-top-btn" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
                         {t("footer.backToTop")}
