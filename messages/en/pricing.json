@@ -4,7 +4,10 @@
         "description": "CaratLogic packages for diamond and gemstone businesses: Standard €150, Premium €200 and Enterprise €250 a month, with optional KYC and extra modules."
     },
     "title": "Clear Pricing for Diamond and Gemstone Businesses",
+    "lead": "One monthly price per package, all 17 platform features in every one, and optional add-ons. Build your plan below to see exactly what you pay.",
+    "highlights": ["All 17 platform features in every package", "Unlimited stones and documents", "1 free API key included", "Free demo, then a €0 trial"],
     "choose": "Choose your package",
+    "chooseLead": "Pick the add-ons you need and every package updates its monthly total.",
     "perMonth": "/ month",
     "plans": [
         {
@@ -35,6 +38,19 @@
         ]
     },
     "priceNote": "Paid package and add-on prices are shown per month in euros.",
+    "included": {
+        "title": "Included in every package",
+        "lead": "Whichever package you choose, these come as standard.",
+        "items": [
+            { "title": "All 17 platform features", "text": "Inventory, memos, invoicing, layouts, manufacturing and more, with nothing held back for higher packages." },
+            { "title": "Unlimited stones and documents", "text": "Keep as many stones and documents as your business needs, on every package." },
+            { "title": "One inventory module of your choice", "text": "Gem, Natural Diamond or Lab Grown Diamond. Add more modules for €50 each a month." },
+            { "title": "1 free API key", "text": "Connect your systems with one key included. Extra keys are €25 each a month." },
+            { "title": "Custom roles and permissions", "text": "Decide what each person on your team can see and do." },
+            { "title": "A free demo, then a €0 trial", "text": "Book a free demo and the CaratLogic team can help arrange access to the trial." }
+        ]
+    },
+    "anatomy": { "title": "How each price is built", "lead": "Every package price is a package fee plus one inventory module of your choice.", "fee": "Package fee", "module": "Inventory module", "total": "Monthly price" },
     "trusted": "Trusted by diamond and gemstone businesses worldwide",
     "compare": {
         "title": "Compare CaratLogic packages",

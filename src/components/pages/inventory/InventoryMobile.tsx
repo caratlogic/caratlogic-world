@@ -6,6 +6,9 @@ import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/l
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
+import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
 import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./inventory-mobile.css";
@@ -46,11 +49,18 @@ function Hero() {
     const tp = useTranslations("inventory.phone");
     const stones = tp.raw("stones") as { name: string; status: string }[];
     const filters = tp.raw("filters") as string[];
+    const tn = useTranslations("common.nav");
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
     return (
         <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
+            <motion.div {...rise(0)} style={{ marginBottom: 16 }}>
+                <PlatformPill>{tn("products")}</PlatformPill>
+            </motion.div>
             <motion.h1 {...rise(0)} style={{ margin: 0, fontSize: 40, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
-                {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
+                {t("title")}{" "}
+                <span style={{ color: "#6b6b75" }}>
+                    <AccentLast text={t("titleMuted")} />
+                </span>
             </motion.h1>
             <motion.p {...rise(1)} style={{ margin: "18px 0 0", fontSize: 17, lineHeight: 1.5, color: "#6b6b75" }}>
                 {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
@@ -171,10 +181,10 @@ function ActionBar() {
             transition={{ duration: 0.6, ease: EASE, delay: 0.6 }}
             style={{ position: "sticky", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
         >
-            <Link href="/contact-us" className="cl-cta" style={{ ...base, background: "#111827", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+            <Link href="/contact-us" className="cl-cta" style={{ ...base, background: "#1e4d33", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("getStarted")}</span>
                 <span style={knob}>
-                    <Arrow size={16} stroke="#111827" />
+                    <Arrow size={16} stroke="#1e4d33" />
                 </span>
             </Link>
             <Link href="/contact-us?tab=demo" className="cl-cta" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
@@ -209,7 +219,7 @@ function Control() {
                 <span style={{ display: "inline-flex", padding: "5px 12px", borderRadius: 999, fontSize: 11, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
                     {t("kicker")}
                 </span>
-                <h2 style={{ margin: 0, fontSize: 31, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                <h2 style={{ margin: 0, fontSize: 31, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
             </Reveal>
             <Stagger style={{ marginTop: 28, display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
@@ -305,7 +315,7 @@ function MemoBlockM() {
                 {t("tag")}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("title")}</h2>
+                <h2 style={{ margin: 0, fontSize: 30, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
             </Reveal>
             <Reveal delay={0.1}>
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
@@ -338,7 +348,7 @@ function MemoBlockM() {
 function InvoicingBlockM() {
     const t = useTranslations("inventory.invoicing");
     return (
-        <Reveal style={{ display: "flex", flexDirection: "column", gap: 16, padding: "26px 20px", borderRadius: 22, background: "#111827", color: "#ffffff" }}>
+        <Reveal style={{ display: "flex", flexDirection: "column", gap: 16, padding: "26px 20px", borderRadius: 22, background: GREEN_CARD, color: "#ffffff" }}>
             <span style={{ alignSelf: "flex-start", padding: "5px 12px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 12, fontWeight: 600 }}>{t("tag")}</span>
             <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.12, fontWeight: 600, letterSpacing: "-0.035em", color: "#ffffff" }}>{t("title")}</h2>
             <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>{t("text")}</p>
@@ -350,8 +360,8 @@ function InvoicingBlockM() {
                     </span>
                 ))}
             </div>
-            <Link href={INVOICING_HREF} className="cl-cta" style={{ minHeight: 48, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 15, fontWeight: 600 }}>
-                <span style={{ color: "#111827" }}>{t("cta")}</span>
+            <Link href={INVOICING_HREF} className="cl-cta" style={{ minHeight: 48, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#ffffff", color: "#0c0c10", fontSize: 15, fontWeight: 600 }}>
+                <span style={{ color: "#0c0c10" }}>{t("cta")}</span>
                 <span style={{ flex: "none", width: 38, height: 38, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <Arrow size={16} stroke="#ffffff" />
                 </span>
@@ -379,7 +389,7 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
                 <span style={{ fontSize: 15, fontWeight: 500, lineHeight: 1.4, color: "#0c0c10" }}>{q}</span>
                 <motion.span
                     initial={false}
-                    animate={{ backgroundColor: open ? "#111827" : "#f1f3f2" }}
+                    animate={{ backgroundColor: open ? "#245c3e" : "#f1f3f2" }}
                     transition={reduce ? { duration: 0 } : { duration: 0.2 }}
                     style={{ flex: "none", width: 30, height: 30, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
@@ -408,7 +418,7 @@ function Faq() {
         <div style={{ padding: "0 8px 24px" }}>
             <section style={{ borderRadius: 26, background: "#f6f7f7", border: "1px solid #eceeed", padding: "44px 14px 16px", display: "flex", flexDirection: "column", gap: 22 }}>
                 <Reveal>
-                    <h2 style={{ margin: 0, padding: "0 6px", fontSize: 30, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                    <h2 style={{ margin: 0, padding: "0 6px", fontSize: 30, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                 </Reveal>
                 <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.05}>
                     {(t.raw("items") as [string, string][]).map(([q, a], i) => (

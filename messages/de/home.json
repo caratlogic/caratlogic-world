@@ -234,12 +234,31 @@
         "ctaDetails": "Details ansehen",
         "tapHint": "Tippen Sie auf eine Anbindung, um Details zu sehen"
     },
+    "trust": {
+        "pill": "Vertrauen",
+        "title": "Von der Branche bewertet. Rund um die Uhr online.",
+        "titleAccent": "Rund um die Uhr",
+        "lead": "Echte Bewertungen von Diamant- und Edelsteinunternehmen, die ihr Geschäft mit CaratLogic führen.",
+        "reviews": {
+            "heading": "Kundenbewertungen",
+            "great": "Gut",
+            "count": "{count, plural, =1 {# Bewertung} other {# Bewertungen}}",
+            "on": "auf Trustpilot",
+            "readAll": "Alle Bewertungen lesen",
+            "original": "Auf Englisch verfasst",
+            "wall": "Bewertungen von CaratLogic-Kunden",
+            "from": "Bewertet von Teams aus"
+        }
+    },
     "pricing": {
         "title": "Einfache Preise.",
         "titleAccent": "Preise.",
         "titleMuted": "Wählen Sie, was Ihr Unternehmen braucht.",
         "lead": "Jedes Paket enthält ein Bestandsmodul und 1 kostenlosen API-Schlüssel. Weitere Module für €50, zusätzliche API-Schlüssel und Benutzer für je €25 pro Monat.",
         "perMonth": "/ Monat",
+        "billedAnnually": "Jährliche Abrechnung",
+        "bands": ["Ideal für eine Person", "Ideal für kleine Teams", "Meiste Benutzer & Medien"],
+        "includes": "Enthält:",
         "users": "{count, plural, =1 {1 aktiver Benutzer} other {Bis zu # aktive Benutzer}}",
         "choosePackage": "Paket wählen",
         "plans": [

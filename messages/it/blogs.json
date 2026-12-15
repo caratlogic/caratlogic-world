@@ -5,6 +5,8 @@
     },
     "title": "Blog",
     "search": "Cerca nel blog",
+    "all": "Tutti",
+    "read": "Leggi l’articolo",
     "empty": "Nessun articolo corrisponde a “{query}”.",
     "readTime": "{minutes} min di lettura",
     "showMore": "Mostra altri",

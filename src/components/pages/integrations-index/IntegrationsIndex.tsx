@@ -7,12 +7,14 @@ import { Reveal, Stagger, itemVariants } from "@/components/landing/motion";
 import { INTEGRATIONS, REQUEST_INTEGRATION_HREF, useIntegrationText, type Integration } from "@/components/site/integrations";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
 import "./integrations-index.css";
 
 /*
- * /integrations — index of every integration page. There is no artboard for it, so it is composed from
- * the site's existing pieces: the feature-page header and dark demo card (feature-doc template) and the
- * integration hub's node tiles, category chips and two-way icon.
+ * /integrations — index of every integration page, composed from the site's existing pieces: the home page's pill and
+ * serif-accented headings, the integration hub's node tiles, category chips and two-way icon (the link between the
+ * tiles flows on hover), and the brand-green demo card.
  */
 
 /** Integration groups, in page order; copy in integrations.index.groups.<id>. */
@@ -79,12 +81,15 @@ export function IntegrationsIndex() {
         <div className="pg-intidx" style={{ color: "#111114", background: "#ffffff" }}>
             {/* ============ PAGE HEADER (feature-page style) ============ */}
             <section className="cl-head">
-                <div style={{ maxWidth: 920, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
+                <span aria-hidden="true" className="cl-glow" />
+                <div style={{ position: "relative", maxWidth: 920, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
                     <Reveal>
-                        <span className="cl-kicker">{t("kicker")}</span>
+                        <PlatformPill>{t("kicker")}</PlatformPill>
                     </Reveal>
-                    <Reveal delay={0.04}>
-                        <h1 className="cl-h1">{t("title")}</h1>
+                    <Reveal as="div" delay={0.04}>
+                        <h1 className="cl-h1">
+                            <AccentLast text={t("title")} />
+                        </h1>
                     </Reveal>
                     <Reveal delay={0.08}>
                         <p className="cl-lead">{t("lead")}</p>
@@ -107,7 +112,7 @@ export function IntegrationsIndex() {
                         <Reveal className="cl-group-head">
                             <span className="cl-kicker">{t(`groups.${g}.kicker`)}</span>
                             <h2 id={`intidx-${g}`} className="cl-h2">
-                                {t(`groups.${g}.title`)}
+                                <AccentLast text={t(`groups.${g}.title`)} />
                             </h2>
                             <p className="cl-group-intro">{t(`groups.${g}.intro`)}</p>
                         </Reveal>
@@ -139,7 +144,7 @@ export function IntegrationsIndex() {
                 <Reveal as="section" className="cl-cta">
                     <h2 className="cl-cta-title">{t("ctaTitle")}</h2>
                     <MotionLink href="/contact-us?tab=demo" className="cl-btn cl-btn-white" whileHover={reduce ? undefined : "hover"}>
-                        <span style={{ color: "#111827" }}>{tc("bookDemo")}</span>
+                        <span style={{ color: "#0c0c10" }}>{tc("bookDemo")}</span>
                         <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob cl-btn-knob-green">
                             <Arrow stroke="#ffffff" size={16} />
                         </motion.span>

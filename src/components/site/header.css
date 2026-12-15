@@ -58,11 +58,14 @@
 }
 /* right side: a quiet text link, then one solid green button */
 .site-header .cl-demo {
+    display: inline-block; /* so the magnetic translate applies */
     font-size: 15px;
     font-weight: 500;
     color: #111114;
     white-space: nowrap;
-    transition: color 0.15s ease;
+    transition:
+        color 0.15s ease,
+        translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .site-header .cl-demo:hover {
     color: #245c3e;
@@ -79,7 +82,9 @@
     font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
-    transition: background 0.15s ease;
+    transition:
+        background 0.15s ease,
+        translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .site-header a.cl-start,
 .site-header a.cl-start:hover {

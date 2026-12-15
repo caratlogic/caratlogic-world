@@ -148,6 +148,10 @@
 }
 
 @layer components {
+    /* magnetic buttons (components/site/useMagnetic.ts): the glide towards the pointer and back */
+    [data-magnetic] {
+        transition: translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
     /* One italic serif word in a headline ("Stop *Chasing*…", "All in One *Place.*"), see components/landing/accent.tsx */
     .cl-accent {
         font-family: var(--font-accent), "Instrument Serif", Georgia, serif;

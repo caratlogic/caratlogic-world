@@ -5,6 +5,8 @@
     },
     "title": "Blogs",
     "search": "Blogs doorzoeken",
+    "all": "Alle",
+    "read": "Lees artikel",
     "empty": "Geen artikelen gevonden voor “{query}”.",
     "readTime": "{minutes} min lezen",
     "showMore": "Meer tonen",

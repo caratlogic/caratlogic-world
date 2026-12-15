@@ -1,4 +1,4 @@
-/* Pricing page — desktop artboard (PricingPage.dc.html) */
+/* Pricing page — desktop (PricingPageDesktop.tsx); the calculator and package cards are styled by landing/pricing*.css */
 .pg-pricing {
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
 }
@@ -15,29 +15,6 @@
     display: grid;
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     gap: 64px;
-}
-.pg-pricing .cl-plans {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0;
-}
-.pg-pricing .cl-plan {
-    padding: 36px 32px 36px;
-    border-left: 1px solid #eceeed;
-    display: flex;
-    flex-direction: column;
-}
-.pg-pricing .cl-plan:first-child {
-    border-left: none;
-}
-.pg-pricing .cl-plan.hl {
-    border: 1px solid #d5dcd8;
-    border-radius: 24px;
-    background: #ffffff;
-    box-shadow: 0 24px 50px rgba(16, 24, 20, 0.08);
-}
-.pg-pricing .cl-plan.hl + .cl-plan {
-    border-left: none;
 }
 .pg-pricing .cl-tbl {
     width: 100%;
@@ -72,10 +49,20 @@
 }
 .pg-pricing .cl-tbl td.hl,
 .pg-pricing .cl-tbl thead th.hl {
-    background: #f6f7f7;
+    background: #f3f9f5;
+}
+.pg-pricing .cl-tbl tbody tr {
+    transition: background-color 0.15s ease;
+}
+.pg-pricing .cl-tbl tbody tr:hover {
+    background: #fafbfa;
 }
 .pg-pricing .cl-cmp {
     position: relative;
+    border: 1px solid #e6ebe8;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -48px rgba(16, 24, 20, 0.35);
 }
 @keyframes pgPricingMarquee {
     from {
@@ -113,11 +100,351 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 40px;
     }
-    .pg-pricing .cl-plans {
+}
+
+/* ---- shared layout */
+.pg-pricing .pp-sec {
+    padding: 88px 24px 24px;
+}
+.pg-pricing .pp-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.pg-pricing .pp-head {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 760px;
+}
+.pg-pricing .pp-head-c {
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+}
+.pg-pricing .pp-head h2 {
+    margin: 0;
+    font-size: 44px;
+    line-height: 1.1;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    color: #0c0c10;
+    text-wrap: balance;
+}
+.pg-pricing .pp-head p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #5f6663;
+}
+
+/* ---- header */
+.pg-pricing .pp-hero {
+    position: relative;
+    padding: 96px 24px 40px;
+    overflow-x: clip;
+}
+.pg-pricing .pp-glow {
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    width: min(980px, 84vw);
+    height: 340px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.26), rgba(143, 224, 165, 0));
+    filter: blur(18px);
+}
+.pg-pricing .pp-dots {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(49, 122, 81, 0.18) 1px, transparent 1.2px);
+    background-size: 22px 22px;
+    -webkit-mask-image: radial-gradient(50% 70% at 50% 40%, #000 0%, transparent 72%);
+    mask-image: radial-gradient(50% 70% at 50% 40%, #000 0%, transparent 72%);
+}
+.pg-pricing .pp-hero-in {
+    position: relative;
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    text-align: center;
+}
+.pg-pricing .pp-hero h1 {
+    margin: 0;
+    font-size: clamp(48px, 5.2vw, 72px);
+    line-height: 1.03;
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    color: #0c0c10;
+    text-wrap: balance;
+}
+.pg-pricing .pp-lead {
+    margin: 0;
+    max-width: 720px;
+    font-size: 20px;
+    line-height: 1.55;
+    color: #5f6663;
+    text-wrap: pretty;
+}
+.pg-pricing .pp-ticks {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.pg-pricing .pp-ticks li {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 8px 14px 8px 9px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #e3ebe6;
+    box-shadow: 0 8px 20px -14px rgba(16, 24, 20, 0.3);
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #2b302e;
+}
+.pg-pricing .pp-tick {
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #317a51;
+}
+
+/* ---- packages (the calculator and cards come from the home page) */
+.pg-pricing .pp-plans-sec {
+    padding-top: 56px;
+}
+.pg-pricing .pp-plans {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+    overflow: visible;
+}
+.pg-pricing .pp-note {
+    margin: -8px 0 0;
+    text-align: center;
+    font-size: 14px;
+    color: #6b736f;
+}
+
+/* ---- cards: "Included in every package" and the add-ons */
+.pg-pricing .pp-incl {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.pg-pricing .pp-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 26px 26px 24px;
+    border-radius: 22px;
+    background: #ffffff;
+    border: 1px solid #e6ebe8;
+    box-shadow: 0 1px 2px rgba(16, 24, 20, 0.03);
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.pg-pricing .pp-card:hover {
+    border-color: #cfe2d6;
+    box-shadow: 0 24px 44px -30px rgba(36, 92, 62, 0.4);
+    transform: translateY(-3px);
+}
+.pg-pricing .pp-ic {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 8px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #eaf6ee, #f7fbf8);
+    border: 1px solid #dcebe1;
+    color: #245c3e;
+}
+.pg-pricing .pp-card h3 {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0c0c10;
+}
+.pg-pricing .pp-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #5f6663;
+}
+.pg-pricing .pp-chips {
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.pg-pricing .pp-chips li {
+    padding: 5px 11px;
+    border-radius: 999px;
+    background: #eef6f0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #245c3e;
+}
+.pg-pricing .pp-addons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+.pg-pricing .pp-addon-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+.pg-pricing .pp-price {
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: #245c3e;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+}
+.pg-pricing .pp-price small {
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---- how each price is built: a small receipt per package */
+.pg-pricing .pp-anat {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.pg-pricing .pp-rcpt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 24px 20px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e6ebe8;
+}
+.pg-pricing .pp-rcpt.hl {
+    border-color: #cfe2d6;
+    background: linear-gradient(180deg, #f3f9f5, #ffffff 80%);
+}
+.pg-pricing .pp-rcpt-name {
+    margin-bottom: 4px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0c0c10;
+}
+.pg-pricing .pp-rcpt-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-size: 15px;
+    color: #4f5753;
+}
+/* dotted leader between the label and the amount */
+.pg-pricing .pp-rcpt-row i {
+    flex: 1;
+    min-width: 12px;
+    border-bottom: 1.5px dotted #cfd6d2;
+    transform: translateY(-4px);
+}
+.pg-pricing .pp-rcpt-row strong {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0c0c10;
+    font-variant-numeric: tabular-nums;
+}
+.pg-pricing .pp-rcpt-total {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 6px;
+    padding-top: 14px;
+    border-top: 1px solid #e3ebe6;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4f5753;
+}
+.pg-pricing .pp-rcpt-total strong {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: #245c3e;
+    font-variant-numeric: tabular-nums;
+}
+.pg-pricing .pp-rcpt-total small {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #5f6663;
+}
+
+/* ---- the closing card */
+.pg-pricing .pp-closing {
+    position: relative;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 48px;
+    border-radius: 28px;
+}
+.pg-pricing .pp-closing-dots {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1.3px);
+    background-size: 20px 20px;
+    -webkit-mask-image: radial-gradient(60% 120% at 100% 50%, #000 0%, transparent 70%);
+    mask-image: radial-gradient(60% 120% at 100% 50%, #000 0%, transparent 70%);
+}
+
+@media (max-width: 1120px) {
+    .pg-pricing .pp-addons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .pg-pricing .pp-incl {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .pg-pricing .pp-anat {
         grid-template-columns: minmax(0, 1fr);
     }
-    .pg-pricing .cl-plan {
-        border-left: none;
-        border-top: 1px solid #eceeed;
+}
+@media (prefers-reduced-motion: reduce) {
+    .pg-pricing .pp-card {
+        transition: none;
+    }
+    .pg-pricing .pp-card:hover {
+        transform: none;
     }
 }

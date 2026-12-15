@@ -69,6 +69,52 @@
 .lp-pricing .pc-addon:hover::after {
     opacity: 1;
 }
+/* the featured plan: a richer light under the cursor, painted in the card's own background so it glows behind the
+   text and buttons: the same green as the other cards, richer, with a bright mint core. --pc-glow fades it in and out. The border nearest
+   the cursor lights up too (.pc-edge). */
+@property --pc-glow {
+    syntax: "<number>";
+    inherits: false;
+    initial-value: 0;
+}
+.lp-pricing .pc-featured {
+    background:
+        radial-gradient(140px circle at var(--mx, 50%) var(--my, 0%), rgba(206, 240, 217, calc(0.75 * var(--pc-glow))), rgba(206, 240, 217, 0) 70%),
+        radial-gradient(340px circle at var(--mx, 50%) var(--my, 0%), rgba(79, 191, 122, calc(0.16 * var(--pc-glow))), rgba(79, 191, 122, 0) 70%),
+        radial-gradient(560px circle at var(--mx, 50%) var(--my, 0%), rgba(49, 122, 81, calc(0.07 * var(--pc-glow))), rgba(49, 122, 81, 0) 70%),
+        #ffffff;
+    transition:
+        --pc-glow 0.4s ease,
+        box-shadow 0.35s ease;
+}
+.lp-pricing .pc-featured:hover {
+    --pc-glow: 1;
+}
+.lp-pricing .pc-featured::after {
+    display: none;
+}
+.lp-pricing .pc-featured .pc-edge {
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 2px;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(300px circle at calc(var(--mx, 50%) + 1px) calc(var(--my, 0%) + 1px), rgba(155, 216, 171, 1), rgba(79, 191, 122, 0.8) 38%, rgba(79, 191, 122, 0) 75%);
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    transition: opacity 0.35s ease;
+    z-index: 2;
+}
+.lp-pricing .pc-featured:hover .pc-edge {
+    opacity: 1;
+}
 
 /* the featured plan: a light travels round its border */
 @property --pc-angle {
@@ -131,4 +177,366 @@
     .lp-pricing .cl-btn:hover {
         transform: none;
     }
+}
+
+/* ---- package card: compact, nothing repeated */
+:is(.lp-pricing, .lp-pricing-m) .pc-tag {
+    position: absolute;
+    top: -14px;
+    right: 24px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #245c3e, #317a51 55%, #3f9463);
+    color: #ffffff;
+    font-size: 12.5px;
+    font-weight: 700;
+    box-shadow: 0 8px 18px rgba(44, 111, 75, 0.3);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-head h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0c0c10;
+}
+/* the users, as a badge beside the name in the site's own light green style; the plan's tier shows in the round metal
+   coin that holds the icon (bronze, silver, gold). Bronze and silver stay still; only the gold coin moves. When Build
+   your plan adds users the badge takes a green ring. */
+:is(.lp-pricing, .lp-pricing-m) .pc-users {
+    --m-hi: #fbeee0;
+    --m-a: #e2b48a;
+    --m-b: #c08552;
+    --m-c: #8a5430;
+    --m-rim: #a26a3c;
+    --m-ink: #4f2d12;
+    --m-glow: rgba(192, 133, 82, 0.45);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 4px 13px 4px 4px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ffffff, #f0f7f2);
+    border: 1px solid #d3e6da;
+    box-shadow:
+        inset 0 1px 0 #ffffff,
+        0 1px 2px rgba(36, 92, 62, 0.08),
+        0 4px 10px -6px rgba(36, 92, 62, 0.28);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #245c3e;
+    white-space: nowrap;
+    transition: box-shadow 0.25s ease;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-tier-1 {
+    --m-hi: #ffffff;
+    --m-a: #dfe4e9;
+    --m-b: #aab3bd;
+    --m-c: #78828d;
+    --m-rim: #8b95a0;
+    --m-ink: #2c343c;
+    --m-glow: rgba(140, 152, 165, 0.45);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-tier-2 {
+    --m-hi: #fff8dc;
+    --m-a: #f3d27a;
+    --m-b: #d4a23c;
+    --m-c: #a2761b;
+    --m-rim: #b08425;
+    --m-ink: #4d3604;
+    --m-glow: rgba(212, 162, 60, 0.5);
+}
+/* the coin: polished metal with a raised inner face (::before) carrying a bright specular spot; the icon is pressed in */
+:is(.lp-pricing, .lp-pricing-m) .pc-users-ic {
+    position: relative;
+    overflow: hidden;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(165deg, var(--m-hi) 0%, var(--m-a) 26%, var(--m-b) 58%, var(--m-c) 86%, var(--m-b) 100%);
+    box-shadow:
+        0 0 0 1px var(--m-rim),
+        0 2px 5px -1px rgba(0, 0, 0, 0.25),
+        0 0 10px -2px var(--m-glow);
+    color: var(--m-ink);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-users-ic::before {
+    content: "";
+    position: absolute;
+    inset: 2.5px;
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse 75% 50% at 35% 18%, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0) 72%),
+        radial-gradient(ellipse 90% 60% at 50% 120%, var(--m-c), transparent 70%),
+        linear-gradient(175deg, var(--m-hi), var(--m-a) 40%, var(--m-b));
+    box-shadow:
+        inset 0 1px 1px rgba(0, 0, 0, 0.28),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.6),
+        0 1px 0 rgba(255, 255, 255, 0.7);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-users-ic svg {
+    position: relative;
+    z-index: 1;
+    filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.7));
+}
+/* gold: a fine gold ring round the coin, a ripple that rings outward from it, and a band of light that sweeps across
+   it left to right (::after); a sparkle blinks on it */
+:is(.lp-pricing, .lp-pricing-m) .pc-tier-2 .pc-users-ic {
+    box-shadow:
+        0 0 0 1px var(--m-rim),
+        0 0 0 2px #ffffff,
+        0 0 0 3px #d9b049,
+        0 0 0 3px rgba(217, 176, 73, 0),
+        0 2px 6px -1px rgba(150, 110, 20, 0.35);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-tier-2 .pc-users-ic::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    border-radius: 50%;
+    background: linear-gradient(105deg, transparent 35%, rgba(255, 248, 220, 0.6) 44%, #ffffff 50%, rgba(255, 248, 220, 0.6) 56%, transparent 65%)
+        100% 0 / 300% 100% no-repeat;
+    pointer-events: none;
+}
+/* the sparkle on gold: a four-point star that blinks on the plate */
+:is(.lp-pricing, .lp-pricing-m) .pc-spark {
+    position: absolute;
+    z-index: 3;
+    top: 3px;
+    right: 5px;
+    width: 7px;
+    height: 7px;
+    background: radial-gradient(circle, #ffffff 0 1px, transparent 1.5px),
+        linear-gradient(#ffffff, #ffffff) center / 1px 100% no-repeat,
+        linear-gradient(#ffffff, #ffffff) center / 100% 1px no-repeat;
+    opacity: 0;
+    transform: scale(0.3) rotate(0deg);
+    pointer-events: none;
+    filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.9));
+}
+@media (prefers-reduced-motion: no-preference) {
+    :is(.lp-pricing, .lp-pricing-m) .pc-tier-2 .pc-users-ic {
+        animation: pc-gold-coin 3.2s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+    }
+    :is(.lp-pricing, .lp-pricing-m) .pc-tier-2 .pc-users-ic::after {
+        animation: pc-sweep 3.2s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+    }
+    :is(.lp-pricing, .lp-pricing-m) .pc-spark {
+        animation: pc-spark 3.2s ease-out infinite;
+    }
+}
+/* the band of light crosses the coin early in each cycle, then rests off to the right */
+@keyframes pc-sweep {
+    0% {
+        background-position: 100% 0;
+    }
+    40%,
+    100% {
+        background-position: 0% 0;
+    }
+}
+/* the ripple: a gold ring that grows out from the coin and fades */
+@keyframes pc-gold-coin {
+    0% {
+        box-shadow:
+            0 0 0 1px var(--m-rim),
+            0 0 0 2px #ffffff,
+            0 0 0 3px #d9b049,
+            0 0 0 3px rgba(217, 176, 73, 0.55),
+            0 2px 6px -1px rgba(150, 110, 20, 0.35);
+    }
+    70%,
+    100% {
+        box-shadow:
+            0 0 0 1px var(--m-rim),
+            0 0 0 2px #ffffff,
+            0 0 0 3px #d9b049,
+            0 0 0 11px rgba(217, 176, 73, 0),
+            0 2px 6px -1px rgba(150, 110, 20, 0.35);
+    }
+}
+@keyframes pc-spark {
+    0%,
+    30% {
+        opacity: 0;
+        transform: scale(0.3) rotate(0deg);
+    }
+    40% {
+        opacity: 1;
+        transform: scale(1) rotate(45deg);
+    }
+    55%,
+    100% {
+        opacity: 0;
+        transform: scale(0.3) rotate(90deg);
+    }
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-users.pc-users-live {
+    border-color: #317a51;
+    box-shadow:
+        0 0 0 3px rgba(49, 122, 81, 0.14),
+        inset 0 1px 0 #ffffff,
+        0 4px 12px -6px rgba(36, 92, 62, 0.4);
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-desc {
+    margin: -8px 0 0;
+    min-height: 44px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #4b524e;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-price {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 14px;
+    border-top: 1px solid #eef0ef;
+}
+/* "Billed annually": the price is per month, paid for the year */
+:is(.lp-pricing, .lp-pricing-m) .pc-billed {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #3f4743;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-billed svg {
+    color: #317a51;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    flex: 1;
+    padding-top: 14px;
+    border-top: 1px solid #eef0ef;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-list-k {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0c0c10;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-list ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    font-size: 15px;
+    font-weight: 450;
+    line-height: 1.45;
+    color: #1f2522;
+    text-wrap: pretty;
+}
+/* the inventory module line: painted over with a hand-drawn highlighter stroke (PaintMark), which sits behind the
+   text, runs a little past both ends and stays vectors so it is crisp at any size */
+:is(.lp-pricing, .lp-pricing-m) .pc-list li.pc-li-key {
+    color: #0f3020;
+    font-weight: 560;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-paint {
+    position: relative;
+    z-index: 0;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-paint-ink {
+    position: absolute;
+    z-index: -1;
+    left: -10px;
+    right: -14px;
+    top: -6px;
+    bottom: -6px;
+    width: calc(100% + 24px);
+    height: calc(100% + 12px);
+    overflow: visible;
+    pointer-events: none;
+}
+/* need help choosing: one slim, light bar */
+:is(.lp-pricing, .lp-pricing-m) .pc-helpbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 22px 24px 22px 28px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, #eef7f1, #f8fbf9 70%);
+    border: 1px solid #dcebe1;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-helpbar-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 760px;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-helpbar h3 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: #0c0c10;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-helpbar p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: #5f6663;
+}
+@media (max-width: 900px) {
+    :is(.lp-pricing, .lp-pricing-m) .pc-helpbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* the coloured band across the top of each package (light mint, mid green, deep brand green) */
+:is(.lp-pricing, .lp-pricing-m) .pc-band {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    margin: -28px -28px 2px;
+    padding: 8px 16px;
+    border-radius: 25px 25px 0 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    text-align: center;
+}
+.lp-pricing-m .pc-band {
+    margin: -24px -20px 2px;
+    border-radius: 23px 23px 0 0;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-band-0 {
+    background: #e3f4e8;
+    color: #1f5236;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-band-1 {
+    background: #b9e3c6;
+    color: #163d29;
+}
+:is(.lp-pricing, .lp-pricing-m) .pc-band-2 {
+    background: linear-gradient(90deg, #1f5236, #2f7650);
+    color: #ffffff;
+}
+/* the "€150 package + €104 add-ons" line takes no room until add-ons are chosen */
+:is(.lp-pricing, .lp-pricing-m) .pc-price .pb-break:not(.pb-break-on) {
+    display: none;
 }

@@ -13,8 +13,9 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
 
 export default async function Page({ params }: LocaleParams) {
     await pageLocale(params);
+    // "home" carries the Build your plan calculator and package cards, shared with the home page
     return (
-        <PageMessages ns="pricing">
+        <PageMessages ns={["pricing", "home"]}>
             <Responsive desktop={<PricingPageDesktop />} mobile={<PricingPageMobile />} />
         </PageMessages>
     );

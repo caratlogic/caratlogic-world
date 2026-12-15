@@ -4,7 +4,10 @@
         "description": "CaratLogic-pakketten voor diamant- en edelsteenbedrijven: Standard €150, Premium €200 en Enterprise €250 per maand, met optioneel KYC en extra modules."
     },
     "title": "Heldere prijzen voor diamant- en edelsteenbedrijven",
+    "lead": "Eén maandprijs per pakket, alle 17 platformfuncties in elk pakket en optionele uitbreidingen. Stel hieronder uw plan samen en zie precies wat u betaalt.",
+    "highlights": ["Alle 17 platformfuncties in elk pakket", "Onbeperkt stenen en documenten", "1 gratis API-sleutel inbegrepen", "Gratis demo, daarna een proefperiode van €0"],
     "choose": "Kies uw pakket",
+    "chooseLead": "Kies de uitbreidingen die u nodig hebt en elk pakket toont direct zijn maandtotaal.",
     "perMonth": "/ maand",
     "plans": [
         {
@@ -35,6 +38,19 @@
         ]
     },
     "priceNote": "Prijzen van betaalde pakketten en uitbreidingen worden per maand in euro getoond.",
+    "included": {
+        "title": "Inbegrepen in elk pakket",
+        "lead": "Welk pakket u ook kiest, dit krijgt u standaard.",
+        "items": [
+            { "title": "Alle 17 platformfuncties", "text": "Voorraad, memo’s, facturatie, lay-outs, productie en meer, zonder iets achter te houden voor duurdere pakketten." },
+            { "title": "Onbeperkt stenen en documenten", "text": "Bewaar zoveel stenen en documenten als uw bedrijf nodig heeft, in elk pakket." },
+            { "title": "Eén voorraadmodule naar keuze", "text": "Edelstenen, natuurlijke diamanten of labgekweekte diamanten. Extra modules kosten €50 per stuk per maand." },
+            { "title": "1 gratis API-sleutel", "text": "Koppel uw systemen met één inbegrepen sleutel. Extra sleutels kosten €25 per stuk per maand." },
+            { "title": "Eigen rollen en rechten", "text": "Bepaal wat iedereen in uw team kan zien en doen." },
+            { "title": "Een gratis demo, daarna een proefperiode van €0", "text": "Plan een gratis demo en het team van CaratLogic helpt u toegang tot de proefperiode te regelen." }
+        ]
+    },
+    "anatomy": { "title": "Zo is elke prijs opgebouwd", "lead": "Elke pakketprijs bestaat uit een pakketprijs plus één voorraadmodule naar keuze.", "fee": "Pakketprijs", "module": "Voorraadmodule", "total": "Maandprijs" },
     "trusted": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd",
     "compare": {
         "title": "Vergelijk de pakketten van CaratLogic",

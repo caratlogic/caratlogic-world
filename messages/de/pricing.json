@@ -4,7 +4,10 @@
         "description": "CaratLogic Pakete für Diamant- und Edelsteinunternehmen: Standard €150, Premium €200 und Enterprise €250 pro Monat, optional mit KYC und weiteren Modulen."
     },
     "title": "Klare Preise für Diamanten- und Edelsteinunternehmen",
+    "lead": "Ein Monatspreis pro Paket, alle 17 Plattformfunktionen in jedem Paket und optionale Erweiterungen. Stellen Sie unten Ihren Plan zusammen und sehen Sie genau, was Sie zahlen.",
+    "highlights": ["Alle 17 Plattformfunktionen in jedem Paket", "Unbegrenzt Steine und Dokumente", "1 kostenloser API-Schlüssel inklusive", "Kostenlose Demo, danach eine Testphase für €0"],
     "choose": "Wählen Sie Ihr Paket",
+    "chooseLead": "Wählen Sie die Erweiterungen, die Sie brauchen, und jedes Paket zeigt sofort seine Monatssumme.",
     "perMonth": "/ Monat",
     "plans": [
         {
@@ -35,6 +38,19 @@
         ]
     },
     "priceNote": "Die Preise für Pakete und Erweiterungen gelten pro Monat in Euro.",
+    "included": {
+        "title": "In jedem Paket enthalten",
+        "lead": "Ganz gleich, welches Paket Sie wählen: Das ist immer dabei.",
+        "items": [
+            { "title": "Alle 17 Plattformfunktionen", "text": "Bestand, Memos, Rechnungen, Layouts, Fertigung und mehr, ohne dass etwas teureren Paketen vorbehalten bleibt." },
+            { "title": "Unbegrenzt Steine und Dokumente", "text": "Verwalten Sie so viele Steine und Dokumente, wie Ihr Unternehmen braucht, in jedem Paket." },
+            { "title": "Ein Bestandsmodul Ihrer Wahl", "text": "Edelsteine, natürliche Diamanten oder Labordiamanten. Weitere Module kosten je €50 pro Monat." },
+            { "title": "1 kostenloser API-Schlüssel", "text": "Verbinden Sie Ihre Systeme mit einem enthaltenen Schlüssel. Weitere Schlüssel kosten je €25 pro Monat." },
+            { "title": "Eigene Rollen und Berechtigungen", "text": "Legen Sie fest, was jede Person in Ihrem Team sehen und tun kann." },
+            { "title": "Eine kostenlose Demo, danach eine Testphase für €0", "text": "Buchen Sie eine kostenlose Demo, und das CaratLogic Team hilft Ihnen, den Zugang zur Testphase einzurichten." }
+        ]
+    },
+    "anatomy": { "title": "So setzt sich jeder Preis zusammen", "lead": "Jeder Paketpreis besteht aus einer Paketgebühr plus einem Bestandsmodul Ihrer Wahl.", "fee": "Paketgebühr", "module": "Bestandsmodul", "total": "Monatspreis" },
     "trusted": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns",
     "compare": {
         "title": "CaratLogic Pakete vergleichen",

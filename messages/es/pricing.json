@@ -4,7 +4,10 @@
         "description": "Paquetes de CaratLogic para empresas de diamantes y gemas: Standard (€150), Premium (€200) y Enterprise (€250) al mes, con KYC y módulos extra opcionales."
     },
     "title": "Precios claros para empresas de diamantes y gemas",
+    "lead": "Un precio mensual por paquete, las 17 funciones de la plataforma en todos y complementos opcionales. Configure su plan a continuación y vea exactamente lo que paga.",
+    "highlights": ["Las 17 funciones en cada paquete", "Piedras y documentos ilimitados", "1 clave API gratuita incluida", "Demo gratuita y después una prueba por €0"],
     "choose": "Elija su paquete",
+    "chooseLead": "Elija los complementos que necesita y cada paquete actualiza al instante su total mensual.",
     "perMonth": "/ mes",
     "plans": [
         {
@@ -35,6 +38,19 @@
         ]
     },
     "priceNote": "Los precios de los paquetes y complementos de pago se indican al mes y en euros.",
+    "included": {
+        "title": "Incluido en cada paquete",
+        "lead": "Elija el paquete que elija, esto viene siempre incluido.",
+        "items": [
+            { "title": "Las 17 funciones de la plataforma", "text": "Inventario, memos, facturación, composiciones, fabricación y más, sin reservar nada para paquetes superiores." },
+            { "title": "Piedras y documentos ilimitados", "text": "Guarde todas las piedras y documentos que su empresa necesite, en cada paquete." },
+            { "title": "Un módulo de inventario a elegir", "text": "Gemas, diamantes naturales o diamantes cultivados en laboratorio. Módulos adicionales por €50 cada uno al mes." },
+            { "title": "1 clave API gratuita", "text": "Conecte sus sistemas con una clave incluida. Claves adicionales por €25 cada una al mes." },
+            { "title": "Roles y permisos personalizados", "text": "Decida qué puede ver y hacer cada persona de su equipo." },
+            { "title": "Una demo gratuita y después una prueba por €0", "text": "Reserve una demo gratuita y el equipo de CaratLogic puede ayudarle a obtener acceso a la prueba." }
+        ]
+    },
+    "anatomy": { "title": "Cómo se calcula cada precio", "lead": "El precio de cada paquete es la cuota del paquete más un módulo de inventario a elegir.", "fee": "Cuota del paquete", "module": "Módulo de inventario", "total": "Precio mensual" },
     "trusted": "Con la confianza de empresas de diamantes y gemas de todo el mundo",
     "compare": {
         "title": "Compare los paquetes de CaratLogic",

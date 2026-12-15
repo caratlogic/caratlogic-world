@@ -112,3 +112,16 @@
         order: 0;
     }
 }
+
+/* a soft green glow behind the hero (as on the feature pages) */
+.pg-glow {
+    position: absolute;
+    left: 50%;
+    top: 40px;
+    width: min(900px, 80vw);
+    height: 320px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.22), rgba(143, 224, 165, 0));
+    filter: blur(16px);
+}

@@ -45,15 +45,15 @@ const card: CSSProperties = {
     border: "1px solid #e6ebe8",
     borderRadius: 14,
     boxShadow: "0 14px 30px rgba(28,72,48,0.12)",
-    padding: 12,
+    padding: 14,
     boxSizing: "border-box",
     display: "flex",
     flexDirection: "column",
     gap: 8,
-    fontSize: 12,
+    fontSize: 12.5,
 };
 const cardHead: CSSProperties = { display: "flex", justifyContent: "space-between", alignItems: "center" };
-const cardTitle: CSSProperties = { fontWeight: 600, fontSize: 13, color: "#0c0c10" };
+const cardTitle: CSSProperties = { fontWeight: 600, fontSize: 14, color: "#0c0c10" };
 const muted: CSSProperties = { color: "#6b736f" };
 const row: CSSProperties = { display: "flex", justifyContent: "space-between", padding: "6px 0", borderTop: "1px solid #f0f2f1" };
 const rowC: CSSProperties = { ...row, alignItems: "center" };
@@ -77,7 +77,8 @@ function Step({ n, padTop, title, text, on, current, children }: { n: number; pa
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
             <div style={{ height: 230, display: "flex", alignItems: "flex-start", paddingTop: padTop, boxSizing: "border-box", perspective: 900 }}>
-                <motion.div style={{ width: "100%", transformOrigin: "50% 0%" }} initial={false} animate={on ? cardIn : cardOut} transition={cardTransition}>
+                {/* a little wider than its column (6px into the gap each side), so the ribbon reads as passing behind the cards */}
+                <motion.div style={{ width: "calc(100% + 12px)", marginLeft: -6, transformOrigin: "50% 0%" }} initial={false} animate={on ? cardIn : cardOut} transition={cardTransition}>
                     <TiltCard data-cursor="tilt">{children}</TiltCard>
                 </motion.div>
             </div>

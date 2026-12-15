@@ -4,6 +4,7 @@
         "description": "Stapsgewijze handleidingen voor CaratLogic Inventory en CaratLogic KYC: voorraad, memo's, orders, facturen, gebruikers en KYC-beoordelingen."
     },
     "title": "Producthandleidingen",
+    "all": "Alle",
     "guides": [
         { "t": "Aan de slag met CaratLogic Inventory", "e": "Stel in een paar stappen uw bedrijf, gebruikers en eerste stenen in.", "d": "CaratLogic Inventory", "r": "6 min lezen" },
         { "t": "Diamantvoorraad toevoegen en importeren", "e": "Voeg stenen één voor één toe of importeer uw bestaande voorraad vanuit een spreadsheet.", "d": "CaratLogic Inventory", "r": "5 min lezen" },

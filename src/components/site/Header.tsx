@@ -17,6 +17,7 @@ import "./header.css";
 const LOGO = "/design/a0624d387c799bef34880b03ced88e69.webp";
 
 import { ROUTES } from "./routes";
+import { useMagnetic } from "./useMagnetic";
 
 export { ROUTES };
 
@@ -820,6 +821,8 @@ function AnnouncementBar({ show }: { show: boolean }) {
  */
 export function Header() {
     const reduce = useReducedMotion();
+    // buttons marked data-magnetic (here and in the hero) lean towards the pointer
+    useMagnetic();
     const tc = useTranslations("common");
     const [open, setOpen] = useState<MenuKey | null>(null);
     const [mobileOpen, setMobileOpen] = useState(false);
@@ -956,10 +959,10 @@ export function Header() {
                     </nav>
 
                     <div className="cl-cta" style={{ alignItems: "center", gap: 18 }}>
-                        <Link href={ROUTES.demo} className="cl-demo" onMouseEnter={() => setOpen(null)}>
+                        <Link href={ROUTES.demo} className="cl-demo" data-magnetic="0.5" onMouseEnter={() => setOpen(null)}>
                             {tc("links.demo")}
                         </Link>
-                        <Link href={ROUTES.contact} className="cl-start" onMouseEnter={() => setOpen(null)}>
+                        <Link href={ROUTES.contact} className="cl-start" data-magnetic onMouseEnter={() => setOpen(null)}>
                             <span>{tc("cta.getStartedTitle")}</span>
                             <span className="cl-start-arrow">
                                 <Arrow size={16} stroke="#245c3e" width={2.2} />

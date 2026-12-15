@@ -45,7 +45,11 @@
     background-clip: text;
 }
 .fw-ch-fill {
-    background: linear-gradient(180deg, #c6f5d3 0%, #4fae74 62%, #245c3e 100%);
+    background: linear-gradient(180deg, #e9fff0 0%, #8fe6aa 38%, #4fbf7a 70%, #2f8a55 100%);
     -webkit-background-clip: text;
     background-clip: text;
+}
+/* a soft green bloom around the lit letters */
+.fw-light {
+    filter: drop-shadow(0 0 14px rgba(111, 212, 148, 0.55)) drop-shadow(0 0 36px rgba(79, 191, 122, 0.35));
 }

@@ -7,6 +7,9 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
 import { VideoSlot } from "@/components/site/VideoSlot";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
+import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
 import { ScreenShot } from "@/components/site/ScreenShot";
 import "./inventory.css";
@@ -56,17 +59,24 @@ function Hero() {
     const reduce = useReducedMotion();
     const t = useTranslations("inventory.hero");
     const tc = useTranslations("common.cta");
+    const tn = useTranslations("common.nav");
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
     const pill: CSSProperties = { display: "flex", alignItems: "center", gap: 16, padding: "10px 10px 10px 30px", borderRadius: 999, color: "#ffffff", fontSize: 19, fontWeight: 600 };
     const knob: CSSProperties = { width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
 
     return (
         <section style={{ position: "relative", padding: "104px 24px 96px", overflowX: "clip" }}>
+            <span aria-hidden="true" className="pg-glow" />
             <div style={{ position: "relative", maxWidth: 1200, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 24 }}>
+                <motion.div {...rise(0)}>
+                    <PlatformPill>{tn("products")}</PlatformPill>
+                </motion.div>
                 <motion.h1 {...rise(0)} style={{ margin: 0, fontSize: "clamp(48px, 5.6vw, 80px)", lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
                     <span style={{ whiteSpace: "nowrap" }}>{t("title")}</span>
                     <br />
-                    <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
+                    <span style={{ color: "#6b6b75" }}>
+                        <AccentLast text={t("titleMuted")} />
+                    </span>
                 </motion.h1>
                 <motion.p {...rise(1)} style={{ margin: 0, maxWidth: 720, fontSize: 24, lineHeight: 1.45, letterSpacing: "-0.01em", color: "#6b6b75" }}>
                     {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
@@ -78,10 +88,10 @@ function Hero() {
                             <Arrow size={18} stroke="#245c3e" width={2.2} />
                         </span>
                     </Link>
-                    <a href="#features" className="cl-btn" style={{ ...pill, background: "#111827", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
-                        <span style={{ color: "#ffffff" }}>{tc("exploreFeatures")}</span>
-                        <span style={knob}>
-                            <Arrow size={18} stroke="#111827" width={2.2} />
+                    <a href="#features" className="cl-btn" style={{ ...pill, background: "#ffffff", boxShadow: "0 0 0 1px #dfe5e1, 0 12px 28px rgba(16,24,20,0.08)" }}>
+                        <span style={{ color: "#0c0c10" }}>{tc("exploreFeatures")}</span>
+                        <span style={{ ...knob, background: "#eef6f0" }}>
+                            <Arrow size={18} stroke="#245c3e" width={2.2} />
                         </span>
                     </a>
                 </motion.div>
@@ -136,7 +146,7 @@ function OneInventory() {
                         {t("kicker")}
                     </Reveal>
                     <Reveal delay={0.05}>
-                        <h2 style={{ margin: 0, fontSize: "clamp(40px, 4.2vw, 60px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>{t("title")}</h2>
+                        <h2 style={{ margin: 0, fontSize: "clamp(40px, 4.2vw, 60px)", lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                     </Reveal>
                     <Reveal delay={0.1} style={{ maxWidth: 760 }}>
                         <p style={{ margin: 0, fontSize: 19, lineHeight: 1.55, color: "#5f6663" }}>
@@ -185,7 +195,7 @@ function TextColumn({ block }: { block: Block }) {
                 {copy.tag}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: "clamp(34px, 3.4vw, 48px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{copy.title}</h2>
+                <h2 style={{ margin: 0, fontSize: "clamp(34px, 3.4vw, 48px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}><AccentLast text={copy.title} /></h2>
             </Reveal>
             <Reveal delay={0.1}>
                 <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{copy.intro}</p>
@@ -229,7 +239,7 @@ function Visual({ k }: { k: BlockKey }) {
                         <circle cx="12" cy="9" r="5" />
                         <path d="m9 13-2 8 5-3 5 3-2-8" />
                     </Callout>
-                    <Callout pos={{ right: -24, top: 64 }} bg="#111827" label={t("csvImport")} value={t("csvImportValue")}>
+                    <Callout pos={{ right: -24, top: 64 }} bg="#245c3e" label={t("csvImport")} value={t("csvImportValue")}>
                         <path d="M12 15V3" />
                         <path d="m7 8 5-5 5 5" />
                         <path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
@@ -245,7 +255,7 @@ function Visual({ k }: { k: BlockKey }) {
                         <path d="m2 12 10 5 10-5" />
                         <path d="m2 17 10 5 10-5" />
                     </Callout>
-                    <Callout pos={{ left: -28, top: 70 }} bg="#111827" label={t("reportMedia")} value={t("reportMediaValue")}>
+                    <Callout pos={{ left: -28, top: 70 }} bg="#245c3e" label={t("reportMedia")} value={t("reportMediaValue")}>
                         <rect x="3" y="5" width="18" height="14" rx="2" />
                         <circle cx="9" cy="10" r="2" />
                         <path d="m21 16-5-5-8 8" />
@@ -277,7 +287,7 @@ function MemoBlock() {
                     {t("tag")}
                 </Reveal>
                 <Reveal delay={0.05}>
-                    <h2 style={{ margin: 0, fontSize: "clamp(34px, 3.4vw, 48px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t("title")}</h2>
+                    <h2 style={{ margin: 0, fontSize: "clamp(34px, 3.4vw, 48px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                 </Reveal>
                 <Reveal delay={0.1}>
                     <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
@@ -312,7 +322,7 @@ function InvoicingBlock() {
     const reduce = useReducedMotion();
     const t = useTranslations("inventory.invoicing");
     return (
-        <Reveal className="cl-invblock" style={{ display: "grid", gridTemplateColumns: "minmax(0,1.1fr) minmax(0,0.9fr)", gap: 48, alignItems: "center", padding: 48, borderRadius: 28, background: "#111827", color: "#ffffff" }}>
+        <Reveal className="cl-invblock" style={{ display: "grid", gridTemplateColumns: "minmax(0,1.1fr) minmax(0,0.9fr)", gap: 48, alignItems: "center", padding: 48, borderRadius: 28, background: GREEN_CARD, color: "#ffffff" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                 <span style={{ alignSelf: "flex-start", padding: "6px 14px", borderRadius: 999, background: "rgba(143,224,165,0.16)", color: "#8fe0a5", fontSize: 13, fontWeight: 600 }}>{t("tag")}</span>
                 <h2 style={{ margin: 0, fontSize: 40, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#ffffff" }}>{t("title")}</h2>
@@ -324,9 +334,9 @@ function InvoicingBlock() {
                     className="cl-btn"
                     whileHover={reduce ? undefined : "hover"}
                     whileTap={reduce ? undefined : { scale: 0.97 }}
-                    style={{ alignSelf: "flex-start", marginTop: 6, display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 24px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}
+                    style={{ alignSelf: "flex-start", marginTop: 6, display: "flex", alignItems: "center", gap: 14, padding: "8px 8px 8px 24px", borderRadius: 999, background: "#ffffff", color: "#0c0c10", fontSize: 16, fontWeight: 600 }}
                 >
-                    <span style={{ color: "#111827" }}>{t("cta")}</span>
+                    <span style={{ color: "#0c0c10" }}>{t("cta")}</span>
                     <motion.span variants={{ hover: { x: 3 } }} style={{ width: 36, height: 36, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         <Arrow size={16} stroke="#ffffff" width={2.2} />
                     </motion.span>
@@ -387,7 +397,7 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
                 <span style={{ fontSize: 17, fontWeight: 500, lineHeight: 1.4, color: "#0c0c10" }}>{q}</span>
                 <motion.span
                     initial={false}
-                    animate={{ backgroundColor: open ? "#111827" : "#f1f3f2" }}
+                    animate={{ backgroundColor: open ? "#245c3e" : "#f1f3f2" }}
                     transition={reduce ? { duration: 0 } : { duration: 0.2 }}
                     style={{ flex: "none", width: 30, height: 30, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
@@ -422,16 +432,16 @@ function Faq() {
                             {t("kicker")}
                         </Reveal>
                         <Reveal delay={0.05}>
-                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                         </Reveal>
                         <Reveal delay={0.1}>
                             <p style={{ margin: 0, maxWidth: 400, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                         </Reveal>
                         <Reveal delay={0.15} style={{ alignSelf: "flex-start", marginTop: 8 }}>
-                            <Link href="/contact-us?tab=demo" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                            <Link href="/contact-us?tab=demo" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#245c3e", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
                                 <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
-                                <span style={{ width: 34, height: 34, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                    <Arrow size={14} stroke="#ffffff" width={2.4} />
+                                <span style={{ width: 34, height: 34, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                                    <Arrow size={14} stroke="#245c3e" width={2.4} />
                                 </span>
                             </Link>
                         </Reveal>

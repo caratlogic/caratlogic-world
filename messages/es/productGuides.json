@@ -4,6 +4,7 @@
         "description": "Guías paso a paso para configurar y usar CaratLogic Inventory y CaratLogic KYC: stock, memos, pedidos, facturas, usuarios y revisiones KYC."
     },
     "title": "Guías del producto",
+    "all": "Todos",
     "guides": [
         { "t": "Primeros pasos con CaratLogic Inventory", "e": "Configure su empresa, sus usuarios y sus primeras piedras en pocos pasos.", "d": "CaratLogic Inventory", "r": "6 min de lectura" },
         { "t": "Añadir e importar stock de diamantes", "e": "Añada piedras una a una o importe su stock actual desde una hoja de cálculo.", "d": "CaratLogic Inventory", "r": "5 min de lectura" },

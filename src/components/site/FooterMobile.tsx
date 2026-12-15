@@ -9,6 +9,8 @@ import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion
 import { FOOTER_COLUMNS } from "./footerLinks";
 import { useLinkText } from "./Header";
 import { FooterWordmark } from "./FooterWordmark";
+import { FooterGem } from "./FooterGem";
+import { FooterDots } from "./FooterDots";
 import "./footer-mobile.css";
 
 function ArrowUpRight({ stroke }: { stroke: string }) {
@@ -29,6 +31,9 @@ export function FooterMobile() {
 
     return (
         <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box", overflowX: "clip" }}>
+            {/* background layers: the dotted field behind the contact area, and the diamond; they take no space */}
+            <FooterDots compact />
+            <FooterGem compact />
             <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 {/* brand */}
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>
@@ -39,8 +44,8 @@ export function FooterMobile() {
                     <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "rgba(255,255,255,0.72)" }}>{tc("footer.tagline")}</p>
                 </Reveal>
 
-                {/* contact */}
-                <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+                {/* contact (its class only marks where the dotted background ends) */}
+                <div className="ftm-contact" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 4 }}>
                         <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}><AccentText text={tc("footer.questions")} accent={tc("footer.questionsAccent")} light /></span>
                         <span style={{ fontSize: 14, color: "rgba(255,255,255,0.6)" }}>{tc("footer.replyTime")}</span>

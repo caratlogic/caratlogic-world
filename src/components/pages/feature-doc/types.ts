@@ -1,6 +1,10 @@
 import type { VideoKey } from "@/components/site/videos";
 
-/** Content for the shared "feature doc" artboard (FinancialOps / Manufacturing / Contacts pages, and the integration pages). */
+/*
+ * Content for the shared "feature doc" page: every feature page (Memo Management, Layouts, Diamond Inventory, the
+ * KYC pages…) and every integration page. Most build it straight from messages/<locale>/<page>.json → doc; the
+ * pages with their own message shape (Diamond / Gem Inventory, the KYC feature pages) map theirs onto it.
+ */
 
 /** Extra body content after a section's paragraphs (used by the integration pages). */
 export type DocBlock =
@@ -17,8 +21,10 @@ export type DocSection = {
     paragraphs: string[];
     /** Optional h3 / paragraph / step-list blocks rendered after the paragraphs. */
     blocks?: DocBlock[];
-    /** Optional green-rule callout rendered after the paragraphs. */
+    /** Optional highlighted note rendered after the paragraphs. */
     callout?: string;
+    /** Optional inline example ("For example:" + text) rendered after the paragraphs. */
+    example?: { label: string; text: string };
     /** Optional walkthrough video rendered at the end of the section. */
     video?: VideoKey;
 };
@@ -31,9 +37,14 @@ export type FeatureDocContent = {
     /** Full-width walkthrough video under the page header. */
     video?: VideoKey;
     sections: DocSection[];
-    /** Dark "Example" card. */
-    example?: { toc: string; title: string; text: string };
+    /** The "Example" card after the sections (one paragraph or several). `toc` adds it to the nav. */
+    example?: { toc?: string; title: string; text: string | string[] };
     faq: [string, string][];
-    /** Dark closing CTA card after the FAQs. */
+    /** Closing call-to-action card after the FAQs. */
     cta?: { title: string };
+    /**
+     * The "On this page" entries, when they aren't simply one per section ([section id, label]; several labels may
+     * point at the same section). Default: each section with a `toc`, the example if it has one, then the FAQs.
+     */
+    tocItems?: [string, string][];
 };

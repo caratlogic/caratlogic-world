@@ -234,12 +234,31 @@
         "ctaDetails": "View details",
         "tapHint": "Tap a connection to see details"
     },
+    "trust": {
+        "pill": "Trust",
+        "title": "Rated by the Trade. Running Around the Clock.",
+        "titleAccent": "Around the Clock.",
+        "lead": "Real reviews from diamond and gemstone businesses that run their trade on CaratLogic.",
+        "reviews": {
+            "heading": "Customer reviews",
+            "great": "Great",
+            "count": "{count, plural, =1 {# review} other {# reviews}}",
+            "on": "on Trustpilot",
+            "readAll": "Read all reviews",
+            "original": "Written in English",
+            "wall": "Reviews from CaratLogic customers",
+            "from": "Reviewed by teams in"
+        }
+    },
     "pricing": {
         "title": "Simple Pricing.",
         "titleAccent": "Pricing.",
         "titleMuted": "Choose What Your Business Needs.",
         "lead": "Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.",
         "perMonth": "/ month",
+        "billedAnnually": "Billed annually",
+        "bands": ["Ideal for one person", "Ideal for small teams", "Most users and media"],
+        "includes": "Includes:",
         "users": "{count, plural, =1 {1 active user} other {Up to # active users}}",
         "choosePackage": "Choose a package",
         "plans": [

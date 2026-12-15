@@ -12,6 +12,7 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { GoogleTagManager } from "@/components/site/GoogleTagManager";
 import { SITE_URL } from "@/lib/site";
 import { ChatWidget } from "@/components/chat/ChatWidget";
+import { DiamondCursor } from "@/components/landing/DiamondCursor";
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -70,6 +71,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                     <SiteFooter />
                     <ChatWidget />
                     <SmoothScroll />
+                    {/* the diamond cursor on every page (mouse and trackpad only) */}
+                    <DiamondCursor />
                 </NextIntlClientProvider>
             </body>
         </html>

@@ -4,6 +4,7 @@
         "description": "Guide passo passo per configurare e usare CaratLogic Inventory e CaratLogic KYC: magazzino, memo, ordini, fatture, utenti e verifiche KYC."
     },
     "title": "Guide al prodotto",
+    "all": "Tutti",
     "guides": [
         {
             "t": "Primi passi con CaratLogic Inventory",

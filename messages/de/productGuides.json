@@ -4,6 +4,7 @@
         "description": "Schritt-für-Schritt-Anleitungen für CaratLogic Inventory und CaratLogic KYC – Bestand, Memos, Aufträge, Rechnungen, Benutzer und KYC-Prüfungen."
     },
     "title": "Produktanleitungen",
+    "all": "Alle",
     "guides": [
         { "t": "Erste Schritte mit CaratLogic Inventory", "e": "Richten Sie Ihr Unternehmen, Ihre Benutzer und Ihre ersten Steine in wenigen Schritten ein.", "d": "CaratLogic Inventory", "r": "6 Min. Lesezeit" },
         { "t": "Diamantbestand erfassen und importieren", "e": "Erfassen Sie Steine einzeln oder importieren Sie Ihren vorhandenen Bestand aus einer Tabelle.", "d": "CaratLogic Inventory", "r": "5 Min. Lesezeit" },

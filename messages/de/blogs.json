@@ -5,6 +5,8 @@
     },
     "title": "Blog",
     "search": "Blog durchsuchen",
+    "all": "Alle",
+    "read": "Artikel lesen",
     "empty": "Keine Beiträge zu „{query}“ gefunden.",
     "readTime": "{minutes} Min. Lesezeit",
     "showMore": "Mehr anzeigen",

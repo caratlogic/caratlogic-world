@@ -234,12 +234,31 @@
         "ctaDetails": "Ver detalles",
         "tapHint": "Toque una conexión para ver los detalles"
     },
+    "trust": {
+        "pill": "Confianza",
+        "title": "Valorado por el sector. En línea día y noche.",
+        "titleAccent": "día y noche.",
+        "lead": "Reseñas reales de empresas de diamantes y piedras preciosas que gestionan su negocio con CaratLogic.",
+        "reviews": {
+            "heading": "Reseñas de clientes",
+            "great": "Bueno",
+            "count": "{count, plural, =1 {# reseña} other {# reseñas}}",
+            "on": "en Trustpilot",
+            "readAll": "Leer todas las reseñas",
+            "original": "Escrita en inglés",
+            "wall": "Reseñas de clientes de CaratLogic",
+            "from": "Valorado por equipos de"
+        }
+    },
     "pricing": {
         "title": "Precios sencillos.",
         "titleAccent": "Precios",
         "titleMuted": "Elija lo que necesita su negocio.",
         "lead": "Todos los paquetes incluyen un módulo de inventario y 1 clave API gratuita. Añada más módulos por €50, o claves API y usuarios adicionales por €25 cada uno al mes.",
         "perMonth": "/ mes",
+        "billedAnnually": "Facturación anual",
+        "bands": ["Ideal para una persona", "Ideal para equipos pequeños", "Más usuarios y multimedia"],
+        "includes": "Incluye:",
         "users": "{count, plural, =1 {1 usuario activo} other {Hasta # usuarios activos}}",
         "choosePackage": "Elija un paquete",
         "plans": [

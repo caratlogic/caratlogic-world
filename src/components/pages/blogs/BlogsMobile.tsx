@@ -2,19 +2,16 @@
 
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "motion/react";
 import { useId, useState } from "react";
-import { useFormatter, useTranslations } from "next-intl";
-import { MotionLink } from "@/i18n/MotionLink";
+import { useTranslations } from "next-intl";
 import { EASE, REVEAL_VIEWPORT } from "@/components/landing/motion";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
 import { Link } from "@/i18n/navigation";
-import { BLOG_DATE_FORMAT, PAGE_SIZE, blogDate, filterPosts, type BlogPost } from "./posts";
+import { BLOG_CATEGORIES, PAGE_SIZE, filterPosts, type BlogPost } from "./posts";
+import { CategoryChips, FeaturedCard, PostCard, type CategoryFilter } from "./BlogParts";
 import "./blogs-mobile.css";
 
 const listVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
-const cardVariants: Variants = {
-    hidden: { opacity: 0, y: 0 },
-    show: { opacity: 1, y: 0, scale: 1, transition: { duration: 0.6, ease: EASE } },
-    exit: { opacity: 0, scale: 0.96, transition: { duration: 0.2, ease: EASE } },
-};
 
 function Arrow({ stroke }: { stroke: string }) {
     return (
@@ -28,29 +25,39 @@ function Arrow({ stroke }: { stroke: string }) {
 export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
     const reduce = useReducedMotion();
     const t = useTranslations("blogs");
-    const format = useFormatter();
     const tc = useTranslations("common");
     const [query, setQuery] = useState("");
+    const [cat, setCat] = useState<CategoryFilter>("all");
     const [shown, setShown] = useState(PAGE_SIZE);
     const searching = query.trim() !== "";
-    const matches = filterPosts(all, query);
+    const inCat = cat === "all" ? all : all.filter((p) => p.c === cat);
+    const matches = filterPosts(inCat, query);
+    // the newest post leads as a wide card while nothing is searched or filtered
+    const featured = !searching && cat === "all" ? matches[0] : undefined;
+    const rest = featured ? matches.slice(1) : matches;
     // a search covers every post; otherwise the list grows PAGE_SIZE at a time
-    const posts = searching ? matches : matches.slice(0, shown);
-    const hasMore = !searching && matches.length > shown;
+    const posts = searching ? rest : rest.slice(0, shown);
+    const hasMore = !searching && rest.length > shown;
+    const counts = Object.fromEntries([["all", all.length], ...BLOG_CATEGORIES.map((c) => [c, all.filter((p) => p.c === c).length])]) as Record<CategoryFilter, number>;
     const searchId = `m-${useId()}`;
 
     return (
         <div className="pg-blogs-m" style={{ position: "relative", overflowX: "clip", boxSizing: "border-box", color: "#111114", background: "#ffffff" }}>
             {/* page header */}
-            <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
+            <section style={{ position: "relative", padding: "44px 20px 0", textAlign: "center" }}>
+                <span aria-hidden="true" className="blm-glow" />
+                <motion.div initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }} style={{ position: "relative" }}>
+                    <PlatformPill>{tc("nav.resources")}</PlatformPill>
+                </motion.div>
                 <motion.h1
                     initial={reduce ? false : { opacity: 0, y: 18 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.7, ease: EASE }}
-                    style={{ margin: 0, fontSize: 40, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
+                    style={{ position: "relative", margin: "16px 0 0", fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
                 >
-                    {t("title")}
+                    <AccentLast text={t("title")} />
                 </motion.h1>
+                <p style={{ position: "relative", margin: "14px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("meta.description")}</p>
 
                 {/* search (not in the artboard): filters the posts below by title / excerpt */}
                 <motion.form
@@ -70,6 +77,18 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                     </svg>
                     <input id={searchId} type="search" className="cl-in" placeholder={t("search")} value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
                 </motion.form>
+                {/* categories: one row that scrolls sideways */}
+                <div className="blm-chips" data-lenis-prevent="">
+                    <CategoryChips
+                        value={cat}
+                        counts={counts}
+                        idPrefix="blm"
+                        onChange={(c) => {
+                            setCat(c);
+                            setShown(PAGE_SIZE);
+                        }}
+                    />
+                </div>
                 <div style={{ height: 110 }} />
             </section>
 
@@ -80,10 +99,10 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                 transition={{ duration: 0.6, ease: EASE, delay: 0.35 }}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
-                <Link href="/contact-us" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" }}>
+                <Link href="/contact-us" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#1e4d33", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" }}>
                     <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{tc("cta.getStarted")}</span>
                     <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                        <Arrow stroke="#111827" />
+                        <Arrow stroke="#1e4d33" />
                     </span>
                 </Link>
                 <Link href="/contact-us?tab=demo" className="cl-btn" style={{ flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" }}>
@@ -103,31 +122,11 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                 style={{ position: "relative", padding: hasMore ? "8px 16px 32px" : "8px 16px 64px", display: "flex", flexDirection: "column", gap: 36 }}
             >
                 <AnimatePresence mode="popLayout">
+                    {featured && <FeaturedCard key={featured.href} p={featured} compact />}
                     {posts.map((p) => (
-                        <MotionLink
-                            key={p.href}
-                            href={p.href}
-                            className="cl-post"
-                            layout={!reduce}
-                            variants={cardVariants}
-                            exit={reduce ? undefined : "exit"}
-                            transition={{ layout: { duration: 0.45, ease: EASE } }}
-                            style={{ display: "flex", flexDirection: "column", gap: 14 }}
-                        >
-                            <span style={{ display: "block", aspectRatio: "16 / 10", borderRadius: 18, overflow: "hidden", background: "#f4f5f5", border: "1px solid #eceeed" }}>
-                                {/* eslint-disable-next-line @next/next/no-img-element */}
-                                <img src={p.img} alt="" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "left top", display: "block" }} />
-                            </span>
-                            <span style={{ display: "flex", flexDirection: "column", gap: 8, padding: "0 2px" }}>
-                                <span style={{ fontSize: 13, color: "#6b736f" }}>
-                                    {format.dateTime(blogDate(p.d), BLOG_DATE_FORMAT)} · {t("readTime", { minutes: p.r })}
-                                </span>
-                                <span style={{ fontSize: 19, lineHeight: 1.3, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{p.t}</span>
-                                <span style={{ fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{p.e}</span>
-                            </span>
-                        </MotionLink>
+                        <PostCard key={p.href} p={p} compact />
                     ))}
-                    {posts.length === 0 && (
+                    {matches.length === 0 && (
                         <motion.p
                             key="empty"
                             role="status"
@@ -146,7 +145,7 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                 <div style={{ display: "flex", justifyContent: "center", marginTop: 0, padding: "0 16px 64px" }}>
                     <button type="button" className="cl-more" onClick={() => setShown((n) => n + PAGE_SIZE)} style={{ display: "flex", alignItems: "center", gap: 10, minHeight: 48, padding: "12px 26px", borderRadius: 999, border: "1px solid #dfe3e1", background: "#ffffff", color: "#111827", fontFamily: "inherit", fontSize: 16, fontWeight: 600, cursor: "pointer" }}>
                         {t("showMore")}
-                        <span style={{ fontSize: 14, fontWeight: 500, color: "#6b736f" }}>{t("shownOf", { shown: posts.length, total: matches.length })}</span>
+                        <span style={{ fontSize: 14, fontWeight: 500, color: "#6b736f" }}>{t("shownOf", { shown: posts.length + (featured ? 1 : 0), total: matches.length })}</span>
                     </button>
                 </div>
             )}

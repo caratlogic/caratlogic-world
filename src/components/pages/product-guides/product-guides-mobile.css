@@ -11,3 +11,34 @@
     outline: 3px solid #317a51;
     outline-offset: 4px;
 }
+
+/* header glow and the sideways-scrolling product filter */
+.pg-guides-m .gdm-glow {
+    position: absolute;
+    left: 50%;
+    top: 10px;
+    width: 120%;
+    height: 240px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.24), rgba(143, 224, 165, 0));
+    filter: blur(14px);
+}
+.pg-guides-m .gdm-chips {
+    position: relative;
+    margin: 18px -20px 0;
+    padding: 2px 20px 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.pg-guides-m .gdm-chips::-webkit-scrollbar {
+    display: none;
+}
+.pg-guides-m .gdm-chips .bl-chips {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: max-content;
+}
+.pg-guides-m .gdm-chips .bl-chip {
+    white-space: nowrap;
+}

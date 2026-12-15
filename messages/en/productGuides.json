@@ -4,6 +4,7 @@
         "description": "Step-by-step guides for setting up and using CaratLogic Inventory and CaratLogic KYC — stock, memos, orders, invoices, users and KYC reviews."
     },
     "title": "Product Guides",
+    "all": "All",
     "guides": [
         { "t": "Getting Started with CaratLogic Inventory", "e": "Set up your company, users and first stones in a few steps.", "d": "CaratLogic Inventory", "r": "6 min read" },
         { "t": "Adding and Importing Diamond Stock", "e": "Add stones one by one or import your existing stock from a spreadsheet.", "d": "CaratLogic Inventory", "r": "5 min read" },

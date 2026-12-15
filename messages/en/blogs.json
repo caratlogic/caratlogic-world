@@ -5,6 +5,8 @@
     },
     "title": "Blogs",
     "search": "Search blogs",
+    "all": "All",
+    "read": "Read article",
     "empty": "No posts match “{query}”.",
     "readTime": "{minutes} min read",
     "showMore": "Show more",

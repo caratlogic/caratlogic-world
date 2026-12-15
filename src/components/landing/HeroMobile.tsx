@@ -30,10 +30,10 @@ export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     const t = useTranslations("common.cta");
     return (
         <>
-            <Link href="/contact-us" style={{ ...base, background: "#111827", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.12)" } : {}) }}>
+            <Link href="/contact-us" style={{ ...base, background: "#1e4d33", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" } : {}) }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("getStarted")}</span>
                 <span style={knob}>
-                    <Arrow stroke="#111827" />
+                    <Arrow stroke="#1e4d33" />
                 </span>
             </Link>
             <Link href="/contact-us?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>

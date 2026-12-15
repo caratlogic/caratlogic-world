@@ -234,12 +234,31 @@
         "ctaDetails": "Details bekijken",
         "tapHint": "Tik op een koppeling voor details"
     },
+    "trust": {
+        "pill": "Vertrouwen",
+        "title": "Beoordeeld door de sector. Dag en nacht online.",
+        "titleAccent": "Dag en nacht",
+        "lead": "Echte reviews van diamant- en edelsteenbedrijven die hun handel op CaratLogic draaien.",
+        "reviews": {
+            "heading": "Klantreviews",
+            "great": "Goed",
+            "count": "{count, plural, =1 {# review} other {# reviews}}",
+            "on": "op Trustpilot",
+            "readAll": "Alle reviews lezen",
+            "original": "Geschreven in het Engels",
+            "wall": "Reviews van CaratLogic-klanten",
+            "from": "Beoordeeld door teams in"
+        }
+    },
     "pricing": {
         "title": "Eenvoudige prijzen.",
         "titleAccent": "prijzen.",
         "titleMuted": "Kies wat uw bedrijf nodig heeft.",
         "lead": "Elk pakket bevat één voorraadmodule en 1 gratis API-sleutel. Voeg extra modules toe voor €50, of extra API-sleutels en gebruikers voor €25 per stuk per maand.",
         "perMonth": "/ maand",
+        "billedAnnually": "Jaarlijks gefactureerd",
+        "bands": ["Ideaal voor één persoon", "Ideaal voor kleine teams", "Meeste gebruikers en media"],
+        "includes": "Inclusief:",
         "users": "{count, plural, =1 {1 actieve gebruiker} other {Tot # actieve gebruikers}}",
         "choosePackage": "Kies een pakket",
         "plans": [

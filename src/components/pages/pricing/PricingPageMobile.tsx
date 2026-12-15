@@ -7,7 +7,13 @@ import { CLIENTS } from "@/components/site/clients";
 import { ClientChip } from "@/components/site/ClientChip";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
+import { PricingPlansMobile } from "@/components/landing/PricingMobile";
+import { ADDON_UNIT, PLAN_BASE, euro } from "@/components/landing/PricingBuilder";
+import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { HL_INDEX, usePricing } from "./pricing-data";
+import { ADDON_ICONS, INCLUDED_ICONS, Ico } from "./pricing-icons";
 import "./pricing-page-mobile.css";
 
 const ROWS = [{ hidden: false }, { hidden: true }];
@@ -66,7 +72,7 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
                 <span style={{ fontSize: 15, fontWeight: 500, lineHeight: 1.4, color: "#0c0c10" }}>{q}</span>
                 <motion.span
                     initial={false}
-                    animate={{ backgroundColor: open ? "#111827" : "#f1f3f2" }}
+                    animate={{ backgroundColor: open ? "#245c3e" : "#f1f3f2" }}
                     transition={reduce ? { duration: 0 } : { duration: 0.2 }}
                     style={{ flex: "none", width: 30, height: 30, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
@@ -103,8 +109,11 @@ export function PricingPageMobile() {
     const [open, setOpen] = useState(0);
     const baseId = `m-${useId()}`;
     const reduce = useReducedMotion();
-    const { t, plans: PLANS, addons: ADDONS, cmpHead: CMP_HEAD, cmpRows, qa: QA } = usePricing();
-    const tc = useTranslations("common.cta");
+    const { t, addons: ADDONS, cmpHead: CMP_HEAD, cmpRows, qa: QA } = usePricing();
+    const tn = useTranslations("common.nav");
+    const incl = t.raw("included.items") as { title: string; text: string }[];
+    const modules = t.raw("addons.modules") as string[];
+    const MODULE = ADDON_UNIT[0];
     const included = (
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#317a51" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-label={t("compare.included")} role="img" style={{ verticalAlign: "middle" }}>
             <path d="m5 12 5 5 9-10" />
@@ -115,86 +124,139 @@ export function PricingPageMobile() {
     return (
         <div className="pg-pricing-m" style={{ position: "relative", overflowX: "clip", boxSizing: "border-box", color: "#111114", background: "#ffffff" }}>
             {/* page header */}
-            <section style={{ padding: "48px 20px 32px", textAlign: "center" }}>
-                <motion.h1
-                    initial={reduce ? false : { opacity: 0, y: 18 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7, ease: EASE }}
-                    style={{ margin: 0, fontSize: 36, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
-                >
-                    {t("title")}
-                </motion.h1>
-            </section>
-
-            {/* packages */}
-            <section style={{ padding: "56px 16px 0" }}>
-                <Reveal y={16}>
-                    <h2 style={{ margin: "0 0 20px", padding: "0 4px", fontSize: 30, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>{t("choose")}</h2>
+            <section className="ppm-hero">
+                <span aria-hidden="true" className="ppm-glow" />
+                <Reveal>
+                    <PlatformPill>{tn("pricing")}</PlatformPill>
                 </Reveal>
-                <Stagger style={{ display: "flex", flexDirection: "column", gap: 14 }} stagger={0.1}>
-                    {PLANS.map((p, pi) => (
-                        <motion.article
-                            key={pi}
-                            variants={itemVariants}
-                            style={{ padding: "24px 20px", borderRadius: 22, background: "#ffffff", border: `1px solid ${p.hl ? "#d5dcd8" : "#e6e9e8"}`, boxShadow: p.hl ? "0 18px 40px rgba(16,24,20,0.08)" : undefined }}
-                        >
-                            <h3 style={{ margin: 0, fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{p.name}</h3>
-                            <p style={{ margin: "8px 0 0", fontSize: 14, lineHeight: 1.55, color: "#5f6663" }}>{p.desc}</p>
-                            <div style={{ marginTop: 20, display: "flex", alignItems: "baseline", gap: 6 }}>
-                                <span style={{ fontSize: 44, lineHeight: 1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{p.price}</span>
-                                <span style={{ fontSize: 15, color: "#5f6663" }}>{t("perMonth")}</span>
-                            </div>
-                            <ul style={{ listStyle: "none", margin: "22px 0 0", padding: "20px 0 0", borderTop: "1px solid #eceeed", display: "flex", flexDirection: "column", gap: 12 }}>
-                                {p.features.map((f) => (
-                                    <li key={f} style={{ display: "flex", gap: 10, fontSize: 15, lineHeight: 1.5, color: "#1d2320" }}>
-                                        <Check />
-                                        <span>{f}</span>
-                                    </li>
-                                ))}
-                            </ul>
-                        </motion.article>
+                <motion.h1 initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }}>
+                    <AccentLast text={t("title")} />
+                </motion.h1>
+                <Reveal delay={0.08}>
+                    <p className="ppm-lead">{t("lead")}</p>
+                </Reveal>
+                <Stagger className="ppm-ticks" stagger={0.06}>
+                    {(t.raw("highlights") as string[]).map((h) => (
+                        <motion.li key={h} variants={itemVariants}>
+                            <Check />
+                            {h}
+                        </motion.li>
                     ))}
                 </Stagger>
-                <Reveal y={14} style={{ marginTop: 32 }}>
-                    <h3 style={{ margin: "0 0 14px", padding: "0 4px", fontSize: 22, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{t("addons.title")}</h3>
-                    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
-                        {ADDONS.map((a) => (
-                            <div key={a.name} style={{ padding: "20px 20px", borderRadius: 20, background: "#f6f7f7", display: "flex", flexDirection: "column", gap: 8 }}>
-                                <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 12 }}>
-                                    <h4 style={{ margin: 0, fontSize: 17, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{a.name}</h4>
-                                    <span style={{ flex: "none", fontSize: 22, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>
-                                        {a.price}
-                                        <span style={{ fontSize: 13, fontWeight: 400, letterSpacing: 0, color: "#5f6663" }}> {t("perMonth")}</span>
-                                    </span>
-                                </div>
-                                <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "#3f4643" }}>{a.desc}</p>
-                                {a.tags.length > 0 && (
-                                    <ul aria-label={t("addons.modulesLabel")} style={{ listStyle: "none", margin: "4px 0 0", padding: 0, display: "flex", flexWrap: "wrap", gap: 6 }}>
-                                        {a.tags.map((tag) => (
-                                            <li key={tag} style={{ padding: "5px 10px", borderRadius: 999, background: "#ffffff", border: "1px solid #e6e9e8", fontSize: 13, fontWeight: 500, color: "#245c3e" }}>
-                                                {tag}
-                                            </li>
+            </section>
+
+            {/* build your plan + packages (the home page's calculator, switcher and card) */}
+            <section id="plans" style={{ padding: "40px 16px 0" }}>
+                <Reveal className="ppm-head ppm-head-c">
+                    <h2>
+                        <AccentLast text={t("choose")} />
+                    </h2>
+                    <p>{t("chooseLead")}</p>
+                </Reveal>
+                <div className="lp-pricing-m ppm-plans">
+                    <PricingPlansMobile />
+                </div>
+                <p style={{ margin: "16px 4px 0", textAlign: "center", fontSize: 13, color: "#6b736f" }}>{t("priceNote")}</p>
+            </section>
+
+            {/* included in every package */}
+            <section style={{ padding: "56px 16px 0" }}>
+                <Reveal className="ppm-head">
+                    <h2>
+                        <AccentLast text={t("included.title")} />
+                    </h2>
+                    <p>{t("included.lead")}</p>
+                </Reveal>
+                <Stagger className="ppm-list" stagger={0.06}>
+                    {incl.map((it, i) => (
+                        <motion.article key={it.title} variants={itemVariants} className="ppm-card">
+                            <span className="ppm-ic">
+                                <Ico size={20}>{INCLUDED_ICONS[i]}</Ico>
+                            </span>
+                            <div className="ppm-card-text">
+                                <h3>{it.title}</h3>
+                                <p>{it.text}</p>
+                                {i === 2 && (
+                                    <ul className="ppm-chips" aria-label={t("addons.modulesLabel")}>
+                                        {modules.map((m) => (
+                                            <li key={m}>{m}</li>
                                         ))}
                                     </ul>
                                 )}
                             </div>
-                        ))}
-                    </div>
+                        </motion.article>
+                    ))}
+                </Stagger>
+            </section>
+
+            {/* how each price is built */}
+            <section style={{ padding: "56px 16px 0" }}>
+                <Reveal className="ppm-head">
+                    <h2>
+                        <AccentLast text={t("anatomy.title")} />
+                    </h2>
+                    <p>{t("anatomy.lead")}</p>
                 </Reveal>
-                <Reveal y={14} style={{ marginTop: 24, display: "flex", justifyContent: "center" }}>
-                    <Link href="/contact-us?tab=demo" className="cl-btn" style={{ minHeight: 54, display: "flex", alignItems: "center", gap: 14, padding: "6px 6px 6px 24px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 16, fontWeight: 600, boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #dfe3e1, 0 12px 24px rgba(17,24,39,0.2)" }}>
-                        <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
-                        <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <Arrow stroke="#111827" />
-                        </span>
-                    </Link>
+                <Stagger className="ppm-list" stagger={0.08}>
+                    {CMP_HEAD.map((h, i) => (
+                        <motion.div key={h.name} variants={itemVariants} className={i === HL_INDEX ? "ppm-eq hl" : "ppm-eq"}>
+                            <span className="ppm-eq-name">{h.name}</span>
+                            <span className="ppm-eq-line">
+                                <span>
+                                    <small>{t("anatomy.fee")}</small>
+                                    {euro(PLAN_BASE[i] - MODULE)}
+                                </span>
+                                <b aria-hidden="true">+</b>
+                                <span>
+                                    <small>{t("anatomy.module")}</small>
+                                    {euro(MODULE)}
+                                </span>
+                                <b aria-hidden="true">=</b>
+                                <span className="ppm-eq-total">
+                                    <small>{t("anatomy.total")}</small>
+                                    {euro(PLAN_BASE[i])}
+                                </span>
+                            </span>
+                        </motion.div>
+                    ))}
+                </Stagger>
+            </section>
+
+            {/* add-ons */}
+            <section style={{ padding: "56px 16px 0" }}>
+                <Reveal className="ppm-head">
+                    <h2>
+                        <AccentLast text={t("addons.title")} />
+                    </h2>
                 </Reveal>
-                <p style={{ margin: "16px 4px 0", textAlign: "center", fontSize: 13, color: "#6b736f", fontStyle: "italic" }}>{t("priceNote")}</p>
+                <Stagger className="ppm-list" stagger={0.06}>
+                    {ADDONS.map((a, i) => (
+                        <motion.article key={a.name} variants={itemVariants} className="ppm-card">
+                            <span className="ppm-ic">
+                                <Ico size={20}>{ADDON_ICONS[i]}</Ico>
+                            </span>
+                            <div className="ppm-card-text">
+                                <div className="ppm-addon-top">
+                                    <h3>{a.name}</h3>
+                                    <span className="ppm-price">{a.price}</span>
+                                </div>
+                                <p>{a.desc}</p>
+                                {a.tags.length > 0 && (
+                                    <ul className="ppm-chips" aria-label={t("addons.modulesLabel")}>
+                                        {a.tags.map((tag) => (
+                                            <li key={tag}>{tag}</li>
+                                        ))}
+                                    </ul>
+                                )}
+                            </div>
+                        </motion.article>
+                    ))}
+                </Stagger>
             </section>
 
             {/* client logos */}
             <section style={{ padding: "56px 0 8px" }}>
-                <Reveal y={14}>
+                <Reveal>
                     <p style={{ margin: "0 0 22px", padding: "0 20px", textAlign: "center", fontSize: 15, fontWeight: 500, color: "#111114" }}>{t("trusted")}</p>
                 </Reveal>
                 <div style={{ overflow: "hidden", WebkitMaskImage: stripMask, maskImage: stripMask }}>
@@ -212,8 +274,10 @@ export function PricingPageMobile() {
 
             {/* compare — no Reveal wrapper here: a transformed ancestor would break the sticky header row */}
             <section style={{ padding: "56px 16px 0" }}>
-                <Reveal y={16}>
-                    <h2 style={{ margin: "0 0 18px", padding: "0 4px", fontSize: 30, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>{t("compare.title")}</h2>
+                <Reveal>
+                    <h2 style={{ margin: "0 0 18px", padding: "0 4px", fontSize: 30, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>
+                        <AccentLast text={t("compare.title")} />
+                    </h2>
                 </Reveal>
                 <div role="table" aria-label={t("compare.caption")} style={{ border: "1px solid #eceeed", borderRadius: 20, overflow: "clip", padding: "0 0 4px" }}>
                     <div role="row" className="cl-cg" style={{ position: "sticky", top: STICKY_TOP, zIndex: 2, background: "#ffffff", borderBottom: "1px solid #dfe5e1" }}>
@@ -248,8 +312,10 @@ export function PricingPageMobile() {
 
             {/* faq */}
             <section className="cl-m" style={{ padding: "56px 16px 0", display: "flex", flexDirection: "column", gap: 18 }}>
-                <Reveal y={16}>
-                    <h2 style={{ padding: "0 4px" }}>{t("faq.title")}</h2>
+                <Reveal>
+                    <h2 style={{ padding: "0 4px" }}>
+                        <AccentLast text={t("faq.title")} />
+                    </h2>
                 </Reveal>
                 <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.06}>
                     {QA.map(([q, a], i) => (
@@ -260,12 +326,12 @@ export function PricingPageMobile() {
 
             {/* closing cta */}
             <section style={{ padding: "40px 16px 56px" }}>
-                <Reveal y={18} style={{ padding: "28px 22px", borderRadius: 22, background: "#111827", display: "flex", flexDirection: "column", gap: 12 }}>
+                <Reveal style={{ padding: "28px 22px", borderRadius: 22, background: GREEN_CARD, display: "flex", flexDirection: "column", gap: 12 }}>
                     <h2 style={{ margin: 0, fontSize: 26, lineHeight: 1.18, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>{t("closing.title")}</h2>
                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.75)" }}>{t("closing.lead")}</p>
-                    <Link href="/contact-us?tab=demo" className="cl-btn" style={{ marginTop: 8, minHeight: 54, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#111827", fontSize: 16, fontWeight: 600 }}>
-                        <span style={{ color: "#111827" }}>{t("closing.button")}</span>
-                        <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                    <Link href="/contact-us?tab=demo" className="cl-btn" style={{ marginTop: 8, minHeight: 54, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, padding: "6px 6px 6px 22px", borderRadius: 999, background: "#ffffff", color: "#0c0c10", fontSize: 16, fontWeight: 600 }}>
+                        <span style={{ color: "#0c0c10" }}>{t("closing.button")}</span>
+                        <span style={{ flex: "none", width: 40, height: 40, borderRadius: 999, background: "#245c3e", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <Arrow stroke="#ffffff" />
                         </span>
                     </Link>

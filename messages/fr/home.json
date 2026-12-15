@@ -234,12 +234,31 @@
         "ctaDetails": "Voir les détails",
         "tapHint": "Touchez une connexion pour voir les détails"
     },
+    "trust": {
+        "pill": "Confiance",
+        "title": "Noté par la profession. En ligne jour et nuit.",
+        "titleAccent": "jour et nuit.",
+        "lead": "De vrais avis d’entreprises du diamant et des pierres précieuses qui gèrent leur activité avec CaratLogic.",
+        "reviews": {
+            "heading": "Avis clients",
+            "great": "Bien",
+            "count": "{count, plural, =1 {# avis} other {# avis}}",
+            "on": "sur Trustpilot",
+            "readAll": "Lire tous les avis",
+            "original": "Rédigé en anglais",
+            "wall": "Avis de clients CaratLogic",
+            "from": "Avis d’équipes basées en"
+        }
+    },
     "pricing": {
         "title": "Des tarifs simples.",
         "titleAccent": "tarifs",
         "titleMuted": "Choisissez ce dont votre entreprise a besoin.",
         "lead": "Chaque formule inclut un module d’inventaire et 1 clé API offerte. Ajoutez des modules pour €50, ou des clés API et utilisateurs supplémentaires pour €25 chacun par mois.",
         "perMonth": "/ mois",
+        "billedAnnually": "Facturé annuellement",
+        "bands": ["Idéal pour une personne", "Idéal pour les petites équipes", "Le plus d’utilisateurs et de médias"],
+        "includes": "Comprend :",
         "users": "{count, plural, =1 {1 utilisateur actif} other {Jusqu’à # utilisateurs actifs}}",
         "choosePackage": "Choisir une formule",
         "plans": [

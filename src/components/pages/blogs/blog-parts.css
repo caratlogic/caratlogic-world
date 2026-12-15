@@ -1,0 +1,314 @@
+/* Blog listing pieces shared by desktop and phones (BlogParts.tsx), plus the desktop header */
+
+/* ---- header */
+.pg-blogs .bl-hero {
+    position: relative;
+    padding: 88px 24px 56px;
+    overflow-x: clip;
+}
+.pg-blogs .bl-glow {
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    width: min(900px, 80vw);
+    height: 320px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.24), rgba(143, 224, 165, 0));
+    filter: blur(16px);
+}
+.pg-blogs .bl-hero-in {
+    position: relative;
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+.pg-blogs .bl-hero h1 {
+    margin: 0;
+    font-size: 76px;
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    color: #0c0c10;
+}
+.pg-blogs .bl-lead {
+    margin: 0;
+    max-width: 640px;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #5f6663;
+}
+.pg-blogs .bl-search {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    margin-top: 8px;
+}
+.pg-blogs .bl-search .cl-in {
+    min-height: 54px;
+    border-radius: 999px;
+    box-shadow: 0 10px 26px -18px rgba(16, 24, 20, 0.35);
+}
+
+/* ---- category filter */
+.bl-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+.bl-chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 8px 0 16px;
+    border-radius: 999px;
+    border: 1px solid #e3e8e5;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #2b302e;
+    cursor: pointer;
+    transition:
+        border-color 0.15s ease,
+        color 0.15s ease;
+}
+.bl-chip:hover {
+    border-color: #b9dcc5;
+}
+.bl-chip.on {
+    border-color: transparent;
+    color: #ffffff;
+}
+.bl-chip-fill {
+    position: absolute;
+    inset: -1px;
+    border-radius: 999px;
+    background: #245c3e;
+}
+.bl-chip-l,
+.bl-chip-n {
+    position: relative;
+}
+.bl-chip-n {
+    min-width: 24px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: #f1f4f2;
+    font-size: 12px;
+    font-weight: 600;
+    color: #5f6663;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+.bl-chip.on .bl-chip-n {
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+.bl-chip:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: 2px;
+}
+
+/* ---- cards */
+.bl-post {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    color: #111114;
+    text-decoration: none;
+}
+.bl-cover {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #f4f5f5;
+    border: 1px solid #eceeed;
+}
+.bl-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left top;
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bl-post:hover .bl-cover img,
+.bl-feat:hover .bl-cover img {
+    transform: scale(1.04);
+}
+/* the category on the cover */
+.bl-tag {
+    position: absolute;
+    right: 14px;
+    top: 14px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border: 1px solid #dcebe1;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #245c3e;
+}
+.bl-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.bl-meta {
+    font-size: 14px;
+    color: #6b736f;
+}
+.bl-title {
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0c0c10;
+    transition: color 0.15s ease;
+}
+.bl-post:hover .bl-title,
+.bl-feat:hover .bl-feat-title {
+    color: #245c3e;
+}
+.bl-excerpt {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #5f6663;
+}
+.bl-post:focus-visible,
+.bl-feat:focus-visible {
+    outline: 3px solid #317a51;
+    outline-offset: 6px;
+    border-radius: 20px;
+}
+
+/* ---- the featured (newest) post */
+.bl-feat {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: center;
+    margin-bottom: 64px;
+    padding: 16px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #f3f9f5, #ffffff 70%);
+    border: 1px solid #e3ece6;
+    color: #111114;
+    text-decoration: none;
+}
+.bl-cover-wide {
+    border-radius: 18px;
+}
+.bl-feat-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-right: 32px;
+}
+.bl-feat-title {
+    font-size: 34px;
+    line-height: 1.15;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: #0c0c10;
+    text-wrap: balance;
+    transition: color 0.15s ease;
+}
+.bl-read {
+    align-self: flex-start;
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 6px 6px 20px;
+    border-radius: 999px;
+    background: #245c3e;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+}
+.bl-read-ic {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #245c3e;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.bl-feat:hover .bl-read-ic {
+    transform: translateX(3px);
+}
+
+/* ---- phones */
+.bl-post-m {
+    gap: 14px;
+}
+.bl-post-m .bl-cover {
+    border-radius: 18px;
+}
+.bl-post-m .bl-body {
+    gap: 8px;
+    padding: 0 2px;
+}
+.bl-post-m .bl-meta {
+    font-size: 13px;
+}
+.bl-post-m .bl-title {
+    font-size: 19px;
+}
+.bl-post-m .bl-excerpt {
+    font-size: 15px;
+}
+.bl-feat-m {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 8px;
+    padding: 10px 10px 20px;
+    border-radius: 22px;
+}
+.bl-feat-m .bl-feat-body {
+    gap: 10px;
+    padding: 0 8px;
+}
+.bl-feat-m .bl-feat-title {
+    font-size: 23px;
+}
+.bl-feat-m .bl-excerpt {
+    font-size: 15px;
+}
+
+@media (max-width: 1040px) {
+    .bl-feat:not(.bl-feat-m) {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+    .bl-feat:not(.bl-feat-m) .bl-feat-body {
+        padding: 0 12px 12px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .bl-cover img,
+    .bl-title,
+    .bl-chip,
+    .bl-read-ic {
+        transition: none;
+    }
+    .bl-post:hover .bl-cover img,
+    .bl-feat:hover .bl-cover img {
+        transform: none;
+    }
+}

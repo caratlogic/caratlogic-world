@@ -4,7 +4,10 @@
         "description": "Formules CaratLogic pour le diamant et les pierres précieuses : Standard €150, Premium €200 et Enterprise €250 par mois, KYC et modules en option."
     },
     "title": "Des tarifs clairs pour les entreprises du diamant et des pierres précieuses",
+    "lead": "Un prix mensuel par formule, les 17 fonctionnalités de la plateforme dans chacune, et des options à la carte. Composez votre offre ci-dessous pour voir exactement ce que vous payez.",
+    "highlights": ["Les 17 fonctionnalités dans chaque formule", "Pierres et documents illimités", "1 clé API gratuite incluse", "Démo gratuite, puis un essai à €0"],
     "choose": "Choisissez votre formule",
+    "chooseLead": "Choisissez les options dont vous avez besoin : chaque formule affiche aussitôt son total mensuel.",
     "perMonth": "/ mois",
     "plans": [
         {
@@ -75,6 +78,19 @@
         ]
     },
     "priceNote": "Les prix des formules et options payantes sont indiqués par mois, en euros.",
+    "included": {
+        "title": "Inclus dans chaque formule",
+        "lead": "Quelle que soit la formule choisie, tout ceci est inclus.",
+        "items": [
+            { "title": "Les 17 fonctionnalités de la plateforme", "text": "Inventaire, mémos, facturation, compositions, fabrication et plus encore, sans rien réserver aux formules supérieures." },
+            { "title": "Pierres et documents illimités", "text": "Conservez autant de pierres et de documents que votre activité l’exige, dans chaque formule." },
+            { "title": "Un module d’inventaire au choix", "text": "Pierres précieuses, diamants naturels ou diamants de laboratoire. Modules supplémentaires à €50 chacun par mois." },
+            { "title": "1 clé API gratuite", "text": "Connectez vos systèmes avec une clé incluse. Clés supplémentaires à €25 chacune par mois." },
+            { "title": "Rôles et autorisations personnalisés", "text": "Décidez de ce que chaque membre de votre équipe peut voir et faire." },
+            { "title": "Une démo gratuite, puis un essai à €0", "text": "Réservez une démo gratuite et l’équipe CaratLogic peut vous aider à obtenir l’accès à l’essai." }
+        ]
+    },
+    "anatomy": { "title": "Comment chaque prix est calculé", "lead": "Le prix de chaque formule correspond au tarif de la formule plus un module d’inventaire au choix.", "fee": "Tarif de la formule", "module": "Module d’inventaire", "total": "Prix mensuel" },
     "trusted": "Adopté par des entreprises du diamant et des pierres précieuses du monde entier",
     "compare": {
         "title": "Comparez les formules CaratLogic",

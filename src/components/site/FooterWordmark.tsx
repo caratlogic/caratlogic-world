@@ -23,8 +23,9 @@ export function FooterWordmark({ compact = false }: { compact?: boolean }) {
     const mx = useMotionValue(-30);
     const my = useMotionValue(50);
     const hovering = useRef(false);
-    const r = compact ? 140 : 260;
-    const mask = useMotionTemplate`radial-gradient(${r}px ${r * 0.8}px at ${mx}% ${my}%, #000 0%, rgba(0,0,0,0.6) 40%, transparent 75%)`;
+    // a wide, full light: solid at its heart, fading out softly
+    const r = compact ? 170 : 340;
+    const mask = useMotionTemplate`radial-gradient(${r}px ${r * 0.8}px at ${mx}% ${my}%, #000 0%, #000 28%, rgba(0,0,0,0.75) 52%, transparent 82%)`;
 
     // Fit the word to the full width: measure the letters at the current size and scale the font to match.
     useLayoutEffect(() => {
