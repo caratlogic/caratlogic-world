@@ -91,7 +91,7 @@ const LEGACY_EN: (BlogLocaleMeta & { date: string })[] = [
  * blog list, sitemap.xml, related posts and the article route (their URLs show the 404 page) until it is raised.
  * Posts 31–90 go live on 2026-12-13: set this to `library.posts.length` then.
  */
-const LIVE_POSTS = 30;
+const LIVE_POSTS = 60;
 
 export const BLOG_ENTRIES: BlogEntry[] = [
     ...(library.posts as BlogEntry[]).slice(0, LIVE_POSTS),
