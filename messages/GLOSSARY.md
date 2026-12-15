@@ -6,7 +6,7 @@ Source: `messages/en/*.json`. Target: `messages/<locale>/*.json` with **identica
 - JSON keys, array lengths and order.
 - Placeholders `{name}` and rich-text tags `<b>…</b>`, `<muted>…</muted>`, `<mail></mail>` etc. — keep them exactly, translate only the text between them.
 - Technical values inside doc content: `key`, `id`, `video`, `href`, `type` fields, and any value that is a path (`/inventory`), anchor or code.
-- Brand / product names: CaratLogic (always one word), CaratLogic Inventory, CaratLogic KYC, Emmy (the website chat assistant; refer to her as female where the language needs a gender), RapNet, Rapaport, Rapaport Trade, VDB, Nivoda, IDEX, Peppol, KSeF, GST, WhatsApp, Excel, PDF, QR, RFID, CSV, API, GIA, IGI, HRD.
+- Brand / product names: CaratLogic (always one word), CaratLogic Inventory, CaratLogic KYC, RapNet, Rapaport, Rapaport Trade, VDB, Nivoda, IDEX, Peppol, KSeF, GST, WhatsApp, Excel, PDF, QR, RFID, CSV, API, GIA, IGI, HRD.
 - Prices and figures (€150, +€25, 17, 5,669.08 ct), e-mail, phone, demo company names (Shah Diamonds …), stock IDs and stone specs (RD 1.02ct · F · VS1), grading codes (D, VS1, 4Cs).
 
 ## Tone

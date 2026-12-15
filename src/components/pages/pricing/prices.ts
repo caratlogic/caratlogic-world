@@ -1,6 +1,5 @@
 /*
- * Package and add-on prices (client's current pricing), shared by the pricing pages and the website chatbot
- * (src/lib/chat/pricing.ts), so the chat always quotes what the pricing page shows.
+ * Package and add-on prices (client's current pricing), shared by the pricing pages.
  */
 
 /** Monthly price per package, in the order of `pricing.plans` / `pricing.compare.plans`. */

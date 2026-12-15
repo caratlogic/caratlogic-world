@@ -7,9 +7,6 @@ const nextConfig: NextConfig = {
   // blog posts render on request and read their Markdown from disk, so ship those files with the server code
   outputFileTracingIncludes: {
     "/[locale]/blogs/[slug]": ["./src/content/blogs/**/*.md"],
-    // the chatbot reads its knowledge file at run time
-    "/api/chat": ["./src/content/chatbot/knowledge.md"],
-    "/api/chat/status": ["./src/content/chatbot/knowledge.md"],
   },
   async redirects() {
     return [

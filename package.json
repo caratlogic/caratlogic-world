@@ -6,10 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "chat:check": "tsx scripts/chat/check.ts",
-    "chat:build-knowledge": "tsx scripts/chat/build-knowledge.ts",
-    "chat:eval": "tsx scripts/chat/eval.ts"
+    "lint": "eslint"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
@@ -22,7 +19,6 @@
     "embla-carousel-react": "^8.6.0",
     "framer-motion": "^12.35.1",
     "lenis": "^1.3.30",
-    "mongodb": "^6.22.0",
     "motion": "^12.35.1",
     "next": "16.1.6",
     "next-intl": "^4.17.2",
@@ -46,7 +42,6 @@
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
     "tailwindcss": "^4",
-    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }
