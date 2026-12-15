@@ -211,7 +211,7 @@ export function PricingMobile() {
     const tn = useTranslations("common.nav");
 
     return (
-        <section className="lp-pricing-m" style={{ color: "#111114", background: "linear-gradient(180deg, #ffffff 0%, #f7f9f8 10%, #f7f9f8 90%, #ffffff 100%)", padding: "48px 20px 56px", boxSizing: "border-box" }}>
+        <section className="lp-pricing-m" style={{ color: "#111114", background: "#ffffff", padding: "48px 20px 56px", boxSizing: "border-box" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
                 {/* heading */}
                 <div style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>

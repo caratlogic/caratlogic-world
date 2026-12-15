@@ -30,14 +30,12 @@
     box-shadow: 0 16px 32px rgba(16, 24, 20, 0.14) !important;
 }
 
-/* background: fades in from white at the top and back to white at the bottom, with a soft green glow */
+/* background: plain white, like every section (no tinted band or glow) */
 .lp-integrations .int-bg {
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background:
-        radial-gradient(48% 42% at 50% 64%, rgba(127, 200, 143, 0.16), rgba(127, 200, 143, 0) 70%),
-        linear-gradient(180deg, #ffffff 0%, #f7f9f8 22%, #f7f9f8 78%, #ffffff 100%);
+    background: #ffffff;
 }
 
 /* road map: fades out far beyond the screen edges */
