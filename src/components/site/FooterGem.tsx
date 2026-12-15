@@ -174,9 +174,10 @@ export function FooterGem({ compact = false }: { compact?: boolean }) {
             const [gx, gy] = proj([-0.86, 0.12 * cX, 0.12 * sX]);
             const flare = reduce ? 0.8 : 0.35 + 0.75 * Math.pow(Math.abs(Math.sin(t * 0.0006)), 8);
             sx.globalCompositeOperation = "lighter";
-            const core = sx.createRadialGradient(gx, gy, 0, gx, gy, R * 0.36 * flare);
-            core.addColorStop(0, `rgba(255,255,255,${Math.min(1, 1.1 * flare)})`);
-            core.addColorStop(0.35, `rgba(255,255,255,${0.35 * flare})`);
+            // a small, bright core (a wide soft one turns into a fuzzy cloud of dots once dithered)
+            const core = sx.createRadialGradient(gx, gy, 0, gx, gy, R * 0.14 * flare);
+            core.addColorStop(0, `rgba(255,255,255,${Math.min(1, 1.2 * flare)})`);
+            core.addColorStop(0.5, `rgba(255,255,255,${0.55 * flare})`);
             core.addColorStop(1, "rgba(255,255,255,0)");
             sx.fillStyle = core;
             sx.fillRect(gx - R, gy - R, R * 2, R * 2);
@@ -184,7 +185,8 @@ export function FooterGem({ compact = false }: { compact?: boolean }) {
                 const ex = gx + Math.cos(angle) * len;
                 const ey = gy + Math.sin(angle) * len;
                 const g = sx.createLinearGradient(gx, gy, ex, ey);
-                g.addColorStop(0, `rgba(255,255,255,${0.9 * flare})`);
+                g.addColorStop(0, `rgba(255,255,255,${0.95 * flare})`);
+                g.addColorStop(0.6, `rgba(255,255,255,${0.35 * flare})`);
                 g.addColorStop(1, "rgba(255,255,255,0)");
                 sx.strokeStyle = g;
                 sx.lineWidth = w;

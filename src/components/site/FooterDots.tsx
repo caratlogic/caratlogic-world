@@ -92,7 +92,10 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                 for (let x = 0; x < cols; x++) {
                     const i = y * cols + x;
                     const dx = x - lens.x;
-                    const near = lens.k > 0.01 ? lens.k * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
+                    // the gathering fades out near the diamond, so dots never pile up into a halo round its edge
+                    const gd = gem ? Math.sqrt((x - gem[0]) ** 2 + (y - gem[1]) ** 2) / gem[2] : 9;
+                    const awayFromGem = Math.max(0, Math.min(1, (gd - 1.05) / 0.6));
+                    const near = lens.k > 0.01 ? lens.k * awayFromGem * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
                     const onGrid = x % 3 === 0 && y % 3 === 0;
                     // the loose grid everywhere (like a halftone screen); near the cursor, finer dots fill in between
                     const finer = !onGrid && near > 0.12 && (x + y) % 2 === 0;
@@ -102,7 +105,7 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                         const fx = Math.min(1, x / edgeX, (cols - 1 - x) / edgeX);
                         const edge = Math.max(0, Math.min(fx, fy));
                         // around the cursor the dots gather: the grid shows more of its dots, and finer ones appear
-                        const density = onGrid ? 0.12 * edge * (1 + 4.5 * near) : 0.5 * near * edge;
+                        const density = (onGrid ? 0.12 * edge * (1 + 4.5 * near) : 0.5 * near * edge) * (0.35 + 0.65 * awayFromGem);
                         on = seed[i] < density * (0.6 + 0.4 * Math.sin(tw + phase[i]));
                     }
                     // closest to the cursor, a soft brand-green glow
