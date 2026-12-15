@@ -224,4 +224,25 @@
     }
 }
 
+/* AutoReveal (components/site/AutoReveal.tsx): content further down a page with no entrance of its own fades and
+   lifts in once as it comes into view. The class is only added by script, so nothing is hidden without it. */
+.cl-ar {
+    opacity: 0 !important;
+    translate: 0 18px !important;
+    transition:
+        opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--ar-d, 0s),
+        translate 0.6s cubic-bezier(0.22, 1, 0.36, 1) var(--ar-d, 0s);
+}
+.cl-ar.cl-ar-in {
+    opacity: 1 !important;
+    translate: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    .cl-ar {
+        opacity: 1 !important;
+        translate: none !important;
+        transition: none;
+    }
+}
+
 @source "../components";

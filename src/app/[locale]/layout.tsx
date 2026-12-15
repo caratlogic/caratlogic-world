@@ -1,4 +1,5 @@
 import { SmoothScroll } from "@/components/site/SmoothScroll";
+import { AutoReveal } from "@/components/site/AutoReveal";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -71,6 +72,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                     <SiteFooter />
                     <ChatWidget />
                     <SmoothScroll />
+                    <AutoReveal />
                     {/* the diamond cursor on every page (mouse and trackpad only) */}
                     <DiamondCursor />
                 </NextIntlClientProvider>
