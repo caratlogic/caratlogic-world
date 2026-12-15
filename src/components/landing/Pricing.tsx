@@ -69,24 +69,6 @@ function cardStyle(featured: boolean): CSSProperties {
     };
 }
 
-function btnStyle(featured: boolean): CSSProperties {
-    return {
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        gap: 14,
-        minHeight: 54,
-        padding: "6px 6px 6px 24px",
-        borderRadius: 999,
-        fontSize: 17,
-        fontWeight: 600,
-        boxSizing: "border-box",
-        ...(featured
-            ? { background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #cfe3d6, 0 12px 26px rgba(44,111,75,0.3)" }
-            : { background: "#ffffff", border: "1px solid #cfe2d6", boxShadow: "0 8px 20px -14px rgba(16,24,20,0.35)" }),
-    };
-}
-
 function ArrowRight({ stroke }: { stroke: string }) {
     return (
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -100,7 +82,6 @@ function PlanCard({ plan, index, seen, extra, extraUsers, counts }: { plan: Plan
     const reduce = useReducedMotion();
     const featured = !!plan.featured;
     const t = useTranslations("home.pricing");
-    const tc = useTranslations("common.cta");
     const usersLabel = t("users", { count: plan.users + extraUsers });
 
     return (
@@ -137,12 +118,6 @@ function PlanCard({ plan, index, seen, extra, extraUsers, counts }: { plan: Plan
                 <PriceBreakdown base={plan.base} extra={extra} />
             </div>
 
-            <Link className="cl-btn" href="/contact-us?tab=demo" style={btnStyle(featured)}>
-                <span style={{ color: featured ? "#ffffff" : "#245c3e" }}>{tc("bookDemoTitle")}</span>
-                <span style={{ width: 42, height: 42, borderRadius: 999, background: featured ? "#ffffff" : "#245c3e", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                    <ArrowRight stroke={featured ? "#245c3e" : "#ffffff"} />
-                </span>
-            </Link>
 
             {/* everything this package includes (its users are the badge above); its inventory module line is painted over
                 with a highlighter stroke */}
