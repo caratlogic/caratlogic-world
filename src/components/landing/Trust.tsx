@@ -60,7 +60,7 @@ function Marked({ text, phrase }: { text: string; phrase: string }): ReactNode {
 
 /* ---------- reviews ---------- */
 
-function ReviewCard({ r, tilt }: { r: Review; tilt: number }) {
+function ReviewCard({ r, tilt, hidden = false }: { r: Review; tilt: number; hidden?: boolean }) {
     const t = useTranslations("home.trust.reviews");
     const locale = useLocale();
     const format = useFormatter();
@@ -72,6 +72,8 @@ function ReviewCard({ r, tilt }: { r: Review; tilt: number }) {
         }
     }, [locale]);
     return (
+        // the whole card opens this review on Trustpilot
+        <a className="tr-review-link" href={r.url} target="_blank" rel="noopener noreferrer" tabIndex={hidden ? -1 : undefined} aria-label={hidden ? undefined : `${r.title} — ${r.name}, ${t("on")}`}>
         <figure className="tr-review" style={{ rotate: `${tilt}deg` }}>
             <div className="tr-review-top">
                 <Stars value={r.rating} size={17} />
@@ -92,8 +94,14 @@ function ReviewCard({ r, tilt }: { r: Review; tilt: number }) {
                         {regions?.of(r.country) ?? r.country} · {format.dateTime(new Date(`${r.date}T00:00:00Z`), { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}
                     </span>
                 </span>
+                <span className="tr-review-go" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M7 17 17 7M8 7h9v9" />
+                    </svg>
+                </span>
             </div>
         </figure>
+        </a>
     );
 }
 
@@ -102,7 +110,7 @@ function Lane({ reviews, reverse, seconds, horizontal }: { reviews: Review[]; re
     const cards = (copy: number) =>
         reviews.map((r, i) => (
             <div key={`${copy}-${i}`} className="tr-lane-item" aria-hidden={copy > 0 || undefined}>
-                <ReviewCard r={r} tilt={(i + (reverse ? 1 : 0)) % 2 ? 1.2 : -1.2} />
+                <ReviewCard r={r} tilt={(i + (reverse ? 1 : 0)) % 2 ? 1.2 : -1.2} hidden={copy > 0} />
             </div>
         ));
     return (
@@ -252,7 +260,7 @@ function DayBars({ history, label }: { history: DayState[]; label: string }) {
                 date.setDate(today.getDate() - (days.length - 1 - i));
                 const tip = `${format.dateTime(date, { day: "numeric", month: "short" })} · ${t(`day.${d}`)}`;
                 const side = i < days.length / 3 ? " tr-tip-l" : i >= (days.length * 2) / 3 ? " tr-tip-r" : "";
-                return <li key={i} className={`tr-d-${d}${side}`} data-tip={tip} style={{ animationDelay: `${i * 6}ms` }} />;
+                return <li key={i} className={`tr-d-${d}${side}`} data-tip={tip} style={{ animationDelay: `${0.25 + i * 0.006}s` }} />;
             })}
         </ol>
     );
@@ -276,53 +284,54 @@ function LiveStatus({ data, failed }: { data: SystemStatus | null; failed: boole
         ? comps.map((c) => ({ key: c.name, label: SERVICE_KEY[c.name] ? t(`services.${SERVICE_KEY[c.name]}`) : c.name, tn: tone(c.status), uptime: c.uptime, history: c.history ?? [] }))
         : (["inventory", "identity", "kyc"] as const).map((k) => ({ key: k, label: t(`services.${k}`), tn: "none" as Tone, uptime: null, history: [] as DayState[] }));
     const up = comps.filter((c) => tone(c.status) === "ok").length;
+    // the cards rise in and the bars grow once the panel is on screen (and the data is there)
+    const box = useRef<HTMLDivElement>(null);
+    const seen = useInView(box, { once: true, amount: 0.35 });
     return (
-        <div className={`tr-live tr-state-${overall}${data ? "" : " tr-live-wait"}`}>
-            <div className="tr-live-top">
+        <div ref={box} className={`tr-live tr-state-${overall}${data ? "" : " tr-live-wait"}${seen && data ? " tr-live-in" : ""}`}>
+            <div className="tr-live-sum">
+                <span className="tr-live-kicker">
+                    {t("heading")}
+                    <span className="tr-live-chip">
+                        <i aria-hidden="true" />
+                        {t("live")}
+                    </span>
+                </span>
                 <div className="tr-live-main">
                     <span className="tr-beacon" aria-hidden="true">
                         <span />
                     </span>
-                    <div className="tr-live-text">
-                        <span className="tr-live-kicker">
-                            {t("heading")}
-                            <span className="tr-live-chip">
-                                <i aria-hidden="true" />
-                                {t("live")}
-                            </span>
-                        </span>
-                        <strong aria-live="polite">{headline}</strong>
-                        <span className="tr-live-sub">
-                            {off ? t("unavailable") : data?.checkedAt ? t("checked", { time: format.relativeTime(new Date(data.checkedAt), now) }) : "\u00a0"}
-                            {data && comps.length ? (
-                                <>
-                                    <span aria-hidden="true"> · </span>
-                                    {t("servicesUp", { up, total: comps.length })}
-                                </>
-                            ) : null}
-                        </span>
-                    </div>
+                    <strong aria-live="polite">{headline}</strong>
                 </div>
+                <span className="tr-live-sub">
+                    {off ? t("unavailable") : data?.checkedAt ? t("checked", { time: format.relativeTime(new Date(data.checkedAt), now) }) : "\u00a0"}
+                    {data && comps.length ? (
+                        <>
+                            <span aria-hidden="true"> · </span>
+                            {t("servicesUp", { up, total: comps.length })}
+                        </>
+                    ) : null}
+                </span>
                 <a className="tr-link" href={STATUS_URL} target="_blank" rel="noopener noreferrer">
                     {t("view")} <span aria-hidden="true">↗</span>
                 </a>
             </div>
             {!off && (
                 <ul className="tr-svcs">
-                    {rows.map((r) => (
-                        <li key={r.key} className={`tr-svc tr-svc-${r.tn}`}>
+                    {rows.map((r, i) => (
+                        <li key={r.key} className={`tr-svc tr-svc-${r.tn}`} style={{ animationDelay: `${0.1 + i * 0.08}s` }}>
                             <div className="tr-svc-head">
                                 <span className="tr-svc-name">{r.label}</span>
                                 <span className="tr-svc-state">
                                     <i aria-hidden="true" />
                                     {t(`states.${STATE_KEY[r.tn]}`)}
                                 </span>
-                                <span className="tr-svc-up">{r.uptime != null ? `${pct(r.uptime)} ${t("uptime")}` : ""}</span>
                             </div>
                             <DayBars history={r.history} label={r.label} />
-                            <div className="tr-svc-foot" aria-hidden="true">
-                                <span>{t("daysAgo")}</span>
-                                <span>{t("today")}</span>
+                            <div className="tr-svc-foot">
+                                <span aria-hidden="true">{t("daysAgo")}</span>
+                                <b>{r.uptime != null ? `${pct(r.uptime)} ${t("uptime")}` : ""}</b>
+                                <span aria-hidden="true">{t("today")}</span>
                             </div>
                         </li>
                     ))}

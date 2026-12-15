@@ -19,7 +19,8 @@ import "./logo-pop.css";
  *   Two copies of the track move together: the plain one carries the links, the coloured one on top is
  *   only drawn inside the loupe.
  * - Clients who reviewed CaratLogic on Trustpilot open a small review card when hovered or focused (tapped once on
- *   touch screens; a second tap follows the link). The strip stops while it is open, so the card stays under its logo.
+ *   touch screens; a second tap follows the link). The strip stops while it is open, so the card stays under its logo;
+ *   the card itself opens that review on Trustpilot.
  */
 
 type Size = "lg" | "sm";
@@ -84,10 +85,12 @@ function ReviewPop({ pop, size, onEnter, onLeave }: { pop: Pop; size: Size; onEn
     const { review: r, client } = pop;
     const at = r.excerpt.indexOf(r.highlight);
     return (
-        <motion.div
+        <motion.a
             className={`lg-pop lg-pop-${size}`}
-            role="dialog"
-            aria-label={t("reviewAria", { name: client.name })}
+            href={r.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${t("reviewAria", { name: client.name })} — ${t("reviewed")}`}
             onPointerEnter={onEnter}
             onPointerLeave={onLeave}
             initial={{ opacity: 0, y: -6, scale: 0.97 }}
@@ -107,7 +110,12 @@ function ReviewPop({ pop, size, onEnter, onLeave }: { pop: Pop; size: Size; onEn
                         </i>
                     ))}
                 </span>
-                <span className="lg-pop-src">{t("reviewed")}</span>
+                <span className="lg-pop-src">
+                    {t("reviewed")}
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M8 7h9v9" />
+                    </svg>
+                </span>
             </div>
             <p className="lg-pop-title">{r.title}</p>
             <p className="lg-pop-quote">
@@ -122,7 +130,7 @@ function ReviewPop({ pop, size, onEnter, onLeave }: { pop: Pop; size: Size; onEn
                     <small>{client.name}</small>
                 </span>
             </div>
-        </motion.div>
+        </motion.a>
     );
 }
 

@@ -2,7 +2,8 @@
  * CaratLogic's reviews on Trustpilot (https://www.trustpilot.com/review/caratlogic.com), for the Trust section.
  * The excerpts are quoted word for word from each review (in the reviewers' own English); names are shown the
  * way Trustpilot shows them, shortened to a first name and initial. Update these, and SCORE / COUNT, when new
- * reviews come in (Trustpilot's page is the source; it can't be read automatically).
+ * reviews come in (Trustpilot's page is the source; it can't be read automatically). Each review links to its own
+ * page on Trustpilot (checked against the page in December 2026).
  */
 
 export const TRUSTPILOT_URL = "https://www.trustpilot.com/review/caratlogic.com";
@@ -22,6 +23,8 @@ export type Review = {
     date: string;
     /** The phrase in the excerpt to mark with a highlighter (word for word from it). */
     highlight: string;
+    /** The review's own page on Trustpilot (clicking the review opens it). */
+    url: string;
 };
 
 export const REVIEWS: Review[] = [
@@ -34,6 +37,7 @@ export const REVIEWS: Review[] = [
         country: "GB",
         date: "2026-11-06",
         highlight: "complete control and oversight of my business",
+        url: "https://www.trustpilot.com/reviews/6aed007d57c5260215eba580",
     },
     {
         rating: 5,
@@ -44,6 +48,7 @@ export const REVIEWS: Review[] = [
         country: "PL",
         date: "2026-11-06",
         highlight: "in a matter of days",
+        url: "https://www.trustpilot.com/reviews/6aedddd7ee966d5813ddbc08",
     },
     {
         rating: 5,
@@ -54,6 +59,7 @@ export const REVIEWS: Review[] = [
         country: "BE",
         date: "2026-11-09",
         highlight: "saves a tremendous amount of time",
+        url: "https://www.trustpilot.com/reviews/6af18c6a2d4907b13e8478cd",
     },
     {
         rating: 5,
@@ -63,5 +69,6 @@ export const REVIEWS: Review[] = [
         country: "AE",
         date: "2026-11-18",
         highlight: "always reachable",
+        url: "https://www.trustpilot.com/reviews/6afdf674a79ae913f52bb8f0",
     },
 ];

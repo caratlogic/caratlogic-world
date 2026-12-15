@@ -300,6 +300,41 @@
     border-color: #b9dcc5;
     box-shadow: 0 18px 34px -18px rgba(36, 92, 62, 0.35);
 }
+/* each card is a link to its review on Trustpilot; a small arrow at the end of the byline turns green on hover */
+.tr-review-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.tr-lane-x .tr-review-link {
+    display: flex;
+    flex: 1;
+}
+.tr-review-link:focus-visible {
+    outline: 2px solid #317a51;
+    outline-offset: 3px;
+}
+.tr-review-go {
+    flex: none;
+    margin-left: auto;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #6b736f;
+    background: #f3f5f4;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+.tr-review-link:hover .tr-review-go {
+    color: #ffffff;
+    background: #317a51;
+    transform: translate(1px, -1px);
+}
 .tr-review-top {
     display: flex;
     align-items: center;
@@ -373,20 +408,19 @@
     color: #6b736f;
 }
 
-/* ---- live status under the reviews: the overall state, then each service with its uptime and last 90 days */
+/* ---- live status under the reviews, compact: a summary card, then a small card per service with its uptime and
+   last 90 days as slim bars. The cards rise in, the bars grow left to right, the beacon ripples. */
 .tr-live {
     --tone: #3fae6c;
     position: relative;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    padding: 24px 26px 20px;
-    border-radius: 26px;
-    background: #ffffff;
+    display: grid;
+    grid-template-columns: minmax(250px, 1.05fr) minmax(0, 3fr);
+    gap: 12px;
+    padding: 12px;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #ffffff, #f6f9f7);
     border: 1px solid #e3ece6;
-    box-shadow:
-        0 0 0 6px #f4f7f5,
-        0 24px 50px -34px rgba(16, 24, 20, 0.35);
+    box-shadow: 0 20px 44px -32px rgba(16, 24, 20, 0.35);
     overflow: hidden;
 }
 .tr-state-warn,
@@ -419,21 +453,20 @@
         transform: translateX(260%);
     }
 }
-.tr-live-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-.tr-live-main {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-.tr-live-text {
+
+/* the summary card */
+.tr-live-sum {
+    position: relative;
     display: flex;
     flex-direction: column;
-    gap: 3px;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    background:
+        radial-gradient(120% 120% at 0% 0%, color-mix(in srgb, var(--tone) 12%, #ffffff), rgba(255, 255, 255, 0) 65%),
+        #ffffff;
+    border: 1px solid color-mix(in srgb, var(--tone) 22%, #e3ece6);
 }
 .tr-live-kicker {
     display: inline-flex;
@@ -449,10 +482,10 @@
     gap: 5px;
     padding: 2px 8px;
     border-radius: 999px;
-    background: #e7f5ec;
+    background: color-mix(in srgb, var(--tone) 14%, #ffffff);
     font-size: 11px;
     font-weight: 600;
-    color: #23714a;
+    color: color-mix(in srgb, var(--tone) 70%, #000000);
 }
 .tr-live-chip i {
     width: 6px;
@@ -466,25 +499,35 @@
         opacity: 0.25;
     }
 }
-.tr-live-text strong {
-    font-size: 21px;
-    line-height: 1.2;
-    font-weight: 600;
+.tr-live-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.tr-live-main strong {
+    font-size: 17px;
+    line-height: 1.25;
+    font-weight: 650;
     letter-spacing: -0.02em;
     color: #0c0c10;
 }
 .tr-live-sub {
-    font-size: 13.5px;
+    font-size: 12.5px;
     color: #5f6663;
+}
+.tr-live-sum .tr-link {
+    margin-top: auto;
+    padding-top: 4px;
+    font-size: 13px;
 }
 /* a live beacon: a solid core and two rings rippling out from it */
 .tr-beacon {
     position: relative;
     flex: none;
-    width: 40px;
-    height: 40px;
+    width: 26px;
+    height: 26px;
     border-radius: 50%;
-    background: color-mix(in srgb, var(--tone) 14%, #ffffff);
+    background: color-mix(in srgb, var(--tone) 16%, #ffffff);
     display: grid;
     place-items: center;
 }
@@ -494,7 +537,7 @@
     position: absolute;
     inset: 0;
     border-radius: 50%;
-    border: 2px solid var(--tone);
+    border: 1.5px solid var(--tone);
     opacity: 0;
     animation: trRing 2.4s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
 }
@@ -502,108 +545,128 @@
     animation-delay: 1.2s;
 }
 .tr-beacon span {
-    width: 14px;
-    height: 14px;
+    width: 10px;
+    height: 10px;
     border-radius: 50%;
     background: var(--tone);
     box-shadow:
-        0 0 0 3px #ffffff,
-        0 0 12px 2px color-mix(in srgb, var(--tone) 55%, transparent);
+        0 0 0 2px #ffffff,
+        0 0 10px 1px color-mix(in srgb, var(--tone) 55%, transparent);
 }
 @keyframes trRing {
     0% {
         opacity: 0.7;
-        transform: scale(0.5);
+        transform: scale(0.55);
     }
     80%,
     100% {
         opacity: 0;
-        transform: scale(1.6);
+        transform: scale(1.7);
     }
 }
-.tr-live .tr-link {
-    flex: none;
-}
 
-/* the services: one row each, with its 90 days */
+/* the service cards */
 .tr-svcs {
     list-style: none;
     margin: 0;
     padding: 0;
-    display: flex;
-    flex-direction: column;
-    border-top: 1px solid #eef0ef;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
 }
 .tr-svc {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    padding: 14px 0 12px;
-    border-bottom: 1px solid #eef0ef;
+    gap: 10px;
+    min-width: 0;
+    padding: 14px 16px 12px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e6ebe8;
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
 }
-.tr-svc:last-child {
-    border-bottom: none;
-    padding-bottom: 2px;
+.tr-svc:hover {
+    border-color: #c8ddd0;
+    box-shadow: 0 12px 24px -16px rgba(16, 24, 20, 0.3);
+    transform: translateY(-2px);
+}
+.tr-live:not(.tr-live-in) .tr-svc {
+    opacity: 0;
+    transform: translateY(10px);
+}
+.tr-live-in .tr-svc {
+    animation: trCardIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes trCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
 }
 .tr-svc-head {
     display: flex;
     align-items: center;
-    gap: 12px;
+    justify-content: space-between;
+    gap: 8px;
 }
 .tr-svc-name {
-    font-size: 15px;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14.5px;
     font-weight: 600;
     color: #0c0c10;
 }
 .tr-svc-state {
+    flex: none;
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    font-size: 13px;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #ecf7f0;
+    font-size: 11.5px;
     font-weight: 600;
     color: #2f7650;
 }
 .tr-svc-state i {
-    width: 8px;
-    height: 8px;
+    width: 6px;
+    height: 6px;
     border-radius: 50%;
     background: #3fae6c;
-    box-shadow: 0 0 0 3px rgba(63, 174, 108, 0.18);
 }
 .tr-svc-warn .tr-svc-state,
 .tr-svc-maint .tr-svc-state {
+    background: #fdf3df;
     color: #a8700f;
 }
 .tr-svc-warn .tr-svc-state i,
 .tr-svc-maint .tr-svc-state i {
     background: #e3a12f;
-    box-shadow: 0 0 0 3px rgba(227, 161, 47, 0.2);
 }
 .tr-svc-down .tr-svc-state {
+    background: #fdeaea;
     color: #c22e33;
 }
 .tr-svc-down .tr-svc-state i {
     background: #e5484d;
-    box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.2);
 }
 .tr-svc-none .tr-svc-state {
+    background: #f1f3f2;
     color: #6b736f;
 }
 .tr-svc-none .tr-svc-state i {
     background: #b9c3be;
-    box-shadow: none;
 }
-.tr-svc-up {
-    margin-left: auto;
-    font-size: 13.5px;
-    font-weight: 600;
-    color: #1f5236;
-    font-variant-numeric: tabular-nums;
-}
+/* 90 days as slim bars */
 .tr-days {
     display: flex;
-    gap: 3px;
-    height: 32px;
+    gap: 1.5px;
+    height: 26px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -612,25 +675,30 @@
     position: relative;
     flex: 1;
     min-width: 0;
-    border-radius: 3px;
+    border-radius: 2px;
     transform-origin: 50% 100%;
-    animation: trBar 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
     transition:
         filter 0.15s ease,
         scale 0.15s ease;
 }
+.tr-live:not(.tr-live-in) .tr-days li {
+    opacity: 0;
+}
+.tr-live-in .tr-days li {
+    animation: trBar 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
 @keyframes trBar {
     from {
-        transform: scaleY(0.2);
+        transform: scaleY(0.15);
         opacity: 0;
     }
 }
 .tr-days li:hover {
-    scale: 1 1.15;
-    filter: brightness(0.92);
+    scale: 1 1.18;
+    filter: brightness(0.9);
 }
 .tr-d-up {
-    background: linear-gradient(180deg, #56c283, #3fae6c);
+    background: linear-gradient(180deg, #5bc78a, #3fae6c);
 }
 .tr-d-minor {
     background: #f2c14e;
@@ -645,24 +713,21 @@
     background: #3b9ad9;
 }
 .tr-d-none {
-    background: #e9eeeb;
-}
-.tr-live-wait .tr-d-none {
-    background: #f1f4f2;
+    background: #e8ede9;
 }
 /* a day's tip exists only while it is hovered (so it never widens the page) */
 .tr-days li::after {
     content: attr(data-tip);
     position: absolute;
     left: 50%;
-    bottom: calc(100% + 10px);
+    bottom: calc(100% + 9px);
     translate: -50% 0;
     display: none;
-    padding: 6px 9px;
-    border-radius: 9px;
+    padding: 5px 8px;
+    border-radius: 8px;
     background: #0f2a1c;
     color: #ffffff;
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 500;
     white-space: nowrap;
     pointer-events: none;
@@ -683,9 +748,33 @@
 }
 .tr-svc-foot {
     display: flex;
+    align-items: baseline;
     justify-content: space-between;
-    font-size: 12px;
+    gap: 8px;
+    font-size: 11.5px;
     color: #6b736f;
+    white-space: nowrap;
+}
+.tr-svc-foot b {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #1f5236;
+    font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1100px) {
+    .tr-live {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .tr-live-sum {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 16px;
+    }
+    .tr-live-sum .tr-link {
+        margin: 0 0 0 auto;
+        padding: 0;
+    }
 }
 
 .tr-link:focus-visible,
@@ -739,28 +828,40 @@
     font-size: 14px;
 }
 .lp-trust-m .tr-live {
-    padding: 20px 16px 16px;
-    border-radius: 24px;
-    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 22px;
 }
-.lp-trust-m .tr-live-top {
+.lp-trust-m .tr-live-sum {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
+    padding: 14px 16px;
 }
-.lp-trust-m .tr-live-text strong {
-    font-size: 18px;
+.lp-trust-m .tr-live-sum .tr-link {
+    margin: 2px 0 0;
 }
-.lp-trust-m .tr-svc-head {
-    flex-wrap: wrap;
-    gap: 4px 10px;
+.lp-trust-m .tr-svcs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+}
+.lp-trust-m .tr-svc {
+    padding: 10px 12px 9px;
+    gap: 7px;
+    border-radius: 14px;
+}
+.lp-trust-m .tr-svc-name {
+    font-size: 14px;
 }
 .lp-trust-m .tr-days {
-    gap: 1.5px;
-    height: 28px;
+    height: 18px;
+    gap: 1px;
 }
 .lp-trust-m .tr-days li {
-    border-radius: 2px;
+    border-radius: 1px;
+}
+.lp-trust-m .tr-svc-foot {
+    font-size: 11px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -769,8 +870,14 @@
     .tr-live-chip i,
     .tr-beacon::before,
     .tr-beacon::after,
-    .tr-days li {
+    .tr-live-in .tr-days li,
+    .tr-live-in .tr-svc {
         animation: none;
+    }
+    .tr-live:not(.tr-live-in) .tr-svc,
+    .tr-live:not(.tr-live-in) .tr-days li {
+        opacity: 1;
+        transform: none;
     }
     /* without the drift, the wall scrolls by hand */
     .tr-wall {

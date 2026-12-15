@@ -1,7 +1,7 @@
 "use client";
 
 import { animate, AnimatePresence, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useTranslations } from "next-intl";
 import "./pricing-builder.css";
 
@@ -151,10 +151,13 @@ const EASE_OUT = [0.22, 1, 0.36, 1] as const;
 type ShortKey = "kyc" | "module" | "user" | "apiKey";
 const SHORT: ShortKey[] = ["module", "apiKey", "user", "kyc"]; // by add-on index
 
+/** Each add-on's own colour (by add-on index: module, API key, user, KYC), like the menu icons. */
+const HUE = ["#0284c7", "#d97706", "#7c3aed", "#16a34a"];
+
 /**
- * Build your plan, as an add-on panel: the title with one line under it, then a tile per add-on (its icon, name,
- * price per month, a line on what it is, and its control: KYC is a switch, the others start as an "Add" button that
- * becomes a − n + stepper), then the running add-ons total. A picked tile turns soft green with a check.
+ * Build your plan, as one slim bar: the label, a chip per add-on (its coloured icon, name and price; a click adds it
+ * and another removes it; the countable ones get a small − n + once added) and the running total. Hovering or
+ * focusing a chip shows a small card saying what the add-on is.
  */
 export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<typeof usePlanBuilder>; compact?: boolean }) {
     const t = useTranslations("home.pricing");
@@ -166,103 +169,54 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
 
     return (
         <div className={compact ? "pb pb-compact" : "pb"} role="group" aria-label={t("config.title")} data-cursor="system">
-            <div className="pb-head">
-                <span className="pb-head-ic" aria-hidden="true">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6" />
-                    </svg>
-                </span>
-                <span className="pb-head-txt">
-                    <b>{t("config.title")}</b>
-                    <span>{t("config.lead")}</span>
-                </span>
-            </div>
+            <span className="pb-label">
+                <b>{t("config.title")}</b>
+                <span>{t("config.lead")}</span>
+            </span>
 
-            <div className="pb-tiles">
+            <div className="pb-chips">
                 {SHOWN.map((i) => {
                     const n = counts[i];
                     const on = n > 0;
                     const name = addons[i].name;
                     const short = t(`config.short.${SHORT[i]}`);
-                    const body = (
-                        <>
-                            <span className="pb-tile-top">
-                                <span className="pb-tile-ic" aria-hidden="true">
-                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round">
-                                        {ICONS[i]}
-                                    </svg>
-                                </span>
-                                <span className="pb-tile-price">
-                                    +{euro(ADDON_UNIT[i])}
-                                    <small>{t("perMonth")}</small>
-                                </span>
-                            </span>
-                            <span className="pb-tile-name">
-                                {short}
-                                <span className="pb-tile-check" aria-hidden="true">
-                                    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round">
-                                        <path d="m5 12 5 5L20 7" />
-                                    </svg>
-                                </span>
-                            </span>
-                            <span className="pb-tile-desc">{desc[i]}</span>
-                        </>
-                    );
-                    // KYC is on/off: the whole tile is the switch
-                    if (i === KYC) {
-                        return (
-                            <button key={i} type="button" role="switch" aria-checked={on} aria-label={`${name}: ${desc[i]}`} className={on ? "pb-tile pb-tile-on" : "pb-tile"} onClick={() => set(KYC, on ? 0 : 1)}>
-                                {body}
-                                <span className="pb-tile-ctl">
-                                    <span className="pb-switch" aria-hidden="true">
-                                        <i />
-                                    </span>
-                                    <span className="pb-tile-state">{on ? t("config.on") : t("config.add")}</span>
-                                </span>
-                            </button>
-                        );
-                    }
-                    // the others: an "Add" button until picked, then a stepper
                     return (
-                        <div key={i} className={on ? "pb-tile pb-tile-on" : "pb-tile"} title={`${name}: ${desc[i]}`}>
-                            {body}
-                            <span className="pb-tile-ctl">
-                                <AnimatePresence initial={false} mode="popLayout">
-                                    {on ? (
-                                        <motion.span key="step" initial={reduce ? false : { opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.9 }} transition={{ duration: 0.18 }}>
-                                            <Stepper value={n} max={ADDON_MAX[i]} name={name} onChange={(v) => set(i, v)} />
-                                        </motion.span>
-                                    ) : (
-                                        <motion.button
-                                            key="add"
-                                            type="button"
-                                            className="pb-add"
-                                            aria-label={`${t("config.more")}: ${name}`}
-                                            onClick={() => set(i, 1)}
-                                            initial={reduce ? false : { opacity: 0, scale: 0.9 }}
-                                            animate={{ opacity: 1, scale: 1 }}
-                                            exit={{ opacity: 0, scale: 0.9 }}
-                                            transition={{ duration: 0.18 }}
-                                        >
-                                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" aria-hidden="true">
-                                                <path d="M12 5v14M5 12h14" />
-                                            </svg>
-                                            {t("config.add")}
-                                        </motion.button>
-                                    )}
-                                </AnimatePresence>
+                        <div key={i} className={on ? "pb-chip pb-chip-on" : "pb-chip"} style={{ "--c": HUE[i] } as CSSProperties}>
+                            <button
+                                type="button"
+                                className="pb-chip-main"
+                                aria-pressed={on}
+                                aria-label={`${name}, +${euro(ADDON_UNIT[i])} ${t("perMonth")}: ${desc[i]}`}
+                                onClick={() => set(i, on ? 0 : 1)}
+                            >
+                                <span className="pb-chip-ic" aria-hidden="true">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                                        {on ? <path d="m5 12 5 5L20 7" /> : ICONS[i]}
+                                    </svg>
+                                </span>
+                                <span className="pb-chip-name">{short}</span>
+                                {/* once a countable add-on is in, its price gives way to the counter (so the row never grows) */}
+                                {on && i !== KYC ? null : <span className="pb-chip-price">+{euro(ADDON_UNIT[i])}</span>}
+                            </button>
+                            {on && i !== KYC ? (
+                                <span className="pb-chip-step">
+                                    <Stepper value={n} max={ADDON_MAX[i]} name={name} onChange={(v) => set(i, v)} />
+                                </span>
+                            ) : null}
+                            <span className="pb-tip" role="tooltip">
+                                <b>
+                                    {name} · +{euro(ADDON_UNIT[i])} {t("perMonth")}
+                                </b>
+                                {desc[i]}
                             </span>
                         </div>
                     );
                 })}
             </div>
 
-            <div className={extra > 0 ? "pb-sum pb-sum-on" : "pb-sum"} aria-live="polite">
-                <span className="pb-sum-label">{t("config.total")}</span>
-                <span className="pb-sum-n">
-                    <span>
-                        +<Euro value={extra} run intro={false} />
-                    </span>
+            <span className={extra > 0 ? "pb-total pb-total-on" : "pb-total"} aria-live="polite">
+                <span className="pb-total-n">
+                    +<Euro value={extra} run intro={false} />
                     <small>{t("perMonth")}</small>
                 </span>
                 <AnimatePresence initial={false}>
@@ -272,19 +226,20 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
                             type="button"
                             className="pb-reset"
                             onClick={reset}
-                            initial={reduce ? false : { opacity: 0, y: -4 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            exit={{ opacity: 0, y: -4 }}
+                            aria-label={t("config.reset")}
+                            title={t("config.reset")}
+                            initial={reduce ? false : { opacity: 0, scale: 0.6, width: 0 }}
+                            animate={{ opacity: 1, scale: 1, width: 26 }}
+                            exit={reduce ? { opacity: 0 } : { opacity: 0, scale: 0.6, width: 0 }}
                             transition={{ duration: 0.2 }}
                         >
                             <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true">
                                 <path d="M6 6l12 12M18 6 6 18" />
                             </svg>
-                            {t("config.reset")}
                         </motion.button>
                     )}
                 </AnimatePresence>
-            </div>
+            </span>
         </div>
     );
 }
