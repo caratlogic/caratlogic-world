@@ -70,11 +70,11 @@ Attribuez la gestion des champs au bon métier. Les conditions proposées et leu
 
 Avant de diffuser un rapport, testez quelques lignes très différentes : une pierre vendue avec remise, une pierre en stock avec une offre modifiée et une opération avec avoir. Demandez à une personne qui n’a pas préparé le fichier de retrouver le justificatif de chaque montant. Si elle hésite entre deux sources ou ne sait pas sur quelle date filtrer, clarifiez les intitulés et le mode de sélection avant diffusion. Cette vérification est plus utile qu’un tableau parfaitement aligné dont les montants cessent d’être explicables dès le mois suivant.
 
-## Préparer un essai dans Carat Logic
+## Préparer un essai dans CaratLogic
 
-La [gestion du stock de diamants de Carat Logic](/fr/features/diamond-inventory) présente le suivi des caractéristiques et des rapports gemmologiques, des colonnes personnalisables, des droits d’accès et des fonctions de prix et de gestion commerciale. Elle décrit également, pour les équipes utilisant RapNet, une consultation de référence et un écart relatif à Rap. L’usage d’une référence dans le suivi commercial ne change pas la nature de cette référence et ne détermine pas le montant de clôture de votre entreprise.
+La [gestion du stock de diamants de CaratLogic](/fr/features/diamond-inventory) présente le suivi des caractéristiques et des rapports gemmologiques, des colonnes personnalisables, des droits d’accès et des fonctions de prix et de gestion commerciale. Elle décrit également, pour les équipes utilisant RapNet, une consultation de référence et un écart relatif à Rap. L’usage d’une référence dans le suivi commercial ne change pas la nature de cette référence et ne détermine pas le montant de clôture de votre entreprise.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), partez d’une pierre fictive comparable à VAL-043. Demandez à voir comment votre équipe pourrait conserver le coût justifié, distinguer deux offres datées et rapprocher la facture, puis vérifier les colonnes et les droits d’un export. Précisez la devise, l’unité, le traitement d’un avoir éventuel et le périmètre souhaité. Faites confirmer la configuration nécessaire et les règles qui doivent rester dans vos procédures comptables plutôt que de supposer que les trois montants se calculent ou se réconcilient automatiquement.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), partez d’une pierre fictive comparable à VAL-043. Demandez à voir comment votre équipe pourrait conserver le coût justifié, distinguer deux offres datées et rapprocher la facture, puis vérifier les colonnes et les droits d’un export. Précisez la devise, l’unité, le traitement d’un avoir éventuel et le périmètre souhaité. Faites confirmer la configuration nécessaire et les règles qui doivent rester dans vos procédures comptables plutôt que de supposer que les trois montants se calculent ou se réconcilient automatiquement.
 
 ## Questions fréquentes
 

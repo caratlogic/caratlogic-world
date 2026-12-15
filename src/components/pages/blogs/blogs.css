@@ -11,23 +11,7 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 48px 32px;
 }
-.pg-blogs .cl-post .cl-pt {
-    transition: color 0.15s ease;
-}
-.pg-blogs .cl-post:hover .cl-pt {
-    color: #245c3e;
-}
-.pg-blogs .cl-post img {
-    transition: transform 0.4s ease;
-}
-.pg-blogs .cl-post:hover img {
-    transform: scale(1.04);
-}
-.pg-blogs .cl-post:focus-visible {
-    outline: 3px solid #317a51;
-    outline-offset: 6px;
-    border-radius: 20px;
-}
+
 /* search field — the design system's .cl-in input */
 .pg-blogs .cl-in {
     width: 100%;
@@ -71,12 +55,8 @@
     }
 }
 @media (prefers-reduced-motion: reduce) {
-    .pg-blogs .cl-post img,
     .pg-blogs .cl-in {
         transition: none;
-    }
-    .pg-blogs .cl-post:hover img {
-        transform: none;
     }
 }
 

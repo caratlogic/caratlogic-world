@@ -1,4 +1,4 @@
-import type { BlogMeta } from "@/content/blogs";
+import type { BlogCategory, BlogMeta } from "@/content/blogs";
 
 /**
  * Blog listing cards (BlogPage.dc.html / BlogPageMobile.dc.html). The page builds them on the server from
@@ -7,16 +7,19 @@ import type { BlogMeta } from "@/content/blogs";
  * the articles themselves are text only.
  * `d` is the ISO publish date and `r` the reading time in minutes; both are formatted in the page's language.
  */
-export type BlogPost = { t: string; e: string; d: string; r: number; img: string; href: string };
+export type BlogPost = { t: string; e: string; d: string; r: number; img: string; href: string; c: BlogCategory };
+
+/** The categories, in filter order; their labels are common.links.<category>. */
+export const BLOG_CATEGORIES: BlogCategory[] = ["inventoryGuides", "kycCompliance", "industryInsights"];
 
 /** Posts shown before "Show more" (and added per click). */
 export const PAGE_SIZE = 12;
 
-/** Shared cover for every card: Carat Logic logo + "Blog" on the site's pale green (no text to translate). */
+/** Shared cover for every card: CaratLogic logo + "Blog" on the site's pale green (no text to translate). */
 const COVER = "/blog-cover.webp";
 
 export function toCards(posts: BlogMeta[]): BlogPost[] {
-    return posts.map((b) => ({ t: b.title, e: b.description, d: b.date, r: b.readMinutes, img: COVER, href: `/blogs/${b.slug}` }));
+    return posts.map((b) => ({ t: b.title, e: b.description, d: b.date, r: b.readMinutes, img: COVER, href: `/blogs/${b.slug}`, c: b.category }));
 }
 
 /** Card dates: "Dec 12, 2026" in English, formatted in the page's language. */

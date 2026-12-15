@@ -63,7 +63,7 @@ Si votre procédure autorise des tolérances, définissez leur périmètre avant
 
 ## Relier le registre d’achat sans promettre une automatisation
 
-Les [fonctions financières de Carat Logic](/fr/features/invoicing-transactions) présentent des processus liés aux achats, aux réceptions et au suivi de coûts. Elles peuvent fournir des références utiles au rapprochement. Cette présentation ne prouve pas l’ingestion automatique de toute facture entrante, le rapprochement par ligne sur tout réseau ou la comptabilisation sans intervention. Vérifiez vos points de contrôle et vos interfaces avec un exemple fictif. Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), demandez à retrouver la commande et la réception séparée, puis à montrer où l’exception serait enregistrée et qui pourrait l’approuver.
+Les [fonctions financières de CaratLogic](/fr/features/invoicing-transactions) présentent des processus liés aux achats, aux réceptions et au suivi de coûts. Elles peuvent fournir des références utiles au rapprochement. Cette présentation ne prouve pas l’ingestion automatique de toute facture entrante, le rapprochement par ligne sur tout réseau ou la comptabilisation sans intervention. Vérifiez vos points de contrôle et vos interfaces avec un exemple fictif. Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), demandez à retrouver la commande et la réception séparée, puis à montrer où l’exception serait enregistrée et qui pourrait l’approuver.
 
 Pour tester le circuit avant usage, rejouez également une facture sans référence de réception et une facture qui porte le numéro d’un document déjà traité. Fixez ce que chaque rôle doit pouvoir constater sans accès étendu. Le gestionnaire des achats doit pouvoir identifier la commande concernée ; la finance doit voir le statut de l’exception et la preuve de décision. Ne mélangez pas l’explication du rapprochement avec la source à modifier : la correction d’une réception suit son propre chemin, et la facture d’origine reste inchangée. Répétez le test après une modification de format ou de règle d’approbation.
 
@@ -105,6 +105,6 @@ Seulement sur une base de comparaison approuvée. Gardez les montants d’origin
 
 Une livraison non acceptée, un montant calculé par pièce au lieu du carat, une référence de rapport erronée ou un document dupliqué suffisent à laisser le contrôle ouvert.
 
-### Carat Logic rapproche-t-il automatiquement toute facture entrante ?
+### CaratLogic rapproche-t-il automatiquement toute facture entrante ?
 
 La documentation des fonctions financières ne prouve pas cette capacité pour tous les formats et réseaux. Faites vérifier votre parcours, y compris les cas d’exception, avant toute conclusion.

@@ -69,7 +69,7 @@ On the first day after a test, review errors with the people who handle them. An
 
 Define what you will measure from the records you already trust: listings held before export because of mismatched evidence, buyer-visible defects found in the pilot, and unresolved exceptions at the handoff between teams. Review trends rather than treating a higher number of issues caught in advance as failure. The intent is to prevent avoidable corrections, not to pressure reviewers into letting uncertain records through.
 
-Carat Logic publicly describes separate natural and lab-grown inventory modules and [diamond stock records with grading details and certificates](/features/diamond-inventory), and lists VDB as a marketplace integration on its [website](/). Ask the team to confirm the supported route, account capabilities and fields for your use case. A useful [Carat Logic demo](/contact-us?tab=demo) would show one eligible stone, one asset mismatch and one buyer request from source record through review. The sign-off and channel checks still belong to your business.
+CaratLogic publicly describes separate natural and lab-grown inventory modules and [diamond stock records with grading details and certificates](/features/diamond-inventory), and lists VDB as a marketplace integration on its [website](/). Ask the team to confirm the supported route, account capabilities and fields for your use case. A useful [CaratLogic demo](/contact-us?tab=demo) would show one eligible stone, one asset mismatch and one buyer request from source record through review. The sign-off and channel checks still belong to your business.
 
 ## Frequently asked questions
 

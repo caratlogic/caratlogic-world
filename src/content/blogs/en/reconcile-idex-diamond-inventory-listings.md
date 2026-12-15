@@ -61,7 +61,7 @@ Check at the frequency that fits your real trading traffic and the potential cos
 
 For ongoing review, count how many mismatches involved the wrong seller listing, how many remained unresolved when a shift changed, and how often an old update needed a manual intervention. The point is to fix repeatable causes, such as unclear priorities, a missing match key or an ambiguous source of authority. Resist a target that rewards closing issues before you can verify the buyer-facing outcome.
 
-The [Carat Logic IDEX integration](/integrations/idex) describes sending stock for listing, receiving trading updates, and connecting the workflow with the team during setup. It does not specify that a particular status, cadence or writeback behavior works in every account. In a [Carat Logic demo](/contact-us?tab=demo), bring an approved inventory snapshot, a redacted listing reference and your late-event case. Ask the team to demonstrate the actions and evidence available in your configuration before relying on them operationally.
+The [CaratLogic IDEX integration](/integrations/idex) describes sending stock for listing, receiving trading updates, and connecting the workflow with the team during setup. It does not specify that a particular status, cadence or writeback behavior works in every account. In a [CaratLogic demo](/contact-us?tab=demo), bring an approved inventory snapshot, a redacted listing reference and your late-event case. Ask the team to demonstrate the actions and evidence available in your configuration before relying on them operationally.
 
 ## Frequently asked questions
 

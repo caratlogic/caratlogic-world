@@ -65,11 +65,11 @@ Age is a prompt for a decision, not an automatic markdown or accounting write-do
 
 If the report is reviewed every month, keep the previous run and log changes to the age rule or bucket boundaries. This helps readers distinguish a genuine change in the stock mix from a change in reporting.
 
-## Validate the report design in Carat Logic
+## Validate the report design in CaratLogic
 
-[Carat Logic Diamond Inventory](/features/diamond-inventory) describes diamond stock records, status breakdowns, locations, transfers and audit tools. Those are useful sources to consider when building an ageing report. Ask what inventory and transaction fields can be used for your chosen age origin, which exports preserve Memo Out and Memo In distinctions and whether your setup can reproduce a historical cut-off. Verify whether a native report is available and exactly what it measures before committing to it.
+[CaratLogic Diamond Inventory](/features/diamond-inventory) describes diamond stock records, status breakdowns, locations, transfers and audit tools. Those are useful sources to consider when building an ageing report. Ask what inventory and transaction fields can be used for your chosen age origin, which exports preserve Memo Out and Memo In distinctions and whether your setup can reproduce a historical cut-off. Verify whether a native report is available and exactly what it measures before committing to it.
 
-At a [Carat Logic demo](/contact-us?tab=demo), bring a small redacted population that includes an on-memo owned stone, a supplier-owned stone and an item with a recent transfer. Add one stone sold after the proposed cut-off to test historical coverage. Ask to see the view that reconciles stock quantity and value under your rule. Do not assume that a changeable report date means a historical snapshot or that an inventory dashboard sets the policy on age.
+At a [CaratLogic demo](/contact-us?tab=demo), bring a small redacted population that includes an on-memo owned stone, a supplier-owned stone and an item with a recent transfer. Add one stone sold after the proposed cut-off to test historical coverage. Ask to see the view that reconciles stock quantity and value under your rule. Do not assume that a changeable report date means a historical snapshot or that an inventory dashboard sets the policy on age.
 
 ## Frequently asked questions
 

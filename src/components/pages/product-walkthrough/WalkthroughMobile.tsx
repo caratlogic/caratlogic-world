@@ -3,10 +3,12 @@
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { EASE, Reveal, Stagger, StaggerItem } from "@/components/landing/motion";
+import { EASE, Reveal } from "@/components/landing/motion";
 import { MobileCtas } from "@/components/landing/HeroMobile";
-import { VideoSlot } from "@/components/site/VideoSlot";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { CHAPTERS } from "./chapters";
+import { AmbientVideo, ChapterCards } from "./WalkthroughParts";
 import "./walkthrough.css";
 
 const Check = () => (
@@ -24,9 +26,20 @@ export function WalkthroughMobile() {
     return (
         <div className="pg-walk-m" style={{ position: "relative", overflowX: "clip", color: "#111114", background: "#ffffff" }}>
             {/* page header */}
-            <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
-                <Reveal>
-                    <h1 style={{ margin: 0, fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("hero.title")}</h1>
+            <section style={{ position: "relative", padding: "44px 20px 0", textAlign: "center" }}>
+                <span aria-hidden="true" className="wkm-glow" />
+                <Reveal style={{ position: "relative" }}>
+                    <span className="wk-pill">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M8 5.5v13l10.5-6.5z" />
+                        </svg>
+                        {t("hero.pill", { count: CHAPTERS.length })}
+                    </span>
+                </Reveal>
+                <Reveal style={{ position: "relative" }}>
+                    <h1 style={{ margin: "16px 0 0", fontSize: 36, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10", textWrap: "balance" }}>
+                        <AccentLast text={t("hero.title")} />
+                    </h1>
                 </Reveal>
                 <Reveal delay={0.08}>
                     <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>
@@ -46,19 +59,10 @@ export function WalkthroughMobile() {
                 <MobileCtas />
             </motion.div>
 
-            {/* chapter list */}
-            <nav aria-label={t("chaptersNav")} style={{ margin: "8px 20px 0" }}>
-                <Stagger stagger={0.04} style={{ display: "flex", flexDirection: "column" }}>
-                    {CHAPTERS.map((c, i) => (
-                        <StaggerItem key={c.id}>
-                            <a href={`#m-${c.id}`} style={{ display: "flex", alignItems: "center", gap: 12, minHeight: 44, padding: "8px 4px", borderTop: "1px solid #eceeed", fontSize: 15, color: "#1d2320" }}>
-                                <span style={{ flex: "none", width: 26, height: 26, borderRadius: 999, background: "#eef6f0", color: "#245c3e", fontSize: 12, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center" }}>{i + 1}</span>
-                                {t(`chapters.${c.id}.nav`)}
-                            </a>
-                        </StaggerItem>
-                    ))}
-                </Stagger>
-            </nav>
+            {/* the chapters as thumbnail cards in one sideways row: a tap plays that chapter with sound */}
+            <div style={{ padding: "8px 20px 0" }}>
+                <ChapterCards compact />
+            </div>
 
             {/* chapters */}
             {CHAPTERS.map((c) => (
@@ -67,8 +71,8 @@ export function WalkthroughMobile() {
                         <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#245c3e" }}>{t(`chapters.${c.id}.kicker`)}</span>
                         <h2 style={{ margin: 0, fontSize: 28, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" }}>{t(`chapters.${c.id}.title`)}</h2>
                         <p style={{ margin: 0, fontSize: 16, lineHeight: 1.65, color: "#5f6663" }}>{t(`chapters.${c.id}.text`)}</p>
-                        <div style={{ margin: "8px -20px" }}>
-                            <VideoSlot video={c.video} />
+                        <div style={{ margin: "8px 0" }}>
+                            <AmbientVideo video={c.video} compact />
                         </div>
                         <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 10 }}>
                             {(t.raw(`chapters.${c.id}.points`) as string[]).map((p) => (
@@ -87,9 +91,9 @@ export function WalkthroughMobile() {
 
             {/* closing CTA */}
             <section style={{ padding: "56px 20px 64px" }}>
-                <Reveal style={{ display: "flex", flexDirection: "column", gap: 14, padding: "26px 20px", borderRadius: 22, background: "#111827" }}>
+                <Reveal style={{ display: "flex", flexDirection: "column", gap: 14, padding: "26px 20px", borderRadius: 22, background: GREEN_CARD }}>
                     <h2 style={{ margin: 0, fontSize: 26, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.03em", color: "#ffffff" }}>{t("closing.title")}</h2>
-                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.78)" }}>{t("closing.text")}</p>
+                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "rgba(255,255,255,0.82)" }}>{t("closing.text")}</p>
                 </Reveal>
             </section>
         </div>

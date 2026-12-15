@@ -16,7 +16,7 @@ Controleer tot slot gekoppeld gebruik. Een pakket bevat één API-sleutel; een t
 
 ## Vergelijk de drie betaalde pakketten op dezelfde basis
 
-De onderstaande bedragen en limieten komen van de [Carat Logic-prijspagina](/nl/pricing), gecontroleerd op 1 december 2026. Bedragen zijn in euro per maand vóór toepasselijke belastingen. Raadpleeg de actuele pagina en de op jouw onderneming toepasselijke voorwaarden voor een aanschafbesluit; openbare prijzen en pakketinhoud zijn geen garantie voor toekomstige prijzen of extra functies.
+De onderstaande bedragen en limieten komen van de [CaratLogic-prijspagina](/nl/pricing), gecontroleerd op 1 december 2026. Bedragen zijn in euro per maand vóór toepasselijke belastingen. Raadpleeg de actuele pagina en de op jouw onderneming toepasselijke voorwaarden voor een aanschafbesluit; openbare prijzen en pakketinhoud zijn geen garantie voor toekomstige prijzen of extra functies.
 
 | **Pakket** | **Gepubliceerde maandprijs** | **Actieve gebruikers inbegrepen** | **Media per steen** |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Verzamel vóór het gesprek een klein fictief dossier dat je normale voorraad we
 
 Zet de aannames die prijs of geschiktheid kunnen veranderen op één pagina. Denk aan een zesde actieve gebruiker, een derde voorraadmodule of een grotere video. Noteer bij elk onderdeel of het op basis van de gepubliceerde tabel kan worden beoordeeld, of dat nog bevestiging nodig is. Het is nuttiger om één heldere herberekening te bewaren dan om alle functies van een hoger pakket tegelijk te vergelijken. Zo kun je bijvoorbeeld aantonen dat een mediavereiste de doorslag geeft terwijl het prijsverschil op basis van gebruikers beperkt is.
 
-Sluit af met een schriftelijke samenvatting van het gekozen pakket, de benodigde uitbreidingen, de berekende prijs en de open punten. Vermeld dat de prijzen vóór toepasselijke belastingen zijn en leg vast welke actuele voorwaarden zijn gecontroleerd. Als een vereiste niet aan de hand van de publieke tabel of de getoonde omgeving kan worden vastgesteld, geef haar een eigenaar en laat het open. Neem PLAN-090 als vertrekpunt naar een [Carat Logic-demo](/nl/contact-us?tab=demo) en laat het team de eigen aannames bevestigen vóór het een abonnement kiest.
+Sluit af met een schriftelijke samenvatting van het gekozen pakket, de benodigde uitbreidingen, de berekende prijs en de open punten. Vermeld dat de prijzen vóór toepasselijke belastingen zijn en leg vast welke actuele voorwaarden zijn gecontroleerd. Als een vereiste niet aan de hand van de publieke tabel of de getoonde omgeving kan worden vastgesteld, geef haar een eigenaar en laat het open. Neem PLAN-090 als vertrekpunt naar een [CaratLogic-demo](/nl/contact-us?tab=demo) en laat het team de eigen aannames bevestigen vóór het een abonnement kiest.
 
 ## Veelgestelde vragen
 
@@ -112,4 +112,4 @@ Standard en Premium kosten in het voorbeeld beide € 300, maar Standard laat in
 
 ### Hoe bevestig ik de uiteindelijke prijs en inrichting?
 
-Controleer de actuele prijspagina en voorwaarden. Leg de benodigde modules, rollen, gebruikers, media, API-sleutels en KYC voor tijdens het gesprek met Carat Logic.
+Controleer de actuele prijspagina en voorwaarden. Leg de benodigde modules, rollen, gebruikers, media, API-sleutels en KYC voor tijdens het gesprek met CaratLogic.

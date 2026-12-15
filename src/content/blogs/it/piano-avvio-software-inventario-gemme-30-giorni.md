@@ -69,11 +69,11 @@ Negli ultimi giorni, chiarisci anche quali compiti passeranno al personale di li
 
 La consegna funziona quando i nuovi referenti riescono a ripetere un controllo senza ricostruirlo da messaggi sparsi. Per esempio, chiedi loro di prendere una vecchia segnalazione di stampa, trovare il modello attuale e ripetere la verifica con un account vendite fittizio. Se non trovano il criterio che rende l’output accettabile, integra le istruzioni prima di ritirare il supporto iniziale. Non confondere la chiusura del progetto con la fine della responsabilità sui dati.
 
-## Come valutare Carat Logic con il proprio pilota
+## Come valutare CaratLogic con il proprio pilota
 
-La funzione [Gem Inventory di Carat Logic](/it/features/gem-inventory) supporta pietre singole, lotti, coppie e set, e campi per varietà, origine e trattamento. La descrizione del prodotto indica riferimenti a documenti e materiali visivi, campi selezionabili per etichette ed esportazioni e possibilità di limitare l’accesso ai costi e ai dati del fornitore. Queste caratteristiche individuano che cosa provare; non sostituiscono i criteri di accettazione del grossista.
+La funzione [Gem Inventory di CaratLogic](/it/features/gem-inventory) supporta pietre singole, lotti, coppie e set, e campi per varietà, origine e trattamento. La descrizione del prodotto indica riferimenti a documenti e materiali visivi, campi selezionabili per etichette ed esportazioni e possibilità di limitare l’accesso ai costi e ai dati del fornitore. Queste caratteristiche individuano che cosa provare; non sostituiscono i criteri di accettazione del grossista.
 
-Per una [demo di Carat Logic](/it/contact-us?tab=demo) porta quattro record fittizi, un ricevimento da completare, un caso in memo e un esempio di stampa commerciale. Chiedi di far percorrere gli stessi passaggi ai ruoli rilevanti e verifica gli output che prevedi di utilizzare. Se una procedura è specifica dell’impresa, chiarisci quale parte rientri nel prodotto e quale rimanga da gestire con una procedura concordata. Il risultato utile è sapere concretamente come lavora il primo gruppo, non dare per scontato che ogni eccezione futura sia già coperta.
+Per una [demo di CaratLogic](/it/contact-us?tab=demo) porta quattro record fittizi, un ricevimento da completare, un caso in memo e un esempio di stampa commerciale. Chiedi di far percorrere gli stessi passaggi ai ruoli rilevanti e verifica gli output che prevedi di utilizzare. Se una procedura è specifica dell’impresa, chiarisci quale parte rientri nel prodotto e quale rimanga da gestire con una procedura concordata. Il risultato utile è sapere concretamente come lavora il primo gruppo, non dare per scontato che ogni eccezione futura sia già coperta.
 
 ## Domande frequenti
 

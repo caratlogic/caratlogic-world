@@ -71,7 +71,7 @@ Stuur desgevraagd een beknopt overzicht aan de klant met één betalingsreferent
 
 Kijk ook naar de volgorde waarin medewerkers de overzichten lezen. Een bankrapport dat de betaling als afgestemd toont, bewijst niet dat de klant de juiste factuurafrekening heeft gekregen. Voeg daarom aan de interne controle een verwijzing naar de afgeronde toewijzing toe; laat een open toewijzingsvraag zichtbaar naast een sluitende bankregel bestaan.
 
-Carat Logic beschrijft bij [financiële processen](/nl/features/invoicing-transactions) de mogelijkheid om één klantbetaling aan relevante openstaande posten toe te wijzen. Gebruik een [demo](/nl/contact-us?tab=demo) om jullie eigen betaalstaat, een gedeeltelijk voldane factuur en een herhaalde bankimport als afzonderlijke gevallen door te nemen. Controleer welke bankafstemming en uitzonderingsroute bij je inrichting horen. De beschreven toewijzing betekent niet dat iedere bankregel automatisch wordt herkend of dat iedere koppeling met een bank of betaalplatform beschikbaar is.
+CaratLogic beschrijft bij [financiële processen](/nl/features/invoicing-transactions) de mogelijkheid om één klantbetaling aan relevante openstaande posten toe te wijzen. Gebruik een [demo](/nl/contact-us?tab=demo) om jullie eigen betaalstaat, een gedeeltelijk voldane factuur en een herhaalde bankimport als afzonderlijke gevallen door te nemen. Controleer welke bankafstemming en uitzonderingsroute bij je inrichting horen. De beschreven toewijzing betekent niet dat iedere bankregel automatisch wordt herkend of dat iedere koppeling met een bank of betaalplatform beschikbaar is.
 
 ## Veelgestelde vragen
 

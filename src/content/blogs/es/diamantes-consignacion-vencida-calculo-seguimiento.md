@@ -60,11 +60,11 @@ Una regla interna de revisión previa al envío puede ser útil cuando una contr
 
 Haz una prueba sencilla antes de convertir esto en rutina. Da a una segunda persona los dos cierres y pídele que explique el puente sin consultar a quien preparó el informe. Debe poder distinguir la fecha efectiva de la original, identificar la línea facturada y encontrar qué evidencia confirma la devolución. Si el saldo solo cuadra cuando quien lo creó recuerda de memoria los movimientos, añade las referencias que faltan antes de delegar el seguimiento.
 
-## Cómo comprobar este flujo en Carat Logic
+## Cómo comprobar este flujo en CaratLogic
 
-La documentación de [Carat Logic Inventory](/es/inventory) describe el seguimiento de vencimientos de entradas y salidas en memo, las devoluciones parciales, la conversión de partidas aceptadas en facturas y la consulta de exposición de memo y cuentas por cobrar. La ficha de [inventario de diamantes](/es/features/diamond-inventory) explica cómo se conectan los registros de las piedras con los movimientos. Eso permite preparar una prueba realista sin dar por hecho que el sistema ofrece los tramos personalizados, los límites por contraparte o las alertas automáticas que tu proceso requiere.
+La documentación de [CaratLogic Inventory](/es/inventory) describe el seguimiento de vencimientos de entradas y salidas en memo, las devoluciones parciales, la conversión de partidas aceptadas en facturas y la consulta de exposición de memo y cuentas por cobrar. La ficha de [inventario de diamantes](/es/features/diamond-inventory) explica cómo se conectan los registros de las piedras con los movimientos. Eso permite preparar una prueba realista sin dar por hecho que el sistema ofrece los tramos personalizados, los límites por contraparte o las alertas automáticas que tu proceso requiere.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva una partida devuelta, otra aceptada pero no cobrada y otra con fecha prorrogada. Pide que se reconcilien los dos cierres y que los roles de ventas, recepción y administración expliquen qué ven y qué pueden modificar. Pregunta expresamente cómo se tratan las fechas ausentes y cómo se exportan los datos que tu equipo necesitará para calcular su indicador. Decide a partir de lo que se pueda demostrar con tus reglas, no a partir de una cifra aislada del panel.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva una partida devuelta, otra aceptada pero no cobrada y otra con fecha prorrogada. Pide que se reconcilien los dos cierres y que los roles de ventas, recepción y administración expliquen qué ven y qué pueden modificar. Pregunta expresamente cómo se tratan las fechas ausentes y cómo se exportan los datos que tu equipo necesitará para calcular su indicador. Decide a partir de lo que se pueda demostrar con tus reglas, no a partir de una cifra aislada del panel.
 
 ## Preguntas frecuentes
 

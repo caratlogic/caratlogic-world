@@ -84,7 +84,7 @@ Separately, the supplier’s form indicates a new business address. The dealer c
 ## How document management software can help
 When expiry dates and follow-ups are handled through inboxes or separate spreadsheets, reminders can be missed and older files can be mistaken for current ones. Software can help centralize forms, uploads, document dates, review status, and follow-up tasks.
 
-Carat Logic’s KYC application supports document uploads, expiry-date tracking, submission review, and reminders for documents approaching expiry. These tools help teams organize their follow-up. They do not independently confirm that a document is valid or determine which documents a business must collect; your team still defines the process and reviews the files.
+CaratLogic’s KYC application supports document uploads, expiry-date tracking, submission review, and reminders for documents approaching expiry. These tools help teams organize their follow-up. They do not independently confirm that a document is valid or determine which documents a business must collect; your team still defines the process and reviews the files.
 
 ## Frequently asked questions
 ### How often should customer and supplier documents be updated?

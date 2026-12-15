@@ -1,6 +1,6 @@
 **In breve.** MyKYCBank consente alle imprese registrate di scambiarsi informazioni nell’ambito delle regole del portale. Nello scambio ordinario fra membri, una connessione accettata dà accesso al profilo KYC di base. Per consultare il profilo completo e i documenti a supporto serve una richiesta separata che venga accettata. La possibilità di leggere un documento non dice se il materiale è sufficiente a decidere sul rapporto. Il compratore o l’esportatore che effettua il riesame deve formulare la propria decisione sulla base delle evidenze e delle regole applicabili.
 
-Per evitare equivoci, registra a quale società si riferisce il profilo, quale accesso è stato concesso e quale evidenza il revisore ha effettivamente consultato. Annota la fonte e la data. Se un elemento richiesto è ancora assente o non aggiornato, chiedi l’integrazione attraverso un canale autorizzato; tieni separata la richiesta dalla decisione. Carat Logic può aiutare a seguire documenti e stati interni, ma non va presentato come un connettore MyKYCBank.
+Per evitare equivoci, registra a quale società si riferisce il profilo, quale accesso è stato concesso e quale evidenza il revisore ha effettivamente consultato. Annota la fonte e la data. Se un elemento richiesto è ancora assente o non aggiornato, chiedi l’integrazione attraverso un canale autorizzato; tieni separata la richiesta dalla decisione. CaratLogic può aiutare a seguire documenti e stati interni, ma non va presentato come un connettore MyKYCBank.
 
 ## Quale problema risolve il portale
 
@@ -63,11 +63,11 @@ Prima di chiudere la pratica, prova a consegnarla a un collega che non ha partec
 
 Se il collega non riesce a ricostruire la decisione, non risolvere la lacuna ampliando indiscriminatamente i permessi. Identifica quale evidenza o autorizzazione serve davvero e chiedila a chi gestisce il processo. Il passaggio di consegne dovrebbe rendere più chiaro il percorso, non moltiplicare le copie del dossier.
 
-## Dove entra Carat Logic
+## Dove entra CaratLogic
 
-La documentazione su [KYC Review & Status Tracking](/it/features/kyc-review) presenta funzioni di raccolta, riesame delle informazioni e degli allegati, richieste mirate, note sul risultato e monitoraggio degli stati. I [termini di Carat Logic](/it/terms), sezione 10, escludono la verifica delle identità e lo screening contro liste di sanzioni. Valuta quindi il prodotto per la parte di lavoro che è documentata, non come sostituto del portale, di un servizio di controllo o del responsabile dell’azienda.
+La documentazione su [KYC Review & Status Tracking](/it/features/kyc-review) presenta funzioni di raccolta, riesame delle informazioni e degli allegati, richieste mirate, note sul risultato e monitoraggio degli stati. I [termini di CaratLogic](/it/terms), sezione 10, escludono la verifica delle identità e lo screening contro liste di sanzioni. Valuta quindi il prodotto per la parte di lavoro che è documentata, non come sostituto del portale, di un servizio di controllo o del responsabile dell’azienda.
 
-Le fonti considerate non dimostrano una sincronizzazione tra MyKYCBank e Carat Logic. Un processo può tenere l’evidenza in un ambiente autorizzato e indicare un riferimento nella pratica interna, se consentito. Non promettere importazioni automatiche, trasferimenti indiscriminati o aggiornamenti immediati. Se stai valutando la procedura, porta un profilo inventato e una richiesta pendente in una [demo di Carat Logic](/it/contact-us?tab=demo). Chiedi dove il revisore annota la fonte, come segue il chiarimento e in che modo documenta l’esito. Non usare veri dati di proprietà o documenti identificativi nella prova.
+Le fonti considerate non dimostrano una sincronizzazione tra MyKYCBank e CaratLogic. Un processo può tenere l’evidenza in un ambiente autorizzato e indicare un riferimento nella pratica interna, se consentito. Non promettere importazioni automatiche, trasferimenti indiscriminati o aggiornamenti immediati. Se stai valutando la procedura, porta un profilo inventato e una richiesta pendente in una [demo di CaratLogic](/it/contact-us?tab=demo). Chiedi dove il revisore annota la fonte, come segue il chiarimento e in che modo documenta l’esito. Non usare veri dati di proprietà o documenti identificativi nella prova.
 
 Lo stesso criterio vale se lavori con molte controparti. Conta le pratiche bloccate per l’accesso separatamente da quelle in attesa di un aggiornamento e da quelle in cui manca la firma interna. Tre problemi distinti possono produrre lo stesso ritardo commerciale, ma non si risolvono con lo stesso sollecito. Scegli un responsabile per ogni impedimento e specifica il risultato che permetterà il passo successivo. In questo modo il registro aiuta il lavoro quotidiano, senza promettere che il portale approvi il rapporto al posto dell’impresa.
 
@@ -105,7 +105,7 @@ Solo se finalità e autorizzazioni lo consentono. Spesso il reparto ha bisogno d
 
 No. L’eventuale presenza di un’organizzazione nell’ecosistema del servizio non rende le piattaforme identiche. Verifica funzioni, accesso e flusso nelle rispettive fonti ufficiali.
 
-### MyKYCBank può sincronizzarsi con Carat Logic?
+### MyKYCBank può sincronizzarsi con CaratLogic?
 
 Le fonti considerate non confermano un connettore. Tratta i sistemi come distinti, controlla quali dati puoi trasferire e definisci il responsabile del passaggio.
 

@@ -86,9 +86,9 @@ Como comprobación adicional, anota por separado el peso aprobado y el peso pend
 
 ## Qué verificar en un sistema de seguimiento
 
-La página de [Fabricación de Carat Logic](/es/features/manufacturing) describe el seguimiento de lotes desde la recepción hasta el inventario terminado, con etapas, pesos, personas o contratistas, controles y costes asociados. También describe la comparación de peso de bruto y peso pulido. Eso no basta para afirmar que una configuración reproduce automáticamente cada definición de esta guía o que bloquea por sí sola todas las diferencias no explicadas.
+La página de [Fabricación de CaratLogic](/es/features/manufacturing) describe el seguimiento de lotes desde la recepción hasta el inventario terminado, con etapas, pesos, personas o contratistas, controles y costes asociados. También describe la comparación de peso de bruto y peso pulido. Eso no basta para afirmar que una configuración reproduce automáticamente cada definición de esta guía o que bloquea por sí sola todas las diferencias no explicadas.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), utiliza un caso anonimizado como R-031. Pide reproducir el denominador original, identificar las dos salidas aceptadas y comprobar cómo se verían el fragmento recuperable y la diferencia abierta. Pregunta quién registra una aceptación o un retrabajo, qué vistas se pueden filtrar y qué comprobaciones requieren un responsable humano. Revisa la transición a inventario terminado solo después de acordar los requisitos de aceptación. El objetivo es que el dato siga vinculado a su evidencia, no que el informe final parezca completo.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), utiliza un caso anonimizado como R-031. Pide reproducir el denominador original, identificar las dos salidas aceptadas y comprobar cómo se verían el fragmento recuperable y la diferencia abierta. Pregunta quién registra una aceptación o un retrabajo, qué vistas se pueden filtrar y qué comprobaciones requieren un responsable humano. Revisa la transición a inventario terminado solo después de acordar los requisitos de aceptación. El objetivo es que el dato siga vinculado a su evidencia, no que el informe final parezca completo.
 
 ## Preguntas frecuentes
 

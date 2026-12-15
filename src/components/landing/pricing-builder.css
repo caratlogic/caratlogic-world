@@ -1,0 +1,525 @@
+/*
+ * "Build your plan" (PricingBuilder.tsx): one slim bar. The label, a chip per add-on (coloured icon, name, price;
+ * click to add or remove, countable ones get − n + once added; hover for what it is) and the running total.
+ */
+.pb {
+    --pb-green: #245c3e;
+    --pb-mid: #317a51;
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 76px;
+    padding: 12px 12px 12px 28px;
+    border-radius: 28px;
+    border: 1px solid transparent;
+    background:
+        linear-gradient(180deg, #ffffff, #fafcfb) padding-box,
+        linear-gradient(120deg, #a9d6b9, #e4eee8 32%, #cde6d6 62%, #8fcaa3) border-box;
+    box-shadow:
+        0 0 0 6px rgba(234, 244, 238, 0.85),
+        0 1px 2px rgba(16, 24, 20, 0.05),
+        0 26px 50px -30px rgba(36, 92, 62, 0.42);
+    color: #0c0c10;
+    box-sizing: border-box;
+    text-align: left;
+}
+/* a slow band of light travels round the border */
+@property --pb-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+}
+.pb::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    z-index: -1;
+    border-radius: inherit;
+    padding: 1.5px;
+    pointer-events: none;
+    background: conic-gradient(from var(--pb-angle), transparent 0deg, rgba(63, 174, 108, 0.9) 40deg, rgba(160, 225, 185, 0.9) 62deg, transparent 110deg, transparent 360deg);
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: pbSpin 9s linear infinite;
+}
+@keyframes pbSpin {
+    to {
+        --pb-angle: 360deg;
+    }
+}
+.pb-label {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding-right: 18px;
+    border-right: 1px solid #e3ece6;
+}
+.pb-label b {
+    font-size: 19px;
+    line-height: 1.15;
+    font-weight: 650;
+    letter-spacing: -0.03em;
+    color: #0c0c10;
+    white-space: nowrap;
+}
+.pb-label b .cl-accent {
+    font-size: 1.2em;
+    line-height: 1;
+}
+.pb-label > span {
+    max-width: 156px;
+    margin-top: 2px;
+    font-size: 12.5px;
+    font-weight: 450;
+    line-height: 1.35;
+    color: #4b524e;
+}
+
+/* ---- the chips */
+.pb-chips {
+    flex: 1;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+}
+.pb-chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #e1e7e3;
+    box-shadow: 0 1px 2px rgba(16, 24, 20, 0.05);
+    transition:
+        border-color 0.2s ease,
+        background-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+.pb-chip:hover {
+    border-color: color-mix(in srgb, var(--c) 45%, #ffffff);
+    box-shadow: 0 8px 18px -10px color-mix(in srgb, var(--c) 55%, transparent);
+    transform: translateY(-1px);
+}
+.pb-chip-on,
+.pb-chip-on:hover {
+    background: color-mix(in srgb, var(--c) 8%, #ffffff);
+    border-color: color-mix(in srgb, var(--c) 55%, #ffffff);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--c) 12%, transparent);
+}
+.pb-chip-main {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 100%;
+    padding: 0 14px 0 6px;
+    border: none;
+    border-radius: 999px;
+    background: none;
+    font: inherit;
+    color: #1d2320;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.pb-chip-ic {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: color-mix(in srgb, var(--c) 82%, #000000);
+    background: color-mix(in srgb, var(--c) 12%, #ffffff);
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+.pb-chip-on .pb-chip-ic {
+    color: #ffffff;
+    background: linear-gradient(150deg, color-mix(in srgb, var(--c) 72%, #ffffff), var(--c));
+}
+.pb-chip-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+.pb-chip-price {
+    font-size: 13px;
+    font-weight: 600;
+    color: #4b524e;
+    font-variant-numeric: tabular-nums;
+}
+.pb-chip-on .pb-chip-price {
+    color: color-mix(in srgb, var(--c) 80%, #000000);
+}
+/* the end slot keeps its width in both states: countable chips reserve room for the counter from the start */
+.pb-chip-end {
+    display: inline-flex;
+    justify-content: flex-end;
+}
+.pb-chip-count .pb-chip-end {
+    width: 62px;
+}
+.pb-chip-step {
+    position: absolute;
+    top: 50%;
+    right: 9px;
+    translate: 0 -50%;
+    display: inline-flex;
+}
+.pb-chip-step .pb-step {
+    padding: 1px;
+}
+.pb-chip-step .pb-step-btn {
+    width: 24px;
+    height: 24px;
+}
+.pb-chip-step .pb-step-n {
+    width: 16px;
+}
+
+/* what an add-on is: a small card over the chip on hover or focus */
+.pb-tip {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 10px);
+    z-index: 6;
+    width: 230px;
+    translate: -50% 4px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #0f2a1c;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 12.5px;
+    line-height: 1.45;
+    text-align: left;
+    white-space: normal;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.4);
+    transition:
+        opacity 0.16s ease,
+        translate 0.16s ease,
+        visibility 0s linear 0.16s;
+}
+.pb-tip b {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+}
+.pb-tip::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    translate: -50% -50%;
+    rotate: 45deg;
+    width: 10px;
+    height: 10px;
+    background: #0f2a1c;
+    border-radius: 2px;
+}
+/* only while the pointer is over the chip (or it is reached by keyboard), never left open after a click */
+.pb-chip:hover .pb-tip,
+.pb-chip:has(:focus-visible) .pb-tip {
+    opacity: 1;
+    visibility: visible;
+    translate: -50% 0;
+    transition-delay: 0.25s, 0.25s, 0s;
+}
+
+/* ---- the total */
+.pb-total {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    width: 176px;
+    box-sizing: border-box;
+    height: 48px;
+    padding: 0 10px 0 18px;
+    border-radius: 999px;
+    background: #f1f4f2;
+    font-variant-numeric: tabular-nums;
+    transition: background-color 0.25s ease;
+}
+.pb-total-on {
+    background: linear-gradient(150deg, #2f7650, #1f5236);
+}
+.pb-total-n {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+    padding-right: 8px;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #3f4743;
+    white-space: nowrap;
+}
+.pb-total-n small {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: #5f6663;
+}
+.pb-total-on .pb-total-n {
+    color: #ffffff;
+}
+.pb-total-on .pb-total-n small {
+    color: rgba(255, 255, 255, 0.75);
+}
+.pb-reset {
+    flex: none;
+    display: grid;
+    place-items: center;
+    height: 26px;
+    padding: 0;
+    overflow: hidden;
+    border: none;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+.pb-reset:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+.pb-chip-main:focus-visible,
+.pb-reset:focus-visible {
+    outline: 2px solid var(--pb-mid);
+    outline-offset: 2px;
+}
+
+/* stepper: − n + */
+.pb-step {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    padding: 2px;
+    border-radius: 999px;
+    background: #ffffff;
+    box-shadow: inset 0 0 0 1px #e1e7e3;
+}
+.pb-step-btn {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--pb-green);
+    cursor: pointer;
+    transition:
+        background-color 0.15s ease,
+        transform 0.15s ease;
+}
+.pb-step-btn:hover:not(:disabled) {
+    background: #e3f1e7;
+}
+.pb-step-btn:active:not(:disabled) {
+    transform: scale(0.88);
+}
+.pb-step-btn:disabled {
+    color: #c6ccc9;
+    cursor: default;
+}
+/* a one-digit window the numbers roll through */
+.pb-step-n {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 22px;
+    overflow: hidden;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0c0c10;
+    font-variant-numeric: tabular-nums;
+}
+.pb-step-n > span {
+    display: block;
+    grid-area: 1 / 1;
+}
+
+/* ---- the line under a plan's price */
+.pb-break {
+    display: block;
+    min-height: 18px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #245c3e;
+    opacity: 0;
+    transform: translateY(-3px);
+    transition:
+        opacity 0.25s ease,
+        transform 0.25s ease;
+}
+.pb-break-on {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---- in each package: what Build your plan added (a compact list, rows tight together) */
+.pb-added {
+    overflow: hidden;
+}
+.pb-added-in {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #f1f8f3;
+    border: 1px solid #d6eadc;
+}
+.pb-added-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #317a51;
+}
+.pb-added ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.pb-added li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 13.5px;
+    line-height: 1.35;
+    color: #2b302e;
+}
+.pb-added li svg {
+    flex: none;
+    width: 12px;
+    height: 12px;
+    color: #317a51;
+}
+.pb-added-label {
+    flex: 1;
+    min-width: 0;
+}
+.pb-added-price {
+    flex: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #245c3e;
+    font-variant-numeric: tabular-nums;
+}
+.pb-added-compact li {
+    font-size: 13px;
+}
+
+/* ---- narrower desktops: the label's second line gives way. Phones (PricingMobile): label and total on top,
+   chips two to a row below */
+@media (max-width: 1180px) {
+    .pb:not(.pb-compact) .pb-label > span {
+        display: none;
+    }
+}
+.pb-compact {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 12px 12px;
+    border-radius: 24px;
+}
+.pb-compact .pb-label {
+    padding: 0 0 0 6px;
+    border-right: none;
+}
+.pb-compact .pb-chips {
+    order: 3;
+    flex: 1 1 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+}
+.pb-compact .pb-chip {
+    height: 42px;
+    min-width: 0;
+}
+.pb-compact .pb-chip-main {
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+    padding: 0 10px 0 5px;
+}
+.pb-compact .pb-chip-ic {
+    width: 28px;
+    height: 28px;
+}
+.pb-compact .pb-chip-name {
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.pb-compact .pb-chip-end {
+    margin-left: auto;
+}
+.pb-compact .pb-chip-price {
+    font-size: 12.5px;
+}
+.pb-compact .pb-step-btn {
+    width: 24px;
+    height: 24px;
+}
+.pb-compact .pb-total {
+    width: auto;
+    min-width: 150px;
+    height: 42px;
+}
+.pb-compact .pb-tip {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pb::before {
+        animation: none;
+    }
+    .pb-chip,
+    .pb-chip-ic,
+    .pb-tip,
+    .pb-total,
+    .pb-reset,
+    .pb-break,
+    .pb-step-btn {
+        transition: none;
+    }
+}
+
+/* in each package: the users line while Build your plan has added users ("Up to 5 active users") */
+.pc-feat-live span {
+    color: #245c3e;
+    font-weight: 600;
+}
+.pc-feat-live .pc-upfrom {
+    color: #6b736f;
+    font-weight: 500;
+}

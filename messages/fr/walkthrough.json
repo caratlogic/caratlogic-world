@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Visite guidée du produit | Carat Logic",
-        "description": "Un tour rapide de Carat Logic pour les entreprises du diamant, des pierres et de la bijouterie : découvrez chaque fonction, puis voyez-la en action."
+        "title": "Visite guidée du produit | CaratLogic",
+        "description": "Un tour rapide de CaratLogic pour les entreprises du diamant, des pierres et de la bijouterie : découvrez chaque fonction, puis voyez-la en action."
     },
     "hero": {
         "pill": "{count} courtes vidéos",
-        "title": "Visite guidée de Carat Logic",
-        "lead": "Un rapide tour d’horizon de tout ce que Carat Logic apporte aux entreprises du diamant, des pierres précieuses et de la bijouterie, fonctionnalité par fonctionnalité. Lisez une courte présentation, puis voyez-la en action."
+        "title": "Visite guidée de CaratLogic",
+        "lead": "Un rapide tour d’horizon de tout ce que CaratLogic apporte aux entreprises du diamant, des pierres précieuses et de la bijouterie, fonctionnalité par fonctionnalité. Lisez une courte présentation, puis voyez-la en action."
     },
     "chaptersNav": "Chapitres de la visite guidée",
     "chapters": {
@@ -20,7 +20,7 @@
                 "Certificats, prix et images pour chaque pierre",
                 "Emplacements de stock, étiquettes code-barres et inventaires physiques"
             ],
-            "link": "Découvrir Carat Logic Inventory"
+            "link": "Découvrir CaratLogic Inventory"
         },
         "memo": {
             "nav": "Mémo",
@@ -62,7 +62,7 @@
             "nav": "Facturation",
             "kicker": "05 · Facturation",
             "title": "La facturation sans tableur",
-            "text": "Choisissez un client, définissez la devise, ajoutez des pierres depuis une liste, un mémo ou un scan de code-barres, et laissez Carat Logic calculer taxes, remises et totaux. Suivez ensuite chaque facture et envoyez un PDF à vos couleurs.",
+            "text": "Choisissez un client, définissez la devise, ajoutez des pierres depuis une liste, un mémo ou un scan de code-barres, et laissez CaratLogic calculer taxes, remises et totaux. Suivez ensuite chaque facture et envoyez un PDF à vos couleurs.",
             "points": [
                 "Toutes devises et taux de change",
                 "Vendez une partie d’un lot, prix calculé automatiquement",
@@ -86,7 +86,7 @@
             "nav": "Personnalisations",
             "kicker": "07 · Personnalisations",
             "title": "Des paramètres adaptés à votre activité",
-            "text": "Adaptez Carat Logic à votre façon de travailler : vos données de référence pour pierres précieuses et diamants, mises en page d’étiquettes, numérotation des documents, modèles par région, colonnes d’export, modèles d’e-mails et journal d’audit.",
+            "text": "Adaptez CaratLogic à votre façon de travailler : vos données de référence pour pierres précieuses et diamants, mises en page d’étiquettes, numérotation des documents, modèles par région, colonnes d’export, modèles d’e-mails et journal d’audit.",
             "points": [
                 "Données de référence pierres précieuses et diamants",
                 "Étiquettes code-barres, numérotation et modèles de documents",
@@ -97,18 +97,18 @@
         "kyc": {
             "nav": "KYC",
             "kicker": "08 · KYC",
-            "title": "Carat Logic KYC",
+            "title": "CaratLogic KYC",
             "text": "Créez un formulaire KYC, envoyez-le à un client ou un fournisseur, collectez ses documents et examinez le dossier jusqu’à la vérification du contact professionnel.",
             "points": [
                 "Formulaires KYC personnalisés",
                 "Entrée en relation et collecte de documents",
                 "Revue et suivi des statuts"
             ],
-            "link": "Découvrir Carat Logic KYC"
+            "link": "Découvrir CaratLogic KYC"
         }
     },
     "closing": {
-        "title": "Découvrez Carat Logic avec votre propre stock",
+        "title": "Découvrez CaratLogic avec votre propre stock",
         "text": "Réservez une démo : nous vous présenterons les fonctionnalités les plus utiles pour votre activité."
     }
 }

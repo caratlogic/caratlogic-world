@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Business Contact Onboarding | Carat Logic",
+        "title": "Business Contact Onboarding | CaratLogic",
         "description": "Keep customer, supplier, broker and partner details organised and send each business contact the right KYC form to complete."
     },
     "title": "Business Contact Onboarding for Jewellery, Diamond and Gem Businesses",
-    "intro": "Keep customer, supplier, broker and partner details organized, then connect each business contact to the right KYC form. Carat Logic KYC supports onboarding for B2B, B2C and manufacturing teams.",
+    "intro": "Keep customer, supplier, broker and partner details organized, then connect each business contact to the right KYC form. CaratLogic KYC supports onboarding for B2B, B2C and manufacturing teams.",
     "sections": [
         {
             "toc": "Find existing contacts",
@@ -35,12 +35,12 @@
     ],
     "faq": [
         [
-            "What is a business contact in Carat Logic KYC?",
+            "What is a business contact in CaratLogic KYC?",
             "A business contact is a record for a company your team works with, together with details for the person you communicate with."
         ],
         [
             "Which business relationships can I record?",
-            "Carat Logic KYC supports contact records for customers, suppliers, brokers and partners."
+            "CaratLogic KYC supports contact records for customers, suppliers, brokers and partners."
         ],
         [
             "What information can a business contact record include?",
@@ -55,5 +55,5 @@
             "No. Saving creates the contact record. KYC continues when the contact submits the assigned form and your team reviews the information."
         ]
     ],
-    "ctaTitle": "See how Carat Logic KYC supports business onboarding"
+    "ctaTitle": "See how CaratLogic KYC supports business onboarding"
 }

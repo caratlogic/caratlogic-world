@@ -55,3 +55,8 @@
         transform: none;
     }
 }
+
+/* a muted video invites a click: it turns the sound on */
+.cl-video-muted {
+    cursor: pointer;
+}

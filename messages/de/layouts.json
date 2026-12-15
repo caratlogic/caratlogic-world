@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Layout-Verwaltung für Schmuck und Edelsteine | Carat Logic",
+        "title": "Layout-Verwaltung für Schmuck und Edelsteine | CaratLogic",
         "description": "Stellen Sie Steine aus dem Bestand zu Collier, Armband, Ohrringen oder Kundenauswahl zusammen, sehen Sie den Gesamtwert und teilen Sie per Klick."
     },
     "doc": {
         "key": "layouts",
         "title": "Layout-Verwaltung für Schmuck-, Diamant- und Edelsteinkollektionen",
-        "intro": "Stellen Sie Steine aus Ihrem Bestand zu einem Collier, einem Armband, einem Paar Ohrringe oder einer Kundenauswahl zusammen. Carat Logic zeigt jedes Layout mit Bild, Steinen und Gesamtwert und lässt Sie es mit einem Klick mit jedem teilen.",
+        "intro": "Stellen Sie Steine aus Ihrem Bestand zu einem Collier, einem Armband, einem Paar Ohrringe oder einer Kundenauswahl zusammen. CaratLogic zeigt jedes Layout mit Bild, Steinen und Gesamtwert und lässt Sie es mit einem Klick mit jedem teilen.",
         "video": "layouts",
         "sections": [
             {
@@ -64,7 +64,7 @@
                 "toc": "Öffentliche Ansicht für Kunden",
                 "title": "Eine öffentliche Ansicht für alle, mit denen Sie teilen",
                 "paragraphs": [
-                    "Wer ein geteiltes Layout öffnet, sieht eine übersichtliche öffentliche Ansicht mit dem Bild des Stücks und jedem Stein darin. Ein Carat Logic Konto ist dafür nicht nötig."
+                    "Wer ein geteiltes Layout öffnet, sieht eine übersichtliche öffentliche Ansicht mit dem Bild des Stücks und jedem Stein darin. Ein CaratLogic Konto ist dafür nicht nötig."
                 ]
             }
         ],
@@ -75,7 +75,7 @@
         },
         "faq": [
             [
-                "Was ist ein Layout in Carat Logic?",
+                "Was ist ein Layout in CaratLogic?",
                 "Ein Layout ist eine Gruppe von Steinen aus Ihrem Bestand, zusammengestellt als Schmuckstück oder Auswahl – etwa ein Collier, ein Armband, ein Paar Ohrringe oder ein Set für einen Kunden."
             ],
             [

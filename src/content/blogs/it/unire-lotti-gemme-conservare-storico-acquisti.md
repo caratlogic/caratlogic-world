@@ -67,7 +67,7 @@ Al momento del rilascio controlla anche chi può offrire il lotto e dove lo vede
 
 ## Come provare l’intero passaggio nel gestionale
 
-La pagina [Carat Logic Gem Inventory](/it/features/gem-inventory) descrive l’unione e la separazione dei lotti, il collegamento allo stock di partenza e la riconciliazione dei costi. Non presumere che risolva automaticamente ogni eccezione legata a disponibilità, contratti o documenti. In una [demo di Carat Logic](/it/contact-us?tab=demo) riproduci MRG-053 con due righe d’acquisto e due lotti con pesi e costi diversi. Controlla che M-053 abbia il saldo corretto mentre le due registrazioni d’origine restano consultabili ma non vendibili.
+La pagina [CaratLogic Gem Inventory](/it/features/gem-inventory) descrive l’unione e la separazione dei lotti, il collegamento allo stock di partenza e la riconciliazione dei costi. Non presumere che risolva automaticamente ogni eccezione legata a disponibilità, contratti o documenti. In una [demo di CaratLogic](/it/contact-us?tab=demo) riproduci MRG-053 con due righe d’acquisto e due lotti con pesi e costi diversi. Controlla che M-053 abbia il saldo corretto mentre le due registrazioni d’origine restano consultabili ma non vendibili.
 
 Verifica anche come si dovrebbe interrompere una prova quando un lotto è ancora riservato, un peso non torna o i documenti coprono solo una parte delle pietre. Affida l’attività a una persona che non ha scritto la procedura e osserva se riesce a riconoscere il blocco dai dati che vede. Alla fine chiedile di ricostruire entrambi i contributi senza usare appunti separati. Se non ci riesce, la relazione fra i registri va resa più chiara prima di adottare il flusso per movimenti reali.
 

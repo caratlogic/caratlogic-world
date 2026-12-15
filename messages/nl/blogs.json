@@ -1,10 +1,12 @@
 {
     "meta": {
-        "title": "Blogs | Carat Logic",
-        "description": "Artikelen over diamant- en edelsteenvoorraad, memobeheer, KYC, facturatie en het leiden van een handelsteam met Carat Logic."
+        "title": "Blogs | CaratLogic",
+        "description": "Artikelen over diamant- en edelsteenvoorraad, memobeheer, KYC, facturatie en het leiden van een handelsteam met CaratLogic."
     },
     "title": "Blogs",
     "search": "Blogs doorzoeken",
+    "all": "Alle",
+    "read": "Lees artikel",
     "empty": "Geen artikelen gevonden voor “{query}”.",
     "readTime": "{minutes} min lezen",
     "showMore": "Meer tonen",
@@ -12,9 +14,9 @@
     "article": {
         "breadcrumb": "Kruimelpad",
         "onThisPage": "Op deze pagina",
-        "demoTitle": "Ontdek hoe Carat Logic KYC de onboarding van klanten en leveranciers organiseert",
+        "demoTitle": "Ontdek hoe CaratLogic KYC de onboarding van klanten en leveranciers organiseert",
         "more": "Meer artikelen",
         "allBlogs": "Alle blogs",
-        "demoTitleInventory": "Ontdek hoe Carat Logic Inventory uw stenen, memo’s en facturen op één plek bijhoudt"
+        "demoTitleInventory": "Ontdek hoe CaratLogic Inventory uw stenen, memo’s en facturen op één plek bijhoudt"
     }
 }

@@ -2,7 +2,7 @@
 
 Die Know Your Customer Platform (KYCP) des Antwerp World Diamond Centre (AWDC) unterstützt belgische Diamanthändler dabei, Kundendaten zu erfassen, Unterlagen anzufordern und Risikohinweise zu prüfen. AWDC beschreibt ein automatisiertes Risikoscreening, einen Einladungsweg für fehlende Unterlagen und Erinnerungen an Aktualisierungen. Die Plattform bietet dem Händler zudem die Möglichkeit, einen Kunden anzunehmen oder abzulehnen. Die fachliche Verantwortung für die Risikobeurteilung und die Entscheidung bleibt jedoch beim Händler. Ein Ergebnis aus dem Portal ist nicht mit der internen Freigabe für den Handel gleichzusetzen.
 
-Ein verlässlicher Ablauf hält Portalstatus, fachliches Ergebnis und betriebliche Freigabe auseinander. Im fiktiven Vorgang KYC-076 lädt ein belgischer Diamanthändler einen neuen B2B-Käufer zur Ergänzung seiner Unterlagen ein. Das zuständige Team dokumentiert später das externe Ergebnis mit Datum und Quelle, prüft die Vertretungsbefugnis und benennt die Person, die den Kunden aufnehmen darf. Der Vertrieb veranlasst die erste Lieferung erst auf Grundlage der dafür vorgesehenen internen Entscheidung. Eine automatische Verbindung zwischen AWDC KYCP und Carat Logic wird dabei weder vorausgesetzt noch behauptet.
+Ein verlässlicher Ablauf hält Portalstatus, fachliches Ergebnis und betriebliche Freigabe auseinander. Im fiktiven Vorgang KYC-076 lädt ein belgischer Diamanthändler einen neuen B2B-Käufer zur Ergänzung seiner Unterlagen ein. Das zuständige Team dokumentiert später das externe Ergebnis mit Datum und Quelle, prüft die Vertretungsbefugnis und benennt die Person, die den Kunden aufnehmen darf. Der Vertrieb veranlasst die erste Lieferung erst auf Grundlage der dafür vorgesehenen internen Entscheidung. Eine automatische Verbindung zwischen AWDC KYCP und CaratLogic wird dabei weder vorausgesetzt noch behauptet.
 
 ## Wofür AWDC KYCP gedacht ist
 
@@ -22,7 +22,7 @@ Eine Rückfrage zu abweichenden Adressen zeigt den Unterschied. Möglicherweise 
 
 ## Vier Status sichtbar auseinanderhalten
 
-Eine kurze, einheitliche Terminologie ist hilfreicher als ein einziger pauschaler KYC-Haken. Definieren Sie die Begriffe vor dem ersten Einsatz. Dann können Vertrieb, Einkauf und Prüfer einen Status lesen, ohne die Akte einzeln öffnen zu müssen. Die folgenden Bezeichnungen sind betriebliche Vorschläge und keine Bezeichnungen von AWDC oder Carat Logic.
+Eine kurze, einheitliche Terminologie ist hilfreicher als ein einziger pauschaler KYC-Haken. Definieren Sie die Begriffe vor dem ersten Einsatz. Dann können Vertrieb, Einkauf und Prüfer einen Status lesen, ohne die Akte einzeln öffnen zu müssen. Die folgenden Bezeichnungen sind betriebliche Vorschläge und keine Bezeichnungen von AWDC oder CaratLogic.
 
 | **Ebene** | **Was der Status zeigt** | **Was er nicht bedeutet** |
 |---|---|---|
@@ -67,13 +67,13 @@ Spielen Sie zunächst zwei Varianten mit erfundenen Firmen durch. Im ersten Fall
 
 Halten Sie nach dem Test fest, welche Belege die verantwortliche Rolle sehen muss und welche Angaben für die übrigen Teams genügen. Testen Sie auch die Abwesenheit dieser Person. Kann der Betrieb den offenen Fall an eine ausdrücklich befugte Vertretung übergeben? Gibt es eine klare Rückmeldung, wenn es keine Vertretung gibt? Eine Wartenachricht ohne Namen und ohne nächsten Schritt löst das Problem nicht. Ein gut vorbereiteter Betrieb braucht keinen Umweg über private Postfächer oder zweite Datenkopien, um den Vorgang in dieser Situation weiter zu betreuen.
 
-## Das Zusammenspiel mit Carat Logic ohne Integrationsversprechen
+## Das Zusammenspiel mit CaratLogic ohne Integrationsversprechen
 
-[Carat Logic unterstützt die Prüfung und Statusverfolgung von KYC-Vorgängen](/de/features/kyc-review). Teams können eingereichte Informationen prüfen, fehlende Angaben nachfordern und den Bearbeitungsstand festhalten. Nach [Abschnitt 10 der veröffentlichten Bedingungen](/de/terms) verifiziert Carat Logic keine Identitäten und führt keine Prüfung gegen Sanktionslisten durch. Die Rolle des Produkts ist damit anders als die des von AWDC beschriebenen Risikoscreenings. Auch eine automatische Erfüllung regulatorischer Pflichten lässt sich daraus nicht ableiten.
+[CaratLogic unterstützt die Prüfung und Statusverfolgung von KYC-Vorgängen](/de/features/kyc-review). Teams können eingereichte Informationen prüfen, fehlende Angaben nachfordern und den Bearbeitungsstand festhalten. Nach [Abschnitt 10 der veröffentlichten Bedingungen](/de/terms) verifiziert CaratLogic keine Identitäten und führt keine Prüfung gegen Sanktionslisten durch. Die Rolle des Produkts ist damit anders als die des von AWDC beschriebenen Risikoscreenings. Auch eine automatische Erfüllung regulatorischer Pflichten lässt sich daraus nicht ableiten.
 
 Die beiden Arbeitsbereiche können organisatorisch getrennt bleiben. Ein Betrieb kann eine zulässige Referenz auf das externe Ergebnis und Datum in seiner internen Arbeit verwenden, ohne eine automatische Übertragung anzunehmen. Legen Sie keine Schnittstelle, Synchronisation oder einen automatischen Abgleich zugrunde, wenn dies nicht dokumentiert und nachgewiesen ist. Wer solche Funktionen für den eigenen Betrieb benötigt, sollte die tatsächliche Konfiguration, zulässige Weitergabe und die Zuständigkeiten vor der Einführung prüfen. Eine Notiz im internen System ersetzt weder das externe Ergebnis noch die fachliche Entscheidung des Händlers.
 
-In einer [Carat-Logic-Demo](/de/contact-us?tab=demo) lässt sich KYC-076 mit fiktiven Daten nachstellen: Eine Angabe fehlt, ein externes Ergebnis liegt vor und die interne Entscheidung bleibt zunächst offen. Lassen Sie zeigen, wie das Team die Lücke einer zuständigen Person zuordnet und wie der Vertrieb den zulässigen nächsten Schritt erkennen kann. Fragen Sie ausdrücklich, welche Elemente in der gezeigten Konfiguration verfügbar sind, wo eine Referenz abgelegt wird und welche Entscheidungen außerhalb der Software bleiben.
+In einer [CaratLogic-Demo](/de/contact-us?tab=demo) lässt sich KYC-076 mit fiktiven Daten nachstellen: Eine Angabe fehlt, ein externes Ergebnis liegt vor und die interne Entscheidung bleibt zunächst offen. Lassen Sie zeigen, wie das Team die Lücke einer zuständigen Person zuordnet und wie der Vertrieb den zulässigen nächsten Schritt erkennen kann. Fragen Sie ausdrücklich, welche Elemente in der gezeigten Konfiguration verfügbar sind, wo eine Referenz abgelegt wird und welche Entscheidungen außerhalb der Software bleiben.
 
 ## Häufige Fragen
 
@@ -109,10 +109,10 @@ Sinnvoll sind Referenz, Datum und Umfang des externen Ergebnisses, relevante off
 
 Prüfen Sie, warum eine Aktualisierung ansteht und welche Angaben neu benötigt werden. Weisen Sie die Frage einer zuständigen Person zu, statt mit Eingang der Erinnerung automatisch den Freigabestatus zu ändern.
 
-### Gibt es eine automatische Übertragung von KYCP zu Carat Logic?
+### Gibt es eine automatische Übertragung von KYCP zu CaratLogic?
 
 Dieser Ablauf setzt keine solche Verbindung voraus. Für eine technische Schnittstelle oder automatische Synchronisierung liegt hier kein Nachweis vor. Prüfen Sie erforderliche Funktionen vor einer Einführung.
 
-### Führt Carat Logic Identitäts- oder Sanktionsprüfungen durch?
+### Führt CaratLogic Identitäts- oder Sanktionsprüfungen durch?
 
-Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt beides aus. Carat Logic unterstützt die Erfassung, Prüfung durch das Team und Nachverfolgung von Informationen und Unterlagen.
+Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt beides aus. CaratLogic unterstützt die Erfassung, Prüfung durch das Team und Nachverfolgung von Informationen und Unterlagen.

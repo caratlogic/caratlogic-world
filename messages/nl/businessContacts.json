@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Zakelijke contacten en gedeelde voorraad | Carat Logic",
+        "title": "Zakelijke contacten en gedeelde voorraad | CaratLogic",
         "description": "Bewaar klant-, leveranciers- en partnergegevens op één plek, splits en voeg stenen samen zonder karaatverlies en volg ieders aandeel in gedeelde voorraad."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Bedrijfsgegevens",
                 "title": "Al uw bedrijfsgegevens op één plek",
                 "paragraphs": [
-                    "Carat Logic geeft uw team één centrale plek voor zakelijke contacten. Orden de gegevens per type contact en bewaar de bedrijfsgegevens samen met de naam en contactgegevens van uw contactpersoon. Voeg relevante bedrijfsinformatie, KYC-status en commerciële gegevens toe, zodat uw team elke relatie goed begrijpt."
+                    "CaratLogic geeft uw team één centrale plek voor zakelijke contacten. Orden de gegevens per type contact en bewaar de bedrijfsgegevens samen met de naam en contactgegevens van uw contactpersoon. Voeg relevante bedrijfsinformatie, KYC-status en commerciële gegevens toe, zodat uw team elke relatie goed begrijpt."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "Welke zakelijke contacten kan ik beheren in Carat Logic?",
+                "Welke zakelijke contacten kan ik beheren in CaratLogic?",
                 "U kunt gegevens bijhouden van klanten, leveranciers, makelaars en partners, met bedrijfs- en contactpersoongegevens."
             ],
             [
@@ -95,12 +95,12 @@
                 "Ja. Elke splitsing en samenvoeging wordt vastgelegd met de bronsteen, de nieuwe delen en de resterende karaten."
             ],
             [
-                "Hoe gaat Carat Logic om met stenen in mede-eigendom met partners?",
+                "Hoe gaat CaratLogic om met stenen in mede-eigendom met partners?",
                 "Voeg partners toe aan een steen en bepaal het aandeel en de kapitaalinbreng van elke partner. De partnerpagina van de steen toont de totale kostprijs en het aandeel van elke partner, en het dashboard Partneranalyse toont de blootstelling van elke partner over uw hele voorraad."
             ]
         ],
         "cta": {
-            "title": "Ontdek hoe Carat Logic uw bedrijfsvoering kan ondersteunen"
+            "title": "Ontdek hoe CaratLogic uw bedrijfsvoering kan ondersteunen"
         }
     }
 }

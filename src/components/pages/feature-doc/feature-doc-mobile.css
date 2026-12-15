@@ -27,6 +27,20 @@
     font-weight: 600;
     letter-spacing: -0.03em;
     color: #0c0c10;
+    text-wrap: balance;
+}
+/* notes inside a section: a soft green panel with a green rule */
+.pg-fdoc-m .fd-note {
+    display: flex;
+    gap: 14px;
+    background: #f3f9f5;
+    border: 1px solid #dfece3;
+}
+.pg-fdoc-m .fd-note-bar {
+    flex: none;
+    width: 4px;
+    border-radius: 999px;
+    background: #317a51;
 }
 /* integration pages: sub-headings + numbered step cards */
 .pg-fdoc-m .cl-m h3 {
@@ -64,7 +78,7 @@
     width: 32px;
     height: 32px;
     border-radius: 999px;
-    background: #111827;
+    background: #245c3e;
     color: #ffffff;
     font-size: 14px;
     font-weight: 600;

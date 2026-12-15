@@ -1,6 +1,6 @@
 ## In breve
 
-Per scegliere il piano Carat Logic, scrivi prima quanti utenti attivi ti servono, quali moduli di inventario userai, se vuoi il KYC, quante chiavi API sono necessarie e quante immagini o video conservi per ogni pietra. Confronta il totale degli extra e i limiti del piano, non soltanto il canone base. Alla verifica del 1º dicembre 2026, i prezzi mensili pubblicati in euro sono 150 per Standard, 200 per Premium e 250 per Enterprise, prima delle imposte applicabili.
+Per scegliere il piano CaratLogic, scrivi prima quanti utenti attivi ti servono, quali moduli di inventario userai, se vuoi il KYC, quante chiavi API sono necessarie e quante immagini o video conservi per ogni pietra. Confronta il totale degli extra e i limiti del piano, non soltanto il canone base. Alla verifica del 1º dicembre 2026, i prezzi mensili pubblicati in euro sono 150 per Standard, 200 per Premium e 250 per Enterprise, prima delle imposte applicabili.
 
 Nel caso fittizio PLAN-090 servono cinque utenti, due moduli (diamanti naturali e gemme), KYC, una chiave API e quattro immagini per pietra. Premium arriva a 300 euro al mese prima delle imposte e offre cinque immagini per pietra. Standard con due utenti aggiuntivi, un modulo aggiuntivo e KYC costa anch’esso 300 euro, ma il piano base resta limitato a due immagini per pietra. Enterprise arriva a 350 euro a parità di moduli e KYC. Verifica sempre la configurazione ufficiale per la data, la valuta e l’offerta che ti riguardano.
 
@@ -14,7 +14,7 @@ I tre piani a pagamento pubblicano ruoli personalizzati. Questo non significa ch
 
 ## Confronta la tabella ufficiale e leggi le unità
 
-La [pagina prezzi di Carat Logic](/it/pricing) presenta tre piani a pagamento. Il riepilogo seguente riporta i prezzi pubblicati in euro alla verifica editoriale e le capacità che più spesso determinano la scelta. Tutti i prezzi sono mensili e prima delle imposte applicabili. La sezione 5 dei [termini di Carat Logic](/it/terms) è il riferimento da leggere per le imposte e per le condizioni applicabili al proprio acquisto.
+La [pagina prezzi di CaratLogic](/it/pricing) presenta tre piani a pagamento. Il riepilogo seguente riporta i prezzi pubblicati in euro alla verifica editoriale e le capacità che più spesso determinano la scelta. Tutti i prezzi sono mensili e prima delle imposte applicabili. La sezione 5 dei [termini di CaratLogic](/it/terms) è il riferimento da leggere per le imposte e per le condizioni applicabili al proprio acquisto.
 
 | **Piano** | **Canone base mensile** | **Utenti attivi inclusi** | **Foto e video per pietra** |
 |---|---|---|---|
@@ -58,7 +58,7 @@ Carica un campione fittizio con una pietra che richiede quattro immagini, un vid
 
 Prova inoltre due attività con ruoli differenti. Il venditore cerca una pietra e genera una lista utile, senza dati vietati dall’azienda. Il responsabile amministrativo recupera le informazioni autorizzate per la riconciliazione. Se il progetto include KYC, chiedi di mostrare il processo previsto senza confonderlo con una garanzia di conformità. Conserva una breve scheda con risultati, limiti e punti ancora da verificare. Una prova dimostra uno scenario e non sostituisce le condizioni del pacchetto.
 
-La pagina propone una prova limitata concordabile tramite demo. Non darne per scontati disponibilità, valuta, durata o condizioni regionali; chiedi ciò che si applica al tuo caso. In una [demo Carat Logic](/it/contact-us?tab=demo), porta il fabbisogno di utenti, categorie, immagini e accessi. Chiedi una conferma scritta del piano, dei supplementi mensili e della base imponibile prima di basare l’acquisto sul modello.
+La pagina propone una prova limitata concordabile tramite demo. Non darne per scontati disponibilità, valuta, durata o condizioni regionali; chiedi ciò che si applica al tuo caso. In una [demo CaratLogic](/it/contact-us?tab=demo), porta il fabbisogno di utenti, categorie, immagini e accessi. Chiedi una conferma scritta del piano, dei supplementi mensili e della base imponibile prima di basare l’acquisto sul modello.
 
 ## Fai approvare una scheda con requisiti, costi e condizioni
 
@@ -74,7 +74,7 @@ Se la decisione deve passare per un acquisto formale, separa l’elenco dei prez
 
 ## Domande frequenti
 
-### Quali prezzi mensili pubblica Carat Logic?
+### Quali prezzi mensili pubblica CaratLogic?
 
 Alla verifica del 1º dicembre 2026, Standard 150 euro, Premium 200 euro ed Enterprise 250 euro, prima delle imposte applicabili. Controlla pagina prezzi e preventivo.
 

@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software voor facturatie en transacties | Carat Logic",
+        "title": "Software voor facturatie en transacties | CaratLogic",
         "description": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor diamanten en edelstenen, met berekende totalen en opgevolgde betalingen."
     },
     "doc": {
         "key": "invoicing",
         "title": "Software voor facturatie en transacties voor diamant- en edelsteenbedrijven",
-        "intro": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor de verkoop van diamanten en edelstenen. Carat Logic berekent de totalen terwijl u werkt, houdt elk document gekoppeld aan de factuur en toont wat betaald is en wat nog openstaat.",
+        "intro": "Maak facturen, offertes, pro-formafacturen, creditnota's en debetnota's voor de verkoop van diamanten en edelstenen. CaratLogic berekent de totalen terwijl u werkt, houdt elk document gekoppeld aan de factuur en toont wat betaald is en wat nog openstaat.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Een deel van een partij verkopen",
                 "title": "Verkoop een deel van een partij",
                 "paragraphs": [
-                    "Neemt een koper slechts een deel van een partij, geef dan het verkochte deel in en Carat Logic berekent de prijs voor u."
+                    "Neemt een koper slechts een deel van een partij, geef dan het verkochte deel in en CaratLogic berekent de prijs voor u."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Kostenbeheer",
                 "title": "Wijs kosten toe aan stenen en partijen",
                 "paragraphs": [
-                    "Wijs directe kosten toe aan de betreffende steen of partij, waaronder certificering, herslijpen of polijsten, en verzendkosten. Carat Logic telt deze kosten op bij de kostprijs van het item, zodat het team de investering kan beoordelen en de brutowinst kan berekenen wanneer het item wordt verkocht."
+                    "Wijs directe kosten toe aan de betreffende steen of partij, waaronder certificering, herslijpen of polijsten, en verzendkosten. CaratLogic telt deze kosten op bij de kostprijs van het item, zodat het team de investering kan beoordelen en de brutowinst kan berekenen wanneer het item wordt verkocht."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "Wat kan ik maken met de facturatie van Carat Logic?",
+                "Wat kan ik maken met de facturatie van CaratLogic?",
                 "U kunt facturen, offertes, pro-formafacturen, creditnota's en debetnota's maken voor de verkoop van diamanten en edelstenen, en elk document downloaden als PDF in uw huisstijl."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "Kan ik een deel van een partij verkopen?",
-                "Ja. Geef het verkochte deel van de partij in en Carat Logic berekent de prijs."
+                "Ja. Geef het verkochte deel van de partij in en CaratLogic berekent de prijs."
             ],
             [
                 "Hoe worden retouren en makelaarscommissies verwerkt?",

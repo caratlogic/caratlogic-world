@@ -55,11 +55,11 @@ Un bon test consiste à remettre le dossier à une personne qui ne l’a jamais 
 
 Pour cela, conservez le lien entre les preuves, les questions examinées, l’auteur de la décision et la date de la revue. Gardez les pièces et données sensibles dans l’espace prévu, accessible selon les fonctions, et partagez une référence plutôt qu’une copie quand ce mode de travail convient à votre politique. Dans des exercices de mise en situation, utilisez des entités inventées et des pièces fictives ; vous pouvez tester la méthode sans exposer des renseignements personnels. Définissez enfin ce qui déclenche une nouvelle revue, par exemple une notification de changement pertinente, et qui doit examiner son impact.
 
-## Collecter et examiner les éléments avec Carat Logic
+## Collecter et examiner les éléments avec CaratLogic
 
-Les [formulaires KYC personnalisables de Carat Logic](/fr/features/kyc-forms) permettent de demander des réponses et des pièces. La page consacrée à [l’examen des dossiers](/fr/features/kyc-review) décrit une revue menée par l’équipe, avec suivi et demandes complémentaires lorsque nécessaire. Ces fonctions peuvent soutenir la collecte et la traçabilité du travail. Elles n’établissent pas que le logiciel calcule les participations indirectes, interroge un registre externe ou décide pour vous d’une qualification.
+Les [formulaires KYC personnalisables de CaratLogic](/fr/features/kyc-forms) permettent de demander des réponses et des pièces. La page consacrée à [l’examen des dossiers](/fr/features/kyc-review) décrit une revue menée par l’équipe, avec suivi et demandes complémentaires lorsque nécessaire. Ces fonctions peuvent soutenir la collecte et la traçabilité du travail. Elles n’établissent pas que le logiciel calcule les participations indirectes, interroge un registre externe ou décide pour vous d’une qualification.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), utilisez le cas fictif KYC-068 et demandez à voir comment la réponse initiale, les pièces et le complément peuvent être présentés au réviseur. Faites rejouer une contradiction de dates et vérifiez comment le dossier peut expliquer la décision prise. Votre critère d’évaluation : une autre personne doit pouvoir retrouver la source de chaque constat, distinguer propriétaire, personne exerçant un contrôle et signataire, et identifier le point restant à traiter sans avoir à demander toutes les pièces une seconde fois.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), utilisez le cas fictif KYC-068 et demandez à voir comment la réponse initiale, les pièces et le complément peuvent être présentés au réviseur. Faites rejouer une contradiction de dates et vérifiez comment le dossier peut expliquer la décision prise. Votre critère d’évaluation : une autre personne doit pouvoir retrouver la source de chaque constat, distinguer propriétaire, personne exerçant un contrôle et signataire, et identifier le point restant à traiter sans avoir à demander toutes les pièces une seconde fois.
 
 ## Questions fréquentes
 
@@ -99,6 +99,6 @@ Distinguez sa date de réception de la date à laquelle elle décrit les droits 
 
 Non par principe. Identifiez le point qui reste en suspens, conservez les éléments appropriés déjà examinés et demandez le complément ciblé prévu par votre procédure. Un changement d’entité demande toutefois de revoir l’identité examinée.
 
-### Carat Logic identifie-t-il automatiquement les bénéficiaires effectifs ?
+### CaratLogic identifie-t-il automatiquement les bénéficiaires effectifs ?
 
 La documentation décrit la collecte d’informations et le travail du réviseur. Elle ne confirme pas un calcul automatique ou une vérification par registre externe. L’équipe reste chargée d’examiner les éléments et de décider.

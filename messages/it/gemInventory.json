@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Software di inventario per gemme | Carat Logic",
+        "title": "Software di inventario per gemme | CaratLogic",
         "description": "Gestisca gemme, lotti, coppie abbinate e set in un unico sistema, con dati gemmologici, certificati, prezzi, immagini e ubicazioni dello stock."
     },
     "hero": {
@@ -42,14 +42,14 @@
         {
             "title": "Gestisca pietre singole, lotti, coppie e set",
             "body": [
-                "Carat Logic gestisce diversi tipi di stock di gemme, tra cui pietre singole, lotti, coppie e set. Organizzi ogni articolo o gruppo in base a come la Sua azienda lo acquista, lo lavora e lo vende.",
+                "CaratLogic gestisce diversi tipi di stock di gemme, tra cui pietre singole, lotti, coppie e set. Organizzi ogni articolo o gruppo in base a come la Sua azienda lo acquista, lo lavora e lo vende.",
                 "Quando un lotto deve essere diviso, lo suddivida in pietre singole o lotti più piccoli e ripartisca la quota corrispondente del costo. Quando si riuniscono lotti residui simili, le schede e la riconciliazione dei costi restano collegate allo stock di origine."
             ]
         },
         {
             "title": "Certificati, immagini e condivisione con i clienti, tutto insieme",
             "body": [
-                "Conservi i dati del certificato insieme alla relativa gemma, inclusi numero e data di emissione. Carat Logic supporta i certificati GRS, GIA, Gübelin, SSEF, Lotus e AGL, con link di verifica scaricabili direttamente dalla scheda.",
+                "Conservi i dati del certificato insieme alla relativa gemma, inclusi numero e data di emissione. CaratLogic supporta i certificati GRS, GIA, Gübelin, SSEF, Lotus e AGL, con link di verifica scaricabili direttamente dalla scheda.",
                 "Aggiunga fotografie ad alta risoluzione, video a 360 gradi e diagrammi delle inclusioni per aiutare il team a esaminare e presentare le pietre. Quando è pronto a condividere una selezione, crei un link personalizzato con il Suo marchio per il cliente. I link possono essere aperti o protetti da password e mostrano dati, video e certificati delle pietre senza rivelare costi interni o informazioni sui fornitori."
             ]
         },
@@ -70,15 +70,15 @@
         {
             "title": "Crei layout di gemme abbinate",
             "body": [
-                "Raggruppi le gemme in layout con un nome per coppie abbinate, collane, bracciali o parure scalate. Carat Logic calcola peso complessivo in carati, dimensione media delle pietre, costo totale e prezzo di vendita del pacchetto per il layout.",
+                "Raggruppi le gemme in layout con un nome per coppie abbinate, collane, bracciali o parure scalate. CaratLogic calcola peso complessivo in carati, dimensione media delle pietre, costo totale e prezzo di vendita del pacchetto per il layout.",
                 "Le pietre incluse in un layout vengono contrassegnate come riservate, evitando che vengano vendute separatamente per errore. Una scheda di dettaglio del layout e un link di presentazione pubblico permettono di condividere la selezione completa con un cliente."
             ]
         },
         {
             "title": "Segua le gemme grezze lungo la produzione",
             "body": [
-                "Per i produttori di gemme, Carat Logic collega l’inventario a un processo produttivo dal grezzo al lucidato. Segua le partite di grezzo attraverso fasi come accettazione, cernita, sbozzatura, taglio, trattamento, lucidatura, classificazione, certificazione e resa finale.",
-                "Registri peso e costi di lavorazione man mano che una partita avanza in produzione. Carat Logic calcola la resa del lucidato e il calo peso, e le pietre finite possono passare all’inventario gemme attivo con i relativi costi di produzione. Il team può anche registrare l’artigiano, il terzista o la macchina responsabile di una fase, insieme a tempi e costi di lavorazione."
+                "Per i produttori di gemme, CaratLogic collega l’inventario a un processo produttivo dal grezzo al lucidato. Segua le partite di grezzo attraverso fasi come accettazione, cernita, sbozzatura, taglio, trattamento, lucidatura, classificazione, certificazione e resa finale.",
+                "Registri peso e costi di lavorazione man mano che una partita avanza in produzione. CaratLogic calcola la resa del lucidato e il calo peso, e le pietre finite possono passare all’inventario gemme attivo con i relativi costi di produzione. Il team può anche registrare l’artigiano, il terzista o la macchina responsabile di una fase, insieme a tempi e costi di lavorazione."
             ],
             "note": "Ad esempio, una partita di zaffiri grezzi può essere registrata all’accettazione, seguita durante taglio e trattamento, quindi valutata dopo la lucidatura. Le pietre finite possono essere aggiunte all’inventario con i pesi risultanti e i costi di produzione."
         },
@@ -107,23 +107,23 @@
                 "Aiuta le aziende del settore a registrare i dati gemmologici, gestire certificati e contenuti multimediali, seguire prezzi e ubicazioni dello stock e organizzare le pietre in lotti, coppie, set e layout."
             ],
             [
-                "Carat Logic può gestire diverse varietà di gemme?",
-                "Sì. Carat Logic può gestire varietà come rubini, zaffiri, smeraldi, spinelli, alessandriti e tormaline, con campi per dati come origine, trattamento, colore, purezza e dimensioni."
+                "CaratLogic può gestire diverse varietà di gemme?",
+                "Sì. CaratLogic può gestire varietà come rubini, zaffiri, smeraldi, spinelli, alessandriti e tormaline, con campi per dati come origine, trattamento, colore, purezza e dimensioni."
             ],
             [
                 "Posso gestire lotti, coppie e set di gemme?",
-                "Sì. Carat Logic gestisce pietre singole, lotti, coppie e set. Il team può anche dividere o unire i lotti e raggruppare le pietre in layout."
+                "Sì. CaratLogic gestisce pietre singole, lotti, coppie e set. Il team può anche dividere o unire i lotti e raggruppare le pietre in layout."
             ],
             [
                 "Quali certificati di gemme posso archiviare?",
-                "Carat Logic supporta i dati dei certificati GRS, GIA, Gübelin, SSEF, Lotus e AGL, inclusi numeri di certificato, date di emissione e link di verifica scaricabili."
+                "CaratLogic supporta i dati dei certificati GRS, GIA, Gübelin, SSEF, Lotus e AGL, inclusi numeri di certificato, date di emissione e link di verifica scaricabili."
             ],
             [
                 "Posso condividere i dati delle gemme con un acquirente?",
                 "Sì. Crei link personalizzati con il Suo marchio per mostrare ai clienti dati, immagini, video a 360 gradi e certificati delle pietre. I link possono essere aperti o protetti da password e non espongono costi interni o informazioni sui fornitori."
             ],
             [
-                "Carat Logic può seguire la produzione di gemme?",
+                "CaratLogic può seguire la produzione di gemme?",
                 "Sì. I produttori possono seguire le partite di gemme grezze lungo le fasi di produzione, registrare pesi e costi di lavorazione e spostare le pietre finite nell’inventario attivo."
             ]
         ]

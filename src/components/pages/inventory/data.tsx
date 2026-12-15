@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-/* Shared content for the Carat Logic Inventory product page (InventoryPage.dc.html / InventoryPageMobile.dc.html). */
+/* Shared content for the CaratLogic Inventory product page (InventoryPage.dc.html / InventoryPageMobile.dc.html). */
 
 /* ---------- memo management (design block 4: memo video + four cards) ---------- */
 

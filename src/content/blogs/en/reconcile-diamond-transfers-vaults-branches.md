@@ -64,9 +64,9 @@ For repeated problems, group exceptions by cause instead of treating missing, wr
 
 For the first week, run a short shift-end review. Sort open dispatched lines by age and destination, check any arrivals still awaiting identity verification and make sure that sales availability agrees with the company’s receiving rules. Review a sample of closed transfers against their document history. The quickest test of a report is to pick one line and ask an employee who did not prepare it to explain the last confirmed handover in under a minute.
 
-## What to test in Carat Logic before you rely on it
+## What to test in CaratLogic before you rely on it
 
-The [Carat Logic Diamond Inventory overview](/features/diamond-inventory) describes assigning diamonds to a warehouse or branch, recording specific locations such as a safe or box, and documenting transfers with dispatch and receipt confirmations. Those are the documented starting points. Use [a Carat Logic demo](/contact-us?tab=demo) to test the additional controls you need rather than assume how they work in your setup.
+The [CaratLogic Diamond Inventory overview](/features/diamond-inventory) describes assigning diamonds to a warehouse or branch, recording specific locations such as a safe or box, and documenting transfers with dispatch and receipt confirmations. Those are the documented starting points. Use [a CaratLogic demo](/contact-us?tab=demo) to test the additional controls you need rather than assume how they work in your setup.
 
 Bring the T-017 fixture. Ask your team to dispatch all three stones, receive only D-171, isolate X-174, and receive D-173 while replaying the first receipt. Confirm whether the system shows exactly two accepted items and an open line of 0.90 ct; check who can approve a correction and what the original operator can still see. Finally, receive D-172 and verify that every accepted line has its own evidence. Check whether point-in-time reports and sales views reflect the stages you use. If any step is manual or unavailable, decide who will own that control before the first live transfer goes out.
 

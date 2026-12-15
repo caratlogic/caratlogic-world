@@ -71,9 +71,9 @@ Für eine Wochenkontrolle helfen die Anzahl offener Teilmengen, die zugehörigen
 
 Die offene Fertigung beantwortet eine andere Frage als die Roh-zu-poliert-Ausbeute oder die Kalkulation ausgelagerter Arbeit. In der täglichen WIP-Runde zählt, was noch offen ist und wer es abschließen kann. Die endgültige Ausbeute braucht freigegebene Endgewichte nach einer eigenen Regel. Die Kostenrechnung braucht belastbare Rechnungen oder vereinbarte Sätze. Wer diese drei Fragen trennt, muss aus einer Zwischenwägung weder eine endgültige Leistungsquote noch einen Abrechnungsbetrag machen.
 
-## Was sich mit Carat Logic abbilden lässt
+## Was sich mit CaratLogic abbilden lässt
 
-Die [Fertigungsfunktion von Carat Logic](/de/features/manufacturing) dokumentiert aktive Lose, Karat im Fertigungsprozess, die Filterung nach Bearbeitungsstufe sowie Angaben zu beteiligten Personen, Auftragnehmern, Durchlaufzeiten, Kosten und Produktionsnotizen. Auch Qualitätsprüfungen und die Übernahme fertiger Steine in den Bestand gehören zum beschriebenen Ablauf. Die Beispielregeln dieses Artikels sind dagegen betriebliche Entscheidungen. Prüfen Sie in einer [Carat Logic Demo](/de/contact-us?tab=demo) anhand eines realistischen eigenen Loses, wie Teilkennungen, Empfangsbestätigungen, Stichtagsansichten und die Abgrenzung zwischen Qualitätsfreigabe und Lagerbuchung in Ihrem konkreten Ablauf erfasst und dargestellt werden können.
+Die [Fertigungsfunktion von CaratLogic](/de/features/manufacturing) dokumentiert aktive Lose, Karat im Fertigungsprozess, die Filterung nach Bearbeitungsstufe sowie Angaben zu beteiligten Personen, Auftragnehmern, Durchlaufzeiten, Kosten und Produktionsnotizen. Auch Qualitätsprüfungen und die Übernahme fertiger Steine in den Bestand gehören zum beschriebenen Ablauf. Die Beispielregeln dieses Artikels sind dagegen betriebliche Entscheidungen. Prüfen Sie in einer [CaratLogic Demo](/de/contact-us?tab=demo) anhand eines realistischen eigenen Loses, wie Teilkennungen, Empfangsbestätigungen, Stichtagsansichten und die Abgrenzung zwischen Qualitätsfreigabe und Lagerbuchung in Ihrem konkreten Ablauf erfasst und dargestellt werden können.
 
 ## Häufige Fragen
 

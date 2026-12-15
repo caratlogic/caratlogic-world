@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Seguimiento de la fabricación de diamantes | Carat Logic",
+        "title": "Seguimiento de la fabricación de diamantes | CaratLogic",
         "description": "Siga cada lote de producción desde el bruto hasta el procesado, el control de calidad y la certificación, mida el rendimiento y pase las piedras al stock."
     },
     "doc": {
         "key": "mfg",
         "title": "Siga la fabricación de diamantes y gemas del bruto al pulido",
-        "intro": "Gestione cada lote de producción desde la recepción del bruto hasta el procesamiento, los controles de calidad y la certificación. Carat Logic ayuda a los equipos de diamantes y gemas a seguir el trabajo en curso, controlar el rendimiento y trasladar las piedras terminadas al inventario.",
+        "intro": "Gestione cada lote de producción desde la recepción del bruto hasta el procesamiento, los controles de calidad y la certificación. CaratLogic ayuda a los equipos de diamantes y gemas a seguir el trabajo en curso, controlar el rendimiento y trasladar las piedras terminadas al inventario.",
         "sections": [
             {
                 "id": "overview",
@@ -39,7 +39,7 @@
                 "toc": "Flujos de diamantes y gemas",
                 "title": "Gestione los flujos de trabajo de diamantes y gemas",
                 "paragraphs": [
-                    "Utilice Carat Logic para seguir la fabricación tanto de diamantes como de gemas. Registre los datos relevantes de cada tipo de bruto y de su proceso, manteniendo el avance de los lotes organizado en un flujo de trabajo coherente."
+                    "Utilice CaratLogic para seguir la fabricación tanto de diamantes como de gemas. Registre los datos relevantes de cada tipo de bruto y de su proceso, manteniendo el avance de los lotes organizado en un flujo de trabajo coherente."
                 ]
             },
             {
@@ -62,16 +62,16 @@
                 "El seguimiento del bruto al pulido acompaña a un lote de diamantes o gemas desde su recepción inicial, pasando por las etapas de producción y los controles de calidad, hasta el inventario de producto terminado. Ayuda a los equipos a ver el avance del lote, los datos de producción y el resultado en un solo flujo de trabajo."
             ],
             [
-                "¿Qué etapas de fabricación puede seguir Carat Logic?",
-                "Carat Logic puede seguir la recepción del bruto, la clasificación, el preformado o aserrado, la talla, el tratamiento, el pulido, la gradación y los controles de calidad, la certificación y el inventario de producto terminado."
+                "¿Qué etapas de fabricación puede seguir CaratLogic?",
+                "CaratLogic puede seguir la recepción del bruto, la clasificación, el preformado o aserrado, la talla, el tratamiento, el pulido, la gradación y los controles de calidad, la certificación y el inventario de producto terminado."
             ],
             [
                 "¿Puedo seguir la fabricación de diamantes y de gemas?",
-                "Sí. Carat Logic admite flujos de fabricación tanto para diamantes como para gemas, con campos que los equipos pueden usar para registrar los datos relevantes del lote y de la producción."
+                "Sí. CaratLogic admite flujos de fabricación tanto para diamantes como para gemas, con campos que los equipos pueden usar para registrar los datos relevantes del lote y de la producción."
             ],
             [
                 "¿Cómo puedo controlar el rendimiento y la pérdida de quilates?",
-                "Registre la entrada en bruto y la salida pulida de un lote para revisar su rendimiento y su pérdida de peso. Carat Logic también muestra la pérdida total de quilates y los quilates en proceso en el panel de fabricación."
+                "Registre la entrada en bruto y la salida pulida de un lote para revisar su rendimiento y su pérdida de peso. CaratLogic también muestra la pérdida total de quilates y los quilates en proceso en el panel de fabricación."
             ],
             [
                 "¿Pueden pasar las piedras terminadas al inventario?",

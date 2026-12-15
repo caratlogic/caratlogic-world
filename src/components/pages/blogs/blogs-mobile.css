@@ -69,3 +69,33 @@
         transform: none;
     }
 }
+
+/* header glow and the sideways-scrolling category row */
+.pg-blogs-m .blm-glow {
+    position: absolute;
+    left: 50%;
+    top: 10px;
+    width: 120%;
+    height: 240px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.24), rgba(143, 224, 165, 0));
+    filter: blur(14px);
+}
+.pg-blogs-m .blm-chips {
+    margin: 16px -20px 0;
+    padding: 2px 20px 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.pg-blogs-m .blm-chips::-webkit-scrollbar {
+    display: none;
+}
+.pg-blogs-m .blm-chips .bl-chips {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    width: max-content;
+}
+.pg-blogs-m .blm-chips .bl-chip {
+    white-space: nowrap;
+}

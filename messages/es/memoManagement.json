@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Gestión de memos para empresas de diamantes | Carat Logic",
+        "title": "Gestión de memos para empresas de diamantes | CaratLogic",
         "description": "Controle las piedras en memo de salida, las recibidas en memo de entrada y las reservadas para un cliente, hasta que vuelvan o se conviertan en una venta."
     },
     "doc": {
         "key": "memo",
         "title": "Gestión de memos",
-        "intro": "No todas las piedras que salen de su caja fuerte se venden. Carat Logic controla las piedras enviadas a clientes en consignación, las recibidas de proveedores a prueba y las reservadas para un cliente, desde que se mueven hasta que vuelven o se convierten en una venta.",
+        "intro": "No todas las piedras que salen de su caja fuerte se venden. CaratLogic controla las piedras enviadas a clientes en consignación, las recibidas de proveedores a prueba y las reservadas para un cliente, desde que se mueven hasta que vuelven o se convierten en una venta.",
         "video": "memo",
         "sections": [
             {
@@ -66,7 +66,7 @@
                 "toc": "Numeración y exportaciones",
                 "title": "Números de memo y exportaciones en su formato",
                 "paragraphs": [
-                    "Defina su propio formato de numeración de memos, con marcadores para el año, el mes y el número correlativo. Al exportar un memo a Excel, la hoja contiene solo las columnas que eligió, así los datos internos como los precios de coste se quedan en Carat Logic."
+                    "Defina su propio formato de numeración de memos, con marcadores para el año, el mes y el número correlativo. Al exportar un memo a Excel, la hoja contiene solo las columnas que eligió, así los datos internos como los precios de coste se quedan en CaratLogic."
                 ]
             }
         ],
@@ -77,7 +77,7 @@
         },
         "faq": [
             [
-                "¿Qué es la gestión de memos en Carat Logic?",
+                "¿Qué es la gestión de memos en CaratLogic?",
                 "Controla las piedras que se mueven sin venderse: Memo de salida para las piedras enviadas a clientes en consignación, Memo de entrada para las recibidas de proveedores a prueba, y Reserva para las piedras apartadas para un cliente."
             ],
             [

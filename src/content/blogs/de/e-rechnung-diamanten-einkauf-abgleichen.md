@@ -81,7 +81,7 @@ Machen Sie nach der ersten Einführung eine Stichprobe aus unterschiedlichen Fä
 
 ## Kauf- und Bestandsfunktionen für den Abgleich nutzen
 
-Die [Carat-Logic-Funktionen für Finanzabläufe](/de/features/invoicing-transactions) beschreiben Aufzeichnungen für Einkauf, Warenannahme und Einstandskosten. Je nach Einrichtung können solche Daten den Vergleich mit einer separat empfangenen Rechnung stützen. Prüfen Sie in einer [Carat-Logic-Demo](/de/contact-us?tab=demo), ob die relevanten Bestell- und Annahmereferenzen für Ihre Rollen sichtbar sind und wie eine Teilmenge belegt wird. Bringen Sie dafür einen fiktiven Fall wie MATCH-087 mit.
+Die [CaratLogic-Funktionen für Finanzabläufe](/de/features/invoicing-transactions) beschreiben Aufzeichnungen für Einkauf, Warenannahme und Einstandskosten. Je nach Einrichtung können solche Daten den Vergleich mit einer separat empfangenen Rechnung stützen. Prüfen Sie in einer [CaratLogic-Demo](/de/contact-us?tab=demo), ob die relevanten Bestell- und Annahmereferenzen für Ihre Rollen sichtbar sind und wie eine Teilmenge belegt wird. Bringen Sie dafür einen fiktiven Fall wie MATCH-087 mit.
 
 Ob ein bestimmter strukturierter Eingangskanal unterstützt wird, wie Daten übernommen werden und ob ein Abgleich, eine Freigabe oder eine Buchung automatisiert werden kann, muss für die eingesetzte Konfiguration gesondert nachgewiesen werden. Im Zweifel verlangen Sie einen Nachweis in einer Testumgebung und lassen Sie einen Fall mit fehlender Menge und eine Wiederholung separat zeigen. Die reine Darstellung des Einkaufsbelegs ist kein Nachweis für eine automatische Verarbeitung der eingehenden Datei.
 

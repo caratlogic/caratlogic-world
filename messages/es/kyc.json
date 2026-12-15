@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Software de gestión KYC | Carat Logic",
+        "title": "Software de gestión KYC | CaratLogic",
         "description": "Gestione formularios, documentos y revisiones para equipos B2B, B2C y de fabricación de los sectores de la joyería, los diamantes y las gemas."
     },
     "hero": {
@@ -37,7 +37,7 @@
         "submission": "Solicitud"
     },
     "overview": {
-        "kicker": "Carat Logic KYC",
+        "kicker": "CaratLogic KYC",
         "title": "Que ninguna solicitud KYC se quede parada",
         "lead": "Gestione el KYC de flujos B2B, B2C y de fabricación en empresas de joyería, diamantes y gemas.",
         "cards": [
@@ -146,14 +146,14 @@
     },
     "faq": {
         "kicker": "Preguntas frecuentes",
-        "title": "Preguntas frecuentes sobre Carat Logic KYC",
+        "title": "Preguntas frecuentes sobre CaratLogic KYC",
         "items": [
             [
-                "¿Qué hace el software Carat Logic KYC?",
-                "Carat Logic KYC ayuda a las empresas de joyería, diamantes y gemas a recopilar información y documentos KYC, revisar solicitudes y mantener organizados los registros de sus contactos."
+                "¿Qué hace el software CaratLogic KYC?",
+                "CaratLogic KYC ayuda a las empresas de joyería, diamantes y gemas a recopilar información y documentos KYC, revisar solicitudes y mantener organizados los registros de sus contactos."
             ],
             [
-                "¿Admite Carat Logic KYC flujos de trabajo B2B, B2C y de fabricación?",
+                "¿Admite CaratLogic KYC flujos de trabajo B2B, B2C y de fabricación?",
                 "Sí. Los equipos pueden gestionar solicitudes KYC de clientes, proveedores, brókeres y socios en flujos de trabajo B2B, B2C y de fabricación."
             ],
             [

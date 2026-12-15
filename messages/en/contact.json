@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Contact Us | Carat Logic",
-        "description": "Book a demo to see Carat Logic with your own workflows, or send us a question about Carat Logic Inventory, Carat Logic KYC or pricing."
+        "title": "Contact Us | CaratLogic",
+        "description": "Book a demo to see CaratLogic with your own workflows, or send us a question about CaratLogic Inventory, CaratLogic KYC or pricing."
     },
     "title": "Contact Us",
-    "lead": "Book a demo to see Carat Logic with your workflows, or send us a question about Inventory, KYC or pricing.",
+    "lead": "Book a demo to see CaratLogic with your workflows, or send us a question about Inventory, KYC or pricing.",
     "bullets": ["A walkthrough focused on what you trade", "Inventory, KYC or both", "Help choosing the right package"],
     "emailUs": "Email us",
     "callUs": "Call us",

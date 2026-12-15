@@ -61,7 +61,7 @@ Legen Sie fest, wer einen Nachdruck anstoßen darf und wie der Anlass festgehalt
 
 Wenn ein Etikett unbemerkt abfällt, setzen Sie nicht ohne Prüfung voraus, dass der einzige Beutel ohne Kennzeichnung zu der gefundenen Nummer gehört. Verknüpfen Sie den Ersatz erst, nachdem der Inhalt mit den verfügbaren Merkmalen und dem Lagerstand abgeglichen wurde. Dokumentieren Sie Zweifelsfälle und halten Sie den betroffenen Bestand nötigenfalls aus der Freigabe, bis die Zuordnung geklärt ist. Die Maschinenlesbarkeit des neuen Etiketts bestätigt nur, dass es technisch hergestellt wurde. Sie löst die physische Zuordnungsfrage nicht.
 
-Die öffentliche Beschreibung des [Edelsteinbestands in Carat Logic](/de/features/gem-inventory) nennt auswählbare Felder für Barcode- und QR-Etiketten sowie rollenbasierte Kontrollen. Ob Ihre konkrete Kombination aus Scanner, Drucker, Etikettenformat, Vorlage und Barcode-Inhalt wie gewünscht funktioniert, sollte anhand eines echten Musterablaufs geprüft werden. Bringen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) einen Beutel, eine Partienummer und die gewünschten Angaben für beide Zielgruppen mit. Bitten Sie darum, den Druck, den tatsächlichen Scannerwert, die manuelle Suche und den genehmigten Nachdruck gemeinsam durchzuspielen.
+Die öffentliche Beschreibung des [Edelsteinbestands in CaratLogic](/de/features/gem-inventory) nennt auswählbare Felder für Barcode- und QR-Etiketten sowie rollenbasierte Kontrollen. Ob Ihre konkrete Kombination aus Scanner, Drucker, Etikettenformat, Vorlage und Barcode-Inhalt wie gewünscht funktioniert, sollte anhand eines echten Musterablaufs geprüft werden. Bringen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) einen Beutel, eine Partienummer und die gewünschten Angaben für beide Zielgruppen mit. Bitten Sie darum, den Druck, den tatsächlichen Scannerwert, die manuelle Suche und den genehmigten Nachdruck gemeinsam durchzuspielen.
 
 ## Freigabeprobe mit drei Etiketten durchführen
 
@@ -107,6 +107,6 @@ Nein. Prüfen Sie die Abmessungen im Kontext von Format, Drucker, Material und S
 
 Prüfen Sie den Datensatz und den Grund des Drucks. Ersetzen oder entwerten Sie die alte Kopie, damit der gleiche Code nicht unbemerkt an falscher Stelle im Umlauf bleibt.
 
-### Kann Carat Logic jede Drucker- und Scannerkombination garantieren?
+### Kann CaratLogic jede Drucker- und Scannerkombination garantieren?
 
 Aus der öffentlichen Funktionsbeschreibung folgt keine solche Garantie. Testen Sie Ihre konkrete Kombination mit Musteretikett, echtem Beutel und den vorgesehenen Rollen.

@@ -96,7 +96,7 @@ A staff member reviews each submission, follows up on unclear details, and recor
 ## How onboarding software can help
 When information is spread across forms, email threads, and attachments, staff may have difficulty finding the latest details or knowing which submissions still need attention. Onboarding software can organize forms, uploaded documents, status tracking, and follow-up reminders in one workflow.
 
-Carat Logic’s KYC application supports customizable forms, email invitations with one-time passcodes, document uploads, saved progress, submission review, and reminders for incomplete forms or documents approaching expiry. An email passcode confirms access to the invited email account; it should not be described as proof of a person’s legal identity. The software helps organize information and reviews, while your business decides what to request and how to assess it.
+CaratLogic’s KYC application supports customizable forms, email invitations with one-time passcodes, document uploads, saved progress, submission review, and reminders for incomplete forms or documents approaching expiry. An email passcode confirms access to the invited email account; it should not be described as proof of a person’s legal identity. The software helps organize information and reviews, while your business decides what to request and how to assess it.
 
 ## Frequently asked questions
 ### What information should I collect from a new diamond customer?

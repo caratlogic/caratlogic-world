@@ -56,11 +56,11 @@ Après la publication, contrôlez les premières invitations sans présumer du c
 
 Un repère de suivi consiste à noter les motifs de relance plutôt que le volume de relances seul. Si les répondants demandent souvent pourquoi ils doivent réexpédier les mêmes données, vérifiez d’abord l’affectation et la reprise des informations existantes. Si les réviseurs hésitent toujours sur les critères qui s’appliquaient, améliorez la trace de l’invitation et le résumé du changement. Si la nouvelle question reste mal comprise, modifiez son libellé avant d’ajouter mécaniquement une pièce justificative. Trois problèmes de nature différente ne seront pas résolus par une seule mention « dossier incomplet ».
 
-## Utiliser les versions dans Carat Logic sans confondre les responsabilités
+## Utiliser les versions dans CaratLogic sans confondre les responsabilités
 
-La page des [formulaires KYC personnalisables de Carat Logic](/fr/features/kyc-forms) indique qu’une équipe peut enregistrer les modifications, publier une version et choisir un formulaire publié et sa version lorsqu’elle l’assigne à son contact professionnel. Elle distingue la soumission du dossier de la décision après examen. Ce sont les fonctionnalités à vérifier dans le parcours. La page ne dit pas que les anciennes invitations migrent automatiquement, que les pièces précédentes doivent être redemandées ou qu’une nouvelle publication entraîne une approbation. N’organisez pas votre procédure comme si ces comportements étaient acquis.
+La page des [formulaires KYC personnalisables de CaratLogic](/fr/features/kyc-forms) indique qu’une équipe peut enregistrer les modifications, publier une version et choisir un formulaire publié et sa version lorsqu’elle l’assigne à son contact professionnel. Elle distingue la soumission du dossier de la décision après examen. Ce sont les fonctionnalités à vérifier dans le parcours. La page ne dit pas que les anciennes invitations migrent automatiquement, que les pièces précédentes doivent être redemandées ou qu’une nouvelle publication entraîne une approbation. N’organisez pas votre procédure comme si ces comportements étaient acquis.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), préparez deux versions fictives et trois dossiers anonymisés dans des états différents. Demandez à voir la sélection de version au moment de l’affectation, puis faites rejouer l’arrivée d’une réponse issue de la première version après la publication de la seconde. Demandez comment l’équipe repère le dossier d’origine, rattache un complément et consigne ses propres décisions. Si un rapport d’audit, une durée de conservation ou un traitement des invitations en cours est important pour vous, demandez une vérification spécifique plutôt que de le déduire de la présence d’un numéro de version.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), préparez deux versions fictives et trois dossiers anonymisés dans des états différents. Demandez à voir la sélection de version au moment de l’affectation, puis faites rejouer l’arrivée d’une réponse issue de la première version après la publication de la seconde. Demandez comment l’équipe repère le dossier d’origine, rattache un complément et consigne ses propres décisions. Si un rapport d’audit, une durée de conservation ou un traitement des invitations en cours est important pour vous, demandez une vérification spécifique plutôt que de le déduire de la présence d’un numéro de version.
 
 L’évaluation est réussie si une autre personne peut expliquer, sans parler au créateur du formulaire, quelle version le contact a reçue, pourquoi une demande complémentaire était pertinente et qui a décidé de l’issue. Ces réponses permettent de poursuivre le dossier avec moins d’allers-retours et sans fabriquer d’omission. Elles ne remplacent pas les critères propres à votre entreprise ni la responsabilité du réviseur.
 
@@ -98,9 +98,9 @@ Pas automatiquement. Appliquez le processus prévu dans votre organisation, cons
 
 Non. Une soumission indique qu’une réponse a été remise ; le réviseur décide séparément si les informations répondent aux critères de la relation.
 
-### Peut-on choisir une version publiée dans Carat Logic ?
+### Peut-on choisir une version publiée dans CaratLogic ?
 
-La documentation de Carat Logic précise que l’équipe peut choisir le formulaire publié et sa version lorsqu’elle l’assigne au contact. Vérifiez en démonstration les autres comportements dont votre procédure dépend.
+La documentation de CaratLogic précise que l’équipe peut choisir le formulaire publié et sa version lorsqu’elle l’assigne au contact. Vérifiez en démonstration les autres comportements dont votre procédure dépend.
 
 ### Que faut-il pouvoir expliquer après un changement ?
 

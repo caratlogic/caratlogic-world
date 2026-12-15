@@ -10,7 +10,7 @@ Construisez une cohorte : un ensemble d’invitations comparables observées pen
 
 ## Lire les deux taux avec le cas KYC-071
 
-Un négociant en pierres suit une série d’invitations destinées à des entreprises invitées à soumettre un dossier. Après exclusion des doublons et des échecs de délivrance confirmés, 40 invitations uniques délivrées sont observées pendant une fenêtre de sept jours chacune. Trente contacts ont commencé et 24 ont transmis leur formulaire pendant cette fenêtre. Ces chiffres sont fictifs et ne correspondent pas à des données Carat Logic ni à une référence sectorielle.
+Un négociant en pierres suit une série d’invitations destinées à des entreprises invitées à soumettre un dossier. Après exclusion des doublons et des échecs de délivrance confirmés, 40 invitations uniques délivrées sont observées pendant une fenêtre de sept jours chacune. Trente contacts ont commencé et 24 ont transmis leur formulaire pendant cette fenêtre. Ces chiffres sont fictifs et ne correspondent pas à des données CaratLogic ni à une référence sectorielle.
 
 | **Mesure** | **Calcul** | **Ce que le chiffre permet de voir** |
 |---|---|---|
@@ -55,11 +55,11 @@ Suivez aussi le résultat qualitatif. Si davantage de dossiers sont transmis, ma
 
 Prévoyez une catégorie pour les problèmes d’accès, une autre pour les questions sur les pièces et une catégorie « motif non confirmé ». Un collègue qui reçoit un simple « je n’y arrive pas » peut d’abord demander à quelle étape survient le problème, sans solliciter de document par messagerie. Deux personnes décrivant le même format refusé ne doivent pas automatiquement donner lieu à deux tickets de correction indépendants ; rapprochez les signalements sans mêler les dossiers clients. Attribuez le problème à la personne capable de le tester et prévoyez un retour au contact si cet échange est prévu. Séparez enfin cette analyse d’assistance des notes de décision KYC : une difficulté de navigation ne constitue pas une conclusion sur l’entreprise.
 
-## Vérifier le parcours dans Carat Logic
+## Vérifier le parcours dans CaratLogic
 
-La page [Revue et suivi KYC de Carat Logic](/fr/features/kyc-review) décrit des états de suivi ainsi que des modèles de courriels modifiables pour certaines étapes, dont l’invitation. Elle décrit aussi la demande ciblée de renseignements lorsque le dossier déjà transmis nécessite une clarification. La décision reste à l’équipe. Ces fonctions ne prouvent pas à elles seules la présence de mesures de délivrance ou de démarrage, d’une analyse détaillée des étapes ni d’une cadence automatique de rappels.
+La page [Revue et suivi KYC de CaratLogic](/fr/features/kyc-review) décrit des états de suivi ainsi que des modèles de courriels modifiables pour certaines étapes, dont l’invitation. Elle décrit aussi la demande ciblée de renseignements lorsque le dossier déjà transmis nécessite une clarification. La décision reste à l’équipe. Ces fonctions ne prouvent pas à elles seules la présence de mesures de délivrance ou de démarrage, d’une analyse détaillée des étapes ni d’une cadence automatique de rappels.
 
-Pour une [démonstration de Carat Logic](/fr/contact-us?tab=demo), préparez un cas sans démarrage et un cas interrompu au dépôt d’un fichier, entièrement fictifs. Vérifiez le message reçu, ce que le destinataire voit en revenant sur le parcours et ce qui apparaît au responsable. Demandez où et comment établir chaque événement de la mesure KYC-071 dans votre configuration, et comment signaler un événement indisponible. Le bon résultat est une façon fiable d’identifier la prochaine action, non un taux calculé avec des événements qui n’ont pas été vérifiés.
+Pour une [démonstration de CaratLogic](/fr/contact-us?tab=demo), préparez un cas sans démarrage et un cas interrompu au dépôt d’un fichier, entièrement fictifs. Vérifiez le message reçu, ce que le destinataire voit en revenant sur le parcours et ce qui apparaît au responsable. Demandez où et comment établir chaque événement de la mesure KYC-071 dans votre configuration, et comment signaler un événement indisponible. Le bon résultat est une façon fiable d’identifier la prochaine action, non un taux calculé avec des événements qui n’ont pas été vérifiés.
 
 ## Questions fréquentes
 
@@ -99,6 +99,6 @@ Retirez les demandes sans objet ou simplifiez leur formulation ; ne retirez pas 
 
 Conservez la même définition des étapes et la même durée d’observation, notez les exclusions et comparez des groupes suffisamment similaires. Présentez les chiffres avec leurs volumes et limites.
 
-### Carat Logic fournit-il d’office tous les chiffres du parcours ?
+### CaratLogic fournit-il d’office tous les chiffres du parcours ?
 
 La documentation décrit le suivi des dossiers et les modèles de courriels. Vérifiez en démonstration quels événements vous pouvez mesurer dans votre configuration ; ne déduisez pas un suivi détaillé des clics, de la délivrance ou des interruptions à partir du seul état du dossier.

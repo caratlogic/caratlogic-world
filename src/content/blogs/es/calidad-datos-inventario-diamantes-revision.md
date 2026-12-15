@@ -73,11 +73,11 @@ Acuerda qué significa «cerrado». No basta con que desaparezca la alerta. Otra
 
 Revisa también lo que no genera alertas. Prueba con el control DQ-281, con un dato opcional ausente y con una ficha retenida que intenta pasar a oferta. Una regla que no detecta ninguna incidencia puede tener un alcance demasiado estrecho; una que bloquea todo induce a ignorarla. Ajusta las reglas según resultados comprobados, con frecuencia acorde al riesgo y al volumen, sin tomar una prueba interna como garantía universal.
 
-## Qué comprobar en una demostración de Carat Logic
+## Qué comprobar en una demostración de CaratLogic
 
-[El inventario de diamantes de Carat Logic](/es/features/diamond-inventory) documenta la personalización de columnas y configuraciones de catálogo, la asignación de columnas al importar CSV, la selección de datos a exportar y controles de acceso según el rol. Un equipo de inventario puede preferir una vista centrada en documentos, pesos y disponibilidad, mientras ventas necesita ver solo los datos pertinentes para responder al comprador. Finanzas puede requerir acceso a campos que no deben salir en una exportación comercial.
+[El inventario de diamantes de CaratLogic](/es/features/diamond-inventory) documenta la personalización de columnas y configuraciones de catálogo, la asignación de columnas al importar CSV, la selección de datos a exportar y controles de acceso según el rol. Un equipo de inventario puede preferir una vista centrada en documentos, pesos y disponibilidad, mientras ventas necesita ver solo los datos pertinentes para responder al comprador. Finanzas puede requerir acceso a campos que no deben salir en una exportación comercial.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva una copia anonimizada del ejercicio. Pide que te muestren cómo conservar el código y la unidad al preparar una importación, qué columnas se pueden utilizar para revisar el registro y qué puede ver o exportar cada perfil. Si necesitas alertas, aprobaciones, un bloqueo efectivo antes de vender o un cotejo externo, confirma su disponibilidad, configuración y alcance en tu caso. Poder personalizar una vista no demuestra que el sistema haga por sí mismo los controles gemológicos o que bloquee automáticamente una cotización.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva una copia anonimizada del ejercicio. Pide que te muestren cómo conservar el código y la unidad al preparar una importación, qué columnas se pueden utilizar para revisar el registro y qué puede ver o exportar cada perfil. Si necesitas alertas, aprobaciones, un bloqueo efectivo antes de vender o un cotejo externo, confirma su disponibilidad, configuración y alcance en tu caso. Poder personalizar una vista no demuestra que el sistema haga por sí mismo los controles gemológicos o que bloquee automáticamente una cotización.
 
 ## Preguntas frecuentes
 

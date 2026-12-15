@@ -1,11 +1,11 @@
 {
     "meta": {
-        "title": "Software de inventario de diamantes | Carat Logic",
+        "title": "Software de inventario de diamantes | CaratLogic",
         "description": "Gestione diamantes naturales y cultivados en laboratorio, lotes, pares y lotes en bruto con certificados, precios, ubicaciones y ventas en un solo sistema."
     },
     "hero": {
         "title": "Software de gestión de inventario de diamantes para comerciantes y fabricantes",
-        "lead": "Gestione diamantes naturales y cultivados en laboratorio, lotes, pares y lotes en bruto en un único sistema de inventario. Carat Logic conecta especificaciones, columnas personalizadas, certificados, precios, ubicaciones de stock, producción y ventas."
+        "lead": "Gestione diamantes naturales y cultivados en laboratorio, lotes, pares y lotes en bruto en un único sistema de inventario. CaratLogic conecta especificaciones, columnas personalizadas, certificados, precios, ubicaciones de stock, producción y ventas."
     },
     "toc": {
         "label": "En esta página",
@@ -25,7 +25,7 @@
         {
             "title": "Reúna las especificaciones y el informe de cada diamante",
             "body": [
-                "Cree un registro para cada diamante con los datos que su equipo utiliza para identificar y comparar piedras. Carat Logic admite diamantes naturales y cultivados en laboratorio, incluidos CVD y HPHT, y registra datos como el peso en quilates, el color, la pureza, la talla y la forma.",
+                "Cree un registro para cada diamante con los datos que su equipo utiliza para identificar y comparar piedras. CaratLogic admite diamantes naturales y cultivados en laboratorio, incluidos CVD y HPHT, y registra datos como el peso en quilates, el color, la pureza, la talla y la forma.",
                 "Para registros de clasificación más detallados, incluya el pulido, la simetría, la fluorescencia, los porcentajes de tabla y profundidad, la proporción, el culet y el rondís. El panel de inventario puede mostrar el desglose del stock por quilates, forma, color, pureza, origen y estado.",
                 "Guarde la información de los informes GIA, IGI y HRD con el diamante correspondiente. Su equipo puede consultar a la vez las especificaciones de una piedra y los datos de su informe al revisar el stock o responder a un comprador."
             ]
@@ -41,14 +41,14 @@
         {
             "title": "Importe y busque stock de diamantes",
             "body": [
-                "Incorpore a Carat Logic sus listas de stock existentes mediante importación CSV. La asignación de columnas conecta los datos de la hoja de cálculo con los campos de inventario correspondientes, lo que facilita añadir una lista de stock grande sin introducir cada registro a mano.",
+                "Incorpore a CaratLogic sus listas de stock existentes mediante importación CSV. La asignación de columnas conecta los datos de la hoja de cálculo con los campos de inventario correspondientes, lo que facilita añadir una lista de stock grande sin introducir cada registro a mano.",
                 "Una vez que los diamantes están en el sistema, busque y filtre por las especificaciones que piden los compradores, como quilates, forma, color, pureza, talla y disponibilidad. Si un comprador busca un diamante redondo de entre 1.20 y 1.50 quilates, de color G–H y pureza VS1–VS2, el equipo de ventas puede acotar la lista de stock a las opciones que coinciden y comprobar su estado."
             ]
         },
         {
             "title": "Revise los precios de RapNet y el valor del inventario",
             "body": [
-                "Para los equipos que usan RapNet, Carat Logic permite consultar la lista de precios Rap y calcula el “Back %” del diamante (el descuento o la prima respecto al precio Rap), junto con su valoración total. Los comerciantes pueden usar esta referencia de precios al revisar el valor del inventario o preparar un precio para un comprador."
+                "Para los equipos que usan RapNet, CaratLogic permite consultar la lista de precios Rap y calcula el “Back %” del diamante (el descuento o la prima respecto al precio Rap), junto con su valoración total. Los comerciantes pueden usar esta referencia de precios al revisar el valor del inventario o preparar un precio para un comprador."
             ]
         },
         {
@@ -56,21 +56,21 @@
             "body": [
                 "Asigne los diamantes a un almacén o sucursal y, después, registre una ubicación más concreta, como una caja fuerte, una caja o un estante. Cuando el stock se traslada entre ubicaciones, documente el traslado y confirme el envío y la recepción.",
                 "Para un recuento físico, defina el recuento por almacén, caja fuerte, tipo de stock o titularidad y, después, escanee las etiquetas de las piedras mediante código de barras o RFID. El recuento muestra qué piedras registradas coinciden, cuáles están pendientes y dónde se ha detectado una discrepancia. En el caso de los lotes, una discrepancia puede ser una diferencia entre el peso en quilates contado y el que figura en el sistema. El historial de sesiones guarda un registro de cada recuento.",
-                "Carat Logic puede generar etiquetas de código de barras o QR para el stock de diamantes. Elija qué datos aparecen en la etiqueta, como el ID de inventario, el peso en quilates, el color y la pureza, el número de informe o la forma."
+                "CaratLogic puede generar etiquetas de código de barras o QR para el stock de diamantes. Elija qué datos aparecen en la etiqueta, como el ID de inventario, el peso en quilates, el color y la pureza, el número de informe o la forma."
             ]
         },
         {
             "title": "Gestione lotes, pares a juego y composiciones",
             "body": [
-                "Cuando haya que dividir un lote, divídalo en piedras individuales o en lotes más pequeños y asigne a cada uno la parte correspondiente de su base de coste. Carat Logic asigna nuevos ID de inventario y conserva un registro que vincula los nuevos artículos con su lote de origen. Cuando se combinan lotes restantes similares, su historial y la conciliación de costes siguen siendo trazables.",
-                "Para pares a juego o composiciones (layouts) de diamantes más grandes, agrupe las piedras seleccionadas bajo una composición con nombre. Carat Logic calcula datos como el peso total en quilates, el tamaño medio de las piedras, el coste total y el precio de venta del conjunto. Las piedras se marcan como reservadas dentro de la composición, lo que ayuda a evitar que se ofrezcan por separado por error. Puede usar una ficha de la composición y un enlace de presentación para mostrar el conjunto a un cliente."
+                "Cuando haya que dividir un lote, divídalo en piedras individuales o en lotes más pequeños y asigne a cada uno la parte correspondiente de su base de coste. CaratLogic asigna nuevos ID de inventario y conserva un registro que vincula los nuevos artículos con su lote de origen. Cuando se combinan lotes restantes similares, su historial y la conciliación de costes siguen siendo trazables.",
+                "Para pares a juego o composiciones (layouts) de diamantes más grandes, agrupe las piedras seleccionadas bajo una composición con nombre. CaratLogic calcula datos como el peso total en quilates, el tamaño medio de las piedras, el coste total y el precio de venta del conjunto. Las piedras se marcan como reservadas dentro de la composición, lo que ayuda a evitar que se ofrezcan por separado por error. Puede usar una ficha de la composición y un enlace de presentación para mostrar el conjunto a un cliente."
             ]
         },
         {
             "title": "Siga los diamantes en bruto a lo largo de la producción",
             "body": [
-                "Para los fabricantes, Carat Logic conecta el inventario de diamantes con un flujo de producción del bruto al pulido. Siga los lotes en bruto a través de la recepción, la clasificación, el preformado o aserrado, la talla, el tratamiento, el pulido, la gradación y el control de calidad, la certificación y el rendimiento final.",
-                "Registre el peso a medida que un lote avanza en la producción. Carat Logic calcula el rendimiento del pulido y la pérdida de peso, y los diamantes terminados pueden pasar al inventario activo con sus costes de producción. Los equipos también pueden registrar qué artesano, subcontratista o máquina se encargó de cada etapa, junto con el tiempo y el coste del proceso."
+                "Para los fabricantes, CaratLogic conecta el inventario de diamantes con un flujo de producción del bruto al pulido. Siga los lotes en bruto a través de la recepción, la clasificación, el preformado o aserrado, la talla, el tratamiento, el pulido, la gradación y el control de calidad, la certificación y el rendimiento final.",
+                "Registre el peso a medida que un lote avanza en la producción. CaratLogic calcula el rendimiento del pulido y la pérdida de peso, y los diamantes terminados pueden pasar al inventario activo con sus costes de producción. Los equipos también pueden registrar qué artesano, subcontratista o máquina se encargó de cada etapa, junto con el tiempo y el coste del proceso."
             ],
             "note": "Por ejemplo, una fábrica puede registrar un lote en bruto en la recepción, seguirlo durante la talla y el pulido y, después, comparar el peso final con el peso original en bruto. Los diamantes pulidos pueden añadirse entonces al inventario activo con los costes de producción asociados."
         },
@@ -88,7 +88,7 @@
         "badge": "Ejemplo",
         "title": "Del stock nuevo al pedido de un comprador",
         "body": [
-            "Un comerciante importa una hoja de cálculo con su stock de diamantes y asigna sus columnas en Carat Logic. El equipo busca en el inventario según las especificaciones de un comprador, comprueba la clasificación y los datos del informe de las piedras que coinciden y, después, usa la información de precios de RapNet para preparar un presupuesto.",
+            "Un comerciante importa una hoja de cálculo con su stock de diamantes y asigna sus columnas en CaratLogic. El equipo busca en el inventario según las especificaciones de un comprador, comprueba la clasificación y los datos del informe de las piedras que coinciden y, después, usa la información de precios de RapNet para preparar un presupuesto.",
             "Si el comprador quiere examinar una selección, el comerciante le envía esos diamantes en memo. Cuando el comprador aprueba las piedras, el memo puede convertirse en factura. El estado del inventario y el historial de transacciones siguen vinculados a los registros de los diamantes."
         ]
     },
@@ -100,8 +100,8 @@
                 "Ayuda a las empresas de diamantes a registrar y buscar las especificaciones de las piedras, gestionar informes y precios, controlar las ubicaciones y el estado del stock, y conectar el inventario con operaciones como auditorías, memos y ventas."
             ],
             [
-                "¿Puede Carat Logic gestionar diamantes naturales y cultivados en laboratorio?",
-                "Sí. Carat Logic admite diamantes naturales y cultivados en laboratorio, incluidas las piedras CVD y HPHT."
+                "¿Puede CaratLogic gestionar diamantes naturales y cultivados en laboratorio?",
+                "Sí. CaratLogic admite diamantes naturales y cultivados en laboratorio, incluidas las piedras CVD y HPHT."
             ],
             [
                 "¿Puedo personalizar las columnas del inventario de diamantes?",
@@ -109,19 +109,19 @@
             ],
             [
                 "¿Puedo importar stock de diamantes desde una hoja de cálculo?",
-                "Sí. Las herramientas de importación CSV permiten asignar las columnas de la hoja de cálculo a los campos del inventario de diamantes al incorporar stock a Carat Logic."
+                "Sí. Las herramientas de importación CSV permiten asignar las columnas de la hoja de cálculo a los campos del inventario de diamantes al incorporar stock a CaratLogic."
             ],
             [
-                "¿Puede Carat Logic seguir los diamantes en bruto y la producción?",
+                "¿Puede CaratLogic seguir los diamantes en bruto y la producción?",
                 "Sí. Los fabricantes pueden seguir los lotes en bruto a lo largo de las etapas de producción, registrar el peso y los costes de procesamiento y trasladar los diamantes pulidos terminados al inventario activo."
             ],
             [
-                "¿Puede Carat Logic gestionar lotes de diamantes y conjuntos a juego?",
+                "¿Puede CaratLogic gestionar lotes de diamantes y conjuntos a juego?",
                 "Sí. Los equipos pueden dividir o fusionar lotes con registros trazables y agrupar diamantes en pares a juego o composiciones más grandes, controlando el peso total y el valor del conjunto."
             ],
             [
-                "¿Admite Carat Logic los precios de RapNet?",
-                "Carat Logic permite consultar la lista de precios Rap y calcula el descuento o la prima respecto al precio Rap, junto con la valoración total."
+                "¿Admite CaratLogic los precios de RapNet?",
+                "CaratLogic permite consultar la lista de precios Rap y calcula el descuento o la prima respecto al precio Rap, junto con la valoración total."
             ]
         ]
     }

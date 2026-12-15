@@ -66,11 +66,11 @@ Ein häufiger Fehler entsteht beim Übertragen eines Ergebnisses in die Stammdat
 
 Prüfen Sie die Trennung auch dann, wenn die ursprüngliche Entscheidung bereits einige Zeit zurückliegt. Ist noch erkennbar, welche Version eines Belegs vorlag und ob sich die Bewertung auf die Aufnahme, auf einen bestimmten Hinweis oder auf eine einzelne Transaktion bezog? In der Übergabe sollte niemand zwischen einem Prüfergebnis und einer Vermutung wählen müssen, weil beide dieselbe Kennzeichnung haben. Verweisen Sie auf den maßgeblichen Eintrag und dokumentieren Sie Folgefragen in den dafür vorgesehenen Verfahren. So bleiben gemeinsam genutzte Stammdaten aktuell, ohne drei Entscheidungen zu einer zusammenzufassen.
 
-## Was Carat Logic in diesem Ablauf leistet
+## Was CaratLogic in diesem Ablauf leistet
 
-Die Produktseite zur [KYC-Prüfung und Statusverfolgung](/de/features/kyc-review) beschreibt, wie Teams Einreichungen und Dokumente ansehen, fehlende Informationen gezielt anfragen sowie Status und Prüfnotizen festhalten können. Das ist der Teil des Ablaufs, in dem der Betrieb Nachweise sammelt und die eigene Prüfung organisiert. Die [Nutzungsbedingungen](/de/terms) stellen in Abschnitt 10 ausdrücklich klar, dass Carat Logic keine Identitäten verifiziert und nicht gegen Sanktionslisten prüft. Die Software erteilt auch keine Rechts- oder Compliance-Beratung und macht einen Betrieb nicht allein durch ihre Nutzung regelkonform.
+Die Produktseite zur [KYC-Prüfung und Statusverfolgung](/de/features/kyc-review) beschreibt, wie Teams Einreichungen und Dokumente ansehen, fehlende Informationen gezielt anfragen sowie Status und Prüfnotizen festhalten können. Das ist der Teil des Ablaufs, in dem der Betrieb Nachweise sammelt und die eigene Prüfung organisiert. Die [Nutzungsbedingungen](/de/terms) stellen in Abschnitt 10 ausdrücklich klar, dass CaratLogic keine Identitäten verifiziert und nicht gegen Sanktionslisten prüft. Die Software erteilt auch keine Rechts- oder Compliance-Beratung und macht einen Betrieb nicht allein durch ihre Nutzung regelkonform.
 
-Halten Sie Prozesse, die außerhalb des Produkts stattfinden, getrennt von der dokumentierten Sichtung im Produkt. Ein möglicher Treffer entsteht im Beispiel beim vorgesehenen separaten Verfahren, nicht durch eine Carat-Logic-Funktion. Bringen Sie zu einer [Carat-Logic-Demo](/de/contact-us?tab=demo) eine fiktive Firmenakte und einen getrennt dokumentierten Prüfhinweis mit. Lassen Sie zeigen, wie eine Nachforderung und der Stand der eingegangenen Unterlagen festgehalten werden. Legen Sie anschließend für Ihren Betrieb fest, wo die externe Prüfung und die befugte Entscheidung dokumentiert werden, ohne sensible Daten aus dem Beispiel in die Demo mitzunehmen.
+Halten Sie Prozesse, die außerhalb des Produkts stattfinden, getrennt von der dokumentierten Sichtung im Produkt. Ein möglicher Treffer entsteht im Beispiel beim vorgesehenen separaten Verfahren, nicht durch eine CaratLogic-Funktion. Bringen Sie zu einer [CaratLogic-Demo](/de/contact-us?tab=demo) eine fiktive Firmenakte und einen getrennt dokumentierten Prüfhinweis mit. Lassen Sie zeigen, wie eine Nachforderung und der Stand der eingegangenen Unterlagen festgehalten werden. Legen Sie anschließend für Ihren Betrieb fest, wo die externe Prüfung und die befugte Entscheidung dokumentiert werden, ohne sensible Daten aus dem Beispiel in die Demo mitzunehmen.
 
 ## Häufige Fragen
 
@@ -106,9 +106,9 @@ Erfassen Sie die betroffene Gegenpartei, Quelle und Datum, verglichene Merkmale,
 
 Aus einem Formularstatus oder einem Lieferwunsch ergibt sich keine Befugnis. Der Vertrieb kann den geschäftlichen Kontext mitteilen. Die dazu befugte Stelle entscheidet nach den geltenden Vorgaben über den Hinweis und das weitere Vorgehen.
 
-### Kann Carat Logic Identitäten bestätigen oder Sanktionslisten prüfen?
+### Kann CaratLogic Identitäten bestätigen oder Sanktionslisten prüfen?
 
-Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt Identitätsverifizierung und Prüfungen gegen Sanktionslisten aus. Carat Logic unterstützt bei Sammlung, Prüfung durch das Team und Nachverfolgung von Informationen und Dokumenten.
+Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt Identitätsverifizierung und Prüfungen gegen Sanktionslisten aus. CaratLogic unterstützt bei Sammlung, Prüfung durch das Team und Nachverfolgung von Informationen und Dokumenten.
 
 ### Gelten dieselben Kontrollen für jeden Diamant- oder Schmuckbetrieb?
 

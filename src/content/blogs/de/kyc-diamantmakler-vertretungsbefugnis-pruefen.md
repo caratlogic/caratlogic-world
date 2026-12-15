@@ -64,13 +64,13 @@ Die Abholung verlangt klare und sparsame Anweisungen. Für den Versand genügt h
 
 Legen Sie auch fest, wie Sie bei widersprüchlichen Nachweisen vorgehen. Stimmen etwa Vorgangsnummer und Geltungszeit im ursprünglichen Auftrag nicht mit einer später zugesandten Kopie überein, sollte das Team die Abweichung konkret beschreiben und die verlässliche Bestätigung abwarten. Eine neue Datei muss nicht die ganze bisherige Akte ersetzen. Bewahren Sie die relevante Fassung und die Entscheidung getrennt auf. So kann die nächste Schicht sehen, weshalb die Preisbesprechung zunächst möglich war, eine Abholung aber nie freigegeben wurde. Vermerken Sie bei Zeitangaben stets die Zeitzone. Bei grenzüberschreitenden Geschäften verhindert das, dass zwei Teams dieselbe Frist unterschiedlich verstehen.
 
-## Was sich in einer Carat-Logic-Demo prüfen lässt
+## Was sich in einer CaratLogic-Demo prüfen lässt
 
-[Carat Logic dokumentiert das Onboarding von Geschäftskontakten](/de/features/kyc-onboarding) einschließlich Rollen wie Makler und Partner und der Zuordnung veröffentlichter Formularversionen. [KYC-Formulare](/de/features/kyc-forms) können je nach Prozess eingerichtet werden. Die öffentliche Beschreibung zur [KYC-Prüfung](/de/features/kyc-review) erläutert die Sichtung eingereichter Informationen, Prüfvermerke, Status und gezielte Nachforderungen. Das Team trifft die Entscheidung. Eine Einreichung bestätigt weder automatisch die Vertretungsmacht noch löst sie automatisch eine Warenfreigabe aus.
+[CaratLogic dokumentiert das Onboarding von Geschäftskontakten](/de/features/kyc-onboarding) einschließlich Rollen wie Makler und Partner und der Zuordnung veröffentlichter Formularversionen. [KYC-Formulare](/de/features/kyc-forms) können je nach Prozess eingerichtet werden. Die öffentliche Beschreibung zur [KYC-Prüfung](/de/features/kyc-review) erläutert die Sichtung eingereichter Informationen, Prüfvermerke, Status und gezielte Nachforderungen. Das Team trifft die Entscheidung. Eine Einreichung bestätigt weder automatisch die Vertretungsmacht noch löst sie automatisch eine Warenfreigabe aus.
 
 Für einen aussagekräftigen Test lassen Sie im Beispieldatensatz B-019 drei Zustände nacheinander nachstellen. Beim ersten muss für den Vertrieb erkennbar sein, dass der Auftrag nur die Preisbesprechung umfasst. Beim zweiten muss das Team die Anforderung zur Annahme und Abholung als ungeklärt behandeln können, ohne den bisherigen Nachweis zu überschreiben. Beim dritten muss die zuständige Stelle einen nachträglichen Widerruf nachvollziehbar vermerken und den richtigen internen Empfänger informieren können. Prüfen Sie in Ihrer Konfiguration, ob dazu ein Notizfeld, ein separates System oder eine Integration nötig ist. Automatische Sperren, Fristwarnungen oder eine Verbindung zum Versand sollten Sie nicht voraussetzen.
 
-Bitten Sie in der [Carat-Logic-Demo](/de/contact-us?tab=demo) zwei Personen aus Vertrieb und Versand, die nächste zulässige Handlung unabhängig zu benennen. Wenn beide aus dem gleichen Datensatz unterschiedliche Schlüsse ziehen, besprechen Sie zuerst die Statuslogik und die Übergabe zwischen den Teams. Das ist aussagekräftiger als eine lange Liste von Feldern auf einem Formular.
+Bitten Sie in der [CaratLogic-Demo](/de/contact-us?tab=demo) zwei Personen aus Vertrieb und Versand, die nächste zulässige Handlung unabhängig zu benennen. Wenn beide aus dem gleichen Datensatz unterschiedliche Schlüsse ziehen, besprechen Sie zuerst die Statuslogik und die Übergabe zwischen den Teams. Das ist aussagekräftiger als eine lange Liste von Feldern auf einem Formular.
 
 ## Häufige Fragen
 
@@ -110,6 +110,6 @@ Halten Sie mit Quelle fest, ab wann der Auftraggeber die Änderung erklärt und 
 
 Zeigen Sie, ob dieser Stein für diesen Vorgang und diese Person freigegeben wurde, sowie erforderliche Übergabebedingungen. Eine allgemeine grüne KYC-Anzeige ist dafür nicht ausreichend. Sensible Nachweise sollten nur für die dafür zuständigen Rollen zugänglich sein.
 
-### Erteilt Carat Logic automatisch eine Vertretungsbefugnis?
+### Erteilt CaratLogic automatisch eine Vertretungsbefugnis?
 
 Nein. Die öffentlich beschriebenen Funktionen unterstützen Erfassung, Dokumente und menschliche Prüfung. Welche Sperren, Hinweise und Integrationen für Ihre Prozesse verfügbar sind, sollte der Anbieter anhand eines fiktiven Vorgangs zeigen.

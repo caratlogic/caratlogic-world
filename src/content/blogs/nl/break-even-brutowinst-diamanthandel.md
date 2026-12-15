@@ -77,7 +77,7 @@ Leg bij elke invoer de bron, periode, definitie, valuta en eigenaar vast. Laat e
 
 Controleer bovendien hoe het model reageert wanneer de bijdrage nul of negatief wordt. Een rekenblad dat alleen een foutmelding of een negatief omzetgetal toont, kan de gebruiker op het verkeerde been zetten. Onder die veronderstellingen is er geen positief omzetniveau waarmee extra verkoop de vaste kosten dekt. Onderzoek eerst de prijs, de kostenbasis of de mix. Vermeld het geval expliciet naast eventuele reguliere scenario’s.
 
-[Carat Logic beschrijft bij financiële processen](/nl/features/invoicing-transactions) onder meer toerekening van kosten en kostenbasis op artikelniveau. Gebruik zulke gegevens als input voor een gecontroleerd periodemodel, samen met de verantwoorde omzet en afzonderlijke kosten. Ga niet uit van een automatische break-evenfunctie of boekhoudkundige verklaring. Neem een fictief model mee naar een [Carat Logic-demo](/nl/contact-us?tab=demo) en vraag welke regels beschikbaar zijn voor aansluiting, welke selectie nodig is en wat buiten het product onder eigen beheer blijft.
+[CaratLogic beschrijft bij financiële processen](/nl/features/invoicing-transactions) onder meer toerekening van kosten en kostenbasis op artikelniveau. Gebruik zulke gegevens als input voor een gecontroleerd periodemodel, samen met de verantwoorde omzet en afzonderlijke kosten. Ga niet uit van een automatische break-evenfunctie of boekhoudkundige verklaring. Neem een fictief model mee naar een [CaratLogic-demo](/nl/contact-us?tab=demo) en vraag welke regels beschikbaar zijn voor aansluiting, welke selectie nodig is en wat buiten het product onder eigen beheer blijft.
 
 ## Veelgestelde vragen
 

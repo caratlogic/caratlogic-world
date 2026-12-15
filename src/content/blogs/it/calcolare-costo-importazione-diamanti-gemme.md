@@ -70,7 +70,7 @@ Per il controllo finale fai rileggere la pratica a una persona che non ha prepar
 
 ## Cosa verificare nella demo del gestionale
 
-Consulta [Financial Operations di Carat Logic](/it/features/invoicing-transactions) per i flussi finanziari descritti dal prodotto e porta LC-040 alla [demo di Carat Logic](/it/contact-us?tab=demo). Chiedi di mostrare come collegare documenti, importi pagati e registri pertinenti, e come esportare i riferimenti per la riconciliazione. Verifica la tracciabilità di una tratta già inclusa e di una distinta, oltre alla possibilità di vedere le differenze senza oscurare gli originali.
+Consulta [Financial Operations di CaratLogic](/it/features/invoicing-transactions) per i flussi finanziari descritti dal prodotto e porta LC-040 alla [demo di CaratLogic](/it/contact-us?tab=demo). Chiedi di mostrare come collegare documenti, importi pagati e registri pertinenti, e come esportare i riferimenti per la riconciliazione. Verifica la tracciabilità di una tratta già inclusa e di una distinta, oltre alla possibilità di vedere le differenze senza oscurare gli originali.
 
 Chiedi anche quali operazioni richiedono un controllo esterno e quali sono disponibili nella configurazione effettiva. Non presumere che il prodotto attribuisca automaticamente tutti gli oneri alla merce, determini base o valore doganale o verifichi la recuperabilità di un’imposta. Un buon test della demo è riuscire a riprodurre il ragionamento sui 10.320 euro e sugli 11.220 euro, non far comparire lo stesso numero in ogni campo.
 

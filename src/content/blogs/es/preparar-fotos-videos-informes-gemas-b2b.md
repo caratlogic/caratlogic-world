@@ -58,7 +58,7 @@ Cuando un documento no esté autorizado para el destinatario, deja el original g
 
 Comprueba que la empresa puede compartir las fotos, el vídeo y los documentos para la finalidad prevista. Tener un archivo en una carpeta no implica que se pueda reenviar a compradores o reutilizar en un catálogo. Guarda las autorizaciones necesarias en el expediente del activo. Para las descripciones de imágenes, escribe un texto alternativo útil que indique la vista y la referencia cuando sea apropiado, sin incorporar afirmaciones que la foto no respalda. Por ejemplo, «Vista lateral del zafiro G-055» describe el archivo; un texto que añade un tratamiento no demostrado hace una afirmación diferente.
 
-La [gestión de inventario de gemas de Carat Logic](/es/features/gem-inventory) describe fotografías de alta resolución, vídeo de 360 grados, detalles de certificados y enlaces de marca abiertos o protegidos por contraseña. Comprueba qué formato y ajuste existen para el caso concreto. No prometas que un enlace caduca o se puede revocar hasta verificarlo. Un enlace protegido tampoco hace desaparecer copias descargadas o reenviadas. Trata el acceso como parte del proceso de preparación, no como garantía de que el archivo se mantendrá bajo control tras compartirlo.
+La [gestión de inventario de gemas de CaratLogic](/es/features/gem-inventory) describe fotografías de alta resolución, vídeo de 360 grados, detalles de certificados y enlaces de marca abiertos o protegidos por contraseña. Comprueba qué formato y ajuste existen para el caso concreto. No prometas que un enlace caduca o se puede revocar hasta verificarlo. Un enlace protegido tampoco hace desaparecer copias descargadas o reenviadas. Trata el acceso como parte del proceso de preparación, no como garantía de que el archivo se mantendrá bajo control tras compartirlo.
 
 Abre una vista de prueba con el nivel de acceso del comprador, no con tu propia sesión de administración. Comprueba qué fotos aparecen primero, si el vídeo funciona, qué informe se puede abrir y si existe algún enlace a datos que no deberían mostrarse. Cuando se trate de una vista temporal, prueba el comportamiento al cerrar el acceso antes de prometerlo. Si los archivos aparecen correctos por separado pero mezclados al abrir una propuesta de varias gemas, la ficha no está lista: revisa cómo se construyen las galerías y vuelve a probarla con más de una referencia.
 
@@ -73,7 +73,7 @@ Antes de enviar la ficha, comprueba estas condiciones con una persona distinta d
 - Las miniaturas y propuestas muestran la versión vigente y no recuperan archivos excluidos.
 - El enlace se ha probado con los permisos del destinatario y no se han prometido controles que no se han comprobado.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva una ficha de piedra suelta con una foto sustituida y un informe con acceso restringido. Pide comprobar la galería y la vista externa, y prueba qué ocurre cuando cambias la foto que hace de portada. El objetivo es que el siguiente comprador vea lo que corresponde a la gema y que el equipo pueda explicar qué materiales aprobó y en qué momento.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva una ficha de piedra suelta con una foto sustituida y un informe con acceso restringido. Pide comprobar la galería y la vista externa, y prueba qué ocurre cuando cambias la foto que hace de portada. El objetivo es que el siguiente comprador vea lo que corresponde a la gema y que el equipo pueda explicar qué materiales aprobó y en qué momento.
 
 ## Preguntas frecuentes
 

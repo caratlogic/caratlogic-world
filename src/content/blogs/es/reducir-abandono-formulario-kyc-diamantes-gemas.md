@@ -68,11 +68,11 @@ Una invitación puede quedar sin inicio porque el comprador identificado en la p
 
 Si la empresa cuenta enlaces enviados en lugar de invitaciones únicas, tres recordatorios pueden parecer tres oportunidades perdidas aunque solo haya una relación comercial pendiente. La solución es vincular los eventos a un caso identificable y conservar aparte las intervenciones. En el informe, documenta cómo se resuelven duplicados y cambios de destinatario antes de comparar dos semanas. Este control también permite localizar problemas de coordinación que un porcentaje global no mostraría.
 
-## Qué verificar en Carat Logic
+## Qué verificar en CaratLogic
 
-La página de [revisión KYC de Carat Logic](/es/features/kyc-review) describe estados de seguimiento, notas de revisión, peticiones específicas y plantillas de correo editables y previsualizables. Estas funciones pueden ayudar a dar un paso claro a cada contraparte. No equivalen a analítica de abandono por pregunta, confirmación de entrega, temporizadores de recordatorios ni recuperación garantizada de borradores. Verifica cualquier función específica antes de incluirla en tu medición o comunicarla a los contactos.
+La página de [revisión KYC de CaratLogic](/es/features/kyc-review) describe estados de seguimiento, notas de revisión, peticiones específicas y plantillas de correo editables y previsualizables. Estas funciones pueden ayudar a dar un paso claro a cada contraparte. No equivalen a analítica de abandono por pregunta, confirmación de entrega, temporizadores de recordatorios ni recuperación garantizada de borradores. Verifica cualquier función específica antes de incluirla en tu medición o comunicarla a los contactos.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), reproduce dos casos ficticios: una invitación que no inicia su destinatario y otro contacto que empieza pero se interrumpe al adjuntar un archivo. Comprueba qué eventos puedes respaldar con pruebas, qué necesita una comprobación manual y dónde queda la transición de envío a revisión. La decisión final debe seguir en manos del equipo responsable, aunque el formulario resulte más fácil de completar.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), reproduce dos casos ficticios: una invitación que no inicia su destinatario y otro contacto que empieza pero se interrumpe al adjuntar un archivo. Comprueba qué eventos puedes respaldar con pruebas, qué necesita una comprobación manual y dónde queda la transición de envío a revisión. La decisión final debe seguir en manos del equipo responsable, aunque el formulario resulte más fácil de completar.
 
 ## Preguntas frecuentes
 
@@ -112,6 +112,6 @@ Usa un caso ficticio en un teléfono con archivos de prueba. Reproduce los error
 
 No. El envío completa la etapa de presentación. Después se comprueba la información, se solicitan aclaraciones cuando corresponda y se registra una decisión independiente.
 
-### ¿Carat Logic proporciona todas las métricas de abandono?
+### ¿CaratLogic proporciona todas las métricas de abandono?
 
 La documentación consultada describe estados, notas, seguimiento y plantillas. Confirma en tu configuración qué eventos se pueden medir sin atribuir al producto un embudo analítico que no esté documentado.

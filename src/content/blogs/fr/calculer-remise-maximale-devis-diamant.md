@@ -66,11 +66,11 @@ Pour une offre en devise différente de celle du coût, notez le taux utilisé, 
 
 Gardez dans le dossier interne le prix de départ, la liste des coûts retenus, le seuil applicable, le net proposé, la durée de validité et l’état de la validation. Le devis destiné au client n’a pas à afficher la structure de vos coûts ni votre politique. Il doit en revanche préciser la pierre et les conditions auxquelles le prix s’applique. Si le client change l’adresse de livraison, demande une autre quantité ou répond après l’expiration de l’offre, revenez au dossier plutôt que de présumer que le calcul précédent reste valable.
 
-## Vérifier le parcours du devis dans Carat Logic
+## Vérifier le parcours du devis dans CaratLogic
 
-La page [Opérations financières de Carat Logic](/fr/features/invoicing-transactions) décrit la création de devis avec remises, conditions et calculs de taxes, ainsi que la transformation d’un devis accepté en confié ou en facture. La page [Gestion du stock de diamants](/fr/features/diamond-inventory) mentionne des droits par rôle qui peuvent limiter la visibilité des prix de revient. Cette distinction est utile lorsqu’une personne doit préparer l’offre sans pour autant voir les données sensibles associées à la pierre.
+La page [Opérations financières de CaratLogic](/fr/features/invoicing-transactions) décrit la création de devis avec remises, conditions et calculs de taxes, ainsi que la transformation d’un devis accepté en confié ou en facture. La page [Gestion du stock de diamants](/fr/features/diamond-inventory) mentionne des droits par rôle qui peuvent limiter la visibilité des prix de revient. Cette distinction est utile lorsqu’une personne doit préparer l’offre sans pour autant voir les données sensibles associées à la pierre.
 
-Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez un exemple anonymisé reprenant le principe de Q-045. Demandez à vérifier où le coût documenté est visible, ce que produit une remise de 15 % sur le devis et ce qui est montré dans le PDF destiné au client. Faites préciser comment votre politique de seuils et de validation s’articule avec la configuration ; ne présumez ni un blocage automatique sous le plancher ni un circuit d’approbation intégré. Le travail essentiel reste de savoir quel seuil appliquer avant d’envoyer le devis.
+Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez un exemple anonymisé reprenant le principe de Q-045. Demandez à vérifier où le coût documenté est visible, ce que produit une remise de 15 % sur le devis et ce qui est montré dans le PDF destiné au client. Faites préciser comment votre politique de seuils et de validation s’articule avec la configuration ; ne présumez ni un blocage automatique sous le plancher ni un circuit d’approbation intégré. Le travail essentiel reste de savoir quel seuil appliquer avant d’envoyer le devis.
 
 ## Questions fréquentes
 

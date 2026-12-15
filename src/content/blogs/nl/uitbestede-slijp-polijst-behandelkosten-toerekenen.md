@@ -91,11 +91,11 @@ Verwar een intern overzicht voor nacalculatie niet met een regel voor externe ve
 
 Houd kosteninformatie en gemmologische informatie eveneens uit elkaar. Een factuur voor een behandeling is geen onafhankelijk bewijs van alle kenmerken van die steen. Koppel de beschrijving van de leverancier en een eventueel laboratoriumrapport aan het juiste steennummer en controleer wat dat rapport daadwerkelijk onderzoekt. [GIA beschrijft het bereik van zijn rapporten voor gekleurde stenen](https://www.gia.edu/gem-lab-service/colored-stone-analysis-report-service). Gebruik dezelfde identificatie in de kostenstaat en bij de materiaalgegevens, zonder de bewijsfunctie van beide documenten te verwarren.
 
-## Hoe Carat Logic hierbij kan helpen
+## Hoe CaratLogic hierbij kan helpen
 
-De [productiefuncties van Carat Logic](/nl/features/manufacturing) beschrijven het registreren van bewerkingsfasen, uitvoerders en verwerkingskosten. Afgewerkte stenen kunnen met hun productiegegevens en kosten naar actieve voorraad worden overgezet. [Financial Operations](/nl/features/invoicing-transactions) beschrijft ook het koppelen van directe kosten, zoals polijsten of herslijpen, aan een steen of partij.
+De [productiefuncties van CaratLogic](/nl/features/manufacturing) beschrijven het registreren van bewerkingsfasen, uitvoerders en verwerkingskosten. Afgewerkte stenen kunnen met hun productiegegevens en kosten naar actieve voorraad worden overgezet. [Financial Operations](/nl/features/invoicing-transactions) beschrijft ook het koppelen van directe kosten, zoals polijsten of herslijpen, aan een steen of partij.
 
-Neem bij een [demo van Carat Logic](/nl/contact-us?tab=demo) één representatieve werkorder mee. Vraag hoe een factuurregel naar meerdere eindstenen wordt gevolgd, waar de goedgekeurde sleutel wordt bewaard en hoe je terugziet dat een voorlopige kostenregel is afgewikkeld. Laat zowel de oorspronkelijke factuur als de correctie van één specifieke steen tonen. Vraag expliciet welke stappen in jouw inrichting automatisch verlopen, welke een handmatige controle vragen en hoe de behandeling verschilt als de betrokken steen al verkocht is.
+Neem bij een [demo van CaratLogic](/nl/contact-us?tab=demo) één representatieve werkorder mee. Vraag hoe een factuurregel naar meerdere eindstenen wordt gevolgd, waar de goedgekeurde sleutel wordt bewaard en hoe je terugziet dat een voorlopige kostenregel is afgewikkeld. Laat zowel de oorspronkelijke factuur als de correctie van één specifieke steen tonen. Vraag expliciet welke stappen in jouw inrichting automatisch verlopen, welke een handmatige controle vragen en hoe de behandeling verschilt als de betrokken steen al verkocht is.
 
 ## Veelgestelde vragen
 
@@ -135,6 +135,6 @@ Nee. Het gaat om de verdeling van drie externe diensten in euro. Leg andere post
 
 Controleer eerst de grondslag en gebruikte precisie. Verwerk een zuiver afrondingsverschil volgens een vaste regel en maak het zichtbaar; gebruik die regel nooit om een verkeerd geselecteerde groep glad te trekken.
 
-### Kan Carat Logic de gezamenlijke factuur automatisch verdelen?
+### Kan CaratLogic de gezamenlijke factuur automatisch verdelen?
 
 De openbare productinformatie ondersteunt registratie van productiegegevens en directe kosten, maar bevestigt voor dit voorbeeld geen automatische verdeelsleutel of verwerking van credits. Toets het voorbeeld met de gewenste inrichting in een demo.

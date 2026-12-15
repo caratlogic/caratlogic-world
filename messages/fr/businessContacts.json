@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Contacts professionnels et stock partagé | Carat Logic",
+        "title": "Contacts professionnels et stock partagé | CaratLogic",
         "description": "Centralisez clients, fournisseurs et partenaires, divisez et fusionnez des pierres sans perdre un carat et suivez la part de chacun dans le stock partagé."
     },
     "doc": {
@@ -14,7 +14,7 @@
                 "toc": "Fiches professionnelles",
                 "title": "Centralisez vos fiches professionnelles",
                 "paragraphs": [
-                    "Carat Logic offre à votre équipe un espace central pour vos contacts professionnels. Organisez les fiches par type de contact et conservez les informations de la société avec le nom et les coordonnées de votre interlocuteur. Ajoutez les données commerciales utiles et le statut KYC pour que votre équipe comprenne chaque relation."
+                    "CaratLogic offre à votre équipe un espace central pour vos contacts professionnels. Organisez les fiches par type de contact et conservez les informations de la société avec le nom et les coordonnées de votre interlocuteur. Ajoutez les données commerciales utiles et le statut KYC pour que votre équipe comprenne chaque relation."
                 ]
             },
             {
@@ -79,7 +79,7 @@
         ],
         "faq": [
             [
-                "Quels contacts professionnels puis-je gérer dans Carat Logic ?",
+                "Quels contacts professionnels puis-je gérer dans CaratLogic ?",
                 "Vous pouvez organiser les fiches de vos clients, fournisseurs, courtiers et partenaires, avec les informations de la société et de la personne de contact."
             ],
             [
@@ -95,12 +95,12 @@
                 "Oui. Chaque division et fusion est consignée avec la pierre d’origine, les nouvelles pièces et les carats restants."
             ],
             [
-                "Comment Carat Logic gère-t-il les pierres détenues en copropriété avec des partenaires ?",
+                "Comment CaratLogic gère-t-il les pierres détenues en copropriété avec des partenaires ?",
                 "Ajoutez des partenaires à une pierre et définissez la part et l’apport en capital de chacun. La page partenaires de la pierre affiche le coût total et la part de chaque partenaire, et le tableau de bord d’analyses partenaires montre l’exposition de chaque partenaire sur l’ensemble de votre inventaire."
             ]
         ],
         "cta": {
-            "title": "Découvrez comment Carat Logic peut soutenir vos opérations"
+            "title": "Découvrez comment CaratLogic peut soutenir vos opérations"
         }
     }
 }

@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { ADDON_PRICES, PLAN_PRICES } from "./prices";
 
 /*
  * Pricing data shared by the desktop and mobile pages. Prices stay in code (client's current pricing);
@@ -9,12 +10,8 @@ export type Plan = { name: string; desc: string; price: string; features: string
 export type Addon = { name: string; price: string; desc: string; tags: string[] };
 export type CmpRow = { label: string; cells: string[]; short?: string[]; included?: boolean };
 
-/** Monthly price per package, in the order of `pricing.plans` / `pricing.compare.plans`. */
-const PLAN_PRICES = ["€150", "€200", "€250"];
 /** The highlighted package (Enterprise). */
 export const HL_INDEX = 2;
-/** Add-on prices, in the order of `pricing.addons.items`. */
-const ADDON_PRICES = ["+€50", "+€25", "+€25", "+€50"];
 
 export function usePricing() {
     const t = useTranslations("pricing");

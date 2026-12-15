@@ -61,13 +61,13 @@ Halten Sie auch fest, ab wann eine geänderte Matrix für laufende Fälle gilt. 
 
 ## Software sinnvoll einbinden und die Matrix vor dem Start testen
 
-[Beim Onboarding von Geschäftskontakten in Carat Logic](/de/features/kyc-onboarding) kann das Team nach bestehenden Unternehmen suchen, den Beziehungstyp erfassen und einem Kontakt ein veröffentlichtes KYC-Formular zuordnen. Kunden, Lieferanten, Vermittler und Partner werden in der Produktdokumentation als Beispiele genannt. Das spart bei der Übergabe an die Prüfung Kontextsuche, sofern die Einträge aktuell sind. Ein erfasster Kontakt oder ein zugewiesenes Formular sagt aber noch nichts über die Befugnis eines Prüfers aus.
+[Beim Onboarding von Geschäftskontakten in CaratLogic](/de/features/kyc-onboarding) kann das Team nach bestehenden Unternehmen suchen, den Beziehungstyp erfassen und einem Kontakt ein veröffentlichtes KYC-Formular zuordnen. Kunden, Lieferanten, Vermittler und Partner werden in der Produktdokumentation als Beispiele genannt. Das spart bei der Übergabe an die Prüfung Kontextsuche, sofern die Einträge aktuell sind. Ein erfasster Kontakt oder ein zugewiesenes Formular sagt aber noch nichts über die Befugnis eines Prüfers aus.
 
 Die Seite zur [KYC-Prüfung und Statusverfolgung](/de/features/kyc-review) beschreibt die Sichtung eingereichter Angaben und Belege, gezielte Nachforderungen und das Festhalten von Prüfung und Ergebnis. Das Team trifft die Entscheidung. Leiten Sie aus den vorhandenen Statusanzeigen keine automatische Weiterleitung, verpflichtende Doppelbestätigung oder technische Handelssperre ab. Machen Sie auch bei der Einführung klar, ob ein Status nur die Entscheidung dokumentiert oder ob eine separate, bereits verifizierte betriebliche Kontrolle daran anknüpft.
 
 Testen Sie die Matrix mit anderen Personen als denjenigen, die sie geschrieben haben. Geben Sie ihnen die fiktiven Unterlagen zu KYC-074. Fragen Sie zuerst, welchen Schritt die Eingangsrolle erfasst und was sie ausdrücklich nicht tun darf. Wechseln Sie dann vom Direktlieferanten zum Vermittler und prüfen Sie, ob die Abweichung bei der Vollmacht an der richtigen Stelle landet. Simulieren Sie zuletzt einen Urlaubstag. Wenn die Vertretung nicht weiß, welche Fälle sie entscheiden darf, formulieren Sie die Grenze neu, bevor Sie den Ablauf für echte Akten nutzen.
 
-Nehmen Sie zu einer [Carat-Logic-Demo](/de/contact-us?tab=demo) einen Standardfall, einen widersprüchlichen Vermittlerfall und eine dokumentierte Stellvertretung mit. Lassen Sie sich die Erfassung des Kontakts, die Sichtung eines fiktiven Nachweises und das Festhalten des Arbeitsstands zeigen. Prüfen Sie getrennt, welche Anforderungen an die Durchsetzung Ihrer internen Regeln Sie in der konkreten Einrichtung bestätigen müssen. Der Test ist gelungen, wenn das Team für jeden Fall dieselbe entscheidungsbefugte Rolle und denselben nachvollziehbaren nächsten Schritt nennt.
+Nehmen Sie zu einer [CaratLogic-Demo](/de/contact-us?tab=demo) einen Standardfall, einen widersprüchlichen Vermittlerfall und eine dokumentierte Stellvertretung mit. Lassen Sie sich die Erfassung des Kontakts, die Sichtung eines fiktiven Nachweises und das Festhalten des Arbeitsstands zeigen. Prüfen Sie getrennt, welche Anforderungen an die Durchsetzung Ihrer internen Regeln Sie in der konkreten Einrichtung bestätigen müssen. Der Test ist gelungen, wenn das Team für jeden Fall dieselbe entscheidungsbefugte Rolle und denselben nachvollziehbaren nächsten Schritt nennt.
 
 ## Häufige Fragen
 
@@ -107,6 +107,6 @@ Das lässt sich nicht pauschal aus einer Freigabematrix ableiten. Wenn für best
 
 Erfassen Sie Fallart, maßgeblichen Nachweis, verantwortliche Person, Entscheidungsbefugnis und Ergebnis samt Datum und Begründung. Falls eine Folgefrage offen ist, weisen Sie ihr einen nächsten Schritt zu. Teilen Sie den Beteiligten den erforderlichen Status mit, ohne die gesamte Akte unnötig zu verbreiten.
 
-### Setzt Carat Logic die Freigabematrix automatisch durch?
+### Setzt CaratLogic die Freigabematrix automatisch durch?
 
 Die Produktseiten beschreiben Geschäftskontakte, Formularzuordnung, Sichtung, Statusverfolgung und Nachforderungen. Sie belegen weder eine automatische Doppelgenehmigung noch eine technische Handelssperre. Prüfen Sie im eigenen Ablauf, wie Rollen und Berechtigungen umgesetzt werden und welche Kontrollen Ihr Team separat organisiert.

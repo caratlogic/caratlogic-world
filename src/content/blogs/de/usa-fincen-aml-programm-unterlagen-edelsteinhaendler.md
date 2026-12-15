@@ -73,11 +73,11 @@ Bei einem alten Vorgang mit vielen Anlagen muss nicht jede Nachricht in einen al
 
 Ein guter Test vor Einführung ist die Übergabe an jemanden, der einen fiktiven Vorgang noch nicht kennt. Kann die Person ohne mündliche Erklärung feststellen, welche Regel galt, was nicht funktionierte und wer die Korrektur verifiziert hat? Falls sie aus einem Dutzend hochgeladener Dateien nur einen vermeintlich abgeschlossenen Vorgang herausliest, fehlen wahrscheinlich Kontext und Statusdefinitionen. Ergänzen Sie diese am Prozess und nicht durch eine zusätzliche Pflichtanlage ohne klaren Zweck.
 
-## Wo Carat Logic unterstützen kann
+## Wo CaratLogic unterstützen kann
 
-Die Funktion [KYC Review von Carat Logic](/de/features/kyc-review) lässt sich im Hinblick auf die Annahme von Unterlagen, die menschliche Prüfung und die Nachverfolgung eines Vorgangs beurteilen. Für KYC-079 wäre die praktische Frage, ob das Team den Eingang eines Dokuments von einer offenen Prüffrage unterscheiden und die Folgeaktion an die zuständige Person übergeben kann. Das ist ein Test für den Arbeitsablauf, keine Prüfung des gesamten AML-Programms.
+Die Funktion [KYC Review von CaratLogic](/de/features/kyc-review) lässt sich im Hinblick auf die Annahme von Unterlagen, die menschliche Prüfung und die Nachverfolgung eines Vorgangs beurteilen. Für KYC-079 wäre die praktische Frage, ob das Team den Eingang eines Dokuments von einer offenen Prüffrage unterscheiden und die Folgeaktion an die zuständige Person übergeben kann. Das ist ein Test für den Arbeitsablauf, keine Prüfung des gesamten AML-Programms.
 
-[Abschnitt 10 der veröffentlichten Nutzungsbedingungen](/de/terms) grenzt die Rolle des Produkts ab: Es überprüft keine Identitäten oder Sanktionslisten und erbringt keine Compliance-Beratung oder automatische Einhaltung gesetzlicher Pflichten. Zuständigkeit, unabhängige Prüfung und etwaige Meldungen verbleiben beim Unternehmen beziehungsweise den dafür zuständigen Stellen. Für eine [Carat Logic Demo](/de/contact-us?tab=demo) eignet sich ein fiktiver Lieferantenfall mit einer fehlenden Zuständigkeit und einer offenen Nachprüfung. Echte Ausweise oder nicht freigegebene Unterlagen sind dafür nicht nötig.
+[Abschnitt 10 der veröffentlichten Nutzungsbedingungen](/de/terms) grenzt die Rolle des Produkts ab: Es überprüft keine Identitäten oder Sanktionslisten und erbringt keine Compliance-Beratung oder automatische Einhaltung gesetzlicher Pflichten. Zuständigkeit, unabhängige Prüfung und etwaige Meldungen verbleiben beim Unternehmen beziehungsweise den dafür zuständigen Stellen. Für eine [CaratLogic Demo](/de/contact-us?tab=demo) eignet sich ein fiktiver Lieferantenfall mit einer fehlenden Zuständigkeit und einer offenen Nachprüfung. Echte Ausweise oder nicht freigegebene Unterlagen sind dafür nicht nötig.
 
 ## Häufige Fragen
 
@@ -117,6 +117,6 @@ Leiten Sie keine einheitliche Frist aus diesem Artikel oder aus einer Speicherop
 
 Nein. Gegenstand ist das US-Bundesrecht für erfasste Händler. Ein deutsches Team kann das Prinzip einer nachvollziehbaren Dokumentation nützlich finden, muss aber Anwendungsbereich, Verfahren und Aufbewahrung für die jeweils betroffene Gesellschaft und Rechtsordnung separat prüfen.
 
-### Nimmt Carat Logic dem Händler AML-Prüfungen oder Behördenmeldungen ab?
+### Nimmt CaratLogic dem Händler AML-Prüfungen oder Behördenmeldungen ab?
 
 Nein. Das Team kann das Produkt für die Sammlung und Nachverfolgung seiner Unterlagen und Aufgaben beurteilen. Die Verantwortung für die Umsetzung des Programms, die unabhängige Prüfung, Entscheidungen und etwaige Behördenmeldungen bleibt beim Unternehmen oder der dazu beauftragten Stelle.

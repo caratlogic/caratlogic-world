@@ -97,7 +97,7 @@ L’acheteur a besoin de la référence d’offre, de la variété, du nombre de
 
 Testez le modèle sur un seul arrivage et désignez la personne qui valide les données. Vérifiez à réception que le nombre de pierres et les carats correspondent, associez le justificatif, puis décidez de la disponibilité séparément. Faites lire les quatre totaux à une personne qui n’a pas saisi les fiches : elle doit pouvoir expliquer, avec ses propres mots, pourquoi le stock dans le coffre n’est pas le stock immédiatement proposable. Si elle ne le peut pas, corrigez d’abord les libellés ou la règle qui décide du total.
 
-Carat Logic documente la gestion des pierres à l’unité, des lots, des paires assorties et des compositions, ainsi que des opérations de confié entrant et sortant. Le modèle présenté ici décrit un point de départ Excel ; ce n’est pas le format d’import du logiciel. Pour évaluer le flux sur vos propres cas, apportez des exemples anonymisés d’un lot, d’un confié et d’une paire lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo).
+CaratLogic documente la gestion des pierres à l’unité, des lots, des paires assorties et des compositions, ainsi que des opérations de confié entrant et sortant. Le modèle présenté ici décrit un point de départ Excel ; ce n’est pas le format d’import du logiciel. Pour évaluer le flux sur vos propres cas, apportez des exemples anonymisés d’un lot, d’un confié et d’une paire lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo).
 
 ## Questions fréquentes
 

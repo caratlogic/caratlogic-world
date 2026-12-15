@@ -59,7 +59,7 @@ Essayez d’abord un client correctement relié, puis un nom ressemblant avec un
 
 Si le transfert est manuel, demandez à un deuxième utilisateur de reprendre le cas à partir de la procédure. Il doit pouvoir vérifier la date, retrouver le responsable et constater le statut sans exporter les pièces. Si le transfert est automatisé, testez les données réellement échangées, les erreurs et leur attribution, la correction d’une mauvaise correspondance et le résultat en cas de retrait d’autorisation. Aucun de ces contrôles ne nécessite une diffusion vers un client réel. Utilisez une simulation dans un environnement isolé et conservez les résultats utiles.
 
-[Carat Logic Inventory](/fr/inventory) présente le suivi des pierres et des transactions, tandis que [Carat Logic KYC](/fr/kyc) présente les formulaires, la collecte et le traitement des dossiers. La section 10 des [conditions de Carat Logic](/fr/terms) exclut la vérification d’identité et le filtrage des listes de sanctions. Ne déduisez pas des présentations une intégration particulière ou un contrôle automatique. Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez une fiche client fictive et une discordance préparée. Demandez à vérifier qui peut voir le résultat, où se trouve le dossier et ce que le commercial ne peut pas changer.
+[CaratLogic Inventory](/fr/inventory) présente le suivi des pierres et des transactions, tandis que [CaratLogic KYC](/fr/kyc) présente les formulaires, la collecte et le traitement des dossiers. La section 10 des [conditions de CaratLogic](/fr/terms) exclut la vérification d’identité et le filtrage des listes de sanctions. Ne déduisez pas des présentations une intégration particulière ou un contrôle automatique. Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez une fiche client fictive et une discordance préparée. Demandez à vérifier qui peut voir le résultat, où se trouve le dossier et ce que le commercial ne peut pas changer.
 
 ## Évaluer les coûts et l’effort après le premier mois
 
@@ -99,7 +99,7 @@ Non. Un échange manuel contrôlé peut convenir si les états restent actuels, 
 
 C’est une information manquante ou non confirmée, pas une autorisation tacite. Appliquez la règle de mise en attente ou de contrôle prévue.
 
-### Carat Logic vérifie-t-il l’identité ou filtre-t-il les sanctions ?
+### CaratLogic vérifie-t-il l’identité ou filtre-t-il les sanctions ?
 
 Les conditions publiques excluent ces fonctions. Le traitement d’un dossier et la collecte documentaire ne sont pas équivalents à ces contrôles.
 

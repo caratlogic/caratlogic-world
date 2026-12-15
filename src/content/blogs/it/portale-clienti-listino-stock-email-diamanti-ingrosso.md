@@ -61,9 +61,9 @@ Una traccia operativa utile comprende selezione, destinatario autorizzato, versi
 
 Quando un cliente chiama per un articolo trovato in una copia, chiedi quale versione sta guardando e consulta il gestionale di riferimento per la decisione. Se il diamante è riservato, registra la richiesta senza riaprire lo stock per aggirare l’impegno. Se il cliente accetta un’alternativa, traccia il diamante alternativo separatamente. Prendere sul serio le richieste basate su un file datato non significa trattare la lista come inventario corrente.
 
-## Cosa provare con Carat Logic
+## Cosa provare con CaratLogic
 
-Il [sito di Carat Logic](/it) descrive un portale clienti con accesso all’inventario live e visibilità dei prezzi. La [pagina Inventory](/it/inventory) presenta collegamenti personalizzati per condividere lo stock mantenendo privati fornitore e costo interni. In una [demo di Carat Logic](/it/contact-us?tab=demo) ricrea SHR-056: esporta una copia per A, effettua una riserva e verifica che cosa vede B dopo che la vista è stata aggiornata. Controlla anche cosa puoi escludere dall’export e quali effetti hanno le opzioni di download e di accesso sul tuo flusso reale.
+Il [sito di CaratLogic](/it) descrive un portale clienti con accesso all’inventario live e visibilità dei prezzi. La [pagina Inventory](/it/inventory) presenta collegamenti personalizzati per condividere lo stock mantenendo privati fornitore e costo interni. In una [demo di CaratLogic](/it/contact-us?tab=demo) ricrea SHR-056: esporta una copia per A, effettua una riserva e verifica che cosa vede B dopo che la vista è stata aggiornata. Controlla anche cosa puoi escludere dall’export e quali effetti hanno le opzioni di download e di accesso sul tuo flusso reale.
 
 Se il test mostra che il cliente deve ancora ricevere un file di lavoro, usa una copia selettiva e datata per quel compito, non per governare gli impegni. Se cambia la persona che gestisce gli account, consegna una procedura che spieghi dove sono le condizioni autorizzate, come si verifica una vista e chi può cambiare lo stato o approvare una nuova esportazione. L’obiettivo non è eliminare ogni email ma evitare che la disponibilità promessa dipenda da quale allegato è stato aperto per ultimo.
 

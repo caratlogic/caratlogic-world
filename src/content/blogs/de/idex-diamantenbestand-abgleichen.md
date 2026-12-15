@@ -72,11 +72,11 @@ Fragen Sie auch, wer Verkäuferkonten verwaltet und welche Zugangsdaten bei eine
 
 Beurteilen Sie die Qualität des Abgleichs anhand von Fällen statt anhand der Anzahl übertragener Zeilen. Wie schnell findet das Team die richtige Referenz? Wie viele unerledigte Abweichungen wurden am Ende der Woche übernommen? Wie häufig blieb eine nicht verfügbare Position trotz angestoßener Korrektur sichtbar? Solche Fragen zeigen, ob die Übergaben funktionieren. Für einen kleinen Großhandel genügt eine wöchentliche Stichprobe, solange dringende Statusabweichungen unabhängig davon bearbeitet werden.
 
-## Wo Carat Logic unterstützt und was die Demo zeigen sollte
+## Wo CaratLogic unterstützt und was die Demo zeigen sollte
 
-Die [IDEX-Anbindung von Carat Logic](/de/integrations/idex) verbindet laut Produktbeschreibung die Bestandsarbeit mit der Bereitstellung von Angeboten und der Rückführung von Handelsaktualisierungen. Das ist ein Ansatzpunkt, um Vorgänge und Lagerbestand zusammen anzusehen. Es folgt daraus jedoch nicht, dass jedes externe Statusfeld vorhanden ist, eine Aktualisierung in einem bestimmten Intervall erfolgt oder Wiederholungen immer automatisch unterdrückt werden. Fragen Sie nach den Schritten, die in Ihrem konkreten Konto unterstützt werden.
+Die [IDEX-Anbindung von CaratLogic](/de/integrations/idex) verbindet laut Produktbeschreibung die Bestandsarbeit mit der Bereitstellung von Angeboten und der Rückführung von Handelsaktualisierungen. Das ist ein Ansatzpunkt, um Vorgänge und Lagerbestand zusammen anzusehen. Es folgt daraus jedoch nicht, dass jedes externe Statusfeld vorhanden ist, eine Aktualisierung in einem bestimmten Intervall erfolgt oder Wiederholungen immer automatisch unterdrückt werden. Fragen Sie nach den Schritten, die in Ihrem konkreten Konto unterstützt werden.
 
-Bringen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) einen anonymisierten Fall mit Verkaufskanal, interner Kennung, zwei Datensatzfassungen und widersprüchlicher Anzeige. Lassen Sie zeigen, woran Sie erkennen, welche Fassung bestätigt wurde und wie Sie den aktuellen Stand separat überprüfen. Gehen Sie auch durch, welche Schritte manuell bleiben und wer im Betrieb Änderungen genehmigen sollte. Wer diese Fragen vor dem Pilot klärt, kann die Wirkung einer Anbindung im Alltag besser beurteilen als mit einem fehlerfreien Einzelfall allein.
+Bringen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) einen anonymisierten Fall mit Verkaufskanal, interner Kennung, zwei Datensatzfassungen und widersprüchlicher Anzeige. Lassen Sie zeigen, woran Sie erkennen, welche Fassung bestätigt wurde und wie Sie den aktuellen Stand separat überprüfen. Gehen Sie auch durch, welche Schritte manuell bleiben und wer im Betrieb Änderungen genehmigen sollte. Wer diese Fragen vor dem Pilot klärt, kann die Wirkung einer Anbindung im Alltag besser beurteilen als mit einem fehlerfreien Einzelfall allein.
 
 ## Häufige Fragen
 

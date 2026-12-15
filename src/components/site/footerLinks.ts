@@ -5,7 +5,7 @@ export type FooterColumn = {
     /** Key of the column title in common.footer.cols. */
     title: keyof Messages["common"]["footer"]["cols"];
     links: LinkItem[];
-    /** Shows the "© 2026 Carat Logic" line under this column (desktop design). */
+    /** Shows the "© 2026 CaratLogic" line under this column (desktop design). */
     copy?: boolean;
 };
 

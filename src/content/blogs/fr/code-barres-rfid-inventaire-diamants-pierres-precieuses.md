@@ -68,7 +68,7 @@ Conservez aussi le résultat du contrôle d’identité. Dans une variante du pi
 | Identité ou contenu non résolus à la clôture | À renseigner après contrôle | À renseigner après contrôle |
 | Conclusion et validation | Motif, responsable, date | Motif, responsable, date |
 
-Pour votre propre grille, archivez aussi la référence de la liste initiale, le poste, l’opérateur, la version du matériel ou du profil utilisé et la preuve de clôture. Dans les temps fictifs ci-dessus, la RFID épargne **19 minutes sur 36**, soit **52,8 %** après arrondi. Le gain de lecture était de 26 minutes, mais le traitement des écarts a pris 7 minutes de plus. Cette différence montre l’intérêt de chronométrer les deux étapes. Elle ne constitue ni un objectif à promettre ni un rendement mesuré chez Carat Logic.
+Pour votre propre grille, archivez aussi la référence de la liste initiale, le poste, l’opérateur, la version du matériel ou du profil utilisé et la preuve de clôture. Dans les temps fictifs ci-dessus, la RFID épargne **19 minutes sur 36**, soit **52,8 %** après arrondi. Le gain de lecture était de 26 minutes, mais le traitement des écarts a pris 7 minutes de plus. Cette différence montre l’intérêt de chronométrer les deux étapes. Elle ne constitue ni un objectif à promettre ni un rendement mesuré chez CaratLogic.
 
 ## Décider avec le coût complet et les exceptions
 
@@ -78,11 +78,11 @@ Prenez les minutes-personnes réellement économisées par comptage clôturé, c
 
 Ne généralisez pas trop vite le résultat d’un plateau vide ou d’un coffre ouvert. Les tests de réception, de comptage et de reprise n’ont pas forcément lieu au même poste. Vérifiez les exigences et bandes radio applicables au lieu de déploiement avec le fournisseur pour le matériel effectivement utilisé. N’achetez pas sur la seule base d’une étiquette annoncée compatible ou d’un témoignage provenant d’un autre secteur. Demandez une répétition sur vos dimensions de sachet, avec vos routines de rangement et vos règles de sécurité.
 
-## Quoi vérifier dans une démonstration Carat Logic ?
+## Quoi vérifier dans une démonstration CaratLogic ?
 
 Les pages [Gestion des stocks de diamants](/fr/features/diamond-inventory) et [Gestion des stocks de pierres précieuses](/fr/features/gem-inventory) décrivent des sessions de contrôle par entrepôt, coffre, catégorie de stock ou propriété, avec lecture par code-barres ou RFID. Elles indiquent que la session distingue les fiches rapprochées, en attente et en écart, et qu’une différence de poids en carats peut figurer parmi les écarts d’un lot. La page consacrée aux diamants décrit aussi la génération d’étiquettes code-barres et QR personnalisables. Cela ne préjuge pas de la prise en charge de chaque modèle de lecteur, de son comportement sans connexion ni des possibilités d’export dans votre configuration.
 
-Pour [réserver une démonstration Carat Logic](/fr/contact-us?tab=demo), préparez un exemple fictif : un identifiant attendu, un identifiant voisin qui ne doit pas être accepté, une lecture répétée, un sachet à contrôler manuellement et, si pertinent, un lot à peser séparément. Demandez où apparaissent les exceptions et comment reprendre une lecture sans ouvrir une nouvelle fiche. Vérifiez aussi la trace du contrôle et de sa validation. L’objectif est de voir si votre équipe pourra expliquer le résultat du comptage, pas simplement reproduire une animation de lecture rapide.
+Pour [réserver une démonstration CaratLogic](/fr/contact-us?tab=demo), préparez un exemple fictif : un identifiant attendu, un identifiant voisin qui ne doit pas être accepté, une lecture répétée, un sachet à contrôler manuellement et, si pertinent, un lot à peser séparément. Demandez où apparaissent les exceptions et comment reprendre une lecture sans ouvrir une nouvelle fiche. Vérifiez aussi la trace du contrôle et de sa validation. L’objectif est de voir si votre équipe pourra expliquer le résultat du comptage, pas simplement reproduire une animation de lecture rapide.
 
 ## Questions fréquentes
 

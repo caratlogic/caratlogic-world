@@ -82,11 +82,11 @@ Bespreek bij een vaste leverdatum op welk moment een tijdelijke reservering in e
 | Goedkeuring | Koper en atelier bevestigen dezelfde versie; instructie aan voorraadbeheer en paktafel |
 | Afronding | Verouderde instructie ingetrokken; oude component gecontroleerd vrijgegeven; nieuwe kaart bij verzending |
 
-## Wat laat je zien in een Carat Logic-demo?
+## Wat laat je zien in een CaratLogic-demo?
 
-De openbare [Carat Logic-pagina over edelsteenvoorraad](/nl/features/gem-inventory) beschrijft benoemde combinaties voor paren, colliers en oplopende sets. Carat Logic vermeldt het berekenen van het gecombineerde karaatgewicht, de gemiddelde steengrootte, de totale kostprijs en de verkoopprijs van het pakket. Volgens dezelfde productpagina worden opgenomen stenen als gereserveerd gemarkeerd en kan de selectie met een detailblad of presentatielink worden gedeeld. Controleer vooraf welke informatie een externe ontvanger ziet, zeker wanneer de interne layout ook kosten of opmerkingen bevat die niet voor de inkoper bedoeld zijn.
+De openbare [CaratLogic-pagina over edelsteenvoorraad](/nl/features/gem-inventory) beschrijft benoemde combinaties voor paren, colliers en oplopende sets. CaratLogic vermeldt het berekenen van het gecombineerde karaatgewicht, de gemiddelde steengrootte, de totale kostprijs en de verkoopprijs van het pakket. Volgens dezelfde productpagina worden opgenomen stenen als gereserveerd gemarkeerd en kan de selectie met een detailblad of presentatielink worden gedeeld. Controleer vooraf welke informatie een externe ontvanger ziet, zeker wanneer de interne layout ook kosten of opmerkingen bevat die niet voor de inkoper bedoeld zijn.
 
-[Plan een Carat Logic-demo](/nl/contact-us?tab=demo) met een bestaande positiekaart of met LAY-025 als proef. Vraag waar je de steen-IDs terugziet, hoe het gewicht meeverandert bij een vervanging en hoe je de eerdere kaart bewaart. Laat ook zien welke medewerker een steen mag vrijgeven, hoe het detailblad bij v2 terechtkomt en wat een oude presentatielink daarna toont. Beschouw versieblokkering, automatische vrijgave, vervaldatums en goedkeuringsroutes als punten om in de eigen configuratie te testen, niet als toegezegde productfuncties.
+[Plan een CaratLogic-demo](/nl/contact-us?tab=demo) met een bestaande positiekaart of met LAY-025 als proef. Vraag waar je de steen-IDs terugziet, hoe het gewicht meeverandert bij een vervanging en hoe je de eerdere kaart bewaart. Laat ook zien welke medewerker een steen mag vrijgeven, hoe het detailblad bij v2 terechtkomt en wat een oude presentatielink daarna toont. Beschouw versieblokkering, automatische vrijgave, vervaldatums en goedkeuringsroutes als punten om in de eigen configuratie te testen, niet als toegezegde productfuncties.
 
 ## Veelgestelde vragen
 

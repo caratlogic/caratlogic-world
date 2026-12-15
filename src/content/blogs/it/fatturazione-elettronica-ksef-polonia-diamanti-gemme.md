@@ -57,13 +57,13 @@ Sulla fattura passiva, controlla chi è il fornitore, quali quantità e unità s
 
 ## Cosa collaudare con il gestionale e l’amministrazione
 
-L’[integrazione KSeF di Carat Logic](/it/integrations/ksef) è descritta per l’emissione e la ricezione di fatture strutturate attraverso il sistema polacco e per la gestione dello scambio nel flusso di fatturazione. Questa funzione non stabilisce se una vendita sia soggetta all’obbligo, non autorizza un’aliquota e non implica che tutte le modalità particolari, i passaggi contabili o la riconciliazione bancaria siano automatizzati. Chiedi di vedere i passaggi effettivamente disponibili per il caso aziendale.
+L’[integrazione KSeF di CaratLogic](/it/integrations/ksef) è descritta per l’emissione e la ricezione di fatture strutturate attraverso il sistema polacco e per la gestione dello scambio nel flusso di fatturazione. Questa funzione non stabilisce se una vendita sia soggetta all’obbligo, non autorizza un’aliquota e non implica che tutte le modalità particolari, i passaggi contabili o la riconciliazione bancaria siano automatizzati. Chiedi di vedere i passaggi effettivamente disponibili per il caso aziendale.
 
 Prima dell’avvio, assegna ruoli distinti: il commerciale conferma che cosa è venduto, magazzino verifica peso e pezzi, amministrazione riesamina anagrafica e importi, e chi è abilitato invia nel contesto dell’entità corretta. Il sostituto di ciascun responsabile deve sapere come trovare le ricevute e dove lasciare traccia di un intervento. Fai una prova con una vendita corretta, una bozza bloccata, un esito ignoto e almeno una fattura passiva non corrispondente. Segna esito atteso, risultato osservato e decisione: un passaggio non dimostrato rimane da verificare.
 
 Scegli un criterio semplice per il controllo a fine giornata: ogni fattura prevista è ancora in bozza con un motivo, trasmessa con esito noto, oppure presa in carico da una persona con una prossima verifica. Per l’esito positivo, controlla che il collegamento permetta di ritrovare la relativa ricevuta; per un rifiuto, controlla che sia chiaro chi può intervenire. Nelle prime settimane osserva quali casi raggiungono più spesso la coda delle eccezioni. Due buyer con lo stesso nome commerciale suggeriscono un intervento sull’anagrafica; un errore ripetuto su prezzi a carato indica invece un problema di trasferimento delle unità. Trattarli come lo stesso errore riduce la possibilità di prevenirli.
 
-Per vedere il processo sulle tue righe di vendita e acquisto, [richiedi una demo di Carat Logic](/it/contact-us?tab=demo). Porta un caso anonimizzato con una pietra a pezzo, un lotto a carato e un esito in sospeso: sono più utili di una fattura perfetta preparata apposta per la dimostrazione.
+Per vedere il processo sulle tue righe di vendita e acquisto, [richiedi una demo di CaratLogic](/it/contact-us?tab=demo). Porta un caso anonimizzato con una pietra a pezzo, un lotto a carato e un esito in sospeso: sono più utili di una fattura perfetta preparata apposta per la dimostrazione.
 
 ## Domande frequenti
 

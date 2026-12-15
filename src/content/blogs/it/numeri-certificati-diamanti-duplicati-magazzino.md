@@ -61,11 +61,11 @@ Prova anche ciò che succede quando due operazioni avvengono insieme. Un operato
 
 Un pilota efficace coinvolge chi riceve, chi cura i dati e chi vende. Fa partire tutti dalla stessa piccola raccolta di esempi anonimi e rileva cosa appare in ogni passaggio. Verifica che un record sospeso non possa finire per errore in un’offerta e che una nuova versione non faccia perdere il riferimento presente su un documento di uscita precedente. Per il responsabile conta il risultato leggibile: quante unità fisiche sono utilizzabili, quali evidenze le sostengono e quali controlli mancano prima di rendere disponibili le altre.
 
-## Cosa verificare in una demo di Carat Logic
+## Cosa verificare in una demo di CaratLogic
 
 La pagina [Diamond Inventory](/it/features/diamond-inventory) documenta l’importazione CSV con mapping delle colonne, la gestione dei riferimenti GIA, IGI e HRD e la personalizzazione di etichette che possono includere ID di inventario e numero del rapporto. La pagina [Inventory](/it/inventory) descrive anche la ricerca per certificato. Sono funzioni da usare per costruire un test sui propri dati, non una conferma che ogni possibile conflitto venga già gestito da una regola automatica.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo), porta le quattro righe di esempio ed eseguile in un ambiente di prova, con documenti fittizi e senza dati di clienti. Verifica esportazione e riapertura di un numero con zero iniziale, gestione di copie e aggiornamenti, comportamento dei blocchi e autorizzazioni, compatibilità con feed e inserimenti manuali, visibilità delle eccezioni e tentativi concorrenti. Chiedi come vengono eseguiti i controlli del laboratorio e quali azioni rimangono a carico del tuo team. Il criterio di riuscita è semplice: nessuna falsa disponibilità e un motivo consultabile per ogni decisione.
+In una [demo di CaratLogic](/it/contact-us?tab=demo), porta le quattro righe di esempio ed eseguile in un ambiente di prova, con documenti fittizi e senza dati di clienti. Verifica esportazione e riapertura di un numero con zero iniziale, gestione di copie e aggiornamenti, comportamento dei blocchi e autorizzazioni, compatibilità con feed e inserimenti manuali, visibilità delle eccezioni e tentativi concorrenti. Chiedi come vengono eseguiti i controlli del laboratorio e quali azioni rimangono a carico del tuo team. Il criterio di riuscita è semplice: nessuna falsa disponibilità e un motivo consultabile per ogni decisione.
 
 ## Domande frequenti
 

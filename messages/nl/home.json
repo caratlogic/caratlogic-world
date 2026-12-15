@@ -8,9 +8,8 @@
         "title": "Diamant- en edelsteenvoorraad, verkoop en KYC.",
         "titleMuted": "Alles op één plek.",
         "lead": "Volg elke steen, beheer memo's en orders, houd betalingen in het oog en onboard klanten en leveranciers met <dark>aanpasbare KYC-werkwijzen.</dark>",
-        "getStartedFree": "Gratis aan de slag",
-        "dashboardAlt": "Carat Logic-dashboard Bedrijfsoverzicht met voorraadwaarde, uitstaande memo's, vorderingen en kapitaalpositie",
-        "phoneAlt": "Carat Logic Bedrijfsoverzicht op mobiel, met nettowaarde, kapitaalpositie en blootstelling per partner",
+        "dashboardAlt": "CaratLogic-dashboard Bedrijfsoverzicht met voorraadwaarde, uitstaande memo's, vorderingen en kapitaalpositie",
+        "phoneAlt": "CaratLogic Bedrijfsoverzicht op mobiel, met nettowaarde, kapitaalpositie en blootstelling per partner",
         "chips": {
             "totalCost": "Totaal in eigendom tegen kostprijs",
             "stockSummary": "{stock} voorraad · {carats} ct",
@@ -18,15 +17,52 @@
             "memos": "{count} memo's",
             "invoicePaid": "Factuur betaald",
             "receivablesUpdated": "Vorderingen bijgewerkt"
-        }
+        },
+        "live": "Live activiteit",
+        "justNow": "Zojuist",
+        "toasts": [
+            {
+                "title": "Memo #M-1042 teruggebracht",
+                "text": "8 stenen · 12.40 ct terug in voorraad"
+            },
+            {
+                "title": "Factuur #INV-2321 betaald",
+                "text": "$6,840 · Vorderingen bijgewerkt"
+            },
+            {
+                "title": "KYC goedgekeurd",
+                "text": "Shah Diamonds · 5 van 5 documenten"
+            },
+            {
+                "title": "RapNet-synchronisatie voltooid",
+                "text": "309 stenen bijgewerkt"
+            },
+            {
+                "title": "Steen toegevoegd",
+                "text": "RD 1.02 ct · F · VS1 · GIA"
+            }
+        ],
+        "field": [
+            "DM-2041 · Beschikbaar",
+            "#M-1042 · In memo",
+            "#SO-2320 · Verzonden",
+            "Factuur betaald",
+            "KYC goedgekeurd",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Bijna te retourneren",
+            "OV 0.90ct · G · VVS2"
+        ]
     },
     "logos": {
-        "title": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd"
+        "title": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd",
+        "reviewed": "Beoordeeld op Trustpilot",
+        "reviewAria": "Wat {name} over CaratLogic zegt"
     },
     "platform": {
-        "pill": "Het Carat Logic-platform",
+        "pill": "Het CaratLogic-platform",
         "title": "Meer grip op elke steen, verkoop en betaling.",
-        "lead": "Vind beschikbare voorraad, beheer transacties, blijf in contact met kopers en volg uw bedrijf op, allemaal binnen Carat Logic.",
+        "titleAccent": "elke",
+        "lead": "Vind beschikbare voorraad, beheer transacties, blijf in contact met kopers en volg uw bedrijf op, allemaal binnen CaratLogic.",
         "cards": [
             {
                 "title": "Vind sneller de juiste steen",
@@ -48,11 +84,29 @@
                 "title": "Bescherm uw gegevens. Beheer de toegang van uw team.",
                 "desc": "Bepaal met rollen en rechten wie uw bedrijfsgegevens kan bekijken en bijwerken. Uw gegevens blijven beschermd met versleutelde cloudopslag en automatische back-ups."
             }
-        ]
+        ],
+        "viz": {
+            "quote": "Offerte",
+            "memo": "Memo",
+            "invoice": "Factuur",
+            "memoDue": "Memo #M-1042 verloopt over 2 dagen",
+            "seen": "Gezien",
+            "reply": "Ziet er goed uit. Kun je hem voor me reserveren?",
+            "revenue": "Omzet",
+            "outstanding": "Openstaand",
+            "owner": "Eigenaar",
+            "sales": "Verkoop",
+            "accounts": "Boekhouding",
+            "costPrices": "Inkoopprijzen",
+            "encrypted": "Versleuteld",
+            "backedUp": "2 min geleden geback-upt",
+            "found": "{count} gevonden"
+        }
     },
     "section2": {
         "title": "Nooit meer achter voorraadupdates, memo's en betalingen aanlopen.",
-        "lead": "Carat Logic brengt uw voorraad, zakelijke contacten en transacties samen, zodat u weet wat beschikbaar is, wat in memo staat en wat nog openstaat.",
+        "titleAccent": "aanlopen.",
+        "lead": "CaratLogic brengt uw voorraad, zakelijke contacten en transacties samen, zodat u weet wat beschikbaar is, wat in memo staat en wat nog openstaat.",
         "steps": [
             {
                 "title": "Organiseer uw voorraad",
@@ -116,6 +170,7 @@
     "products": {
         "inventory": {
             "title": "Beheer uw voorraad, memo's en verkoop op één plek.",
+            "titleAccent": "plek.",
             "intro": "Houd gegevens van diamanten en edelstenen, zakelijke contacten en transacties overzichtelijk, met een helder beeld van uw voorraad en openstaande betalingen.",
             "features": [
                 {
@@ -134,6 +189,7 @@
         },
         "kyc": {
             "title": "Beheer KYC van eerste aanvraag tot goedkeuring.",
+            "titleAccent": "goedkeuring.",
             "intro": "Maak formulieren, verzamel documenten en volg de onboarding van klanten en leveranciers via beoordeling, goedkeuring en verlenging.",
             "features": [
                 {
@@ -149,15 +205,12 @@
                     "desc": "Volg elke indiening door uw beoordelings- en goedkeuringsproces. Gebruik herinneringen voor onvolledige formulieren en volg verlengingsaanvragen op."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Edelsteenvoorraad",
-            "diamond": "Diamantvoorraad"
         }
     },
     "integrations": {
         "title": "Uw marktplaatsen en e-facturatie. In beide richtingen gekoppeld.",
-        "lead": "Stuur gegevens vanuit Carat Logic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
+        "titleAccent": "beide richtingen",
+        "lead": "Stuur gegevens vanuit CaratLogic Inventory naar buiten en ontvang ze weer terug. Deel voorraad en facturen met marktplaatsen en e-facturatienetwerken, en haal updates en inkomende e-facturen rechtstreeks in uw werkproces.",
         "extra": {
             "moreMarketplaces": {
                 "label": "Meer marktplaatsen",
@@ -182,11 +235,67 @@
         "ctaDetails": "Details bekijken",
         "tapHint": "Tik op een koppeling voor details"
     },
+    "trust": {
+        "pill": "Vertrouwen",
+        "title": "Beoordeeld door de sector.",
+        "titleAccent": "sector.",
+        "lead": "Echte reviews van diamant- en edelsteenbedrijven die hun handel op CaratLogic draaien.",
+        "reviews": {
+            "heading": "Trustpilot TrustScore",
+            "great": "Goed",
+            "count": "{count, plural, =1 {# review} other {# reviews}}",
+            "on": "op Trustpilot",
+            "readAll": "Alle reviews lezen",
+            "original": "Geschreven in het Engels",
+            "wall": "Reviews van CaratLogic-klanten",
+            "from": "Beoordeeld door teams in"
+        },
+        "status": {
+            "heading": "Systeemstatus",
+            "operational": "Alle systemen werken",
+            "degraded": "Sommige systemen zijn vertraagd",
+            "outage": "Storing",
+            "checked": "Gecontroleerd {time}",
+            "uptime": "uptime",
+            "view": "Statuspagina bekijken",
+            "loading": "Diensten controleren…",
+            "unavailable": "De live status staat op onze statuspagina.",
+            "services": {
+                "inventory": "Voorraad",
+                "identity": "Inloggen & identiteit",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operationeel",
+                "degraded": "Vertraagd",
+                "outage": "Storing",
+                "maintenance": "Onderhoud",
+                "unknown": "Geen gegevens"
+            },
+            "live": "Live",
+            "servicesUp": "{up}/{total} diensten online",
+            "daysAgo": "90 dagen geleden",
+            "today": "Vandaag",
+            "historyAria": "{name}: uptime van de laatste 90 dagen, één balk per dag",
+            "day": {
+                "up": "Geen uitval",
+                "minor": "Minder dan 20 minuten uitval",
+                "partial": "20 tot 60 minuten uitval",
+                "major": "1 uur of meer uitval",
+                "maintenance": "Onderhoud",
+                "none": "Geen gegevens"
+            }
+        }
+    },
     "pricing": {
         "title": "Eenvoudige prijzen.",
+        "titleAccent": "prijzen.",
         "titleMuted": "Kies wat uw bedrijf nodig heeft.",
         "lead": "Elk pakket bevat één voorraadmodule en 1 gratis API-sleutel. Voeg extra modules toe voor €50, of extra API-sleutels en gebruikers voor €25 per stuk per maand.",
         "perMonth": "/ maand",
+        "billedAnnually": "Jaarlijks gefactureerd",
+        "bands": ["Ideaal voor één persoon", "Ideaal voor kleine teams", "Meeste gebruikers en media"],
+        "includes": "Inclusief:",
         "users": "{count, plural, =1 {1 actieve gebruiker} other {Tot # actieve gebruikers}}",
         "choosePackage": "Kies een pakket",
         "plans": [
@@ -229,6 +338,7 @@
                     "10 afbeeldingen en 5 video's per steen (elk tot 100 MB)",
                     "1 gratis API-sleutel",
                     "Alle 17 platformfuncties",
+                    "Eigen rollen en rechten",
                     "Onbeperkt stenen en documenten"
                 ]
             }
@@ -249,7 +359,7 @@
             },
             {
                 "name": "KYC-applicatie",
-                "desc": "KYC voor klanten en leveranciers is een aparte uitbreiding met één abonnement voor elk pakket: €50 per maand voor onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen."
+                "desc": "KYC voor klanten en leveranciers is een aparte uitbreiding met één abonnement voor elk pakket: €79 per maand voor onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen."
             }
         ],
         "modulesLabel": "Beschikbare voorraadmodules",
@@ -258,6 +368,34 @@
             "Voorraad natuurlijke diamanten",
             "Voorraad labgekweekte diamanten"
         ],
+        "config": {
+            "title": "Stel uw abonnement samen",
+            "lead": "Voeg toe aan elk pakket, prijs per maand.",
+            "add": "Toevoegen",
+            "on": "Toegevoegd",
+            "total": "Add-ons",
+            "reset": "Opnieuw",
+            "breakdown": "{base} pakket + {extra} uitbreidingen",
+            "less": "Eén minder",
+            "more": "Eén meer",
+            "kyc": "Onboardingformulieren, documenten, beoordelingen en verlengingen",
+            "users": "Meer mensen dan uw pakket bevat",
+            "apiKeys": "Naast de 1 gratis API-sleutel",
+            "added": {
+                "title": "Toegevoegd aan dit pakket",
+                "kyc": "KYC-applicatie",
+                "modules": "{count, plural, =1 {# extra voorraadmodule} other {# extra voorraadmodules}}",
+                "users": "{count, plural, =1 {# extra gebruiker} other {# extra gebruikers}}",
+                "apiKeys": "{count, plural, =1 {# extra API-sleutel} other {# extra API-sleutels}}"
+            },
+            "upFrom": "was {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Voorraadmodule",
+                "user": "Gebruiker",
+                "apiKey": "API-sleutel"
+            }
+        },
         "unlimited": {
             "title": "Onbeperkt stenen en documenten in elk pakket.",
             "text": "Kies uw pakket op basis van het aantal gebruikers en de onboardingtools, en voeg daarna de voorraadmodules, API-sleutels en gebruikers toe die uw bedrijf nodig heeft."
@@ -270,36 +408,37 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Veelgestelde vragen",
-        "lead": "Antwoorden over de diamantvoorraadsoftware van Carat Logic, KYC voor klanten en leveranciers, integraties en prijzen.",
+        "titleAccent": "vragen",
+        "lead": "Antwoorden over de diamantvoorraadsoftware van CaratLogic, KYC voor klanten en leveranciers, integraties en prijzen.",
         "helpTitle": "Een vraag over uw bedrijf?",
         "helpText": "Bekijk in een productdemo de werkwijzen die voor uw team belangrijk zijn.",
         "items": [
             [
-                "Wat is Carat Logic en voor wie is het bedoeld?",
-                "Carat Logic biedt software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven. Het helpt handelaars, groothandels en handelsteams hun voorraad te organiseren, memo's en verkoop te beheren, betalingen op te volgen en de onboarding van klanten en leveranciers af te handelen."
+                "Wat is CaratLogic en voor wie is het bedoeld?",
+                "CaratLogic biedt software voor voorraadbeheer en KYC voor diamant- en edelsteenbedrijven. Het helpt handelaars, groothandels en handelsteams hun voorraad te organiseren, memo's en verkoop te beheren, betalingen op te volgen en de onboarding van klanten en leveranciers af te handelen."
             ],
             [
-                "Wat is het verschil tussen Carat Logic Inventory en Carat Logic KYC?",
-                "Carat Logic Inventory beheert steenrecords, prijzen, beschikbaarheid, memo's, orders en betalingen. Carat Logic KYC beheert onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen. KYC is een aparte uitbreiding die bij elk pakket beschikbaar is voor €50 per maand."
+                "Wat is het verschil tussen CaratLogic Inventory en CaratLogic KYC?",
+                "CaratLogic Inventory beheert steenrecords, prijzen, beschikbaarheid, memo's, orders en betalingen. CaratLogic KYC beheert onboardingformulieren, het verzamelen van documenten, beoordelingen, goedkeuringen en verlengingen. KYC is een aparte uitbreiding die bij elk pakket beschikbaar is voor €79 per maand."
             ],
             [
                 "Kan ik stenen in memo en openstaande betalingen opvolgen?",
-                "Ja. Met Carat Logic Inventory volgt u stenen die in memo zijn meegegeven, volgt u hun status en beheert u de bijbehorende orders en facturen. U kunt ook betalingen en openstaande saldi bekijken om te zien welke transacties aandacht nodig hebben."
+                "Ja. Met CaratLogic Inventory volgt u stenen die in memo zijn meegegeven, volgt u hun status en beheert u de bijbehorende orders en facturen. U kunt ook betalingen en openstaande saldi bekijken om te zien welke transacties aandacht nodig hebben."
             ],
             [
                 "Kan ik KYC-formulieren aanpassen voor klanten en leveranciers?",
                 "Ja. Maak KYC-formulieren met meerdere pagina's, met de velden en documentaanvragen die uw bedrijf nodig heeft. Wijs gepubliceerde formulieren toe aan zakelijke contacten, verstuur uitnodigingen per e-mail en volg indieningen via beoordeling en goedkeuring. Contacten kunnen hun voortgang opslaan en later terugkeren om het formulier af te ronden."
             ],
             [
-                "Welke integraties met marktplaatsen en e-facturatie biedt Carat Logic?",
-                "Carat Logic biedt koppelingen met Rapaport Trade / RapNet, VDB, Nivoda en IDEX, naast integraties voor Peppol en Indiase GST-e-facturatie. Tijdens uw demo bespreken we welke koppelingen u nodig hebt, wat elke koppeling doet en welke configuratie uw bedrijf nodig heeft."
+                "Welke integraties met marktplaatsen en e-facturatie biedt CaratLogic?",
+                "CaratLogic biedt koppelingen met Rapaport Trade / RapNet, VDB, Nivoda en IDEX, naast integraties voor Peppol, KSeF en Indiase GST-e-facturatie. Tijdens uw demo bespreken we welke koppelingen u nodig hebt, wat elke koppeling doet en welke configuratie uw bedrijf nodig heeft."
             ],
             [
-                "Wat kost Carat Logic en welk pakket moet ik kiezen?",
-                "Elk pakket bevat één voorraadmodule naar keuze (edelstenen, natuurlijke diamanten of labgekweekte diamanten), alle 17 platformfuncties, 1 gratis API-sleutel en onbeperkt stenen en documenten. Standard kost €150 per maand voor 1 actieve gebruiker, met 2 afbeeldingen en 1 video (tot 50 MB) per steen. Premium kost €200 per maand voor tot 3 actieve gebruikers, met 5 afbeeldingen en 2 video's (elk tot 50 MB) per steen. Enterprise kost €250 per maand voor tot 5 actieve gebruikers, met 10 afbeeldingen en 5 video's (elk tot 100 MB) per steen. De KYC-applicatie is een uitbreiding van €50 per maand met één abonnement voor elk pakket. Extra voorraadmodules kosten €50 per maand per stuk, en extra API-sleutels en extra gebruikers €25 per maand per stuk."
+                "Wat kost CaratLogic en welk pakket moet ik kiezen?",
+                "Elk pakket bevat één voorraadmodule naar keuze (edelstenen, natuurlijke diamanten of labgekweekte diamanten), alle 17 platformfuncties, 1 gratis API-sleutel en onbeperkt stenen en documenten. Standard kost €150 per maand voor 1 actieve gebruiker, met 2 afbeeldingen en 1 video (tot 50 MB) per steen. Premium kost €200 per maand voor tot 3 actieve gebruikers, met 5 afbeeldingen en 2 video's (elk tot 50 MB) per steen. Enterprise kost €250 per maand voor tot 5 actieve gebruikers, met 10 afbeeldingen en 5 video's (elk tot 100 MB) per steen. De KYC-applicatie is een uitbreiding van €79 per maand met één abonnement voor elk pakket. Extra voorraadmodules kosten €50 per maand per stuk, en extra API-sleutels en extra gebruikers €25 per maand per stuk."
             ],
             [
-                "Kan ik Carat Logic bekijken voordat ik een pakket kies?",
+                "Kan ik CaratLogic bekijken voordat ik een pakket kies?",
                 "Ja. Plan een demo om Inventory, KYC of beide te verkennen. Vertel ons wat u verhandelt, hoeveel mensen toegang nodig hebben en welke integraties belangrijk zijn voor uw bedrijf, zodat de rondleiding op uw behoeften is afgestemd."
             ]
         ]

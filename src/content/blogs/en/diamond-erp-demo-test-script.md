@@ -74,7 +74,7 @@ Do not score every issue equally. An awkward search field is usually less seriou
 
 Take brief written evidence, redacted screenshots where appropriate, and the references needed to repeat the run. Keep the demo owner and approver distinct where practical. A clean screenshot is strongest when another team member can follow the scenario and reproduce the result. Do not preserve any actual category file, private cost data, or contact detail unless authorized.
 
-[Carat Logic’s diamond inventory documentation](/features/diamond-inventory) describes CSV mapping, stock search, outgoing memo, partial returns, conversion of approved memo items to an invoice, and selectable fields for stock-list exports. Set up [a Carat Logic demo](/contact-us?tab=demo) with this fictional sequence to test which capabilities fit your roles and workflow. Make the choices the business actually needs part of the session. If you need to see a particular package or integration, state that up front and verify it rather than inferring it from the public page.
+[CaratLogic’s diamond inventory documentation](/features/diamond-inventory) describes CSV mapping, stock search, outgoing memo, partial returns, conversion of approved memo items to an invoice, and selectable fields for stock-list exports. Set up [a CaratLogic demo](/contact-us?tab=demo) with this fictional sequence to test which capabilities fit your roles and workflow. Make the choices the business actually needs part of the session. If you need to see a particular package or integration, state that up front and verify it rather than inferring it from the public page.
 
 ## Frequently asked questions
 

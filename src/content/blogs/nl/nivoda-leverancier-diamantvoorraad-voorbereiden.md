@@ -64,7 +64,7 @@ Laat voorraadbeheer, verkoop en degene die de aanlevering verzorgt dezelfde test
 
 Leg voor de eerste reeks per voorbeeld vast welke uitkomst je verwacht en wat er werkelijk gebeurt. Toon ook aan dat een geblokkeerd artikel niet als beschikbaar verschijnt. Als de ontvangende weergave niet kan worden gecontroleerd, zet in de terugmelding dat die stap nog openstaat. Laat een succesmelding over invoer niet doorgaan voor bewijs dat de listing live staat. En laat geen enkele platformweergave op zichzelf beslissen of verkoop een diamant nog kan toezeggen. Controleer de leidende voorraadstand en geldende afspraken apart.
 
-Op de [website van Carat Logic](/nl) wordt Nivoda genoemd bij marktplaatsen. De [diamantvoorraadpagina](/nl/features/diamond-inventory) beschrijft configureerbare voorraadvelden, rapportgegevens, statussen en uitvoermogelijkheden. Die informatie zegt niet welke exacte Nivoda-velden of richting van uitwisseling in jouw inrichting beschikbaar zijn. Neem naar een [demo van Carat Logic](/nl/contact-us?tab=demo) een goedgekeurd testdossier met een bevestigde rapportkoppeling en een dossier met een afwijkend gewicht mee. Laat zien hoe een correctie wordt vastgelegd, welke uitvoer wordt gebruikt en hoe je de uiteindelijke listing wel of niet kunt verifiëren.
+Op de [website van CaratLogic](/nl) wordt Nivoda genoemd bij marktplaatsen. De [diamantvoorraadpagina](/nl/features/diamond-inventory) beschrijft configureerbare voorraadvelden, rapportgegevens, statussen en uitvoermogelijkheden. Die informatie zegt niet welke exacte Nivoda-velden of richting van uitwisseling in jouw inrichting beschikbaar zijn. Neem naar een [demo van CaratLogic](/nl/contact-us?tab=demo) een goedgekeurd testdossier met een bevestigde rapportkoppeling en een dossier met een afwijkend gewicht mee. Laat zien hoe een correctie wordt vastgelegd, welke uitvoer wordt gebruikt en hoe je de uiteindelijke listing wel of niet kunt verifiëren.
 
 ## Houd rekening met wijzigende voorraad en documentatie
 
@@ -112,6 +112,6 @@ De geraadpleegde uitleg beschrijft die mogelijkheid en adviseert beelden met een
 
 Nee. Controleer na verwerking via de geautoriseerde ontvangende weergave of de verwachte velden en status echt zichtbaar zijn.
 
-### Bevestigt een vermelding van Nivoda bij Carat Logic alle koppelfuncties?
+### Bevestigt een vermelding van Nivoda bij CaratLogic alle koppelfuncties?
 
 Nee. Laat per inrichting verifiëren welke route, velden, statussen en resultaten daadwerkelijk ondersteund en getest zijn.

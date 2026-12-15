@@ -61,9 +61,9 @@ Una matrice resta utilizzabile se distingue anche le azioni rare da quelle di tu
 
 ## Verifica le funzionalità del prodotto prima di disegnare il processo
 
-La [pagina dell’inventario diamanti di Carat Logic](/it/features/diamond-inventory) descrive accessi per ruolo che possono limitare informazioni sensibili come costi o dati dei fornitori, esportazioni con colonne selezionabili e flussi di sede, inventario fisico, spedizione e ricezione. Non dimostra però che ogni azione possa essere limitata per singola sede, che la seconda approvazione sia forzata, che sia disponibile l’accesso con identità centralizzata o che il prodotto documenti ogni singolo passaggio esattamente come richiesto dall’azienda. Sono requisiti distinti da discutere e provare.
+La [pagina dell’inventario diamanti di CaratLogic](/it/features/diamond-inventory) descrive accessi per ruolo che possono limitare informazioni sensibili come costi o dati dei fornitori, esportazioni con colonne selezionabili e flussi di sede, inventario fisico, spedizione e ricezione. Non dimostra però che ogni azione possa essere limitata per singola sede, che la seconda approvazione sia forzata, che sia disponibile l’accesso con identità centralizzata o che il prodotto documenti ogni singolo passaggio esattamente come richiesto dall’azienda. Sono requisiti distinti da discutere e provare.
 
-Per una [demo di Carat Logic](/it/contact-us?tab=demo), porta la matrice di ACL-049, due sedi simulate e l’esempio di un file destinato al cliente. Chiedi di riprodurre le azioni previste con gli account di esempio, distinguere le capacità standard da quelle da configurare e chiarire chi può intervenire quando una conferma manca. Se una limitazione deve essere procedurale e non tecnica, annota chi svolge il controllo, quali evidenze conserva e come si gestiscono le eccezioni. Il risultato utile è una responsabilità verificabile per ogni passaggio, non una lista di licenze o schermate.
+Per una [demo di CaratLogic](/it/contact-us?tab=demo), porta la matrice di ACL-049, due sedi simulate e l’esempio di un file destinato al cliente. Chiedi di riprodurre le azioni previste con gli account di esempio, distinguere le capacità standard da quelle da configurare e chiarire chi può intervenire quando una conferma manca. Se una limitazione deve essere procedurale e non tecnica, annota chi svolge il controllo, quali evidenze conserva e come si gestiscono le eccezioni. Il risultato utile è una responsabilità verificabile per ogni passaggio, non una lista di licenze o schermate.
 
 ## Domande frequenti
 
@@ -103,6 +103,6 @@ Non per il solo fatto di poter amministrare gli utenti. In ACL-049 l’amministr
 
 Stabilisci il compito ammesso, la sede e la scadenza; assegna un referente e verifica che l’autorizzazione venga rimossa alla fine del periodo.
 
-### Carat Logic impone tutte queste separazioni?
+### CaratLogic impone tutte queste separazioni?
 
 La pagina ufficiale descrive controlli di ruolo su informazioni sensibili e opzioni di inventario. Prova separatamente vincoli puntuali per sede e azione, verifiche indipendenti ed evidenze richieste.

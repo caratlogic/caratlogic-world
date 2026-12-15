@@ -66,13 +66,13 @@ Controleer ook de overdracht aan verkoop, inkoop en logistiek. Een medewerker he
 
 Tot slot helpt een vast onderscheid tussen een controle van de partij en een besluit over een transactie. Zelfs als een partij voor een bepaald deel is beoordeeld, kunnen product, route, dienst of een latere wijziging een apart besluit vragen. Maak daarom zichtbaar op welk moment, welke onderneming en eventueel welke transactie het besluit betrekking heeft. Dat voorkomt dat een gunstige uitkomst zonder context wordt hergebruikt.
 
-## Waar Carat Logic helpt en wat buiten het product valt
+## Waar CaratLogic helpt en wat buiten het product valt
 
-De productinformatie over [KYC-beoordeling en statusopvolging in Carat Logic](/nl/features/kyc-review) beschrijft hoe je ingediende antwoorden en stukken bekijkt, specifieke aanvullingen vraagt, notities bijhoudt en een status of uitkomst registreert. Dat ondersteunt het organiseren van de dossierroute. Het team dat de informatie beoordeelt blijft verantwoordelijk voor de beslissing. Een productstatus bewijst niet dat een externe controle is uitgevoerd.
+De productinformatie over [KYC-beoordeling en statusopvolging in CaratLogic](/nl/features/kyc-review) beschrijft hoe je ingediende antwoorden en stukken bekijkt, specifieke aanvullingen vraagt, notities bijhoudt en een status of uitkomst registreert. Dat ondersteunt het organiseren van de dossierroute. Het team dat de informatie beoordeelt blijft verantwoordelijk voor de beslissing. Een productstatus bewijst niet dat een externe controle is uitgevoerd.
 
-Sectie 10 van de [voorwaarden van Carat Logic](/nl/terms) maakt de grens expliciet: de dienst verifieert geen identiteiten en voert geen screening tegen sanctielijsten uit. De KYC-functies dienen om informatie te verzamelen, te beoordelen en op te volgen. Beschouw deze functies daarom niet als vervanging voor een apart goedgekeurd screeningsproces, voor een AML-programma of voor advies over een specifieke zaak. Er wordt geen koppeling met een externe screeningsdienst verondersteld.
+Sectie 10 van de [voorwaarden van CaratLogic](/nl/terms) maakt de grens expliciet: de dienst verifieert geen identiteiten en voert geen screening tegen sanctielijsten uit. De KYC-functies dienen om informatie te verzamelen, te beoordelen en op te volgen. Beschouw deze functies daarom niet als vervanging voor een apart goedgekeurd screeningsproces, voor een AML-programma of voor advies over een specifieke zaak. Er wordt geen koppeling met een externe screeningsdienst verondersteld.
 
-Neem KYC-075 mee naar een [Carat Logic-demo](/nl/contact-us?tab=demo). Vraag waar een team een compleet formulier terugvindt, hoe een beoordelaar de registerbron kan documenteren en waar iemand een vervolgvraag kan bewaren. Laat ook iemand zonder hulp uitleggen welke stappen buiten Carat Logic verlopen en waarom naamscreening niet groen kan worden afgevinkt door alleen het formulier te tonen. Gebruik fictieve namen en documenten om het proces te toetsen zonder echte zaken te behandelen.
+Neem KYC-075 mee naar een [CaratLogic-demo](/nl/contact-us?tab=demo). Vraag waar een team een compleet formulier terugvindt, hoe een beoordelaar de registerbron kan documenteren en waar iemand een vervolgvraag kan bewaren. Laat ook iemand zonder hulp uitleggen welke stappen buiten CaratLogic verlopen en waarom naamscreening niet groen kan worden afgevinkt door alleen het formulier te tonen. Gebruik fictieve namen en documenten om het proces te toetsen zonder echte zaken te behandelen.
 
 ## Veelgestelde vragen
 
@@ -108,10 +108,10 @@ De daarvoor aangewezen rol stelt vast welke regimes en bronnen bij de ondernemin
 
 Noteer per controle het doel, de bron, datum, actie, eigenaar en uitkomst. Gebruik labels die ontvangst, beoordeling, screening en eindbesluit uit elkaar houden. Laat de onderbouwing beschikbaar voor de personen die die nodig hebben.
 
-### Verifieert Carat Logic de identiteit van een contactpersoon?
+### Verifieert CaratLogic de identiteit van een contactpersoon?
 
 Nee. De voorwaarden onderscheiden het verzamelen en beoordelen van bewijs van identiteitsverificatie. Laat een intern formulier, een mailboxbevestiging of een geregistreerde status niet doorgaan voor een onafhankelijke identiteitscontrole.
 
-### Screent Carat Logic automatisch tegen sanctielijsten?
+### Screent CaratLogic automatisch tegen sanctielijsten?
 
-Nee. Sectie 10 van de gepubliceerde voorwaarden sluit screening tegen sanctielijsten uit. Carat Logic ondersteunt het dossier en de opvolging; de sanctiecontrole en beoordeling blijven onderdeel van het afzonderlijk ingerichte proces.
+Nee. Sectie 10 van de gepubliceerde voorwaarden sluit screening tegen sanctielijsten uit. CaratLogic ondersteunt het dossier en de opvolging; de sanctiecontrole en beoordeling blijven onderdeel van het afzonderlijk ingerichte proces.

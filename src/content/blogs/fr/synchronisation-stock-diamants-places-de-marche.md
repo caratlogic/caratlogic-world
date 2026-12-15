@@ -64,9 +64,9 @@ Dans le suivi quotidien, mesurez les lignes non conformes à l’état voulu, s�
 
 ## Évaluer un outil avec votre propre scénario
 
-[Carat Logic](/fr) présente des connexions avec des places de marché et décrit l’envoi de stock ou la récupération de mises à jour. Sa page [Inventaire des diamants](/fr/features/diamond-inventory) décrit notamment le suivi de la disponibilité, des références et de l’import CSV. Pour un canal précis, demandez à voir quelles données circulent dans chaque sens, quels retours de ligne sont accessibles et qui gère les exceptions. La présence d’un connecteur dans une liste ne renseigne pas à elle seule sur le délai de mise à jour, les actions prises en charge ni l’arbitrage entre deux acheteurs.
+[CaratLogic](/fr) présente des connexions avec des places de marché et décrit l’envoi de stock ou la récupération de mises à jour. Sa page [Inventaire des diamants](/fr/features/diamond-inventory) décrit notamment le suivi de la disponibilité, des références et de l’import CSV. Pour un canal précis, demandez à voir quelles données circulent dans chaque sens, quels retours de ligne sont accessibles et qui gère les exceptions. La présence d’un connecteur dans une liste ne renseigne pas à elle seule sur le délai de mise à jour, les actions prises en charge ni l’arbitrage entre deux acheteurs.
 
-Pour [demander une démonstration de Carat Logic](/fr/contact-us?tab=demo), apportez un exemple anonymisé : une pierre unique, deux canaux, deux versions et un refus sur un seul canal. Demandez à suivre le parcours depuis la réservation jusqu’à la vérification de chaque annonce, y compris ce que l’équipe doit encore effectuer à la main. L’objectif est de savoir quoi faire quand la prochaine fiche reste en ligne, avant qu’un second client ne s’engage sur cette pierre.
+Pour [demander une démonstration de CaratLogic](/fr/contact-us?tab=demo), apportez un exemple anonymisé : une pierre unique, deux canaux, deux versions et un refus sur un seul canal. Demandez à suivre le parcours depuis la réservation jusqu’à la vérification de chaque annonce, y compris ce que l’équipe doit encore effectuer à la main. L’objectif est de savoir quoi faire quand la prochaine fiche reste en ligne, avant qu’un second client ne s’engage sur cette pierre.
 
 ## Questions fréquentes
 

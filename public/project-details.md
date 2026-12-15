@@ -1,14 +1,14 @@
 # Home page content
 
-H1: Diamond ERP Software for Jewelry & Diamond Businesses | Carat Logic
+H1: Diamond ERP Software for Jewelry & Diamond Businesses | CaratLogic
 
-Carat Logic is a cloud-based diamond ERP software built specifically for diamond traders, jewelry manufacturers, gemstone wholesalers, and RapNet sellers who require real-time inventory control, automated sales workflows, and secure global access.
+CaratLogic is a cloud-based diamond ERP software built specifically for diamond traders, jewelry manufacturers, gemstone wholesalers, and RapNet sellers who require real-time inventory control, automated sales workflows, and secure global access.
 
-Designed for modern diamond trading environments, Carat Logic centralizes inventory management, sales automation, financial reporting, WhatsApp communication, and marketplace-ready data into one powerful jewelry ERP system.
+Designed for modern diamond trading environments, CaratLogic centralizes inventory management, sales automation, financial reporting, WhatsApp communication, and marketplace-ready data into one powerful jewelry ERP system.
 
-If your business depends on speed, precision, and trust, Carat Logic provides the operational infrastructure to scale globally.
+If your business depends on speed, precision, and trust, CaratLogic provides the operational infrastructure to scale globally.
 
-Book a private demo to see how Carat Logic transforms diamond operations.
+Book a private demo to see how CaratLogic transforms diamond operations.
 
 H2: The Problem with Traditional Diamond Software
 
@@ -27,11 +27,11 @@ Generic ERP systems are not built for diamond attributes, RapNet-ready structure
 
 Operational inefficiency leads to lost sales, pricing errors, and reduced margins.
 
-Carat Logic eliminates these inefficiencies with a purpose-built diamond inventory management system designed for the trade.
+CaratLogic eliminates these inefficiencies with a purpose-built diamond inventory management system designed for the trade.
 
 H2: Complete Diamond Inventory Management System
 
-Carat Logic provides a structured and scalable diamond inventory management software solution.
+CaratLogic provides a structured and scalable diamond inventory management software solution.
 
 Features include:
 
@@ -49,7 +49,7 @@ Every stone becomes searchable, structured, and instantly shareable.
 
 H2: Advanced Sales, Memo and Quotation Automation
 
-Carat Logic is not just inventory software. It is a complete diamond trading software platform.
+CaratLogic is not just inventory software. It is a complete diamond trading software platform.
 
 Sales capabilities include:
 
@@ -65,7 +65,7 @@ Respond to buyer requests instantly and close deals faster.
 
 H2: WhatsApp Integration for Diamond Sales
 
-Communication drives diamond transactions. Carat Logic integrates WhatsApp workflows directly into the platform.
+Communication drives diamond transactions. CaratLogic integrates WhatsApp workflows directly into the platform.
 
 • Send live inventory links via WhatsApp  
 • Share personalized stock lists  
@@ -77,7 +77,7 @@ This transforms communication into a measurable sales channel.
 
 H2: Workflow Automation for Diamond Businesses
 
-Carat Logic reduces manual workload through intelligent automation.
+CaratLogic reduces manual workload through intelligent automation.
 
 • Automated stock status updates  
 • Memo due date alerts  
@@ -103,7 +103,7 @@ Operate a digital showroom available 24/7.
 
 H2: Financial Reporting and Business Intelligence
 
-Carat Logic includes built-in jewelry business management software capabilities.
+CaratLogic includes built-in jewelry business management software capabilities.
 
 • Revenue tracking dashboards  
 • Outstanding payment reports  
@@ -118,7 +118,7 @@ H2: Enterprise-Grade Cloud Security
 
 Diamonds are high-value assets. Your software must match that level of security.
 
-Carat Logic provides:
+CaratLogic provides:
 
 • Encrypted cloud infrastructure  
 • Role-based access control  
@@ -130,7 +130,7 @@ Your inventory and financial data remain protected at all times.
 
 H2: Built for the Global Diamond Industry
 
-Carat Logic supports:
+CaratLogic supports:
 
 • Diamond wholesalers  
 • RapNet traders  
@@ -138,11 +138,11 @@ Carat Logic supports:
 • Multi-location inventory businesses  
 • International trading operations
 
-Whether operating in Belgium, India, the United States, or the Middle East, Carat Logic scales with your business.
+Whether operating in Belgium, India, the United States, or the Middle East, CaratLogic scales with your business.
 
-H2: Why Carat Logic Is the Best Diamond ERP Software
+H2: Why CaratLogic Is the Best Diamond ERP Software
 
-Carat Logic is built exclusively for the diamond and jewelry industry.
+CaratLogic is built exclusively for the diamond and jewelry industry.
 
 Unlike generic ERP systems, it includes:
 
@@ -160,23 +160,23 @@ What is diamond ERP software?
 
 Diamond ERP software is a specialized business management system designed for diamond traders, jewelry manufacturers, and gemstone wholesalers. It includes inventory tracking, sales management, memo control, financial reporting, and marketplace-ready data formatting.
 
-How is Carat Logic different from generic ERP systems?
+How is CaratLogic different from generic ERP systems?
 
-Carat Logic is purpose-built for diamond businesses. It includes RapNet-ready data structure, advanced diamond attribute filtering, WhatsApp integration, automated memo workflows, and multi-location inventory management.
+CaratLogic is purpose-built for diamond businesses. It includes RapNet-ready data structure, advanced diamond attribute filtering, WhatsApp integration, automated memo workflows, and multi-location inventory management.
 
-Can Carat Logic handle large diamond inventories?
+Can CaratLogic handle large diamond inventories?
 
-Yes. Carat Logic is designed for scalability and supports both small inventories and high-volume operations with thousands of stones across multiple locations.
+Yes. CaratLogic is designed for scalability and supports both small inventories and high-volume operations with thousands of stones across multiple locations.
 
-Does Carat Logic integrate with WhatsApp?
+Does CaratLogic integrate with WhatsApp?
 
-Yes. Carat Logic allows you to share live inventory, send stock lists, automate follow-ups, and communicate directly with buyers through WhatsApp integration.
+Yes. CaratLogic allows you to share live inventory, send stock lists, automate follow-ups, and communicate directly with buyers through WhatsApp integration.
 
-Is Carat Logic cloud-based?
+Is CaratLogic cloud-based?
 
-Yes. Carat Logic is a cloud-based diamond software platform, allowing secure remote access from anywhere in the world.
+Yes. CaratLogic is a cloud-based diamond software platform, allowing secure remote access from anywhere in the world.
 
-Can Carat Logic support international diamond trading businesses?
+Can CaratLogic support international diamond trading businesses?
 
 Yes. The system is built for global operations and supports multi-location access, structured inventory formatting, and secure client portals for international buyers.
 
@@ -185,7 +185,7 @@ Transform Your Diamond Operations Today
 
 Modern diamond businesses require structured systems, automation, and real-time control.
 
-Carat Logic provides:
+CaratLogic provides:
 
 • Complete diamond inventory management  
 • Automated sales and memo workflows  
@@ -199,11 +199,11 @@ Book a private demo and experience the next generation of diamond ERP software.
 
 # **H1**
 
-Diamond ERP Software Platform Architecture & Features | Carat Logic
+Diamond ERP Software Platform Architecture & Features | CaratLogic
 
-Carat Logic is a cloud-based diamond ERP software platform engineered specifically for diamond wholesalers, jewelry manufacturers, gemstone traders, and RapNet sellers who require structured inventory intelligence, sales automation, and enterprise-grade operational control.
+CaratLogic is a cloud-based diamond ERP software platform engineered specifically for diamond wholesalers, jewelry manufacturers, gemstone traders, and RapNet sellers who require structured inventory intelligence, sales automation, and enterprise-grade operational control.
 
-Unlike generic ERP systems, Carat Logic is architected around diamond-specific data models, marketplace-ready inventory formatting, automated sales workflows, and scalable infrastructure designed for high-value trading environments.
+Unlike generic ERP systems, CaratLogic is architected around diamond-specific data models, marketplace-ready inventory formatting, automated sales workflows, and scalable infrastructure designed for high-value trading environments.
 
 This page provides a complete technical overview of the platform’s capabilities.
 
@@ -215,7 +215,7 @@ Purpose-Built for the Diamond & Jewelry Industry
 
 Most enterprise ERP systems are designed for manufacturing, retail, or general commerce. They lack structured support for diamond attributes, certification mapping, parcel management, and memo-based trading workflows.
 
-Carat Logic is built around:
+CaratLogic is built around:
 
 • Diamond grading structures  
  • RapNet-compatible attribute formatting  
@@ -232,7 +232,7 @@ The system is not adapted for diamonds. It is engineered for them.
 
 Core Platform Architecture
 
-Carat Logic is structured around eight operational pillars:
+CaratLogic is structured around eight operational pillars:
 
 1. Diamond Inventory Intelligence
 
@@ -260,7 +260,7 @@ Each pillar functions independently while remaining fully synchronized across th
 
 ## **Structured Diamond Data Model**
 
-Carat Logic uses a structured diamond data architecture supporting:
+CaratLogic uses a structured diamond data architecture supporting:
 
 • Shape  
  • Carat weight  
@@ -360,7 +360,7 @@ Ensures clean financial workflow integration.
 
 ## **Automated Memo Management System**
 
-Memo trading is core to diamond operations. Carat Logic includes:
+Memo trading is core to diamond operations. CaratLogic includes:
 
 • Memo issue tracking  
  • Memo due date alerts  
@@ -415,7 +415,7 @@ Improves accountability across teams.
 
 4. Operational Workflow Engine
 
-Carat Logic introduces rule-based automation to reduce manual dependency.
+CaratLogic introduces rule-based automation to reduce manual dependency.
 
 ## **Trigger-Based Automation**
 
@@ -562,7 +562,7 @@ Designed for high-value inventory environments.
 
 Scalability for Growing Diamond Enterprises
 
-Carat Logic supports:
+CaratLogic supports:
 
 • Boutique diamond traders  
  • High-volume wholesalers  
@@ -578,21 +578,21 @@ The architecture is designed to scale from hundreds to hundreds of thousands of 
 
 Frequently Asked Questions
 
-## **What makes Carat Logic different from generic ERP software?**
+## **What makes CaratLogic different from generic ERP software?**
 
-Carat Logic is built specifically for diamond and jewelry businesses, with structured diamond attributes, RapNet-compatible formatting, memo workflow automation, and marketplace-ready inventory management.
+CaratLogic is built specifically for diamond and jewelry businesses, with structured diamond attributes, RapNet-compatible formatting, memo workflow automation, and marketplace-ready inventory management.
 
 ## **Can the platform manage large diamond inventories?**
 
 Yes. The system supports high-volume operations with structured indexing, bulk processing, and multi-location management.
 
-## **Does Carat Logic support WhatsApp integration?**
+## **Does CaratLogic support WhatsApp integration?**
 
 Yes. The platform allows live inventory sharing, automated follow-ups, and client communication tracking through WhatsApp integration.
 
 ## **Is the system cloud-based?**
 
-Yes. Carat Logic is a cloud-based diamond ERP platform with secure remote access.
+Yes. CaratLogic is a cloud-based diamond ERP platform with secure remote access.
 
 ## **Can it support international operations?**
 
@@ -606,7 +606,7 @@ Managing diamond inventory is one of the most complex operational challenges in 
 
 Diamond inventory management software is no longer optional. It is the foundation of operational efficiency, margin protection, and scalable growth.
 
-This guide explains what diamond inventory management software is, why traditional systems fail, and how modern platforms like Carat Logic solve industry-specific challenges.
+This guide explains what diamond inventory management software is, why traditional systems fail, and how modern platforms like CaratLogic solve industry-specific challenges.
 
 ---
 
@@ -812,9 +812,9 @@ If your business handles hundreds or thousands of stones, structured inventory s
 
 ---
 
-# **H2: How Carat Logic Delivers Enterprise-Level Diamond Inventory Control**
+# **H2: How CaratLogic Delivers Enterprise-Level Diamond Inventory Control**
 
-Carat Logic provides a cloud-based diamond inventory management system built specifically for the trade.
+CaratLogic provides a cloud-based diamond inventory management system built specifically for the trade.
 
 It includes:
 
@@ -826,7 +826,7 @@ It includes:
  • Inventory analytics dashboards  
  • Secure client portal integration
 
-Unlike generic ERP systems, Carat Logic is engineered around diamond trading workflows.
+Unlike generic ERP systems, CaratLogic is engineered around diamond trading workflows.
 
 ---
 
@@ -853,7 +853,7 @@ The best diamond inventory management software is purpose-built for the diamond 
 
 ## **Can diamond inventory software handle high-volume stock?**
 
-Yes. Enterprise-grade systems like Carat Logic are designed to manage large inventories across multiple locations.
+Yes. Enterprise-grade systems like CaratLogic are designed to manage large inventories across multiple locations.
 
 ## **Is cloud-based inventory management secure for diamond businesses?**
 
@@ -871,7 +871,7 @@ By enabling instant search, structured data, real-time availability, and faster 
 
 ## **Streamline Your Diamond and Gem Inventory Operations with Precision**
 
-Carat Logic is an enterprise-grade diamond inventory management software and gem inventory management system built for wholesalers, gemstone traders, jewelry manufacturers, and global dealers who require structured control over high-value inventory.
+CaratLogic is an enterprise-grade diamond inventory management software and gem inventory management system built for wholesalers, gemstone traders, jewelry manufacturers, and global dealers who require structured control over high-value inventory.
 
 Manage certified diamonds, colored gemstones, parcels, finished jewelry, memos, quotations, and financial reporting from one secure cloud-based ERP platform designed specifically for the jewelry and diamond industry.
 
@@ -884,7 +884,7 @@ Primary CTA: Get a Private Demo
 
 ## **Complete Visibility Across Diamond and Gem Inventory**
 
-Diamond and gem businesses operate in a fast-moving, high-value environment where accuracy is non-negotiable. Carat Logic centralizes every operational layer into a unified dashboard that reflects real-time stock availability, memo status, pricing structures, and financial exposure.
+Diamond and gem businesses operate in a fast-moving, high-value environment where accuracy is non-negotiable. CaratLogic centralizes every operational layer into a unified dashboard that reflects real-time stock availability, memo status, pricing structures, and financial exposure.
 
 Instead of relying on spreadsheets or disconnected systems, your diamond inventory management and gem stock tracking remain synchronized across branches, warehouses, and trading offices. Every update reflects instantly, reducing errors and eliminating double selling.
 
@@ -902,7 +902,7 @@ Designed for structured operations across Belgium, India, the United States, and
 
 ## **Diamond & Gem Inventory Management**
 
-Carat Logic provides a structured data architecture built around the realities of diamond grading and gemstone classification. Every stone is recorded with precise attributes including carat weight, color, clarity, cut grade, certification details, origin, and treatment information. For gemstone businesses, the system supports species classification, saturation levels, parcel grouping, and origin tracking.
+CaratLogic provides a structured data architecture built around the realities of diamond grading and gemstone classification. Every stone is recorded with precise attributes including carat weight, color, clarity, cut grade, certification details, origin, and treatment information. For gemstone businesses, the system supports species classification, saturation levels, parcel grouping, and origin tracking.
 
 This level of structured data ensures your diamond inventory management software remains marketplace-ready while allowing instant filtering and rapid response to buyer requests.
 
@@ -910,7 +910,7 @@ This level of structured data ensures your diamond inventory management software
 
 ## **Sales, Memo & Trading Automation**
 
-In diamond trading, memo management and rapid quotation generation are critical. Carat Logic automates the entire workflow from quotation creation to invoice conversion while maintaining real-time stock validation. Memo tracking is integrated into the system, ensuring due dates, returns, and status changes are recorded without manual oversight.
+In diamond trading, memo management and rapid quotation generation are critical. CaratLogic automates the entire workflow from quotation creation to invoice conversion while maintaining real-time stock validation. Memo tracking is integrated into the system, ensuring due dates, returns, and status changes are recorded without manual oversight.
 
 By integrating diamond trading workflows directly into the platform, operational friction is reduced and response time improves significantly.
 
@@ -918,7 +918,7 @@ By integrating diamond trading workflows directly into the platform, operational
 
 ## **Integrated Communication & Client Access**
 
-Modern trading requires structured communication. Carat Logic integrates WhatsApp inventory sharing and secure client portal access, allowing dealers to send live inventory selections directly to buyers while maintaining controlled pricing visibility.
+Modern trading requires structured communication. CaratLogic integrates WhatsApp inventory sharing and secure client portal access, allowing dealers to send live inventory selections directly to buyers while maintaining controlled pricing visibility.
 
 This transforms traditional messaging into a measurable sales channel connected to your diamond and gem inventory management system.
 
@@ -928,7 +928,7 @@ This transforms traditional messaging into a measurable sales channel connected 
 
 ## **Built Specifically for Diamond and Gem Inventory Management**
 
-Unlike generic ERP systems, Carat Logic is designed around the unique complexity of diamond and gemstone trading. Each inventory record is structured for certification mapping, marketplace export compatibility, and detailed filtering. Multi-location control ensures that stock movement between offices is visible and traceable in real time.
+Unlike generic ERP systems, CaratLogic is designed around the unique complexity of diamond and gemstone trading. Each inventory record is structured for certification mapping, marketplace export compatibility, and detailed filtering. Multi-location control ensures that stock movement between offices is visible and traceable in real time.
 
 For businesses handling large volumes of diamonds or gemstones, scalability becomes essential. The system maintains performance whether managing hundreds of stones or thousands across multiple trading hubs.
 
@@ -938,7 +938,7 @@ For businesses handling large volumes of diamonds or gemstones, scalability beco
 
 ## **Operational Automation Designed for High-Value Trading**
 
-Manual processes introduce risk. Carat Logic integrates workflow automation into daily operations, ensuring memo reminders, price adjustments, payment follow-ups, and stock status updates occur without constant manual intervention.
+Manual processes introduce risk. CaratLogic integrates workflow automation into daily operations, ensuring memo reminders, price adjustments, payment follow-ups, and stock status updates occur without constant manual intervention.
 
 This automation layer reduces oversight errors and strengthens internal accountability while preserving pricing discipline.
 
@@ -948,7 +948,7 @@ This automation layer reduces oversight errors and strengthens internal accounta
 
 ## **Real-Time Inventory Valuation and Margin Visibility**
 
-A complete diamond inventory management software must extend beyond stock control. Carat Logic integrates financial reporting tools that allow dealers to monitor revenue performance, outstanding balances, inventory valuation, and profitability per stone.
+A complete diamond inventory management software must extend beyond stock control. CaratLogic integrates financial reporting tools that allow dealers to monitor revenue performance, outstanding balances, inventory valuation, and profitability per stone.
 
 This provides executive-level clarity for decision-making and capital allocation.
 
@@ -958,7 +958,7 @@ This provides executive-level clarity for decision-making and capital allocation
 
 ## **Marketplace-Ready Diamond and Gem Inventory Structure**
 
-For traders active on RapNet and other global marketplaces, clean data formatting is essential. Carat Logic ensures that your diamond and gem inventory is structured with normalized grading attributes and export-ready formatting, reducing listing friction and improving buyer confidence.
+For traders active on RapNet and other global marketplaces, clean data formatting is essential. CaratLogic ensures that your diamond and gem inventory is structured with normalized grading attributes and export-ready formatting, reducing listing friction and improving buyer confidence.
 
 Your inventory remains prepared for digital distribution at all times.
 
@@ -968,7 +968,7 @@ Your inventory remains prepared for digital distribution at all times.
 
 ## **Enterprise-Grade Cloud Infrastructure for Diamond Businesses**
 
-High-value inventory requires high-level protection. Carat Logic operates on encrypted cloud infrastructure with role-based permissions, secure authentication protocols, and automated backup systems. Access control ensures that internal visibility remains structured and controlled.
+High-value inventory requires high-level protection. CaratLogic operates on encrypted cloud infrastructure with role-based permissions, secure authentication protocols, and automated backup systems. Access control ensures that internal visibility remains structured and controlled.
 
 Your data, like your inventory, remains protected.
 
@@ -978,7 +978,7 @@ Your data, like your inventory, remains protected.
 
 ## **Modern Diamond and Gem Inventory Management Starts Here**
 
-Carat Logic delivers a professional diamond inventory management software and gem inventory management system engineered for structured operations, scalable growth, and global trading environments.
+CaratLogic delivers a professional diamond inventory management software and gem inventory management system engineered for structured operations, scalable growth, and global trading environments.
 
 Centralize inventory.  
  Automate workflows.  

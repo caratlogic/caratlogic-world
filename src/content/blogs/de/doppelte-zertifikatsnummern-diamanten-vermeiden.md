@@ -57,11 +57,11 @@ Wenn Altbestand betroffen ist, führen Sie zuerst einen schreibgeschützten Abzu
 
 Eine gute Prüfnotiz beantwortet später drei Fragen: Welcher Datensatz hat welches Päckchen beansprucht, welche Belege lagen vor und wer hat die Entscheidung getroffen? Halten Sie außerdem fest, ob die Freigabe den Stein, das Dokument oder nur eine Datenkorrektur betrifft. Wenn die Klärung bei der Vertretung landet, braucht sie keine mündliche Zusammenfassung, um zu verstehen, warum die Position noch nicht angeboten wird. Für die Schichtübergabe genügt eine Liste der offenen Fälle mit Verantwortlichkeit und nächstem Arbeitsschritt. Die Zahl offener Konflikte allein sagt nicht, welche Störung behoben werden muss.
 
-## Was lässt sich mit Carat Logic im Test prüfen?
+## Was lässt sich mit CaratLogic im Test prüfen?
 
-Die [Carat Logic Diamantenverwaltung](/de/features/diamond-inventory) beschreibt CSV-Import mit Spaltenzuordnung, Bestandsabfragen und Berichtsangaben zu GIA, IGI und HRD. Die Dokumentation nennt außerdem Bestands-ID und Berichtsnummer als mögliche Angaben auf Barcode- oder QR-Etiketten. Die [Bestandsübersicht](/de/inventory) nennt die Suche nach Zertifikaten. Damit können Sie einen Test rund um den Import und das Wiederfinden der zugeordneten Ware aufbauen. Aus diesen Angaben folgt jedoch nicht, dass jede doppelte Zuordnung automatisch blockiert, eine Berichtsfassung selbstständig erkannt oder ein Laborportal aus dem Programm abgefragt wird.
+Die [CaratLogic Diamantenverwaltung](/de/features/diamond-inventory) beschreibt CSV-Import mit Spaltenzuordnung, Bestandsabfragen und Berichtsangaben zu GIA, IGI und HRD. Die Dokumentation nennt außerdem Bestands-ID und Berichtsnummer als mögliche Angaben auf Barcode- oder QR-Etiketten. Die [Bestandsübersicht](/de/inventory) nennt die Suche nach Zertifikaten. Damit können Sie einen Test rund um den Import und das Wiederfinden der zugeordneten Ware aufbauen. Aus diesen Angaben folgt jedoch nicht, dass jede doppelte Zuordnung automatisch blockiert, eine Berichtsfassung selbstständig erkannt oder ein Laborportal aus dem Programm abgefragt wird.
 
-Nehmen Sie für eine [Carat Logic Demo](/de/contact-us?tab=demo) eine kleine anonymisierte Beispieldatei mit. Lassen Sie den Wareneingang die erste Datei einspielen, den Wiederholungsfall importieren und die betroffene Berichtsreferenz suchen. Testen Sie, wer Alt- und Neufassung sehen oder verknüpfen kann, was bei einem parallelen Import passiert und wie der Konflikt von der Annahme bis zur Freigabe protokolliert wird. Bitten Sie zum Schluss um einen Export der Testfälle. Die beste Auskunft ist das überprüfte Ergebnis an Ihren Daten, nicht die Aussage, dass das System grundsätzlich nach Zertifikatsnummern suchen kann.
+Nehmen Sie für eine [CaratLogic Demo](/de/contact-us?tab=demo) eine kleine anonymisierte Beispieldatei mit. Lassen Sie den Wareneingang die erste Datei einspielen, den Wiederholungsfall importieren und die betroffene Berichtsreferenz suchen. Testen Sie, wer Alt- und Neufassung sehen oder verknüpfen kann, was bei einem parallelen Import passiert und wie der Konflikt von der Annahme bis zur Freigabe protokolliert wird. Bitten Sie zum Schluss um einen Export der Testfälle. Die beste Auskunft ist das überprüfte Ergebnis an Ihren Daten, nicht die Aussage, dass das System grundsätzlich nach Zertifikatsnummern suchen kann.
 
 ### Welche Ergebnisse zeigen, dass die Prüfung im Alltag funktioniert?
 
@@ -109,6 +109,6 @@ Die Zeile bleibt zur Prüfung zurückgestellt. Ergänzen Sie den Aussteller nur 
 
 Nein, wenn derselbe physische Stein belegt zurückkehrt. Buchen Sie den Rücklauf als Bewegung zur bestehenden Bestands-ID und prüfen Sie unklare Fälle, bevor Sie die Ware wieder als verfügbar ausweisen.
 
-### Hat Carat Logic nachweislich eine automatische Duplikatsperre?
+### Hat CaratLogic nachweislich eine automatische Duplikatsperre?
 
 Die öffentlich beschriebenen Funktionen umfassen Import, Berichtsangaben und Suche. Testen Sie Duplikatsperren, Ausnahmen, Berechtigungen und gleichzeitige Importe in Ihrer konkreten Konfiguration, bevor Sie sich darauf verlassen.

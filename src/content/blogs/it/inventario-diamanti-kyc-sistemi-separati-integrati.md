@@ -71,7 +71,7 @@ Rivedi il processo dopo il primo periodo di utilizzo. Cerca richieste che hanno 
 
 In una revisione efficace il responsabile dovrebbe poter indicare una persona, un dato e una decisione per ogni passaggio. Se una copia dello stato non è aggiornata, registra quale fonte è stata consultata prima dell’azione. Se un utente cambia mansione, verifica sia l’accesso al sistema sia l’accesso alle cartelle o esportazioni generate in precedenza. Sono prove complementari: l’una controlla i dati correnti e l’altra evita che una modifica ai ruoli lasci aperto un percorso secondario verso informazioni non pertinenti.
 
-Le pagine [Carat Logic Inventory](/it/inventory) e [Carat Logic KYC](/it/kyc) descrivono i rispettivi ambiti. I [termini, sezione 10](/it/terms), escludono verifica dell’identità e screening rispetto a liste di sanzioni. Non dedurre funzionalità, automatismi o connettori non dimostrati. In una [demo Carat Logic](/it/contact-us?tab=demo), porta il caso dell’identificativo diverso e chiedi di distinguere chi vede lo stato, chi decide e chi può aprire i documenti. L’obiettivo è capire il percorso operativo, non ottenere una garanzia di conformità.
+Le pagine [CaratLogic Inventory](/it/inventory) e [CaratLogic KYC](/it/kyc) descrivono i rispettivi ambiti. I [termini, sezione 10](/it/terms), escludono verifica dell’identità e screening rispetto a liste di sanzioni. Non dedurre funzionalità, automatismi o connettori non dimostrati. In una [demo CaratLogic](/it/contact-us?tab=demo), porta il caso dell’identificativo diverso e chiedi di distinguere chi vede lo stato, chi decide e chi può aprire i documenti. L’obiettivo è capire il percorso operativo, non ottenere una garanzia di conformità.
 
 Prima di estendere il sistema ad altre sedi, verifica almeno un passaggio fra reparti che operano in orari diversi. Un venditore potrebbe consultare la pratica prima che il revisore inizi il turno; in quel caso deve essere chiaro quale stato può usare e quando richiedere una nuova verifica. Definisci un sostituto per le urgenze, senza attribuirgli poteri ulteriori rispetto a quelli approvati. Se il turno termina prima che l’eccezione sia risolta, una coda con responsabile, riferimenti minimi e prossimo controllo evita che il collega ricominci la ricerca oppure applichi la decisione sbagliata. Conserva una breve prova del passaggio di consegne, senza duplicare i documenti riservati già presenti nella fonte prevista.
 
@@ -109,7 +109,7 @@ Non è la conclusione di questo confronto. Un processo manuale può essere prati
 
 Distinguine l’indisponibilità da un’approvazione o da un rifiuto. Applica le azioni consentite dalla procedura e indirizza il caso al referente.
 
-### Carat Logic verifica l’identità o effettua screening di sanzioni?
+### CaratLogic verifica l’identità o effettua screening di sanzioni?
 
 La sezione 10 dei termini esclude queste attività. Verifica il perimetro di raccolta, gestione e revisione previsto senza attribuire controlli non offerti.
 

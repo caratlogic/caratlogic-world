@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Onboarding van zakelijke contacten | Carat Logic",
+        "title": "Onboarding van zakelijke contacten | CaratLogic",
         "description": "Houd gegevens van klanten, leveranciers, makelaars en partners overzichtelijk bij en stuur elk zakelijk contact het juiste KYC-formulier."
     },
     "title": "Onboarding van zakelijke contacten voor juwelen-, diamant- en edelsteenbedrijven",
-    "intro": "Houd gegevens van klanten, leveranciers, makelaars en partners overzichtelijk bij en koppel elk zakelijk contact aan het juiste KYC-formulier. Carat Logic KYC ondersteunt de onboarding voor B2B-, B2C- en productieteams.",
+    "intro": "Houd gegevens van klanten, leveranciers, makelaars en partners overzichtelijk bij en koppel elk zakelijk contact aan het juiste KYC-formulier. CaratLogic KYC ondersteunt de onboarding voor B2B-, B2C- en productieteams.",
     "sections": [
         {
             "toc": "Bestaande contacten vinden",
@@ -35,12 +35,12 @@
     ],
     "faq": [
         [
-            "Wat is een zakelijk contact in Carat Logic KYC?",
+            "Wat is een zakelijk contact in CaratLogic KYC?",
             "Een zakelijk contact is een record voor een bedrijf waarmee uw team werkt, samen met de gegevens van de persoon met wie u communiceert."
         ],
         [
             "Welke zakelijke relaties kan ik vastleggen?",
-            "Carat Logic KYC ondersteunt contactrecords voor klanten, leveranciers, makelaars en partners."
+            "CaratLogic KYC ondersteunt contactrecords voor klanten, leveranciers, makelaars en partners."
         ],
         [
             "Welke informatie kan een record van een zakelijk contact bevatten?",
@@ -55,5 +55,5 @@
             "Nee. Bij het opslaan wordt het contactrecord aangemaakt. De KYC gaat verder wanneer het contact het toegewezen formulier indient en uw team de informatie beoordeelt."
         ]
     ],
-    "ctaTitle": "Ontdek hoe Carat Logic KYC de onboarding van bedrijven ondersteunt"
+    "ctaTitle": "Ontdek hoe CaratLogic KYC de onboarding van bedrijven ondersteunt"
 }

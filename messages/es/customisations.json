@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Personalización | Carat Logic Inventory",
-        "description": "Defina datos maestros, etiquetas de código de barras, numeración, plantillas y columnas de exportación. Configure una vez y Carat Logic seguirá sus reglas."
+        "title": "Personalización | CaratLogic Inventory",
+        "description": "Defina datos maestros, etiquetas de código de barras, numeración, plantillas y columnas de exportación. Configure una vez y CaratLogic seguirá sus reglas."
     },
     "doc": {
         "key": "customisations",
-        "title": "Adapte Carat Logic a la forma de trabajar de su negocio",
-        "intro": "Defina sus propios datos maestros de gemas y diamantes, etiquetas de código de barras, numeración de documentos, plantillas de documentos y correos, columnas de exportación y registro de auditoría. Configúrelo una vez y Carat Logic aplicará sus reglas cada día.",
+        "title": "Adapte CaratLogic a la forma de trabajar de su negocio",
+        "intro": "Defina sus propios datos maestros de gemas y diamantes, etiquetas de código de barras, numeración de documentos, plantillas de documentos y correos, columnas de exportación y registro de auditoría. Configúrelo una vez y CaratLogic aplicará sus reglas cada día.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Columnas de exportación a Excel",
                 "title": "Exporte exactamente lo que elija",
                 "paragraphs": [
-                    "Las columnas de exportación a Excel determinan exactamente qué campos salen del sistema. Si exporta un memo, la hoja de cálculo contendrá solo las columnas que haya elegido, de modo que los datos internos, como los precios de coste, pueden quedarse dentro de Carat Logic."
+                    "Las columnas de exportación a Excel determinan exactamente qué campos salen del sistema. Si exporta un memo, la hoja de cálculo contendrá solo las columnas que haya elegido, de modo que los datos internos, como los precios de coste, pueden quedarse dentro de CaratLogic."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "Plantillas de correo electrónico",
                 "title": "Redacte los correos con su propio estilo",
                 "paragraphs": [
-                    "Edite el saludo, el mensaje, los puntos destacados y las notas de los correos que envía Carat Logic, con vista previa en tiempo real. El correo que recibe su cliente es exactamente igual que la vista previa."
+                    "Edite el saludo, el mensaje, los puntos destacados y las notas de los correos que envía CaratLogic, con vista previa en tiempo real. El correo que recibe su cliente es exactamente igual que la vista previa."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "¿Qué puedo personalizar en Carat Logic?",
+                "¿Qué puedo personalizar en CaratLogic?",
                 "Puede definir datos maestros de gemas y diamantes, diseños de etiquetas de código de barras, formatos de numeración de documentos, plantillas de documentos, columnas de exportación a Excel, plantillas de correo electrónico y qué funciones se registran en el registro de auditoría."
             ],
             [

@@ -69,9 +69,9 @@ Give open items a place to go. A cost file can be provisional because the courie
 
 When a supplier credit arrives later, identify the original charge before adjusting inventory. A reduction to the purchase price, a credit against the broker’s own service and recovery of a separately tracked tax do not affect the cost model in the same way. Tie the credit to its original source and ask finance which affected goods are still on hand. The evidence trail should explain both timing and classification.
 
-## How the import cost workflow fits in Carat Logic
+## How the import cost workflow fits in CaratLogic
 
-[Carat Logic Financial Operations](/features/invoicing-transactions) describes handling purchases and including costs such as customs, freight and insurance, as well as assigning direct expenses to inventory items. Use LC-040 as a test of your planned workflow. Ask where the embedded freight is visible, how the separate EUR 320 is linked to the shipment or stock and how the recoverable tax is kept out of this inventory cost. In a [Carat Logic demo](/contact-us?tab=demo), compare the resulting purchase or inventory report with the broker and bank evidence. The software description is not a promise about tariff lookup, calculating customs value, filing tax or evaluating recoverability for your business.
+[CaratLogic Financial Operations](/features/invoicing-transactions) describes handling purchases and including costs such as customs, freight and insurance, as well as assigning direct expenses to inventory items. Use LC-040 as a test of your planned workflow. Ask where the embedded freight is visible, how the separate EUR 320 is linked to the shipment or stock and how the recoverable tax is kept out of this inventory cost. In a [CaratLogic demo](/contact-us?tab=demo), compare the resulting purchase or inventory report with the broker and bank evidence. The software description is not a promise about tariff lookup, calculating customs value, filing tax or evaluating recoverability for your business.
 
 ## Frequently asked questions
 

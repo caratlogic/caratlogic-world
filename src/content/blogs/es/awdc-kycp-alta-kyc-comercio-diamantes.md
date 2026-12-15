@@ -55,11 +55,11 @@ Otro riesgo es que una tarea pendiente quede sin dueño. Cuando se pide un docum
 
 Por último, no hagas que el mismo campo sirva para la revisión anual, la aprobación comercial y el archivo. Los plazos pueden depender de la jurisdicción aplicable, la política de riesgos y los hechos del caso. Un aviso del portal no equivale a una fecha universal de renovación ni a una instrucción de destrucción documental. Si quieres medir el funcionamiento del circuito, cuenta por separado las respuestas pendientes, los expedientes en revisión y las decisiones registradas. Esas cifras ayudan a identificar cuellos de botella sin crear el incentivo de cerrar un caso porque está llegando a su fecha objetivo.
 
-## Dónde encaja Carat Logic y qué probar en una demostración
+## Dónde encaja CaratLogic y qué probar en una demostración
 
-La página de [revisión KYC de Carat Logic](/es/features/kyc-review) describe la revisión de lo aportado, el seguimiento del estado y la solicitud de información cuando falta algo. Las [condiciones de Carat Logic](/es/terms), en su apartado 10, distinguen estas funciones de verificar identidades o comprobar listas de sanciones, tareas que el producto no realiza. El comerciante puede diseñar un circuito de trabajo que tenga en cuenta resultados obtenidos por otras vías conforme a sus procedimientos, pero no debe interpretar esa posibilidad como prueba de una integración con AWDC KYCP.
+La página de [revisión KYC de CaratLogic](/es/features/kyc-review) describe la revisión de lo aportado, el seguimiento del estado y la solicitud de información cuando falta algo. Las [condiciones de CaratLogic](/es/terms), en su apartado 10, distinguen estas funciones de verificar identidades o comprobar listas de sanciones, tareas que el producto no realiza. El comerciante puede diseñar un circuito de trabajo que tenga en cuenta resultados obtenidos por otras vías conforme a sus procedimientos, pero no debe interpretar esa posibilidad como prueba de una integración con AWDC KYCP.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), pide ver tres expedientes de prueba: uno en el que el cliente no ha respondido, otro con la documentación recibida pero con una cuestión pendiente y un tercero con decisión registrada. Comprueba qué ve cada papel, cuándo se pide el dato que falta y cómo se evita que el área comercial confunda un estado con una aprobación. Pregunta por las capacidades exactas en materia de permisos, referencias y seguimiento, en lugar de asumirlas a partir de una captura de pantalla. El objetivo es que el proceso pueda reconstruirse sin utilizar datos reales del cliente en la demostración.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), pide ver tres expedientes de prueba: uno en el que el cliente no ha respondido, otro con la documentación recibida pero con una cuestión pendiente y un tercero con decisión registrada. Comprueba qué ve cada papel, cuándo se pide el dato que falta y cómo se evita que el área comercial confunda un estado con una aprobación. Pregunta por las capacidades exactas en materia de permisos, referencias y seguimiento, en lugar de asumirlas a partir de una captura de pantalla. El objetivo es que el proceso pueda reconstruirse sin utilizar datos reales del cliente en la demostración.
 
 ## Preguntas frecuentes
 
@@ -91,11 +91,11 @@ No. El comerciante debe valorar la evidencia y resolver o derivar lo que quede p
 
 La entidad exacta, la fuente y fecha de la comprobación pertinente, qué falta, la persona que debe actuar y la próxima fecha de seguimiento. No registres una decisión que aún no se ha tomado.
 
-### ¿Hay una integración confirmada entre KYCP y Carat Logic?
+### ¿Hay una integración confirmada entre KYCP y CaratLogic?
 
 Las fuentes citadas no confirman una integración ni una sincronización. Diseña los traspasos según las funciones demostradas y los canales ya autorizados por tu empresa.
 
-### ¿Carat Logic verifica identidades o consulta listas de sanciones?
+### ¿CaratLogic verifica identidades o consulta listas de sanciones?
 
 No. Sus condiciones especifican que no lo hace. Sus funciones de revisión KYC apoyan la recogida de información, su examen y el seguimiento del expediente.
 

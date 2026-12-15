@@ -69,7 +69,7 @@ En operaciones con un lote o con pares, evita arrastrar una fórmula pensada par
 
 ## Lleva al sistema un caso que puedas comprobar a mano
 
-La página de [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) describe la consulta de la lista Rap, el Back % y la valoración total para equipos que usan RapNet. En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva un ejemplo ficticio como RAP-046 y comprueba qué datos se muestran, qué unidad se espera, cómo figuran la edición y los importes, y qué ocurre al cambiar una referencia. Pregunta por el comportamiento concreto de tus exportaciones e integraciones, sin deducirlo del comportamiento de otra plataforma.
+La página de [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) describe la consulta de la lista Rap, el Back % y la valoración total para equipos que usan RapNet. En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva un ejemplo ficticio como RAP-046 y comprueba qué datos se muestran, qué unidad se espera, cómo figuran la edición y los importes, y qué ocurre al cambiar una referencia. Pregunta por el comportamiento concreto de tus exportaciones e integraciones, sin deducirlo del comportamiento de otra plataforma.
 
 Para una última comprobación, intenta explicar la fila sin abreviaturas: «La oferta es de 4.800 USD por quilate, un 20 % inferior a una referencia hipotética de 6.000 USD por quilate para esta comparación». Si faltan la unidad, la fecha o la base para defender la frase, queda trabajo por hacer. Y aunque el resultado esté bien calculado, úsalo para lo que es: una distancia respecto de una referencia, no una tasación, una recomendación de precio ni una garantía de rentabilidad.
 

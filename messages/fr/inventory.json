@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Logiciel d’inventaire diamants et pierres | Carat Logic",
+        "title": "Logiciel d’inventaire diamants et pierres | CaratLogic",
         "description": "Logiciel d’inventaire pour négociants et grossistes en diamants et pierres : stock, mémos, compositions, factures et annonces en ligne au même endroit."
     },
     "hero": {
@@ -53,7 +53,7 @@
         "backToStock": "Remis en stock"
     },
     "overview": {
-        "kicker": "Carat Logic Inventory",
+        "kicker": "CaratLogic Inventory",
         "title": "Gardez la maîtrise de chaque pierre, vente et paiement",
         "lead": "Gérez votre inventaire de diamants et de pierres précieuses, suivez vos mémos et accompagnez vos ventes jusqu’à la facture et au paiement, dans un seul espace de travail.",
         "cards": [
@@ -153,7 +153,7 @@
     "memo": {
         "tag": "Gestion des mémos",
         "title": "Confié en mémo, reçu en mémo, réservé",
-        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. Carat Logic suit les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, depuis leur sortie jusqu’à leur retour ou leur vente.",
+        "intro": "Toutes les pierres qui quittent votre coffre ne sont pas vendues. CaratLogic suit les pierres confiées en mémo à vos clients, celles reçues en mémo de vos fournisseurs et celles réservées pour un client, depuis leur sortie jusqu’à leur retour ou leur vente.",
         "cards": [
             {
                 "tag": "Mémo sortant",
@@ -195,14 +195,14 @@
     "faq": {
         "kicker": "FAQ",
         "title": "Questions fréquentes",
-        "lead": "Réponses sur Carat Logic Inventory, le stock qu’il gère et la façon dont il s’intègre à vos processus.",
+        "lead": "Réponses sur CaratLogic Inventory, le stock qu’il gère et la façon dont il s’intègre à vos processus.",
         "items": [
             [
-                "Qu’est-ce que Carat Logic Inventory ?",
-                "Carat Logic Inventory est un logiciel de gestion des stocks et des opérations pour les entreprises du diamant et des pierres précieuses. Il relie les fiches de pierres au contrôle des stocks, aux mémos, aux commandes, aux factures et aux inventaires physiques."
+                "Qu’est-ce que CaratLogic Inventory ?",
+                "CaratLogic Inventory est un logiciel de gestion des stocks et des opérations pour les entreprises du diamant et des pierres précieuses. Il relie les fiches de pierres au contrôle des stocks, aux mémos, aux commandes, aux factures et aux inventaires physiques."
             ],
             [
-                "Quels types de stock Carat Logic peut-il gérer ?",
+                "Quels types de stock CaratLogic peut-il gérer ?",
                 "Il gère les diamants naturels et de laboratoire, les pierres de couleur, les pierres non montées, les lots, les paires, les parures assorties et les compositions."
             ],
             [
@@ -211,27 +211,27 @@
             ],
             [
                 "Mon équipe peut-elle gérer le stock sur plusieurs sites ?",
-                "Oui. Carat Logic permet de suivre le stock entre entrepôts et succursales, avec le détail des emplacements et l’historique des transferts."
+                "Oui. CaratLogic permet de suivre le stock entre entrepôts et succursales, avec le détail des emplacements et l’historique des transferts."
             ],
             [
                 "Puis-je contrôler l’inventaire physique avec des scanners code-barres ou RFID ?",
                 "Oui. Le comptage d’inventaire (Inventory Tally) permet à votre équipe de scanner le stock et de comparer les comptages physiques aux données du système, pour repérer les articles concordants, en attente ou en écart."
             ],
             [
-                "Carat Logic peut-il suivre la production du brut au poli ?",
+                "CaratLogic peut-il suivre la production du brut au poli ?",
                 "Oui. Son module de fabrication suit les lots de diamants et de pierres précieuses bruts à travers les étapes de production. Les pierres terminées peuvent ensuite être ajoutées à l’inventaire actif."
             ],
             [
                 "Puis-je gérer devis, factures et paiements ?",
-                "Oui. Créez des devis et transférez les sélections acceptées dans un mémo ou une facture. Carat Logic prend aussi en charge les factures pro forma, les notes de crédit, l’enregistrement des paiements et leur imputation aux factures."
+                "Oui. Créez des devis et transférez les sélections acceptées dans un mémo ou une facture. CaratLogic prend aussi en charge les factures pro forma, les notes de crédit, l’enregistrement des paiements et leur imputation aux factures."
             ],
             [
                 "Puis-je partager les détails d’une pierre avec un acheteur sans montrer mes coûts internes ?",
                 "Oui. Créez des liens produit à vos couleurs avec une sélection de caractéristiques, certificats et médias. Les liens peuvent être protégés par mot de passe, et la vue client peut exclure les coûts internes et les informations fournisseurs."
             ],
             [
-                "Carat Logic Inventory est-il identique à Carat Logic KYC ?",
-                "Non. Carat Logic Inventory gère le stock et les processus de négoce. Carat Logic KYC est un produit distinct dédié à l’entrée en relation avec les clients et fournisseurs."
+                "CaratLogic Inventory est-il identique à CaratLogic KYC ?",
+                "Non. CaratLogic Inventory gère le stock et les processus de négoce. CaratLogic KYC est un produit distinct dédié à l’entrée en relation avec les clients et fournisseurs."
             ]
         ]
     }

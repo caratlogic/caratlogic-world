@@ -71,11 +71,11 @@ Sur une seconde partie, suivez la réalisation : poids brut reçu, poids taillé
 
 Le bon moment pour revoir une règle d’achat est après un écart documenté. Si plusieurs lots échouent sur le calibre, demander un retour à l’atelier sur la forme du brut et sur la méthode d’estimation des dimensions. Si le lot est acceptable mais le budget dépassé, vérifier la définition des charges comprises au devis. Si un vendeur de taillé remplace rapidement les pierres refusées, garder ce retour d’expérience pour la prochaine comparaison. Une mesure utile doit aboutir à une modification précise du plafond, du cahier des charges ou des conditions demandées.
 
-## Relier les devis, le contrôle et le stock dans Carat Logic
+## Relier les devis, le contrôle et le stock dans CaratLogic
 
 [Les opérations financières](/fr/features/invoicing-transactions) décrivent la création des achats et l’enregistrement de frais d’approvisionnement. [Le suivi de fabrication](/fr/features/manufacturing) permet de suivre les étapes, les intervenants et les coûts, puis de transférer les pierres finies vers le stock. [La gestion du stock de gemmes](/fr/features/gem-inventory) est le point de départ pour retrouver les pièces finies selon leurs caractéristiques. Lors d’une démonstration, prenez un dossier où certains résultats sortent du cahier des charges et demandez à retrouver la dépense, le résultat du contrôle et l’identifiant de chaque pierre finie.
 
-Le calcul du prix maximal du brut reste une décision d’achat. Avant de choisir votre configuration, vérifiez comment vous garderez le devis et la prévision, comment vous distinguerez le stock hors spécification et comment vous contrôlerez les frais réellement repris. N’attendez pas que ces documents décident seuls si le brut est avantageux. [Demander une démonstration de Carat Logic](/fr/contact-us?tab=demo).
+Le calcul du prix maximal du brut reste une décision d’achat. Avant de choisir votre configuration, vérifiez comment vous garderez le devis et la prévision, comment vous distinguerez le stock hors spécification et comment vous contrôlerez les frais réellement repris. N’attendez pas que ces documents décident seuls si le brut est avantageux. [Demander une démonstration de CaratLogic](/fr/contact-us?tab=demo).
 
 ## Questions fréquentes
 

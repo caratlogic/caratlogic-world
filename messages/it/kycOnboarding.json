@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Onboarding dei contatti commerciali | Carat Logic",
+        "title": "Onboarding dei contatti commerciali | CaratLogic",
         "description": "Tenga in ordine i dati di clienti, fornitori, broker e partner e invii a ogni contatto commerciale il modulo KYC giusto da compilare."
     },
     "title": "Onboarding dei contatti commerciali per aziende di gioielleria, diamanti e gemme",
-    "intro": "Mantenga ordinati i dati di clienti, fornitori, broker e partner, quindi colleghi ogni contatto commerciale al modulo KYC giusto. Carat Logic KYC supporta l’onboarding per team B2B, B2C e di produzione.",
+    "intro": "Mantenga ordinati i dati di clienti, fornitori, broker e partner, quindi colleghi ogni contatto commerciale al modulo KYC giusto. CaratLogic KYC supporta l’onboarding per team B2B, B2C e di produzione.",
     "sections": [
         {
             "toc": "Ricerca dei contatti esistenti",
@@ -35,12 +35,12 @@
     ],
     "faq": [
         [
-            "Che cos’è un contatto commerciale in Carat Logic KYC?",
+            "Che cos’è un contatto commerciale in CaratLogic KYC?",
             "Un contatto commerciale è la scheda di un’azienda con cui lavora il Suo team, insieme ai dati della persona con cui comunica."
         ],
         [
             "Quali rapporti commerciali posso registrare?",
-            "Carat Logic KYC supporta schede di contatto per clienti, fornitori, broker e partner."
+            "CaratLogic KYC supporta schede di contatto per clienti, fornitori, broker e partner."
         ],
         [
             "Quali informazioni può contenere la scheda di un contatto commerciale?",
@@ -55,5 +55,5 @@
             "No. Il salvataggio crea la scheda del contatto. Il KYC prosegue quando il contatto invia il modulo assegnato e il team esamina le informazioni."
         ]
     ],
-    "ctaTitle": "Scopra come Carat Logic KYC supporta l’onboarding commerciale"
+    "ctaTitle": "Scopra come CaratLogic KYC supporta l’onboarding commerciale"
 }

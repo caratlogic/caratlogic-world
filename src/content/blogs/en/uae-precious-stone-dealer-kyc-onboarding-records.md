@@ -67,11 +67,11 @@ Take three synthetic files into a tabletop exercise: an ordinary business buyer,
 
 If the file cannot be reconstructed without reading a private inbox, improve the reference and filing procedure before reassigning work. If a document is routinely requested from the wrong legal company, improve the entity label at intake. If a particular status rolls together an upload, a review and a commercial decision, split the stages and test again. The point is to make it clear which decision was made, not to maximize the amount of personal information collected.
 
-## Where Carat Logic fits
+## Where CaratLogic fits
 
-[Carat Logic’s KYC review documentation](/features/kyc-review) describes reading submissions, recording review notes and outcomes, tracking status and following up for specific missing information. These functions can help a team manage the records and people involved. [Section 10 of its published terms](/terms) states that it does not verify identities or screen against sanctions lists. Do not infer that the product files UAE reports, interprets statutory duties or enforces a legal retention policy.
+[CaratLogic’s KYC review documentation](/features/kyc-review) describes reading submissions, recording review notes and outcomes, tracking status and following up for specific missing information. These functions can help a team manage the records and people involved. [Section 10 of its published terms](/terms) states that it does not verify identities or screen against sanctions lists. Do not infer that the product files UAE reports, interprets statutory duties or enforces a legal retention policy.
 
-In a [Carat Logic demo](/contact-us?tab=demo), use the fictional KYC-078 case. Ask how the reviewer would record a targeted authorization request, maintain the difference between intake and review, and preserve the outcome and next action. Check how permissions, export and retrieval would work for the setup you are considering. Use the firm’s approved verification, screening and reporting procedures for those separate functions.
+In a [CaratLogic demo](/contact-us?tab=demo), use the fictional KYC-078 case. Ask how the reviewer would record a targeted authorization request, maintain the difference between intake and review, and preserve the outcome and next action. Check how permissions, export and retrieval would work for the setup you are considering. Use the firm’s approved verification, screening and reporting procedures for those separate functions.
 
 ## Frequently asked questions
 
@@ -107,7 +107,7 @@ No. Organizing records can support a review, but a screening procedure has its o
 
 Do not assume so. Confirm applicable record categories, timing and duties under current requirements and the firm’s approved rules.
 
-### Does Carat Logic verify identity or submit reports for a UAE dealer?
+### Does CaratLogic verify identity or submit reports for a UAE dealer?
 
 The public KYC documentation supports evidence collection, review and tracking, and its terms exclude identity verification and sanctions-list screening. Do not infer or promise statutory report filing.
 

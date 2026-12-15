@@ -4,6 +4,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, itemVariants } from "./motion";
+import { ScrubHeading } from "./section2-fx";
 import "./faq-mobile.css";
 
 function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boolean; onToggle: () => void; id: string }) {
@@ -87,13 +88,17 @@ export function FAQMobile() {
     const [open, setOpen] = useState(0);
 
     return (
-        <div className="lp-faq-m" style={{ color: "#111114", background: "#ffffff", padding: "24px 8px", boxSizing: "border-box" }}>
-            <section style={{ borderRadius: 26, background: "#f6f7f7", border: "1px solid #eceeed", padding: "48px 14px 16px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: 24 }}>
-                <Reveal style={{ padding: "0 6px", display: "flex", flexDirection: "column", gap: 12 }}>
-                    <span style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>{t("eyebrow")}</span>
-                    <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
-                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
-                </Reveal>
+        <div className="lp-faq-m" style={{ color: "#111114", background: "#ffffff", padding: "16px 8px 24px", boxSizing: "border-box" }}>
+            <section style={{ borderRadius: 26, background: "#f6f7f7", border: "1px solid #eceeed", padding: "40px 14px 16px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: 24 }}>
+                <div style={{ padding: "0 6px", display: "flex", flexDirection: "column", gap: 12 }}>
+                    <Reveal as="span" style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>
+                        {t("eyebrow")}
+                    </Reveal>
+                    <ScrubHeading text={t("title")} accent={t("titleAccent")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
+                    <Reveal delay={0.1}>
+                        <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
+                    </Reveal>
+                </div>
 
                 <Stagger style={{ display: "flex", flexDirection: "column", gap: 10 }} stagger={0.06}>
                     {QA.map(([q, a], i) => (
@@ -101,7 +106,7 @@ export function FAQMobile() {
                     ))}
                 </Stagger>
 
-                <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 8, padding: "22px 20px 20px", borderRadius: 20, background: "#111827", color: "#ffffff" }}>
+                <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 8, padding: "22px 20px 20px", borderRadius: 20, background: "linear-gradient(135deg, #1f5236 0%, #245c3e 50%, #2f7650 100%)", color: "#ffffff" }}>
                     <span style={{ fontSize: 18, fontWeight: 600, letterSpacing: "-0.01em", color: "#ffffff" }}>{t("helpTitle")}</span>
                     <span style={{ fontSize: 14, lineHeight: 1.55, color: "rgba(255,255,255,0.75)" }}>{t("helpText")}</span>
                 </Reveal>

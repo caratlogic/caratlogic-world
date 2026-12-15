@@ -70,11 +70,11 @@ Anota quién aprobó la selección, la fecha y hora con zona horaria, el comprad
 
 Define por separado el modo en que el equipo comunicará una incidencia. Si se envía una selección incorrecta, identifica el archivo y los datos afectados, conserva la evidencia pertinente y deriva la revisión a la persona responsable antes de distribuir más versiones. Si lo ocurrido es simplemente que una reserva posterior cambió la disponibilidad, confirma el estado actual y explica el carácter de instantánea del archivo. No atribuyas al destinatario un reenvío que no has comprobado ni presentes una sustitución como si borrara el envío anterior.
 
-## Qué probar en Carat Logic
+## Qué probar en CaratLogic
 
-La [página principal de Carat Logic](/es) describe un portal de clientes con inventario en directo y opciones de visibilidad de precios. La [página de inventario](/es/inventory) describe enlaces de stock con marca que permiten compartir una selección sin mostrar internamente datos de proveedor o coste al comprador. Son funciones para evaluar en el marco de tus permisos, datos y flujo real. Antes de usarlas con clientes, comprueba cómo se publica un cambio, qué muestran las cuentas y qué se puede descargar o retirar en tu configuración.
+La [página principal de CaratLogic](/es) describe un portal de clientes con inventario en directo y opciones de visibilidad de precios. La [página de inventario](/es/inventory) describe enlaces de stock con marca que permiten compartir una selección sin mostrar internamente datos de proveedor o coste al comprador. Son funciones para evaluar en el marco de tus permisos, datos y flujo real. Antes de usarlas con clientes, comprueba cómo se publica un cambio, qué muestran las cuentas y qué se puede descargar o retirar en tu configuración.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), lleva una selección ficticia para dos compradores y un listado fechado como el del caso SHR-056. Simula una reserva tras la exportación, abre ambas cuentas por separado y revisa las diferencias entre el estado externo y la copia descargada. Elige el canal que deja claro qué puede ver cada comprador y cómo se confirma la disponibilidad antes de comprometer D-056.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), lleva una selección ficticia para dos compradores y un listado fechado como el del caso SHR-056. Simula una reserva tras la exportación, abre ambas cuentas por separado y revisa las diferencias entre el estado externo y la copia descargada. Elige el canal que deja claro qué puede ver cada comprador y cómo se confirma la disponibilidad antes de comprometer D-056.
 
 ## Preguntas frecuentes
 

@@ -75,7 +75,7 @@ Use an approved copy or view for each arrangement. A cost figure shared with a c
 
 Review the resulting file or shared view, not just the template. Filtered rows may be hidden without being removed from an exported workbook. In an approved sample, check actual columns and content so suppressed data does not travel with the report. Note the report’s date and whether it is informational or requires explicit acknowledgement. Handle corrections by version and announce them through the approved business channel if the original distribution needs to be updated.
 
-[Carat Logic’s business contacts and partner stock feature](/features/business-contacts) describes tracking people, partner vaults, and co-owned stock associated with business relationships. Use those published capabilities as a starting point to test records and reporting. They do not establish your agreement, validate title, or approve a sale. In a [Carat Logic demo](/contact-us?tab=demo), use a fictional jointly owned stone and ask to see the custody history, restricted partner view, and how your team would document exceptions. Verify any required share or settlement workflow separately.
+[CaratLogic’s business contacts and partner stock feature](/features/business-contacts) describes tracking people, partner vaults, and co-owned stock associated with business relationships. Use those published capabilities as a starting point to test records and reporting. They do not establish your agreement, validate title, or approve a sale. In a [CaratLogic demo](/contact-us?tab=demo), use a fictional jointly owned stone and ask to see the custody history, restricted partner view, and how your team would document exceptions. Verify any required share or settlement workflow separately.
 
 ## Frequently asked questions
 
@@ -115,6 +115,6 @@ Keep an approved cross-reference under the same item or group and compare it aga
 
 No. Share the agreed scope, check the recipient and permissions, and omit unrelated costs, suppliers and customer information.
 
-### Does Carat Logic determine the partners’ rights?
+### Does CaratLogic determine the partners’ rights?
 
 No. Its public feature describes operational records and co-owned stock visibility. The parties and their approved arrangements determine authority, title and settlement.

@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "KYC-Prüfung & Statusverfolgung | Carat Logic",
+        "title": "KYC-Prüfung & Statusverfolgung | CaratLogic",
         "description": "Sehen Sie, wo jede KYC-Einreichung steht, prüfen Sie die übermittelten Angaben und Dokumente und fassen Sie nach, wenn etwas fehlt."
     },
     "title": "KYC-Einreichungen prüfen und ihren Status verfolgen",
-    "intro": "Sehen Sie, wo jede KYC-Einreichung steht, prüfen Sie die übermittelten Angaben und Dokumente und fassen Sie nach, wenn etwas fehlt. Carat Logic KYC hilft Schmuck-, Diamanten- und Edelsteinunternehmen beim Onboarding von Kunden, Lieferanten, Maklern und Partnern.",
+    "intro": "Sehen Sie, wo jede KYC-Einreichung steht, prüfen Sie die übermittelten Angaben und Dokumente und fassen Sie nach, wenn etwas fehlt. CaratLogic KYC hilft Schmuck-, Diamanten- und Edelsteinunternehmen beim Onboarding von Kunden, Lieferanten, Maklern und Partnern.",
     "sections": [
         {
             "toc": "Status der Einreichung",
@@ -29,7 +29,7 @@
         {
             "toc": "Ihr Team entscheidet",
             "title": "Die Entscheidung bleibt bei Ihrem Team",
-            "body": "Carat Logic KYC organisiert Einreichungen, Statusänderungen und das Nachfassen. Ihr Team prüft die Angaben und hält das Ergebnis fest; das Einreichen eines Formulars genehmigt ein Unternehmen nicht automatisch."
+            "body": "CaratLogic KYC organisiert Einreichungen, Statusänderungen und das Nachfassen. Ihr Team prüft die Angaben und hält das Ergebnis fest; das Einreichen eines Formulars genehmigt ein Unternehmen nicht automatisch."
         }
     ],
     "faq": [
@@ -43,12 +43,12 @@
         ],
         [
             "Können Kontakte E-Mail-Benachrichtigungen zu ihrer KYC-Einreichung erhalten?",
-            "Carat Logic KYC enthält E-Mail-Vorlagen für Einladungen, Statusmeldungen zur Einreichung, Anforderungen zusätzlicher Informationen und Entscheidungen. Der Inhalt lässt sich bearbeiten und in der Vorschau prüfen."
+            "CaratLogic KYC enthält E-Mail-Vorlagen für Einladungen, Statusmeldungen zur Einreichung, Anforderungen zusätzlicher Informationen und Entscheidungen. Der Inhalt lässt sich bearbeiten und in der Vorschau prüfen."
         ],
         [
-            "Genehmigt Carat Logic KYC eine Einreichung automatisch?",
+            "Genehmigt CaratLogic KYC eine Einreichung automatisch?",
             "Nein. Ihr Team prüft die eingereichten Angaben und hält das KYC-Ergebnis fest."
         ]
     ],
-    "ctaTitle": "Sehen Sie, wie Carat Logic KYC Prüfung und Nachfassen unterstützt"
+    "ctaTitle": "Sehen Sie, wie CaratLogic KYC Prüfung und Nachfassen unterstützt"
 }

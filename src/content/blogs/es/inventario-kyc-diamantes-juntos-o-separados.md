@@ -69,11 +69,11 @@ Una prueba controlada debe incluir un usuario comercial, alguien autorizado a re
 
 Para continuidad, ensaya una caída del enlace o una decisión que pasa de vigente a pendiente justo antes de una operación. Registra quién recibe el aviso, qué información se puede usar todavía y quién vuelve a abrir la solicitud cuando se restablece la fuente. Una hoja descargada puede servir de referencia temporal, pero no debe confundirse con estado vigente. Asegúrate de que una persona pueda explicar la diferencia sin recurrir a un administrador.
 
-## Qué revisar en una demostración de Carat Logic
+## Qué revisar en una demostración de CaratLogic
 
-Carat Logic presenta [Inventory](/es/inventory) para organizar existencias y operaciones y [KYC](/es/kyc) para gestionar solicitudes, documentos y revisiones. La sección 10 de sus [términos](/es/terms) excluye la verificación de identidad y la comprobación contra listas de sanciones. No confundas la gestión de un expediente con la ejecución de esas tareas ni des por hecho un intercambio automático con otra herramienta.
+CaratLogic presenta [Inventory](/es/inventory) para organizar existencias y operaciones y [KYC](/es/kyc) para gestionar solicitudes, documentos y revisiones. La sección 10 de sus [términos](/es/terms) excluye la verificación de identidad y la comprobación contra listas de sanciones. No confundas la gestión de un expediente con la ejecución de esas tareas ni des por hecho un intercambio automático con otra herramienta.
 
-En una [demo de Carat Logic](/es/contact-us?tab=demo), lleva KYC-088 con identificadores ficticios y pide que se muestre qué ve cada perfil, quién mantiene la referencia y qué ocurre si no coincide. Si ya usas una herramienta externa, pregunta qué configuración se ha comprobado y qué se resolvería mediante un procedimiento operativo. Escoge la arquitectura que te permite llegar a una decisión fiable sin ampliar el acceso a información innecesaria.
+En una [demo de CaratLogic](/es/contact-us?tab=demo), lleva KYC-088 con identificadores ficticios y pide que se muestre qué ve cada perfil, quién mantiene la referencia y qué ocurre si no coincide. Si ya usas una herramienta externa, pregunta qué configuración se ha comprobado y qué se resolvería mediante un procedimiento operativo. Escoge la arquitectura que te permite llegar a una decisión fiable sin ampliar el acceso a información innecesaria.
 
 ## Preguntas frecuentes
 
@@ -111,7 +111,7 @@ No. Prueba la creación y corrección de duplicados, el vínculo de casos y las 
 
 ### ¿Gestionar un expediente sustituye verificar identidades o listas de sanciones?
 
-No. Son funciones distintas que requieren comprobar quién las ejecuta y con qué alcance. Los términos de Carat Logic excluyen esas comprobaciones.
+No. Son funciones distintas que requieren comprobar quién las ejecuta y con qué alcance. Los términos de CaratLogic excluyen esas comprobaciones.
 
 ### ¿Qué criterio usar para decidir?
 

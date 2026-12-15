@@ -61,9 +61,9 @@ Faites passer les trois cas KYC-074 dans les outils et les étapes réellement u
 
 Surveillez quelques signes concrets : décisions sans motif, dossiers escaladés qui n’ont pas de destinataire, validations enregistrées par une personne hors délégation et suppléances sans date de fin. Analysez la cause avant d’ajouter un niveau d’approbation. Parfois le problème se corrige en nommant le destinataire ; parfois une délégation est trop large ou une consigne commerciale contredit le parcours prévu. Le but n’est pas de multiplier les visas, mais de pouvoir attribuer une décision à la bonne personne et la comprendre a posteriori.
 
-Carat Logic documente l’[onboarding des contacts professionnels](/fr/features/kyc-onboarding) pour les clients, fournisseurs, courtiers et partenaires, ainsi que la [revue et le suivi des dossiers](/fr/features/kyc-review) avec les informations soumises, les états, les notes et les demandes de complément. La décision reste à votre équipe. Ces pages ne documentent pas une double autorisation native, l’affectation automatique des exceptions ou le blocage des transactions. Si l’un de ces contrôles est indispensable, vérifiez le comportement réel et le dispositif complémentaire requis avant d’en dépendre.
+CaratLogic documente l’[onboarding des contacts professionnels](/fr/features/kyc-onboarding) pour les clients, fournisseurs, courtiers et partenaires, ainsi que la [revue et le suivi des dossiers](/fr/features/kyc-review) avec les informations soumises, les états, les notes et les demandes de complément. La décision reste à votre équipe. Ces pages ne documentent pas une double autorisation native, l’affectation automatique des exceptions ou le blocage des transactions. Si l’un de ces contrôles est indispensable, vérifiez le comportement réel et le dispositif complémentaire requis avant d’en dépendre.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez une matrice vierge et les trois cas fictifs, sans données personnelles. Demandez où le gestionnaire indiquerait « complet », comment l’équipe retrouverait la raison de l’escalade du courtier et où serait notée une décision de suppléance. Vous saurez ce qui peut être retracé dans votre parcours et quelles limites doivent rester écrites ou contrôlées hors de l’application.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez une matrice vierge et les trois cas fictifs, sans données personnelles. Demandez où le gestionnaire indiquerait « complet », comment l’équipe retrouverait la raison de l’escalade du courtier et où serait notée une décision de suppléance. Vous saurez ce qui peut être retracé dans votre parcours et quelles limites doivent rester écrites ou contrôlées hors de l’application.
 
 ## Questions fréquentes
 
@@ -103,6 +103,6 @@ Il n’existe pas de règle universelle applicable à tous les cas de ce modèle
 
 Quand la personne compétente a consigné une issue ou confié explicitement une action suivante selon la procédure. La transmission et la réception d’un document sont des événements de suivi, pas des décisions.
 
-### Carat Logic peut-il faire appliquer automatiquement ces règles ?
+### CaratLogic peut-il faire appliquer automatiquement ces règles ?
 
 La documentation présente les fonctions de collecte, de revue, de suivi et de complément. Elle n’établit pas que le produit fait respecter une matrice de pouvoirs ou un contrôle de double signature. Vérifiez les fonctions précisées dans votre configuration et les contrôles complémentaires nécessaires.

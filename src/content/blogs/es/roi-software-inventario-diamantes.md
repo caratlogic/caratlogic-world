@@ -34,7 +34,7 @@ Estas tres medidas se complementan. Dos opciones con un 4 % de ROI pueden requer
 
 ## Ejemplo: un mayorista de diamantes pulidos que acaba el año con 216 € de ahorro
 
-El negocio ficticio prepara entregas a clientes en depósito, registra devoluciones y revisa incidencias. Cuenta con un pequeño equipo que revisa la relación entre fichas de existencias y movimientos antes del cierre. La empresa paga horas extraordinarias por esa revisión y mantiene una aplicación antigua cuya cuota se puede cancelar cuando termine la transición. Ningún importe representa un precio de Carat Logic ni el resultado de una implantación real.
+El negocio ficticio prepara entregas a clientes en depósito, registra devoluciones y revisa incidencias. Cuenta con un pequeño equipo que revisa la relación entre fichas de existencias y movimientos antes del cierre. La empresa paga horas extraordinarias por esa revisión y mantiene una aplicación antigua cuya cuota se puede cancelar cuando termine la transición. Ningún importe representa un precio de CaratLogic ni el resultado de una implantación real.
 
 El mayorista estima un desembolso previo de 1.800 €: 900 € de migración y limpieza de datos, 450 € de cobertura pagada durante la formación, 300 € para preparar el lector y las etiquetas y 150 € de puesta en marcha de la integración. Desde el primer mes paga 300 € adicionales al mes: 200 € de licencia hipotética y 100 € de soporte de pago. El coste incremental del primer año asciende a 1.800 € + 12 × 300 € = 5.400 €.
 
@@ -76,7 +76,7 @@ Tampoco sumes el valor total de las piedras recuperadas de entregas en depósito
 
 ## Cómo llevar la pregunta a una demostración
 
-La documentación de [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) describe búsquedas por especificaciones y disponibilidad, y seguimiento de devoluciones en depósito, incluidas las parciales, y conversión de partidas aprobadas en facturas. Son flujos que puedes probar con ejemplos representativos. No justifican cifras concretas de reducción de horas ni garantizan que puedas retirar la herramienta que ya utilizas.
+La documentación de [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) describe búsquedas por especificaciones y disponibilidad, y seguimiento de devoluciones en depósito, incluidas las parciales, y conversión de partidas aprobadas en facturas. Son flujos que puedes probar con ejemplos representativos. No justifican cifras concretas de reducción de horas ni garantizan que puedas retirar la herramienta que ya utilizas.
 
 En una [demostración](/es/contact-us?tab=demo), lleva datos de prueba, no fichas sensibles ni nombres de clientes reales. Pide a tu equipo que complete el mismo circuito en las dos configuraciones. Contrasta la [página de precios](/es/pricing) con una oferta para tu alcance: lo que incluye la suscripción y lo que se paga por migración, soporte e integración pueden ser partidas distintas. Decide qué requisito autoriza continuar, qué desviación obliga a renegociar y quién puede aplazar o cancelar la implantación. En el ejemplo, el umbral de 17,14 horas solo es válido mientras se mantengan las demás hipótesis.
 

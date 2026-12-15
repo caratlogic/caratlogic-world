@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Onboarding von Geschäftskontakten | Carat Logic",
+        "title": "Onboarding von Geschäftskontakten | CaratLogic",
         "description": "Halten Sie Angaben zu Kunden, Lieferanten, Maklern und Partnern geordnet und senden Sie jedem Geschäftskontakt das passende KYC-Formular."
     },
     "title": "Onboarding von Geschäftskontakten für Schmuck-, Diamanten- und Edelsteinunternehmen",
-    "intro": "Halten Sie Angaben zu Kunden, Lieferanten, Maklern und Partnern geordnet und verknüpfen Sie jeden Geschäftskontakt mit dem passenden KYC-Formular. Carat Logic KYC unterstützt das Onboarding für B2B-, B2C- und Fertigungsteams.",
+    "intro": "Halten Sie Angaben zu Kunden, Lieferanten, Maklern und Partnern geordnet und verknüpfen Sie jeden Geschäftskontakt mit dem passenden KYC-Formular. CaratLogic KYC unterstützt das Onboarding für B2B-, B2C- und Fertigungsteams.",
     "sections": [
         {
             "toc": "Bestehende Kontakte finden",
@@ -35,12 +35,12 @@
     ],
     "faq": [
         [
-            "Was ist ein Geschäftskontakt in Carat Logic KYC?",
+            "Was ist ein Geschäftskontakt in CaratLogic KYC?",
             "Ein Geschäftskontakt ist ein Datensatz zu einem Unternehmen, mit dem Ihr Team zusammenarbeitet – zusammen mit den Angaben zu Ihrem Ansprechpartner."
         ],
         [
             "Welche Geschäftsbeziehungen kann ich erfassen?",
-            "Carat Logic KYC unterstützt Kontaktdatensätze für Kunden, Lieferanten, Makler und Partner."
+            "CaratLogic KYC unterstützt Kontaktdatensätze für Kunden, Lieferanten, Makler und Partner."
         ],
         [
             "Welche Angaben kann ein Geschäftskontakt enthalten?",
@@ -55,5 +55,5 @@
             "Nein. Beim Speichern wird der Kontaktdatensatz angelegt. KYC geht weiter, wenn der Kontakt das zugewiesene Formular einreicht und Ihr Team die Angaben prüft."
         ]
     ],
-    "ctaTitle": "Sehen Sie, wie Carat Logic KYC das Onboarding von Geschäftspartnern unterstützt"
+    "ctaTitle": "Sehen Sie, wie CaratLogic KYC das Onboarding von Geschäftspartnern unterstützt"
 }

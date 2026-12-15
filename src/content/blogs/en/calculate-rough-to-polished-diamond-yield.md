@@ -77,9 +77,9 @@ At review, ask three questions: can the same person reproduce both yield ratios,
 
 ## What to verify with your production system
 
-[Carat Logic Manufacturing](/features/manufacturing) describes recording lot stages, team members or contractors, costs and production weights, comparing rough input with polished output, and moving completed stones into inventory. These documented functions are relevant to the review. They do not automatically establish how a configured account handles every remnant, split, rework, acceptance rule or unexplained difference.
+[CaratLogic Manufacturing](/features/manufacturing) describes recording lot stages, team members or contractors, costs and production weights, comparing rough input with polished output, and moving completed stones into inventory. These documented functions are relevant to the review. They do not automatically establish how a configured account handles every remnant, split, rework, acceptance rule or unexplained difference.
 
-In a [Carat Logic demo](/contact-us?tab=demo), bring anonymised R-031-style data. Ask to trace the rough, both accepted polished outputs and the reusable rough without confusing their states. Ask what happens if only one finished stone returns, whether the chosen report distinguishes provisional from final output, and how the remaining 0.07 ct would be assigned for review. Confirm the scale or handoff evidence you can store and which parts of the worksheet require a separate team process. Use the demonstration to verify whether the evidence needed for each decision is easy to retrieve.
+In a [CaratLogic demo](/contact-us?tab=demo), bring anonymised R-031-style data. Ask to trace the rough, both accepted polished outputs and the reusable rough without confusing their states. Ask what happens if only one finished stone returns, whether the chosen report distinguishes provisional from final output, and how the remaining 0.07 ct would be assigned for review. Confirm the scale or handoff evidence you can store and which parts of the worksheet require a separate team process. Use the demonstration to verify whether the evidence needed for each decision is easy to retrieve.
 
 ## Frequently asked questions
 

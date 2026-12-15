@@ -55,9 +55,9 @@ Si el proveedor no ofrece algún archivo estructurado, podría aceptarse una alt
 
 Antes de firmar, pregunta qué fecha activa la salida, cuánto tiempo tienes para pedir la entrega, qué información puede solicitar qué persona y cómo te identificarás si ya no tienes acceso. Pregunta cuándo se estima que se preparará el paquete, si hay costes o servicios adicionales y cómo se transmiten los archivos. Distingue siempre tres momentos: el cierre de la cuenta, la entrega comprobada de los datos y la eliminación conforme a las condiciones aplicables.
 
-La [web de Carat Logic](/es) describe almacenamiento en la nube cifrado y copias automáticas. Su [página de inventario de diamantes](/es/features/diamond-inventory) explica cómo elegir las columnas de una exportación de existencias. Estas descripciones no establecen por sí solas la frecuencia de copias, el tiempo de restauración, un mecanismo de autoservicio ni el contenido de un paquete integral de salida. Contrasta el alcance exacto con una prueba y con las condiciones que se apliquen a la cuenta.
+La [web de CaratLogic](/es) describe almacenamiento en la nube cifrado y copias automáticas. Su [página de inventario de diamantes](/es/features/diamond-inventory) explica cómo elegir las columnas de una exportación de existencias. Estas descripciones no establecen por sí solas la frecuencia de copias, el tiempo de restauración, un mecanismo de autoservicio ni el contenido de un paquete integral de salida. Contrasta el alcance exacto con una prueba y con las condiciones que se apliquen a la cuenta.
 
-La sección 15 de los [términos publicados de Carat Logic](/es/terms) indica que los datos quedan disponibles para exportación previa solicitud durante 30 días desde el fin de la suscripción. No es una confirmación de entrega en un plazo específico, ni de descarga indefinida. La [política de privacidad](/es/privacy-policy) aclara que los datos borrados pueden permanecer temporalmente en las copias hasta que estas se sobrescriban. No supongas que todos los soportes se limpian en el instante en que se desactiva la cuenta. Revisa el texto vigente y cualquier condición particular antes de contratar o planificar una baja.
+La sección 15 de los [términos publicados de CaratLogic](/es/terms) indica que los datos quedan disponibles para exportación previa solicitud durante 30 días desde el fin de la suscripción. No es una confirmación de entrega en un plazo específico, ni de descarga indefinida. La [política de privacidad](/es/privacy-policy) aclara que los datos borrados pueden permanecer temporalmente en las copias hasta que estas se sobrescriban. No supongas que todos los soportes se limpian en el instante en que se desactiva la cuenta. Revisa el texto vigente y cualquier condición particular antes de contratar o planificar una baja.
 
 ## Prepara la comprobación antes de dar de baja el sistema
 
@@ -69,7 +69,7 @@ Encarga la validación a alguien que no preparó el paquete. Pídele que localic
 
 Pide que lo comprobado quede en un registro breve. Incluye alcance, fecha, entorno, versión o plan probado, tiempos y resultados. Registra cada supuesto pendiente como una pregunta con responsable, no como una característica aceptada. Si un archivo genera costes adicionales o solo existe por intervención manual, esa información afecta la decisión igual que el precio de la licencia.
 
-No esperes al último día para pedir un ejemplo utilizable. En la [demo de Carat Logic](/es/contact-us?tab=demo) puedes plantear un caso ficticio como EXIT-083 y preguntar qué tipos de archivos y relaciones se pueden obtener, qué requiere una solicitud y cómo se probaría una restauración. Para elegir, compara demostraciones equivalentes y decide si algún cambio de proceso o servicio suplementario es aceptable. Lo importante es que el equipo pueda explicar qué tareas realizará el día siguiente a una recuperación o a un cambio de proveedor.
+No esperes al último día para pedir un ejemplo utilizable. En la [demo de CaratLogic](/es/contact-us?tab=demo) puedes plantear un caso ficticio como EXIT-083 y preguntar qué tipos de archivos y relaciones se pueden obtener, qué requiere una solicitud y cómo se probaría una restauración. Para elegir, compara demostraciones equivalentes y decide si algún cambio de proceso o servicio suplementario es aceptable. Lo importante es que el equipo pueda explicar qué tareas realizará el día siguiente a una recuperación o a un cambio de proveedor.
 
 ## Preguntas frecuentes
 
@@ -101,7 +101,7 @@ No si la tarea requiere más. En EXIT-083 faltaban relaciones de memos y archivo
 
 Comprueba el acceso después del cierre previsto o pide una forma segura de obtener los archivos. Un enlace que necesita una cuenta activa no sustituye el archivo.
 
-### ¿Qué significa el plazo de 30 días de Carat Logic?
+### ¿Qué significa el plazo de 30 días de CaratLogic?
 
 Según su sección 15 publicada, es el periodo posterior al fin de la suscripción en que se puede solicitar la exportación de datos. No describe por sí solo el tiempo de entrega ni cada formato.
 

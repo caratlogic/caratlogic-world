@@ -60,9 +60,9 @@ Nel controllo periodico osserva quante pratiche prioritarie sono ancora prive di
 
 ## Usa il software per sostenere il riesame, non per sostituirlo
 
-[Carat Logic documenta la revisione dei fascicoli KYC](/it/features/kyc-review), gli aggiornamenti di stato, le note sull’esito e la possibilità di chiedere informazioni mancanti. Sono strumenti per capire che cosa è arrivato e quale azione spetta al team; non attribuire loro un calcolo automatico del rischio o la bonifica in blocco dell’arretrato. Il fornitore non determina la sufficienza di una prova né automatizza, per il solo fatto che un modulo sia stato inviato, una decisione sull’idoneità della controparte. Le categorie della coda proposte in questa guida sono definizioni operative, non l’elenco dei nomi di stato del prodotto.
+[CaratLogic documenta la revisione dei fascicoli KYC](/it/features/kyc-review), gli aggiornamenti di stato, le note sull’esito e la possibilità di chiedere informazioni mancanti. Sono strumenti per capire che cosa è arrivato e quale azione spetta al team; non attribuire loro un calcolo automatico del rischio o la bonifica in blocco dell’arretrato. Il fornitore non determina la sufficienza di una prova né automatizza, per il solo fatto che un modulo sia stato inviato, una decisione sull’idoneità della controparte. Le categorie della coda proposte in questa guida sono definizioni operative, non l’elenco dei nomi di stato del prodotto.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo), porta KYC-073 con dati fittizi. Fai aprire il dossier A al revisore, registrare la lacuna e mostrare dove documentare l’esito quando la decisione viene presa. Chiedi come impostare una richiesta selettiva per B e dove registrare l’azione successiva. Per C, verifica come distinguere il rinvio alla procedura di conservazione da un nuovo invito. Segna quali passaggi si gestiscono nel prodotto e quali rimangono nelle istruzioni dell’impresa: la demo serve a provare la continuità del lavoro, non a presumere un'automazione.
+In una [demo di CaratLogic](/it/contact-us?tab=demo), porta KYC-073 con dati fittizi. Fai aprire il dossier A al revisore, registrare la lacuna e mostrare dove documentare l’esito quando la decisione viene presa. Chiedi come impostare una richiesta selettiva per B e dove registrare l’azione successiva. Per C, verifica come distinguere il rinvio alla procedura di conservazione da un nuovo invito. Segna quali passaggi si gestiscono nel prodotto e quali rimangono nelle istruzioni dell’impresa: la demo serve a provare la continuità del lavoro, non a presumere un'automazione.
 
 ## Domande frequenti
 
@@ -102,6 +102,6 @@ Sì. Il revisore può aver documentato il proprio controllo e lasciato una richi
 
 Conta una sola volta ogni fascicolo nella sua coda attuale e registra a parte nuovi ingressi, riaperture e chiusure. Controlla anche le pratiche prioritarie senza responsabile e quelle in attesa oltre la data assegnata.
 
-### Carat Logic bonifica automaticamente i fascicoli KYC?
+### CaratLogic bonifica automaticamente i fascicoli KYC?
 
 La documentazione descrive raccolta, riesame, note, stati e richieste di integrazione. Non descrive una bonifica automatica in blocco o una valutazione automatica del rischio. Il team stabilisce le priorità, esamina le prove e decide.

@@ -61,7 +61,7 @@ Identify the subscription end date and the last date an authorized person may re
 
 Look separately at the conditions for deletion from active systems and the handling of backup copies. The vendor’s retention arrangements do not define your own record obligations. Confirm how routine cancellation, account suspension and an expiring trial differ. If processing or retention needs separate review, bring the actual agreement and privacy information to the person who owns those decisions. Ask for written clarification when a public page and a contract use different descriptions.
 
-The current public [Carat Logic terms](/terms) distinguish inventory exports and exports of other data on request in section 10. Section 15 says that after a subscription’s end date, data is available for export on request for 30 days. That is not a promise of a particular delivery time. The [privacy policy](/privacy-policy) describes how backup copies may persist until overwritten. Read both and verify the provisions applicable to your agreement. The [diamond inventory page](/features/diamond-inventory) describes selectable stock-export fields; it does not establish the complete exit package by itself.
+The current public [CaratLogic terms](/terms) distinguish inventory exports and exports of other data on request in section 10. Section 15 says that after a subscription’s end date, data is available for export on request for 30 days. That is not a promise of a particular delivery time. The [privacy policy](/privacy-policy) describes how backup copies may persist until overwritten. Read both and verify the provisions applicable to your agreement. The [diamond inventory page](/features/diamond-inventory) describes selectable stock-export fields; it does not establish the complete exit package by itself.
 
 ## Make continuity and exit part of the acceptance record
 
@@ -69,7 +69,7 @@ Assign a business owner and a backup contact before buying. Record which dataset
 
 Give your people a short, accessible instruction for the first hour of an outage and the first day of a planned exit. Include what they may and may not promise to customers, where temporary activity is captured, and who checks the latest stock picture. Backup readiness is not only a question for IT. It affects whether staff can safely quote, receive a parcel, or recognize an existing memo while a system is being restored.
 
-In a [Carat Logic demo](/contact-us?tab=demo), ask the team to demonstrate an inventory export with the fields you need and explain, separately, how to request other data and any support for your exit scenario. Give the vendor a fictional sample with the relationships that are hardest to reproduce. Before treating the answer as binding, check the terms and any agreed written commitments.
+In a [CaratLogic demo](/contact-us?tab=demo), ask the team to demonstrate an inventory export with the fields you need and explain, separately, how to request other data and any support for your exit scenario. Give the vendor a fictional sample with the relationships that are hardest to reproduce. Before treating the answer as binding, check the terms and any agreed written commitments.
 
 Use separate acceptance lines for the ordinary inventory export, the written support path, and the sample reconstruction. Store a description of the export date, requesting account, scope, and checksum or other integrity evidence where appropriate. This helps the next owner distinguish a recent secure copy from an outdated version or a file prepared for a different audience.
 
@@ -101,7 +101,7 @@ Normally no. A buyer list is deliberately limited and may omit cost, internal fi
 
 ### Will the export still be available after cancellation?
 
-Check the applicable agreement. Current Carat Logic public terms describe export on request for 30 days after subscription end; verify the process and do not assume indefinite access.
+Check the applicable agreement. Current CaratLogic public terms describe export on request for 30 days after subscription end; verify the process and do not assume indefinite access.
 
 ### Does deleting active data remove every backup immediately?
 

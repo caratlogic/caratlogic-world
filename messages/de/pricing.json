@@ -1,10 +1,13 @@
 {
     "meta": {
-        "title": "Preise | Carat Logic",
-        "description": "Carat Logic Pakete für Diamant- und Edelsteinunternehmen: Standard €150, Premium €200 und Enterprise €250 pro Monat, optional mit KYC und weiteren Modulen."
+        "title": "Preise | CaratLogic",
+        "description": "CaratLogic Pakete für Diamant- und Edelsteinunternehmen: Standard €150, Premium €200 und Enterprise €250 pro Monat, optional mit KYC und weiteren Modulen."
     },
     "title": "Klare Preise für Diamanten- und Edelsteinunternehmen",
+    "lead": "Ein Monatspreis pro Paket, alle 17 Plattformfunktionen in jedem Paket und optionale Erweiterungen. Stellen Sie unten Ihren Plan zusammen und sehen Sie genau, was Sie zahlen.",
+    "highlights": ["Alle 17 Plattformfunktionen in jedem Paket", "Unbegrenzt Steine und Dokumente", "1 kostenloser API-Schlüssel inklusive", "Kostenlose Demo, danach eine Testphase für €0"],
     "choose": "Wählen Sie Ihr Paket",
+    "chooseLead": "Wählen Sie die Erweiterungen, die Sie brauchen, und jedes Paket zeigt sofort seine Monatssumme.",
     "perMonth": "/ Monat",
     "plans": [
         {
@@ -31,14 +34,27 @@
             { "name": "Zusätzliches Bestandsmodul", "desc": "Jedes Paket enthält ein Bestandsmodul. Jedes weitere Modul kostet €50 pro Modul und Monat." },
             { "name": "Zusätzlicher API-Schlüssel", "desc": "Jedes Paket enthält 1 kostenlosen API-Schlüssel. Jeder weitere API-Schlüssel kostet €25 pro Schlüssel und Monat." },
             { "name": "Zusätzlicher Benutzer", "desc": "Sie brauchen mehr Benutzer, als Ihr Paket enthält? Jeder weitere aktive Benutzer kostet €25 pro Benutzer und Monat." },
-            { "name": "KYC-Anwendung", "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €50 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen." }
+            { "name": "KYC-Anwendung", "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €79 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen." }
         ]
     },
     "priceNote": "Die Preise für Pakete und Erweiterungen gelten pro Monat in Euro.",
+    "included": {
+        "title": "In jedem Paket enthalten",
+        "lead": "Ganz gleich, welches Paket Sie wählen: Das ist immer dabei.",
+        "items": [
+            { "title": "Alle 17 Plattformfunktionen", "text": "Bestand, Memos, Rechnungen, Layouts, Fertigung und mehr, ohne dass etwas teureren Paketen vorbehalten bleibt." },
+            { "title": "Unbegrenzt Steine und Dokumente", "text": "Verwalten Sie so viele Steine und Dokumente, wie Ihr Unternehmen braucht, in jedem Paket." },
+            { "title": "Ein Bestandsmodul Ihrer Wahl", "text": "Edelsteine, natürliche Diamanten oder Labordiamanten. Weitere Module kosten je €50 pro Monat." },
+            { "title": "1 kostenloser API-Schlüssel", "text": "Verbinden Sie Ihre Systeme mit einem enthaltenen Schlüssel. Weitere Schlüssel kosten je €25 pro Monat." },
+            { "title": "Eigene Rollen und Berechtigungen", "text": "Legen Sie fest, was jede Person in Ihrem Team sehen und tun kann." },
+            { "title": "Eine kostenlose Demo, danach eine Testphase für €0", "text": "Buchen Sie eine kostenlose Demo, und das CaratLogic Team hilft Ihnen, den Zugang zur Testphase einzurichten." }
+        ]
+    },
+    "anatomy": { "title": "So setzt sich jeder Preis zusammen", "lead": "Jeder Paketpreis besteht aus einer Paketgebühr plus einem Bestandsmodul Ihrer Wahl.", "fee": "Paketgebühr", "module": "Bestandsmodul", "total": "Monatspreis" },
     "trusted": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns",
     "compare": {
-        "title": "Carat Logic Pakete vergleichen",
-        "caption": "Vergleich der Carat Logic Pakete",
+        "title": "CaratLogic Pakete vergleichen",
+        "caption": "Vergleich der CaratLogic Pakete",
         "feature": "Funktion",
         "included": "Enthalten",
         "plans": ["Standard", "Premium", "Enterprise"],
@@ -53,7 +69,7 @@
             { "label": "Zusätzlicher API-Schlüssel", "cells": ["+€25 / Monat", "+€25 / Monat", "+€25 / Monat"], "short": ["+€25 / Mon.", "+€25 / Mon.", "+€25 / Mon."] },
             { "label": "Zusätzlicher Benutzer", "cells": ["+€25 / Monat", "+€25 / Monat", "+€25 / Monat"], "short": ["+€25 / Mon.", "+€25 / Mon.", "+€25 / Mon."] },
             { "label": "Plattformfunktionen", "cells": ["Alle 17 Funktionen", "Alle 17 Funktionen", "Alle 17 Funktionen"], "short": ["Alle 17", "Alle 17", "Alle 17"] },
-            { "label": "KYC für Kunden und Lieferanten", "cells": ["+€50 / Monat", "+€50 / Monat", "+€50 / Monat"] },
+            { "label": "KYC für Kunden und Lieferanten", "cells": ["+€79 / Monat", "+€79 / Monat", "+€79 / Monat"] },
             { "label": "Eigene Rollen und Berechtigungen", "cells": [], "included": true },
             { "label": "Steine und Dokumente", "cells": ["Unbegrenzt", "Unbegrenzt", "Unbegrenzt"] }
         ]
@@ -62,16 +78,16 @@
         "title": "Häufig gestellte Fragen",
         "lead": "Fragen zur Testphase, zu den Paketen und ihren Leistungen.",
         "items": [
-            ["Wie erhalte ich Zugang zur kostenlosen €0-Testphase?", "Buchen Sie zuerst eine kostenlose Demo. Nach der Vorführung hilft Ihnen das Carat Logic Team, den Zugang zur Testphase einzurichten."],
+            ["Wie erhalte ich Zugang zur kostenlosen €0-Testphase?", "Buchen Sie zuerst eine kostenlose Demo. Nach der Vorführung hilft Ihnen das CaratLogic Team, den Zugang zur Testphase einzurichten."],
             ["Was ist in jedem Paket enthalten?", "Jedes Paket enthält ein Bestandsmodul Ihrer Wahl – Edelsteine, natürliche Diamanten oder Labordiamanten – sowie alle 17 Plattformfunktionen, 1 kostenlosen API-Schlüssel, eigene Rollen und Berechtigungen und unbegrenzt Steine und Dokumente."],
             ["Wie setzt sich der Paketpreis zusammen?", "Jeder Preis besteht aus der Paketgebühr plus €50 für ein Bestandsmodul: Standard €100 + €50 = €150, Premium €150 + €50 = €200 und Enterprise €200 + €50 = €250 pro Monat."],
-            ["Kann ich KYC, weitere Bestandsmodule, API-Schlüssel oder Benutzer hinzufügen?", "Ja. Bei jedem Paket kostet die KYC-Anwendung €50 pro Monat, jedes weitere Bestandsmodul €50 pro Monat, jeder weitere API-Schlüssel €25 pro Monat und jeder weitere Benutzer €25 pro Monat. Für KYC gibt es einen einzigen Tarif – der Preis ist also bei jedem Paket gleich."],
+            ["Kann ich KYC, weitere Bestandsmodule, API-Schlüssel oder Benutzer hinzufügen?", "Ja. Bei jedem Paket kostet die KYC-Anwendung €79 pro Monat, jedes weitere Bestandsmodul €50 pro Monat, jeder weitere API-Schlüssel €25 pro Monat und jeder weitere Benutzer €25 pro Monat. Für KYC gibt es einen einzigen Tarif – der Preis ist also bei jedem Paket gleich."],
             ["Sind Steine, Dokumente oder Medien je nach Paket begrenzt?", "Steine und Dokumente sind in jedem Paket unbegrenzt. Die Medien pro Stein hängen vom Paket ab: Standard erlaubt 2 Bilder und 1 Video, Premium 5 Bilder und 2 Videos und Enterprise 10 Bilder und 5 Videos. Videos dürfen bei Standard und Premium je bis zu 50 MB groß sein, bei Enterprise je bis zu 100 MB."],
             ["Welches Paket sollte ich wählen?", "Wählen Sie Standard für einen einzelnen Benutzer, Premium, wenn Sie bis zu 3 Benutzer oder mehr Medien pro Stein brauchen, und Enterprise für bis zu 5 Benutzer und die meisten Medien pro Stein. Alle 17 Plattformfunktionen sind in jedem Paket enthalten. KYC, weitere Bestandsmodule, API-Schlüssel oder Benutzer lassen sich jedem Paket hinzufügen."]
         ]
     },
     "closing": {
-        "title": "Carat Logic in einer Demo erleben",
+        "title": "CaratLogic in einer Demo erleben",
         "lead": "Buchen Sie eine kostenlose Demo, um die Plattform kennenzulernen und das passende Paket für Ihr Team zu finden.",
         "button": "Kostenlose Demo buchen"
     }

@@ -57,9 +57,9 @@ Bleibt nach einer Berichtigung weiterhin die alte Angabe sichtbar, wiederholen S
 
 Ebenso sollte vor einer Zusage der aktuelle Lagerstatus bestätigt werden. Ein sichtbarer Stein ist nicht automatisch für eine bestimmte Anfrage reserviert. Ist eine Position gebunden oder inzwischen verkauft, muss das Team den vorgesehenen Statuswechsel im führenden Bestand ausführen und seine Auswirkung in der autorisierten Ansicht prüfen. Notieren Sie, welches Team bei einer Abweichung reagiert und was bis zur Klärung mit dem Angebot geschieht. So kann die zuständige Vertretung eine Rückfrage beantworten, ohne aus einer Momentaufnahme einen verbindlichen Verkauf abzuleiten.
 
-## Was sich mit Carat Logic in einer Demo prüfen lässt
+## Was sich mit CaratLogic in einer Demo prüfen lässt
 
-Auf der [Carat-Logic-Website](/de) wird Nivoda unter den Marktplätzen genannt. Die [Produktseite zum Diamantenbestand](/de/features/diamond-inventory) beschreibt konfigurierbare Felder, Berichtsangaben, Bestandsstatus und Exporte. Daraus lässt sich nicht der genaue Satz unterstützter Nivoda-Felder, die Richtung einer Synchronisierung oder die Wirkung jeder Änderung für Ihr Konto ableiten. Fragen Sie in einer [Carat-Logic-Demo](/de/contact-us?tab=demo), welche Schritte für Ihren vorgesehenen Lieferantenweg nachweislich unterstützt werden. Nehmen Sie eine anonymisierte Musterposition mit, die Daten, Bericht und Medien sichtbar voneinander trennt.
+Auf der [CaratLogic-Website](/de) wird Nivoda unter den Marktplätzen genannt. Die [Produktseite zum Diamantenbestand](/de/features/diamond-inventory) beschreibt konfigurierbare Felder, Berichtsangaben, Bestandsstatus und Exporte. Daraus lässt sich nicht der genaue Satz unterstützter Nivoda-Felder, die Richtung einer Synchronisierung oder die Wirkung jeder Änderung für Ihr Konto ableiten. Fragen Sie in einer [CaratLogic-Demo](/de/contact-us?tab=demo), welche Schritte für Ihren vorgesehenen Lieferantenweg nachweislich unterstützt werden. Nehmen Sie eine anonymisierte Musterposition mit, die Daten, Bericht und Medien sichtbar voneinander trennt.
 
 Spielen Sie im Termin zunächst einen genehmigten vollständigen Datensatz durch. Nehmen Sie anschließend den Fall mit widersprüchlichen Gewichten hinzu. Prüfen Sie, wo die Freigabe angehalten, wer zur Klärung hinzugezogen und welche Dokumentation im System oder intern geführt werden kann. Lassen Sie sich zeigen, wie die neue Ausgabe nach einer Korrektur überprüft wird. Eine gelungene Bildschirmpräsentation ist hilfreich, ersetzt aber keine konkrete Abnahme mit dem tatsächlich eingesetzten Weg. Entscheiden Sie vor dem Regelbetrieb, ob der nächste Schritt von Software, Bestandsrolle, Vertrieb oder Plattform übernommen wird.
 
@@ -109,6 +109,6 @@ Nein. Suchansichten oder Schnittstellen für Käufer belegen nicht, wie ein Lief
 
 Nein. Stellen Sie nach der Freigabe die korrigierten Daten auf dem vorgesehenen Weg bereit und überprüfen Sie den tatsächlich sichtbaren Stand.
 
-### Welche Frage sollte eine Carat-Logic-Demo beantworten?
+### Welche Frage sollte eine CaratLogic-Demo beantworten?
 
 Welche Felder und Schritte für Ihren genehmigten Lieferantenweg tatsächlich unterstützt werden, einschließlich Berichtskorrektur, Statuswechsel und Überprüfung des Ergebnisses.

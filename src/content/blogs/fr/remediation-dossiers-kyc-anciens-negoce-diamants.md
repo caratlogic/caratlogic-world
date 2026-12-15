@@ -68,9 +68,9 @@ Réunissez brièvement le responsable de campagne et les rôles de revue. Commen
 
 Prenez un lot assez petit pour refaire chaque parcours. Incluez volontairement un dossier papier et un dossier importé dont la date ne prouve rien, plutôt que de sélectionner les fiches les plus faciles à fermer. Testez la manière de retrouver une preuve, de noter la raison d’un classement, de transmettre un point non résolu et de faire passer un renouvellement de « reçu » à « examiné ». Pour le dossier terminé, vérifiez que la bonne personne reçoit le contrôle de conservation, sans que la demande parte chez l’ancien partenaire.
 
-La documentation de [Carat Logic sur la revue et le suivi KYC](/fr/features/kyc-review) décrit l’examen des informations soumises, les statuts, les notes de suivi et les demandes ciblées de pièces manquantes. Ces fonctions peuvent soutenir la partie documentée du parcours. Le classement du stock historique, l’analyse du risque et la décision appartiennent à l’entreprise. N’en déduisez pas que le produit répare un import en masse, applique un score, vérifie l’identité ou réalise un filtrage de sanctions. Testez aussi la façon de rattacher les références héritées dans votre propre configuration avant d’engager une migration.
+La documentation de [CaratLogic sur la revue et le suivi KYC](/fr/features/kyc-review) décrit l’examen des informations soumises, les statuts, les notes de suivi et les demandes ciblées de pièces manquantes. Ces fonctions peuvent soutenir la partie documentée du parcours. Le classement du stock historique, l’analyse du risque et la décision appartiennent à l’entreprise. N’en déduisez pas que le produit répare un import en masse, applique un score, vérifie l’identité ou réalise un filtrage de sanctions. Testez aussi la façon de rattacher les références héritées dans votre propre configuration avant d’engager une migration.
 
-Lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez les trois lignes fictives de KYC-073, sans pièces réelles. Demandez comment le réviseur noterait une divergence dans le premier cas et où l’équipe verrait une demande ouverte dans le deuxième. Pour le troisième, faites la différence entre les informations suivies dans l’application et les contrôles de conservation qui relèvent de votre procédure. Vous pourrez vérifier si l’outil vous aide à retrouver les décisions, sans confondre une vue de suivi avec une politique mise en œuvre.
+Lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez les trois lignes fictives de KYC-073, sans pièces réelles. Demandez comment le réviseur noterait une divergence dans le premier cas et où l’équipe verrait une demande ouverte dans le deuxième. Pour le troisième, faites la différence entre les informations suivies dans l’application et les contrôles de conservation qui relèvent de votre procédure. Vous pourrez vérifier si l’outil vous aide à retrouver les décisions, sans confondre une vue de suivi avec une politique mise en œuvre.
 
 ## Questions fréquentes
 
@@ -110,6 +110,6 @@ Gardez, selon la politique applicable, la source d’origine, l’information v�
 
 Rapportez le stock de départ, les ajouts, les réouvertures et le nombre de cas par état. Surveillez notamment les dossiers prioritaires sans propriétaire, les réponses non relues et les escalades en retard, au lieu de compter uniquement les relances.
 
-### Carat Logic traite-t-il automatiquement un arriéré KYC ?
+### CaratLogic traite-t-il automatiquement un arriéré KYC ?
 
 La documentation publique décrit la revue des éléments reçus, les statuts, les notes et les demandes de complément. Elle n’établit pas de remédiation automatique d’un lot historique. L’entreprise définit la priorité, vérifie les preuves et rend la décision.

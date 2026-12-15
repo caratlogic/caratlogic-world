@@ -59,7 +59,7 @@ Si la referencia está en un PDF comercial enviado o se ha reservado para un cli
 
 ## Qué comprobar en una demostración de software de inventario
 
-[Carat Logic documenta la importación de diamantes por CSV con correspondencia de columnas](/es/features/diamond-inventory), así como campos para información de informes GIA, IGI y HRD, búsqueda de existencias y etiquetas que pueden mostrar el código de inventario y el número de informe. Su [documentación general de inventario](/es/inventory) describe la búsqueda por certificado. Estas funciones ayudan a reunir y encontrar información, pero no prueban, por sí solas, que exista bloqueo automático de duplicados, control de versiones, verificación directa contra laboratorios o protección frente a altas simultáneas.
+[CaratLogic documenta la importación de diamantes por CSV con correspondencia de columnas](/es/features/diamond-inventory), así como campos para información de informes GIA, IGI y HRD, búsqueda de existencias y etiquetas que pueden mostrar el código de inventario y el número de informe. Su [documentación general de inventario](/es/inventory) describe la búsqueda por certificado. Estas funciones ayudan a reunir y encontrar información, pero no prueban, por sí solas, que exista bloqueo automático de duplicados, control de versiones, verificación directa contra laboratorios o protección frente a altas simultáneas.
 
 En la [demostración](/es/contact-us?tab=demo), lleva un archivo ficticio con los cuatro supuestos. Pide que se importe dos veces, ejecuta una acción manual al mismo tiempo que una inclusión de prueba por fichero y solicita que se muestre una incidencia bloqueada. Comprueba si el área de ventas deja de contar el registro sin borrar su historial, si compras distingue la oferta del proveedor de la entrada y si la persona responsable puede ver cuándo y por quién se resolvió. No compartas números de clientes, nombres de proveedores ni documentos comerciales reales si un juego anonimizado permite hacer la misma prueba.
 
@@ -107,6 +107,6 @@ Cuando dos sobres distintos reclaman la misma referencia del mismo emisor o falt
 
 Haz una carga inicial con casos claros y ambiguos, repite el mismo lote y prueba un alta manual concurrente. Revisa que el resultado distinga reenvíos, actualizaciones, altas e incidencias.
 
-### ¿Carat Logic garantiza que no entren números duplicados?
+### ¿CaratLogic garantiza que no entren números duplicados?
 
 La documentación citada confirma campos, importación, búsqueda y etiquetas. La lógica concreta de bloqueo, el historial y los resultados de una prueba concurrente deben comprobarse en demostración.

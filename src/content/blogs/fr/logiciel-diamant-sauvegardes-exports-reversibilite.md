@@ -55,9 +55,9 @@ Si une relation ou une catégorie de fichier manque toujours, l’équipe ne mod
 
 Identifiez le canal de demande, les personnes habilitées à l’utiliser et le point de départ de la fenêtre de sortie. Demandez si certains formats, fichiers, travaux d’assistance ou volumes relèvent d’une option. Convenez aussi d’un délai cible de remise et d’une procédure si le premier lot ne passe pas les contrôles. Une période pendant laquelle on peut demander ses données n’est pas un délai de production garanti. Donnez un responsable à la demande, à la réception et au contrôle, surtout si les utilisateurs ont perdu l’accès au service ordinaire au moment du départ.
 
-[Carat Logic](/fr) présente un stockage cloud chiffré et des sauvegardes automatiques. La [page consacrée au stock de diamants](/fr/features/diamond-inventory) décrit des exports de stock dont on peut choisir les colonnes. Ces descriptions ne fixent pas la cadence de sauvegarde, un délai de restauration, le périmètre d’un export relationnel, la remise des pièces jointes ou la possibilité d’une restauration en libre-service. Posez ces questions pour l’offre précise étudiée et faites-les confirmer.
+[CaratLogic](/fr) présente un stockage cloud chiffré et des sauvegardes automatiques. La [page consacrée au stock de diamants](/fr/features/diamond-inventory) décrit des exports de stock dont on peut choisir les colonnes. Ces descriptions ne fixent pas la cadence de sauvegarde, un délai de restauration, le périmètre d’un export relationnel, la remise des pièces jointes ou la possibilité d’une restauration en libre-service. Posez ces questions pour l’offre précise étudiée et faites-les confirmer.
 
-La section 15 des [conditions de Carat Logic](/fr/terms) indique qu’après la fin de l’abonnement les données restent disponibles à l’export sur demande pendant 30 jours. Cette fenêtre n’est ni un délai de livraison annoncé ni un accès illimité. La [politique de confidentialité](/fr/privacy-policy) précise que des données supprimées peuvent rester temporairement dans les sauvegardes jusqu’à leur écrasement. Ne présentez donc pas la suppression comme instantanée sur chaque copie. Vérifiez les textes applicables à votre offre. Pour une première [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez un scénario fictif et demandez quelles sorties et preuves pourraient être montrées.
+La section 15 des [conditions de CaratLogic](/fr/terms) indique qu’après la fin de l’abonnement les données restent disponibles à l’export sur demande pendant 30 jours. Cette fenêtre n’est ni un délai de livraison annoncé ni un accès illimité. La [politique de confidentialité](/fr/privacy-policy) précise que des données supprimées peuvent rester temporairement dans les sauvegardes jusqu’à leur écrasement. Ne présentez donc pas la suppression comme instantanée sur chaque copie. Vérifiez les textes applicables à votre offre. Pour une première [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez un scénario fictif et demandez quelles sorties et preuves pourraient être montrées.
 
 ## Préparer la réception et refaire le contrôle au bon moment
 
@@ -105,6 +105,6 @@ Ce n’est pas une déduction possible. Demandez comment l’effacement, les sau
 
 Le responsable opérationnel vérifie les tâches et les relations utiles ; les personnes chargées de la sécurité et du contrat vérifient respectivement la remise et les engagements. Prévoyez une décision unique et attribuée.
 
-### Carat Logic publie-t-il un délai précis de remise dans ses conditions ?
+### CaratLogic publie-t-il un délai précis de remise dans ses conditions ?
 
 La section 15 mentionne une fenêtre de 30 jours après la fin de l’abonnement pendant laquelle l’export est disponible sur demande. Elle ne présente pas cette fenêtre comme un délai de remise garanti.

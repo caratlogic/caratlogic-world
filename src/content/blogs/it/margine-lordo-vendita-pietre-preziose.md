@@ -99,11 +99,11 @@ Con ricavo netto pari a zero segnala la natura dell’operazione e calcola event
 
 Per un riepilogo corretto sui pezzi venduti, dividi il profitto lordo totale per il ricavo netto totale: non fare la media semplice delle percentuali. Per esempio, se a G-202 affianchi una seconda vendita fittizia da 100 euro con profitto lordo di 40 euro, il risultato complessivo è 165 su 730, ossia 22,60%. La media semplice di 19,84% e 40% darebbe invece 29,92%. In quest’ultima misura il piccolo ordine peserebbe quanto il rubino, anche se genera molto meno ricavo.
 
-## Cosa verificare in una demo con Carat Logic
+## Cosa verificare in una demo con CaratLogic
 
-La pagina [Operazioni finanziarie di Carat Logic](/it/features/invoicing-transactions) descrive il collegamento di costi di acquisto e spese alle pietre o ai lotti per ricostruire i costi e il profitto lordo in vendita. In una demo, porta un esempio anonimizzato come G-202 e chiedi di partire dalla riga venduta: fattura, sconto, codice del rubino e tre componenti del costo. Verifica quali informazioni sono disponibili nel tuo flusso e come si risale al documento di origine. Se ti servono soglie automatiche, avvisi prima dello sconto o report di contribuzione distinti, chiedi di provarli invece di presumerli.
+La pagina [Operazioni finanziarie di CaratLogic](/it/features/invoicing-transactions) descrive il collegamento di costi di acquisto e spese alle pietre o ai lotti per ricostruire i costi e il profitto lordo in vendita. In una demo, porta un esempio anonimizzato come G-202 e chiedi di partire dalla riga venduta: fattura, sconto, codice del rubino e tre componenti del costo. Verifica quali informazioni sono disponibili nel tuo flusso e come si risale al documento di origine. Se ti servono soglie automatiche, avvisi prima dello sconto o report di contribuzione distinti, chiedi di provarli invece di presumerli.
 
-Per vedere se il flusso riduce le verifiche manuali senza perdere la traccia dei costi, [richiedi una demo di Carat Logic](/it/contact-us?tab=demo) e ripeti il confronto sia prima sia dopo lo sconto. Il test è riuscito se chi vende sa quanto può concedere, chi chiude i conti sa spiegare quale costo è stato scaricato e chi riceve i dati distingue i due risultati senza ricostruire il caso da zero.
+Per vedere se il flusso riduce le verifiche manuali senza perdere la traccia dei costi, [richiedi una demo di CaratLogic](/it/contact-us?tab=demo) e ripeti il confronto sia prima sia dopo lo sconto. Il test è riuscito se chi vende sa quanto può concedere, chi chiude i conti sa spiegare quale costo è stato scaricato e chi riceve i dati distingue i due risultati senza ricostruire il caso da zero.
 
 ## Domande frequenti
 

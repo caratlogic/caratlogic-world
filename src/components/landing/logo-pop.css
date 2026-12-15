@@ -1,0 +1,137 @@
+/* The review card that opens under a client's logo in the "Trusted by" marquee */
+.lg-pop {
+    position: absolute;
+    top: calc(100% + 4px);
+    z-index: 40;
+    width: 340px;
+    translate: -50% 0;
+    padding: 16px 18px 14px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e3ece6;
+    box-shadow:
+        0 1px 2px rgba(16, 24, 20, 0.06),
+        0 18px 40px -12px rgba(16, 24, 20, 0.22);
+    text-align: left;
+    font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+    color: #0c0c10;
+    text-decoration: none;
+    transform-origin: 50% 0;
+    transition: border-color 0.2s ease;
+}
+.lg-pop:hover {
+    border-color: #b9dcc5;
+}
+.lg-pop:focus-visible {
+    outline: 2px solid #317a51;
+    outline-offset: 3px;
+}
+.lg-pop-sm {
+    width: 300px;
+    padding: 14px 16px 12px;
+}
+/* a small notch pointing up at the logo */
+.lg-pop-arrow {
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    width: 12px;
+    height: 12px;
+    translate: -50% 0;
+    rotate: 45deg;
+    background: #ffffff;
+    border-left: 1px solid #e3ece6;
+    border-top: 1px solid #e3ece6;
+    border-radius: 3px 0 0 0;
+}
+.lg-pop-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.lg-pop-stars {
+    display: inline-flex;
+    gap: 2px;
+}
+.lg-pop-stars i {
+    display: grid;
+    place-items: center;
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    background: #dcdce6;
+}
+.lg-pop-stars i.on {
+    background: #00b67a;
+}
+.lg-pop-src {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #5f6663;
+    transition: color 0.2s ease;
+}
+.lg-pop:hover .lg-pop-src {
+    color: #245c3e;
+}
+.lg-pop-title {
+    margin: 10px 0 0;
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+}
+.lg-pop-quote {
+    margin: 6px 0 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #2b302e;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.lg-pop-quote mark {
+    padding: 0 2px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, transparent 30%, #c9ebd5 30%, #c9ebd5 88%, transparent 88%);
+    color: inherit;
+}
+.lg-pop-who {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #eef0ef;
+}
+.lg-pop-av {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(160deg, #317a51, #245c3e);
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+.lg-pop-who b {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+}
+.lg-pop-who small {
+    display: block;
+    font-size: 12px;
+    color: #5f6663;
+}
+@media (prefers-reduced-motion: reduce) {
+    .lg-pop {
+        transition: none;
+    }
+}

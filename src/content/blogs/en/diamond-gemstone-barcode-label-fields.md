@@ -67,9 +67,9 @@ Decide whether print status and physical label verification are visible to a sec
 
 ## Put the design into your inventory workflow
 
-[Carat Logic’s Gem Inventory](/features/gem-inventory) describes selectable details on barcode and QR labels and role-based restrictions for sensitive fields. Ask how your particular templates implement those choices. Confirm the exact encoded payload, supported printer and scanner setup, manual lookup, and what happens to prior print copies. Do not assume the availability checks, lab matching steps, or reprint policy shown here are automatically enforced by a specific configuration.
+[CaratLogic’s Gem Inventory](/features/gem-inventory) describes selectable details on barcode and QR labels and role-based restrictions for sensitive fields. Ask how your particular templates implement those choices. Confirm the exact encoded payload, supported printer and scanner setup, manual lookup, and what happens to prior print copies. Do not assume the availability checks, lab matching steps, or reprint policy shown here are automatically enforced by a specific configuration.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring three anonymized records: one loose stone with a report, one parcel that gets split, and one record whose location changes often. Print a template for warehouse use and a second one for a customer packet. Scan each with the hardware your team actually uses. Check the resulting display, the data shown to an unauthorized user, and the handling of a retired label. The test is only complete when the same physical examples also work with the readable fallback ID.
+For a [CaratLogic demo](/contact-us?tab=demo), bring three anonymized records: one loose stone with a report, one parcel that gets split, and one record whose location changes often. Print a template for warehouse use and a second one for a customer packet. Scan each with the hardware your team actually uses. Check the resulting display, the data shown to an unauthorized user, and the handling of a retired label. The test is only complete when the same physical examples also work with the readable fallback ID.
 
 ## Frequently asked questions
 

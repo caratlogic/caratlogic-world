@@ -83,7 +83,7 @@ Une ventilation exacte ne décide pas si la charge doit entrer dans la valeur co
 
 Une retouche peut aussi soulever plusieurs questions à la fois : est-elle nécessaire et attendue, couverte par le devis, facturée en double, contestée ou liée à un incident anormal ? Documentez la réponse plutôt que de classer toutes les retouches ensemble. Sur une pierre traitée, liez la déclaration du prestataire et le rapport gemmologique disponible à la bonne référence. La facture prouve le service facturé, pas à elle seule la preuve indépendante des caractéristiques de la gemme ou des traitements détectables. Consultez la [présentation des services d’analyse des gemmes de couleur du GIA](https://www.gia.edu/gem-lab-service/colored-stone-analysis-report-service) pour vérifier le périmètre des rapports concernés.
 
-## Tester le circuit dans Carat Logic
+## Tester le circuit dans CaratLogic
 
 Le module de [suivi de fabrication](/fr/features/manufacturing) présente le suivi des étapes, des intervenants et des coûts de transformation, puis le passage des pierres terminées au stock. Les [opérations financières](/fr/features/invoicing-transactions) décrivent également l’imputation des frais directs à une pierre ou à un lot. Ces deux fonctions permettent de poser une question concrète lors d’une [démonstration](/fr/contact-us?tab=demo) : avec une facture, trois pierres et un avoir, comment suivre le montant d’origine et retrouver les parts approuvées sur les fiches ?
 

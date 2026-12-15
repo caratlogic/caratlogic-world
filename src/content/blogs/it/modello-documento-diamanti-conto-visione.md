@@ -75,11 +75,11 @@ La chiusura non deve dipendere dalla memoria di chi ha preparato il collo. Per o
 
 Può succedere che il destinatario invii una sola risposta con più istruzioni o che usi un proprio codice interno. L’addetto può associare quel codice al numero della riga, ma soltanto dopo averne confermato la corrispondenza. Se la risposta dice «teniamo il rubino» e ce ne sono due nel memo, non scegliere in base al prezzo o all’ordine delle righe. Lascia entrambe le decisioni aperte dove necessario e chiedi la conferma del codice. Conserva poi il riferimento del chiarimento: spiega perché il registro mostra un esito verificato in un momento diverso da quello della prima risposta.
 
-## Come collaudare il modello in Carat Logic
+## Come collaudare il modello in CaratLogic
 
-La pagina [Operazioni finanziarie di Carat Logic](/it/features/invoicing-transactions) descrive memo in entrata e in uscita, controllo dei pezzi ancora fuori, rientri parziali e conversione in fattura delle merci approvate. Usa il caso MO-020 per verificare queste funzioni nelle condizioni della tua azienda. In particolare, chiedi come conservare la revisione originale, dove registrare scadenze distinte, quali campi vede chi si occupa dei resi e come si evita di fatturare G-203. Sono punti da provare nella configurazione, non funzioni personalizzate o automatismi che si possono dare per scontati.
+La pagina [Operazioni finanziarie di CaratLogic](/it/features/invoicing-transactions) descrive memo in entrata e in uscita, controllo dei pezzi ancora fuori, rientri parziali e conversione in fattura delle merci approvate. Usa il caso MO-020 per verificare queste funzioni nelle condizioni della tua azienda. In particolare, chiedi come conservare la revisione originale, dove registrare scadenze distinte, quali campi vede chi si occupa dei resi e come si evita di fatturare G-203. Sono punti da provare nella configurazione, non funzioni personalizzate o automatismi che si possono dare per scontati.
 
-Nella [demo di Carat Logic](/it/contact-us?tab=demo) prova anche il caso in cui il pacco risulta consegnato ma il contenuto non coincide. Domanda al team di mostrare quali righe restano aperte, quale prova è legata a ciascuna azione e quale persona può sciogliere un’anomalia. Un buon collaudo non finisce con un PDF ben impaginato: il risultato deve essere comprensibile quando commerciale, magazzino e amministrazione aprono la stessa pratica da schermate diverse.
+Nella [demo di CaratLogic](/it/contact-us?tab=demo) prova anche il caso in cui il pacco risulta consegnato ma il contenuto non coincide. Domanda al team di mostrare quali righe restano aperte, quale prova è legata a ciascuna azione e quale persona può sciogliere un’anomalia. Un buon collaudo non finisce con un PDF ben impaginato: il risultato deve essere comprensibile quando commerciale, magazzino e amministrazione aprono la stessa pratica da schermate diverse.
 
 ## Domande frequenti
 

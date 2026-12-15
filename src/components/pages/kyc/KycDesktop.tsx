@@ -6,6 +6,8 @@ import { EASE, Reveal, Stagger, StaggerItem, itemVariants, REVEAL_VIEWPORT } fro
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { VideoSlot } from "@/components/site/VideoSlot";
+import { AccentLast } from "@/components/landing/hero-fx";
+import { PlatformPill } from "@/components/landing/Platform";
 import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./kyc.css";
 
@@ -128,13 +130,21 @@ function Hero() {
     const reduce = useReducedMotion();
     const t = useTranslations("kyc.hero");
     const tc = useTranslations("common.cta");
+    const tn = useTranslations("common.nav");
     const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
 
     return (
         <section style={{ position: "relative", padding: "104px 24px 96px", overflowX: "clip" }}>
+            <span aria-hidden="true" className="pg-glow" />
             <div style={{ position: "relative", maxWidth: 1200, margin: "0 auto", display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", gap: 24 }}>
+                <motion.div {...rise(0)}>
+                    <PlatformPill>{tn("products")}</PlatformPill>
+                </motion.div>
                 <motion.h1 {...rise(0)} style={{ margin: 0, fontSize: 80, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>
-                    {t("title")} <span style={{ color: "#6b6b75" }}>{t("titleMuted")}</span>
+                    {t("title")}{" "}
+                    <span style={{ color: "#6b6b75" }}>
+                        <AccentLast text={t("titleMuted")} />
+                    </span>
                 </motion.h1>
                 <motion.p {...rise(1)} style={{ margin: 0, maxWidth: 820, fontSize: 22, lineHeight: 1.5, letterSpacing: "-0.01em", color: "#6b6b75" }}>
                     {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
@@ -146,10 +156,10 @@ function Hero() {
                             <Arrow size={18} stroke="#245c3e" width={2.2} />
                         </span>
                     </Link>
-                    <a href="#features" className="cl-btn" style={{ ...ctaBtn, background: "#111827", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
-                        <span style={{ color: "#ffffff" }}>{tc("exploreFeatures")}</span>
-                        <span style={ctaKnob}>
-                            <Arrow size={18} stroke="#111827" width={2.2} />
+                    <a href="#features" className="cl-btn" style={{ ...ctaBtn, background: "#ffffff", boxShadow: "0 0 0 1px #dfe5e1, 0 12px 28px rgba(16,24,20,0.08)" }}>
+                        <span style={{ color: "#0c0c10" }}>{tc("exploreFeatures")}</span>
+                        <span style={{ ...ctaKnob, background: "#eef6f0" }}>
+                            <Arrow size={18} stroke="#245c3e" width={2.2} />
                         </span>
                     </a>
                 </motion.div>
@@ -204,7 +214,7 @@ function Overview() {
                         {t("kicker")}
                     </Reveal>
                     <Reveal delay={0.05}>
-                        <h2 style={{ margin: 0, fontSize: 60, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}>{t("title")}</h2>
+                        <h2 style={{ margin: 0, fontSize: 60, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.045em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                     </Reveal>
                     <Reveal delay={0.1} style={{ maxWidth: 760 }}>
                         <p style={{ margin: 0, fontSize: 19, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
@@ -277,7 +287,7 @@ function TextColumn({ k, icons, href }: { k: BlockKey; icons: ReactNode[]; href:
                 {t(`${k}.tag`)}
             </Reveal>
             <Reveal delay={0.05}>
-                <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>{t(`${k}.title`)}</h2>
+                <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}><AccentLast text={t(`${k}.title`)} /></h2>
             </Reveal>
             <Reveal delay={0.1}>
                 <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t(`${k}.intro`)}</p>
@@ -339,7 +349,7 @@ function FormsVisual() {
             shot="kycForms"
             callouts={
                 <>
-                    <Callout pos={{ right: -24, top: 70 }} bg="#111827" icon={P.send} label={t("invitationSent")} value="Orion Jewellers" />
+                    <Callout pos={{ right: -24, top: 70 }} bg="#245c3e" icon={P.send} label={t("invitationSent")} value="Orion Jewellers" />
                     <Callout pos={{ left: -28, bottom: 40 }} bg="#317a51" icon={P.save} label={t("progressSaved")} value={t("progressValue")} />
                 </>
             }
@@ -351,7 +361,7 @@ function FormsVisual() {
 const REVIEW_ICONS: ReactNode[] = [P.stages, P.eye, P.chatAlert];
 function ReviewVisual() {
     const t = useTranslations("kyc.reviewMock");
-    return <Visual shot="kycActivityLog" callouts={<Callout pos={{ left: -28, top: 90 }} bg="#111827" icon={P.chatAlert} label={t("requestSent")} value={t("requestValue")} />} />;
+    return <Visual shot="kycActivityLog" callouts={<Callout pos={{ left: -28, top: 90 }} bg="#245c3e" icon={P.chatAlert} label={t("requestSent")} value={t("requestValue")} />} />;
 }
 
 /* block 3 */
@@ -401,7 +411,7 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
                 <span style={{ fontSize: 17, fontWeight: 500, lineHeight: 1.4, color: "#0c0c10" }}>{q}</span>
                 <motion.span
                     initial={false}
-                    animate={{ backgroundColor: open ? "#111827" : "#f1f3f2" }}
+                    animate={{ backgroundColor: open ? "#245c3e" : "#f1f3f2" }}
                     transition={reduce ? { duration: 0 } : { duration: 0.2 }}
                     style={{ flex: "none", width: 30, height: 30, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
@@ -436,13 +446,13 @@ function Faq() {
                             {t("kicker")}
                         </Reveal>
                         <Reveal delay={0.05}>
-                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                            <h2 style={{ margin: 0, fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}><AccentLast text={t("title")} /></h2>
                         </Reveal>
                         <Reveal delay={0.1} style={{ alignSelf: "flex-start", marginTop: 8 }}>
-                            <Link href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                            <Link href="/contact-us?tab=demo" className="cl-btn" style={{ display: "flex", alignItems: "center", gap: 12, padding: "6px 6px 6px 20px", borderRadius: 999, background: "#245c3e", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
                                 <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
-                                <span style={{ width: 34, height: 34, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                    <Arrow size={14} stroke="#ffffff" width={2.4} />
+                                <span style={{ width: 34, height: 34, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                                    <Arrow size={14} stroke="#245c3e" width={2.4} />
                                 </span>
                             </Link>
                         </Reveal>

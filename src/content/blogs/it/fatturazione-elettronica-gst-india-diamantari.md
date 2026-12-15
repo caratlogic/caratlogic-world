@@ -55,13 +55,13 @@ Anche quando i dati registrati vengono riportati in un processo dichiarativo, [G
 
 ## Come valutare il flusso nel gestionale
 
-L’[integrazione GST di Carat Logic](/it/integrations/gst-e-invoicing) descrive la trasmissione dei dati per la registrazione e il ritorno della risposta sulla fattura, inclusi IRN e codice QR quando restituiti. Questa funzione non determina quale aliquota usare, non certifica il trattamento fiscale e non equivale a un servizio che presenta ogni dichiarazione o gestisce automaticamente tutti i documenti di trasporto. Chiedi di vedere il percorso effettivo e come distinguere una risposta positiva da una pratica ancora in sospeso.
+L’[integrazione GST di CaratLogic](/it/integrations/gst-e-invoicing) descrive la trasmissione dei dati per la registrazione e il ritorno della risposta sulla fattura, inclusi IRN e codice QR quando restituiti. Questa funzione non determina quale aliquota usare, non certifica il trattamento fiscale e non equivale a un servizio che presenta ogni dichiarazione o gestisce automaticamente tutti i documenti di trasporto. Chiedi di vedere il percorso effettivo e come distinguere una risposta positiva da una pratica ancora in sospeso.
 
 Per il collaudo, accompagna una fattura lineare con tre casi meno comodi: un GSTIN plausibile ma sbagliato, un importo commerciale a carato da riportare secondo la decisione contabile e una risposta assente dopo l’invio. Assegna il controllo del compratore all’amministrazione, il peso a magazzino e l’esito dell’IRP alla persona abilitata, con un sostituto per le scadenze. Registra cosa si vede nel gestionale, cosa si verifica altrove e chi aggiorna lo stato. Un’attività manuale esplicita ben assegnata è più affidabile di un’automazione presunta.
 
 Rivedi anche il percorso di una rettifica e quello di un’operazione fuori perimetro. Non è necessario che tutti i tipi di documento attraversino lo stesso passaggio; è necessario che il team sappia spiegare perché uno non ci passa e dove resta la prova. Quando un cambiamento normativo o tecnico altera uno stato, aggiorna mappe e casi di prova e non lasciare la decisione soltanto nella memoria di chi ha installato il connettore.
 
-Per esaminare i passaggi sulle tue vendite, [prenota una demo di Carat Logic](/it/contact-us?tab=demo). Porta un ordine anonimizzato con peso e prezzo per carato, il punto in cui oggi verifichi il GSTIN e un esempio di come ritrovi l’esito di una trasmissione. Il confronto chiarirà quali controlli sono già affidabili e dove manca un responsabile.
+Per esaminare i passaggi sulle tue vendite, [prenota una demo di CaratLogic](/it/contact-us?tab=demo). Porta un ordine anonimizzato con peso e prezzo per carato, il punto in cui oggi verifichi il GSTIN e un esempio di come ritrovi l’esito di una trasmissione. Il confronto chiarirà quali controlli sono già affidabili e dove manca un responsabile.
 
 ## Domande frequenti
 

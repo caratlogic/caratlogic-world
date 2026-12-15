@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Software für Rechnungen und Transaktionen | Carat Logic",
+        "title": "Software für Rechnungen und Transaktionen | CaratLogic",
         "description": "Rechnungen, Angebote, Proformas, Gutschriften und Lastschriften für Diamanten und Edelsteine erstellen – mit berechneten Summen und Zahlungsstatus."
     },
     "doc": {
         "key": "invoicing",
         "title": "Software für Rechnungen und Transaktionen im Diamanten- und Edelsteinhandel",
-        "intro": "Erstellen Sie Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen. Carat Logic berechnet Summen laufend, verknüpft jedes Dokument mit seiner Rechnung und zeigt, was bezahlt und was noch offen ist.",
+        "intro": "Erstellen Sie Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen. CaratLogic berechnet Summen laufend, verknüpft jedes Dokument mit seiner Rechnung und zeigt, was bezahlt und was noch offen ist.",
         "video": "invoicing",
         "sections": [
             {
@@ -32,7 +32,7 @@
                 "toc": "Teil einer Partie verkaufen",
                 "title": "Einen Teil einer Partie verkaufen",
                 "paragraphs": [
-                    "Nimmt ein Käufer nur einen Teil einer Partie, geben Sie den verkauften Anteil ein – Carat Logic berechnet den Preis für Sie."
+                    "Nimmt ein Käufer nur einen Teil einer Partie, geben Sie den verkauften Anteil ein – CaratLogic berechnet den Preis für Sie."
                 ]
             },
             {
@@ -137,7 +137,7 @@
                 "toc": "Kostenverwaltung",
                 "title": "Kosten Steinen und Partien zuordnen",
                 "paragraphs": [
-                    "Ordnen Sie direkte Kosten dem jeweiligen Stein oder der Partie zu, etwa für Zertifizierung, Nachschleifen oder Polieren und Versand. Carat Logic rechnet diese Kosten in die Kostenbasis der Position ein – so kann Ihr Team die Investition prüfen und beim Verkauf den Rohgewinn berechnen."
+                    "Ordnen Sie direkte Kosten dem jeweiligen Stein oder der Partie zu, etwa für Zertifizierung, Nachschleifen oder Polieren und Versand. CaratLogic rechnet diese Kosten in die Kostenbasis der Position ein – so kann Ihr Team die Investition prüfen und beim Verkauf den Rohgewinn berechnen."
                 ]
             }
         ],
@@ -148,7 +148,7 @@
         },
         "faq": [
             [
-                "Was kann ich mit der Rechnungsstellung von Carat Logic erstellen?",
+                "Was kann ich mit der Rechnungsstellung von CaratLogic erstellen?",
                 "Rechnungen, Angebote, Proformarechnungen, Gutschriften und Lastschriften für den Verkauf von Diamanten und Edelsteinen – jeweils als PDF in Ihrem Branding herunterladbar."
             ],
             [
@@ -161,7 +161,7 @@
             ],
             [
                 "Kann ich einen Teil einer Partie verkaufen?",
-                "Ja. Geben Sie den verkauften Anteil der Partie ein, und Carat Logic berechnet den Preis."
+                "Ja. Geben Sie den verkauften Anteil der Partie ein, und CaratLogic berechnet den Preis."
             ],
             [
                 "Wie werden Rückgaben und Maklerprovisionen abgewickelt?",

@@ -77,9 +77,9 @@ Im zweiten Fall behält der Kunde beide Steine, erhält jedoch nach Abschluss de
 
 Gerade wenn zwei Gründe zusammenfallen, hilft es, sie getrennt zu dokumentieren. Enthielt INV-037 ursprünglich einen Belegfehler und wurde B erst später zurückgegeben, hält das Team den Fehler und die Rückgabe als verschiedene Tatsachen fest. Die zuständige Fachperson entscheidet über die passende Belegfolge, sodass sich Berichtigung und Minderung nicht unbeabsichtigt doppelt auf den offenen Betrag auswirken. Eine kleine schriftliche Fallnotiz mit Originalreferenz, Beleggrund und verantwortlicher Stelle spart hier mehr Rückfragen als eine generische Kennzeichnung als „korrigiert“.
 
-## Den Ablauf mit Carat Logic testen
+## Den Ablauf mit CaratLogic testen
 
-[Carat Logic Financial Operations](/de/features/invoicing-transactions) beschreibt das Erstellen von Verkaufsrechnungen und Credit Notes für Diamant- und Edelsteingeschäfte sowie die Zuordnung von Zahlungen. Nutzen Sie eine [Carat Logic Demo](/de/contact-us?tab=demo), um den Fall INV-037 mit fiktiven Daten durchzuspielen. Lassen Sie sich zeigen, wie Original und Minderung in Ihrer Konfiguration referenziert werden, wie A als verkauft erhalten bleibt und wie die Buchhaltung den noch offenen Betrag nachvollzieht. Prüfen Sie auch, welche Schritte Ihr Team für Kundendokumente und Bestandsfreigabe gesondert durchführen muss. Die allgemeine Produktbeschreibung ist kein Nachweis dafür, dass jede am Standort geltende Anforderung automatisch erfüllt wird.
+[CaratLogic Financial Operations](/de/features/invoicing-transactions) beschreibt das Erstellen von Verkaufsrechnungen und Credit Notes für Diamant- und Edelsteingeschäfte sowie die Zuordnung von Zahlungen. Nutzen Sie eine [CaratLogic Demo](/de/contact-us?tab=demo), um den Fall INV-037 mit fiktiven Daten durchzuspielen. Lassen Sie sich zeigen, wie Original und Minderung in Ihrer Konfiguration referenziert werden, wie A als verkauft erhalten bleibt und wie die Buchhaltung den noch offenen Betrag nachvollzieht. Prüfen Sie auch, welche Schritte Ihr Team für Kundendokumente und Bestandsfreigabe gesondert durchführen muss. Die allgemeine Produktbeschreibung ist kein Nachweis dafür, dass jede am Standort geltende Anforderung automatisch erfüllt wird.
 
 ## Häufige Fragen
 

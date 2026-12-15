@@ -78,11 +78,11 @@ Si trabajas con estándares GS1, revisa qué nivel de identificación has elegid
 
 Si hay que decidir en qué zona empezar, elige una con recuentos frecuentes y un alcance fácil de delimitar. Calcula el ahorro anual usando minutos-persona medidos hasta el cierre, no solo la diferencia de velocidad de lectura. Contrasta ese ahorro con lectores, etiquetas de reposición, instalación, formación, soporte y rediseño de embalaje. Añade un escenario con más excepciones que el de la mejor pasada. Si deja de compensar con una carga de trabajo normal, mantendría el sistema óptico o aplicaría RFID solo a las zonas donde se haya demostrado la mejora.
 
-## Qué pedir en una demostración de Carat Logic
+## Qué pedir en una demostración de CaratLogic
 
 Las páginas de [inventario de piedras preciosas](/es/features/gem-inventory) e [inventario de diamantes](/es/features/diamond-inventory) describen recuentos acotados por almacén, caja fuerte, tipo de stock o propiedad. También describen la lectura de etiquetas mediante código de barras o RFID, los estados de coincidencia y pendiente, las discrepancias y el historial de sesiones. En lotes, una discrepancia puede incluir la diferencia entre el peso comprobado y el registrado. La página de diamantes documenta además etiquetas de código de barras o QR con campos seleccionables.
 
-Lleva una lista ficticia que represente varios tipos de sobres y pide ver un recuento concreto. Ensaya una lectura repetida, una etiqueta vecina y una asociación física incorrecta; pregunta qué casos quedan visibles como incidencias y cuáles tramita un operario. Comprueba los dispositivos que admite tu configuración, si hay modo sin conexión, cómo se revisa un cambio de etiqueta y qué archivo o historial podrás conservar. Son comprobaciones para la demostración, no funciones de hardware que deba darse por supuestas. [Solicita una demostración de Carat Logic](/es/contact-us?tab=demo) y usa la ficha como criterio de aceptación.
+Lleva una lista ficticia que represente varios tipos de sobres y pide ver un recuento concreto. Ensaya una lectura repetida, una etiqueta vecina y una asociación física incorrecta; pregunta qué casos quedan visibles como incidencias y cuáles tramita un operario. Comprueba los dispositivos que admite tu configuración, si hay modo sin conexión, cómo se revisa un cambio de etiqueta y qué archivo o historial podrás conservar. Son comprobaciones para la demostración, no funciones de hardware que deba darse por supuestas. [Solicita una demostración de CaratLogic](/es/contact-us?tab=demo) y usa la ficha como criterio de aceptación.
 
 ## Preguntas frecuentes
 

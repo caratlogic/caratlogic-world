@@ -79,11 +79,11 @@ Se l’eccezione resta senza risposta, mantieni il blocco, conserva i riscontri 
 
 Per una fiera internazionale, confronta anche gli identificativi di stock con le voci della lista doganale, se la merce è stata movimentata in ammissione temporanea. La fattura e il rientro inventariale non chiudono da soli la pratica. La [Camera di Commercio Internazionale](https://iccwbo.org/business-solutions/ata-carnet/) indica che per vendere o cedere tali beni occorre l’autorizzazione della dogana a terminare il regime. Concorda l’iter con la camera emittente o con il professionista doganale e conserva la prova della riesportazione o dell’altra destinazione autorizzata. Mantieni questo controllo distinto dall’esito commerciale interno: una piattaforma di inventario non sostituisce l’autorizzazione doganale.
 
-## Come impostare la riconciliazione in Carat Logic
+## Come impostare la riconciliazione in CaratLogic
 
 Le funzioni pubbliche di [inventario gemme](/it/features/gem-inventory) e [inventario diamanti](/it/features/diamond-inventory) descrivono l’assegnazione di stock a una fiera, la registrazione delle vendite e il trasferimento degli invenduti alla sede abituale. Le [operazioni finanziarie](/it/features/invoicing-transactions) distinguono i beni affidati in visione, i beni ricevuti da fornitori, le fatture e i pagamenti. Il prospetto proposto qui è un modello operativo: non presuppone che ogni campo, blocco commerciale o stato eccezione abbia lo stesso nome nell’installazione dell’azienda, né che la riconciliazione bancaria o doganale avvenga automaticamente.
 
-Per valutare il flusso in una [demo di Carat Logic](/it/contact-us?tab=demo), prepara un collo venduto non saldato, una riga ancora in visione, un invenduto preso in carico dal vettore ma non ricevuto e una riga senza riscontro. Chiedi di mostrare per ciascuno dove sta la prova, chi deve agire e quando il bene può ricomparire tra quelli offerti. È un test più informativo di una schermata che chiude tutte le 60 righe insieme.
+Per valutare il flusso in una [demo di CaratLogic](/it/contact-us?tab=demo), prepara un collo venduto non saldato, una riga ancora in visione, un invenduto preso in carico dal vettore ma non ricevuto e una riga senza riscontro. Chiedi di mostrare per ciascuno dove sta la prova, chi deve agire e quando il bene può ricomparire tra quelli offerti. È un test più informativo di una schermata che chiude tutte le 60 righe insieme.
 
 ## Domande frequenti
 

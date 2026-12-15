@@ -37,7 +37,7 @@ Das zuständige Tresorteam legt eine Umlagerung von A nach B an. Der Versand ist
 
 Angenommen, der Stein taucht bei der erwarteten Übergabe nicht auf. Das Tresorteam hält den Vorgang fest, darf aber keine von ihm selbst veranlasste Ausbuchung oder Bestandskorrektur genehmigen. Eine dazu befugte Leitung überprüft Bewegungsdaten, Empfangsstatus und Belege unabhängig. Die Entscheidung kann ergeben, dass noch keine Korrektur gerechtfertigt ist. Die Finanzabteilung kann parallel auf Kosten und Lieferantenbelege zugreifen, damit sie eine etwaige Differenz nachvollzieht; der Auslöser für die Entscheidung bleibt der geprüfte Sachverhalt. Die Administration richtet bei Bedarf Zugänge ein oder entzieht sie. In dieser Rolle genehmigt sie nicht automatisch die kommerzielle Ausbuchung.
 
-Der Ablauf trennt fünf Fragen: Wer darf wissen, dass es D-049 gibt? Wer darf seine Bewegung beginnen? Wer darf den physischen Empfang bestätigen? Wer entscheidet über eine notwendige Korrektur? Wer braucht die sensible Kostenbasis, um das Ergebnis abzustimmen? Wenn eine Rolle im Test alle fünf Aufgaben ausführen kann, obwohl die Matrix sie trennt, ist die beabsichtigte Kontrolle noch nicht durchgesetzt. Das Beispiel dient zur Abnahme einer eigenen Rollenverteilung und beschreibt keine Standardkonfiguration von Carat Logic.
+Der Ablauf trennt fünf Fragen: Wer darf wissen, dass es D-049 gibt? Wer darf seine Bewegung beginnen? Wer darf den physischen Empfang bestätigen? Wer entscheidet über eine notwendige Korrektur? Wer braucht die sensible Kostenbasis, um das Ergebnis abzustimmen? Wenn eine Rolle im Test alle fünf Aufgaben ausführen kann, obwohl die Matrix sie trennt, ist die beabsichtigte Kontrolle noch nicht durchgesetzt. Das Beispiel dient zur Abnahme einer eigenen Rollenverteilung und beschreibt keine Standardkonfiguration von CaratLogic.
 
 ## Kundenlisten und interne Ausgaben getrennt prüfen
 
@@ -63,11 +63,11 @@ Nicht jeder Diamantenhändler hat für jede Zeile in der Matrix eine andere Pers
 
 Geteilte Kennungen sind dafür keine gute Lösung, denn sie verdecken, wer eine Handlung ausgeführt hat. Lassen Sie stattdessen jede Person mit ihrem eigenen Konto arbeiten. Auch wenn die Administration eine Ausnahme einrichtet, sollte die Genehmigung aus der dafür vorgesehenen Geschäftsfunktion kommen. Legen Sie eine regelmäßige Stichprobe fest, die Ausbuchungen, besondere Transfers und Änderungen von Rechten betrachtet. In einem kleinen Betrieb hilft diese Routine, versehentlich dauerhafte Ausnahmeberechtigungen zu erkennen, bevor sie zur Gewohnheit werden.
 
-## Was Sie in einer Carat Logic Demo prüfen sollten
+## Was Sie in einer CaratLogic Demo prüfen sollten
 
-Die öffentliche Beschreibung der [Diamanten-Bestandsverwaltung in Carat Logic](/de/features/diamond-inventory) nennt rollenbezogene Beschränkungen für sensible Angaben wie Kosten und Lieferantendetails, auswählbare Exportspalten sowie standortbezogene Bestandsabläufe mit Versand und Empfang. Daraus folgt nicht, dass jede Kombination in Ihrer Rollenmatrix bis auf einzelne Handlungen oder Standorte durchgesetzt wird. Die Seite bestätigt für sich auch keinen erzwungenen Prozess mit zwei unabhängigen Rollen, keine bestimmte Anmeldetechnik und kein lückenloses Prüfprotokoll. Trennen Sie in Ihrer Entscheidung zwischen veröffentlichten Funktionen und noch zu bestätigenden Anforderungen.
+Die öffentliche Beschreibung der [Diamanten-Bestandsverwaltung in CaratLogic](/de/features/diamond-inventory) nennt rollenbezogene Beschränkungen für sensible Angaben wie Kosten und Lieferantendetails, auswählbare Exportspalten sowie standortbezogene Bestandsabläufe mit Versand und Empfang. Daraus folgt nicht, dass jede Kombination in Ihrer Rollenmatrix bis auf einzelne Handlungen oder Standorte durchgesetzt wird. Die Seite bestätigt für sich auch keinen erzwungenen Prozess mit zwei unabhängigen Rollen, keine bestimmte Anmeldetechnik und kein lückenloses Prüfprotokoll. Trennen Sie in Ihrer Entscheidung zwischen veröffentlichten Funktionen und noch zu bestätigenden Anforderungen.
 
-Bringen Sie zu einer [Carat Logic Demo](/de/contact-us?tab=demo) die Rollenmatrix und eine anonymisierte Version von ACL-049 mit. Lassen Sie sich zeigen, welche Informationen die jeweilige Rolle lesen und exportieren darf, welchen Status ein Versand ohne Zielbestätigung erhält und wie die verantwortliche Person eine Abweichung prüft. Fragen Sie nach dem Umgang mit persönlichen Konten, Rollenwechsel und zeitlich begrenzten Zuweisungen. Bestehen Sie besonders bei den für Sie wichtigen Grenzen auf einer Prüfung mit Ihrem geplanten Ablauf. Speichern Sie das Testprotokoll unabhängig von der Präsentation, damit bei einer späteren Änderung nachvollziehbar bleibt, was tatsächlich bestätigt wurde.
+Bringen Sie zu einer [CaratLogic Demo](/de/contact-us?tab=demo) die Rollenmatrix und eine anonymisierte Version von ACL-049 mit. Lassen Sie sich zeigen, welche Informationen die jeweilige Rolle lesen und exportieren darf, welchen Status ein Versand ohne Zielbestätigung erhält und wie die verantwortliche Person eine Abweichung prüft. Fragen Sie nach dem Umgang mit persönlichen Konten, Rollenwechsel und zeitlich begrenzten Zuweisungen. Bestehen Sie besonders bei den für Sie wichtigen Grenzen auf einer Prüfung mit Ihrem geplanten Ablauf. Speichern Sie das Testprotokoll unabhängig von der Präsentation, damit bei einer späteren Änderung nachvollziehbar bleibt, was tatsächlich bestätigt wurde.
 
 ## Die Prüfergebnisse für spätere Änderungen festhalten
 
@@ -113,6 +113,6 @@ Nicht allein aufgrund ihrer technischen Rolle. Wenn dieselbe Person eine kaufmä
 
 Nur die Rechte für die neue Tätigkeit. Lassen Sie alte Zuweisungen prüfen und entziehen Sie nicht mehr benötigte oder abgelaufene Rechte.
 
-### Ist die Rollenmatrix eine Aussage über Carat Logic?
+### Ist die Rollenmatrix eine Aussage über CaratLogic?
 
 Nein. Sie beschreibt ein fachliches Soll. Prüfen Sie mit einer Demo und freigegebenen Testkonten, welche Grenzen in der geplanten Konfiguration tatsächlich abgebildet werden.

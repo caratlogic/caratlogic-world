@@ -80,7 +80,7 @@ Voor meerdere verkochte stenen deel je de totale brutowinst door de totale netto
 
 Neem één fictieve of geanonimiseerde verkoop waarvan je het dossier kunt nalopen. Leg eerst vast welke leverancier en kostenboekingen aan de voorraadregel zijn gekoppeld. Vergelijk daarna twee testscenario’s: met en zonder korting. Noteer wie de prijs mag goedkeuren en wat er in jouw proces gebeurt als de kosten onvolledig zijn. Een medewerker moet de uitkomst kunnen uitleggen aan de hand van de bronregels, zonder achteraf te hoeven raden welk bedrag is gebruikt.
 
-[Financial Operations van Carat Logic](/nl/features/invoicing-transactions) beschrijft het vastleggen van aankopen, het koppelen van kosten aan stenen of partijen en het berekenen van brutowinst bij verkoop met de gekoppelde kosten. [Plan een Carat Logic-demo](/nl/contact-us?tab=demo) en laat jouw scenario doorlopen. Vraag hoe in jouw inrichting prijswijzigingen, ontbrekende kostengegevens, retouren en een afwijking van je doelmarge zichtbaar worden.
+[Financial Operations van CaratLogic](/nl/features/invoicing-transactions) beschrijft het vastleggen van aankopen, het koppelen van kosten aan stenen of partijen en het berekenen van brutowinst bij verkoop met de gekoppelde kosten. [Plan een CaratLogic-demo](/nl/contact-us?tab=demo) en laat jouw scenario doorlopen. Vraag hoe in jouw inrichting prijswijzigingen, ontbrekende kostengegevens, retouren en een afwijking van je doelmarge zichtbaar worden.
 
 ## Veelgestelde vragen
 

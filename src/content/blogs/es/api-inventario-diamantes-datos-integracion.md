@@ -67,11 +67,11 @@ Para una prueba, usa datos ficticios en un entorno autorizado. Revisa una ficha 
 
 Mantén la evidencia de prueba separada de las credenciales y de datos reales de clientes. Para explicar un problema suele bastar con la referencia ficticia, la revisión, las horas pertinentes y el motivo de aceptación, omisión o rechazo. Al cambiar un campo del contrato, identifica qué receptores necesitan adaptar su lectura. Una denominación aparentemente menor puede afectar a cada integración que use ese estado para decidir si muestra la piedra o permite pedir una reserva.
 
-## Qué confirmar en una evaluación de Carat Logic
+## Qué confirmar en una evaluación de CaratLogic
 
-La página de [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) describe fichas de diamantes, especificaciones, detalles de certificados, estado de stock, campos personalizados y controles de exportación. Su [página principal](/es) anuncia conexiones con mercados e indica disponibilidad de clave API en los paquetes correspondientes. Esas páginas no establecen un contrato abierto para todos los campos ni confirman una política concreta de orden de revisiones. Verifica qué puede intercambiarse para tu cuenta, tu plan y el caso de uso autorizado.
+La página de [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) describe fichas de diamantes, especificaciones, detalles de certificados, estado de stock, campos personalizados y controles de exportación. Su [página principal](/es) anuncia conexiones con mercados e indica disponibilidad de clave API en los paquetes correspondientes. Esas páginas no establecen un contrato abierto para todos los campos ni confirman una política concreta de orden de revisiones. Verifica qué puede intercambiarse para tu cuenta, tu plan y el caso de uso autorizado.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), utiliza D-058 como ejemplo. Pide confirmar qué atributos aparecen, qué estado ve el receptor, quién puede actualizarlo y cómo se reflejan una reserva y una retirada. Comprueba qué ocurre si se repiten las revisiones o si el precio no está permitido para una cuenta. El objetivo es que el equipo sepa qué datos viajan, quién decide su valor y cómo detectar si la vista externa dejó de coincidir con el inventario de referencia.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), utiliza D-058 como ejemplo. Pide confirmar qué atributos aparecen, qué estado ve el receptor, quién puede actualizarlo y cómo se reflejan una reserva y una retirada. Comprueba qué ocurre si se repiten las revisiones o si el precio no está permitido para una cuenta. El objetivo es que el equipo sepa qué datos viajan, quién decide su valor y cómo detectar si la vista externa dejó de coincidir con el inventario de referencia.
 
 ## Preguntas frecuentes
 

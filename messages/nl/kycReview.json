@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "KYC-beoordeling en statusopvolging | Carat Logic",
+        "title": "KYC-beoordeling en statusopvolging | CaratLogic",
         "description": "Zie waar elke KYC-indiening staat, beoordeel de verstrekte informatie en documenten en volg op wanneer er iets ontbreekt."
     },
     "title": "Beoordeel KYC-indieningen en volg hun status op",
-    "intro": "Zie waar elke KYC-indiening staat, beoordeel de verstrekte informatie en documenten en volg op wanneer er iets ontbreekt. Carat Logic KYC helpt juwelen-, diamant- en edelsteenbedrijven de onboarding van klanten, leveranciers, makelaars en partners te beheren.",
+    "intro": "Zie waar elke KYC-indiening staat, beoordeel de verstrekte informatie en documenten en volg op wanneer er iets ontbreekt. CaratLogic KYC helpt juwelen-, diamant- en edelsteenbedrijven de onboarding van klanten, leveranciers, makelaars en partners te beheren.",
     "sections": [
         {
             "toc": "Status van indieningen",
@@ -29,7 +29,7 @@
         {
             "toc": "Uw team beslist",
             "title": "Het besluit blijft bij uw team",
-            "body": "Carat Logic KYC organiseert indieningen, statusupdates en opvolging. Uw team beoordeelt de informatie en legt het resultaat vast; een ingediend formulier keurt een bedrijf niet automatisch goed."
+            "body": "CaratLogic KYC organiseert indieningen, statusupdates en opvolging. Uw team beoordeelt de informatie en legt het resultaat vast; een ingediend formulier keurt een bedrijf niet automatisch goed."
         }
     ],
     "faq": [
@@ -43,12 +43,12 @@
         ],
         [
             "Kunnen contacten e-mailupdates ontvangen over hun KYC-indiening?",
-            "Carat Logic KYC bevat e-mailsjablonen voor uitnodigingen, updates over de indiening, verzoeken om aanvullende informatie en besluiten. De inhoud van de berichten kan worden bewerkt en vooraf bekeken."
+            "CaratLogic KYC bevat e-mailsjablonen voor uitnodigingen, updates over de indiening, verzoeken om aanvullende informatie en besluiten. De inhoud van de berichten kan worden bewerkt en vooraf bekeken."
         ],
         [
-            "Keurt Carat Logic KYC een indiening automatisch goed?",
+            "Keurt CaratLogic KYC een indiening automatisch goed?",
             "Nee. Uw team beoordeelt de ingediende informatie en legt het KYC-resultaat vast."
         ]
     ],
-    "ctaTitle": "Ontdek hoe Carat Logic KYC beoordeling en opvolging ondersteunt"
+    "ctaTitle": "Ontdek hoe CaratLogic KYC beoordeling en opvolging ondersteunt"
 }

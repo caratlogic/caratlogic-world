@@ -60,6 +60,7 @@ const linkIcon: CSSProperties = { flex: "none", width: 46, height: 46, borderRad
 export function ContactPage() {
     const reduce = useReducedMotion();
     const tr = useTranslations("contact");
+    const tc = useTranslations("common");
     const bullets = tr.raw("bullets") as string[];
     const businessTypeLabels = tr.raw("options.businessTypes") as string[];
     const teamSizeLabels = tr.raw("options.teamSizes") as string[];
@@ -245,6 +246,14 @@ export function ContactPage() {
                                 </span>
                                 <ArrowUpRight />
                             </a>
+                            {/* when they can expect to hear back */}
+                            <p className="pgc-note">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#317a51" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="9" />
+                                    <path d="M12 7v5l3 2" />
+                                </svg>
+                                {tc("footer.replyTime")}
+                            </p>
                         </StaggerItem>
                     </Stagger>
 

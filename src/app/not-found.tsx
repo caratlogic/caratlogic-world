@@ -10,7 +10,7 @@ export default function GlobalNotFound() {
                     <h1 style={{ fontSize: 48, margin: 0 }}>404</h1>
                     <p style={{ color: "#5f6663" }}>This page could not be found.</p>
                     <Link href="/" style={{ color: "#245c3e", fontWeight: 600 }}>
-                        Go to the Carat Logic homepage
+                        Go to the CaratLogic homepage
                     </Link>
                 </div>
             </body>

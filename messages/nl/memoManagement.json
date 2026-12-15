@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Memobeheer voor diamanthandelaars | Carat Logic",
+        "title": "Memobeheer voor diamanthandelaars | CaratLogic",
         "description": "Volg stenen die in memo uitgaan, op zicht binnenkomen of voor een klant gereserveerd zijn, vanaf vertrek tot ze terugkomen of verkocht worden."
     },
     "doc": {
         "key": "memo",
         "title": "Memobeheer",
-        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. Carat Logic volgt stenen die u in consignatie aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
+        "intro": "Niet elke steen die uw kluis verlaat, is verkocht. CaratLogic volgt stenen die u in consignatie aan klanten meegeeft, stenen die u van leveranciers op zicht ontvangt en stenen die u voor een klant reserveert, vanaf het moment dat ze vertrekken tot ze terugkomen of verkocht worden.",
         "video": "memo",
         "sections": [
             {
@@ -66,7 +66,7 @@
                 "toc": "Nummering en exports",
                 "title": "Memonummers en exports in uw formaat",
                 "paragraphs": [
-                    "Stel uw eigen nummeringsformaat voor memo’s in, met plaatshouders voor het jaar, de maand en het volgnummer. Wanneer u een memo naar Excel exporteert, bevat het bestand alleen de kolommen die u kiest, zodat interne gegevens zoals kostprijzen binnen Carat Logic blijven."
+                    "Stel uw eigen nummeringsformaat voor memo’s in, met plaatshouders voor het jaar, de maand en het volgnummer. Wanneer u een memo naar Excel exporteert, bevat het bestand alleen de kolommen die u kiest, zodat interne gegevens zoals kostprijzen binnen CaratLogic blijven."
                 ]
             }
         ],
@@ -77,7 +77,7 @@
         },
         "faq": [
             [
-                "Wat is memobeheer in Carat Logic?",
+                "Wat is memobeheer in CaratLogic?",
                 "Het volgt stenen die bewegen zonder verkocht te zijn: Memo uit voor stenen die u in consignatie aan klanten meegeeft, Memo in voor stenen die u van leveranciers op zicht ontvangt, en Reservering voor stenen die u voor een klant apart houdt."
             ],
             [

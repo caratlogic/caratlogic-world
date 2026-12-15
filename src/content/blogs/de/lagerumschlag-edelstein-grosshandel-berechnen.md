@@ -82,9 +82,9 @@ Vergleichen Sie bei einem Widerspruch deshalb zuerst die Definitionen, dann die 
 
 Halten Sie die beiden Kennzahlen in getrennten Auswertungen fest und nennen Sie dabei jeweils die Frage, die sich mit der betreffenden Berechnung beantworten lässt. Das erleichtert spätere Vergleiche über mehrere Perioden und verhindert, dass ein Filialbericht unbemerkt als Grundlage für die gesamte Einkaufsplanung dient.
 
-## Den Ablauf mit Carat Logic prüfen
+## Den Ablauf mit CaratLogic prüfen
 
-[Carat Logic Edelsteinbestandsverwaltung](/de/features/gem-inventory) beschreibt Kosten pro Karat und Gesamtanschaffungskosten, verschiedene Bestandsformen, Partieteilungen und konfigurierbare Exportspalten. Spielen Sie TR-042 in einer [Carat Logic Demo](/de/contact-us?tab=demo) durch. Prüfen Sie, welche Bestandswerte exportiert werden können, ob benötigte Zeitpunkte nachvollziehbar sind und wie Sie diese Daten mit dem bestätigten Wareneinsatz aus der Buchhaltung abstimmen. Testen Sie eine Partie, die während der Periode geteilt wird, sowie Ware beim Kunden, die im Eigenbestand bleibt. Die öffentliche Funktionsbeschreibung bestätigt nicht, dass das Produkt automatisch einen nach Ihrer Methode berechneten Lagerumschlag oder historische Durchschnittswerte liefert.
+[CaratLogic Edelsteinbestandsverwaltung](/de/features/gem-inventory) beschreibt Kosten pro Karat und Gesamtanschaffungskosten, verschiedene Bestandsformen, Partieteilungen und konfigurierbare Exportspalten. Spielen Sie TR-042 in einer [CaratLogic Demo](/de/contact-us?tab=demo) durch. Prüfen Sie, welche Bestandswerte exportiert werden können, ob benötigte Zeitpunkte nachvollziehbar sind und wie Sie diese Daten mit dem bestätigten Wareneinsatz aus der Buchhaltung abstimmen. Testen Sie eine Partie, die während der Periode geteilt wird, sowie Ware beim Kunden, die im Eigenbestand bleibt. Die öffentliche Funktionsbeschreibung bestätigt nicht, dass das Produkt automatisch einen nach Ihrer Methode berechneten Lagerumschlag oder historische Durchschnittswerte liefert.
 
 ## Häufige Fragen
 

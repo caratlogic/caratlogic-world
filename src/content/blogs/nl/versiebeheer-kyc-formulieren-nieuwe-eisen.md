@@ -63,11 +63,11 @@ Verstuur niet direct een tweede uitnodiging. Controleer eerst de oorspronkelijke
 
 Schrijf de beslissing kort genoeg om hergebruik mogelijk te maken. Noteer bij een foutieve toewijzing de versie die werkelijk is gebruikt, de versie die voor dit geval was beoogd en de actie die is goedgekeurd. Geef de volgende medewerker een vindplaats voor de beslissing, niet een bijlage met alle persoonsgegevens. Als meer dan één dossier dezelfde fout vertoont, controleer dan of de keuze bij toewijzing door een onduidelijke naam, een verouderde werkinstructie of het ontbreken van een verantwoordelijke verkeerd uitpakt. Herstel die oorzaak voordat het team opnieuw wordt gevraagd elk dossier handmatig te bekijken.
 
-## Welke keuzes blijven bij je team als je Carat Logic gebruikt?
+## Welke keuzes blijven bij je team als je CaratLogic gebruikt?
 
-De productpagina over [KYC-formulieren in Carat Logic](/nl/features/kyc-forms) beschrijft dat een gebruiker formulieren kan aanpassen, versies kan publiceren en bij toewijzing een gepubliceerde versie kan kiezen. Die keuze maakt het mogelijk om afzonderlijk naar de inhoud van een formulier en de toewijzing te kijken. De productbeschrijving zegt niet dat iedere eerder verzonden uitnodiging automatisch overgaat naar een nieuwe versie. Stel evenmin zonder demonstratie dat je alle werkafspraken in een specifieke rapportage kunt exporteren of dat het systeem een eerdere beoordeling automatisch opnieuw uitvoert.
+De productpagina over [KYC-formulieren in CaratLogic](/nl/features/kyc-forms) beschrijft dat een gebruiker formulieren kan aanpassen, versies kan publiceren en bij toewijzing een gepubliceerde versie kan kiezen. Die keuze maakt het mogelijk om afzonderlijk naar de inhoud van een formulier en de toewijzing te kijken. De productbeschrijving zegt niet dat iedere eerder verzonden uitnodiging automatisch overgaat naar een nieuwe versie. Stel evenmin zonder demonstratie dat je alle werkafspraken in een specifieke rapportage kunt exporteren of dat het systeem een eerdere beoordeling automatisch opnieuw uitvoert.
 
-Gebruik een demonstratie om de praktische scheiding te testen. Vraag een medewerker v3 als gepubliceerde uitgave te kiezen voor het juiste fictieve dossier. Vraag daarna iemand anders waar is vastgelegd welke uitgave bij de oudere uitnodiging hoort. Doorloop tenslotte buiten de software welke beleidsvoorwaarden het team toepast wanneer er een aanvulling nodig is. Stel vast welke stappen in je inrichting beschikbaar zijn en welke notitie of verwijzing het team zelf moet vastleggen. [Plan een Carat Logic-demo](/nl/contact-us?tab=demo) met een open v2-uitnodiging en een testgeval voor v3. Neem geen echte identiteitsbewijzen, adressen of contactgegevens op in het demonstratiemateriaal.
+Gebruik een demonstratie om de praktische scheiding te testen. Vraag een medewerker v3 als gepubliceerde uitgave te kiezen voor het juiste fictieve dossier. Vraag daarna iemand anders waar is vastgelegd welke uitgave bij de oudere uitnodiging hoort. Doorloop tenslotte buiten de software welke beleidsvoorwaarden het team toepast wanneer er een aanvulling nodig is. Stel vast welke stappen in je inrichting beschikbaar zijn en welke notitie of verwijzing het team zelf moet vastleggen. [Plan een CaratLogic-demo](/nl/contact-us?tab=demo) met een open v2-uitnodiging en een testgeval voor v3. Neem geen echte identiteitsbewijzen, adressen of contactgegevens op in het demonstratiemateriaal.
 
 ## Veelgestelde vragen
 
@@ -107,6 +107,6 @@ Laat dat afhangen van het goedgekeurde overgangsbesluit. Een ingrijpende wijzigi
 
 Kopieer niet vanzelf persoonsgegevens of klantdocumenten. Gebruik een passende dossierverwijzing en leg in de wijzigingsnotitie vooral het besluit en de reden vast.
 
-### Kan Carat Logic een gepubliceerde versie aan een dossier laten toewijzen?
+### Kan CaratLogic een gepubliceerde versie aan een dossier laten toewijzen?
 
 De productpagina beschrijft dat je een gepubliceerde versie kiest bij toewijzing. Test hoe dit past bij jullie workflow, zonder automatische migratie of inhoudelijke goedkeuring te veronderstellen.

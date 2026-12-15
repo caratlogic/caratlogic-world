@@ -61,7 +61,7 @@ Ne supprimez pas l’exception après correction. Une trace utile indique la sou
 
 Prenez un lot anonymisé qui contient vos quatre cas, une référence sans laboratoire et un numéro abîmé. Demandez à la personne qui réceptionne de traiter ce lot, puis demandez à une seconde personne de rejouer exactement la même livraison. Sur les fiches, les justificatifs et l’écran de disponibilité, vérifiez les résultats attendus. Refaites l’essai en lançant deux saisies en parallèle et demandez qui peut lever une exception, avec quelle preuve et quelle trace. Utilisez des données factices : un test n’a pas besoin des rapports, prix ou noms des clients réels.
 
-[Carat Logic pour le stock de diamants](/fr/features/diamond-inventory) présente l’import CSV avec correspondance des colonnes, la conservation des références de rapports GIA, IGI et HRD avec les caractéristiques des pierres, et des étiquettes pouvant afficher à la fois l’identifiant de stock et le numéro de rapport. Sa [présentation de l’inventaire](/fr/inventory) indique une recherche par certificat. Ces fonctions donnent des points de départ pour l’essai. Le verrou de doublon entre deux canaux, l’historique des versions, les droits de rapprochement et un éventuel contrôle automatique auprès d’un laboratoire doivent être confirmés en démonstration, pas déduits d’une liste de fonctionnalités. [Demandez une démonstration](/fr/contact-us?tab=demo) avec ces résultats attendus et le rôle de chaque personne qui recevra, corrigera ou libérera une pierre.
+[CaratLogic pour le stock de diamants](/fr/features/diamond-inventory) présente l’import CSV avec correspondance des colonnes, la conservation des références de rapports GIA, IGI et HRD avec les caractéristiques des pierres, et des étiquettes pouvant afficher à la fois l’identifiant de stock et le numéro de rapport. Sa [présentation de l’inventaire](/fr/inventory) indique une recherche par certificat. Ces fonctions donnent des points de départ pour l’essai. Le verrou de doublon entre deux canaux, l’historique des versions, les droits de rapprochement et un éventuel contrôle automatique auprès d’un laboratoire doivent être confirmés en démonstration, pas déduits d’une liste de fonctionnalités. [Demandez une démonstration](/fr/contact-us?tab=demo) avec ces résultats attendus et le rôle de chaque personne qui recevra, corrigera ou libérera une pierre.
 
 ## Questions fréquentes
 
@@ -105,6 +105,6 @@ Une personne habilitée que votre procédure désigne, après vérification des 
 
 Reprenez les quatre résultats attendus du lot : créations, rattachements documentaires, renvois sans création et exceptions. Vérifiez ensuite le stock disponible et l’historique des mouvements, pas seulement le nombre de lignes du fichier.
 
-### Carat Logic bloque-t-il automatiquement ces doublons ?
+### CaratLogic bloque-t-il automatiquement ces doublons ?
 
 La documentation décrit l’import CSV, la recherche et les données de rapport. Vérifiez votre scénario précis, notamment les saisies simultanées et les droits de résolution, lors d’une démonstration avant de vous appuyer sur un blocage.

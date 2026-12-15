@@ -57,11 +57,11 @@ No conviertas automáticamente el mejor resultado KYC de una ficha en el resulta
 
 Una comprobación posterior útil consiste en dar a una segunda persona un número de factura y una referencia de consignación. Pídele que encuentre la entidad, compruebe el estado de la operación y explique por qué se conservaron los registros resultantes. Si no puede recuperar qué ocurrió antes de la corrección, el cambio no está listo para el uso habitual. Si localiza la operación pero interpreta un alias como una tercera sociedad, mejora la descripción que aparece en la búsqueda y comprueba de nuevo.
 
-## Cómo probar el proceso en Carat Logic
+## Cómo probar el proceso en CaratLogic
 
-La documentación de [incorporación de contactos de Carat Logic](/es/features/kyc-onboarding) describe la búsqueda previa por nombre de empresa y, cuando sirve, por persona de contacto o correo. Recomienda continuar con el registro existente cuando corresponda y crear uno nuevo si la empresa no está registrada. También explica cómo asignar un formulario KYC publicado a un contacto. Eso ayuda a plantear la comprobación antes del alta, pero no acredita que el software verifique identificadores en directo, resuelva coincidencias automáticamente o combine fichas de contrapartes con un solo paso.
+La documentación de [incorporación de contactos de CaratLogic](/es/features/kyc-onboarding) describe la búsqueda previa por nombre de empresa y, cuando sirve, por persona de contacto o correo. Recomienda continuar con el registro existente cuando corresponda y crear uno nuevo si la empresa no está registrada. También explica cómo asignar un formulario KYC publicado a un contacto. Eso ayuda a plantear la comprobación antes del alta, pero no acredita que el software verifique identificadores en directo, resuelva coincidencias automáticamente o combine fichas de contrapartes con un solo paso.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo) puedes llevar el caso ficticio KYC-069 con tres resultados de búsqueda. Pide que se muestre cómo reutilizar Northstar Gem Supply, cómo distinguir Northstar Trading bajo el correo común y qué espacio se utiliza para registrar la comprobación de identidad. Si necesitas retirar una ficha duplicada, pregunta qué funciones se han documentado específicamente para contactos y qué trabajo requiere vuestro procedimiento. Una opción para combinar registros de inventario no demuestra que se puedan combinar contactos ni sus expedientes asociados.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo) puedes llevar el caso ficticio KYC-069 con tres resultados de búsqueda. Pide que se muestre cómo reutilizar Northstar Gem Supply, cómo distinguir Northstar Trading bajo el correo común y qué espacio se utiliza para registrar la comprobación de identidad. Si necesitas retirar una ficha duplicada, pregunta qué funciones se han documentado específicamente para contactos y qué trabajo requiere vuestro procedimiento. Una opción para combinar registros de inventario no demuestra que se puedan combinar contactos ni sus expedientes asociados.
 
 ## Preguntas frecuentes
 
@@ -101,6 +101,6 @@ No. Revisa primero movimientos, saldos, facturas, expedientes y consignaciones. 
 
 Cuando la evidencia confirma que se trata de una entidad distinta y el proceso requiere registrarla. Un contacto compartido no impide mantener registros separados. Si falta evidencia importante, deriva a revisión en vez de duplicar a ciegas.
 
-### ¿Carat Logic detecta y combina automáticamente los duplicados?
+### ¿CaratLogic detecta y combina automáticamente los duplicados?
 
 La documentación citada describe la búsqueda antes de crear una ficha y la reutilización del contacto existente. No demuestra detección automática, validación registral en directo ni combinación de fichas de contrapartes. Comprueba estas necesidades antes de incorporarlas al diseño.

@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Software für Edelsteinbestandsverwaltung | Carat Logic",
+        "title": "Software für Edelsteinbestandsverwaltung | CaratLogic",
         "description": "Edelsteine, Partien, passende Paare und Sets in einem System verwalten – mit gemmologischen Angaben, Zertifikaten, Preisen, Bildern und Lagerorten."
     },
     "hero": {
@@ -42,14 +42,14 @@
         {
             "title": "Einzelsteine, Partien, Paare und Sets verwalten",
             "body": [
-                "Carat Logic unterstützt verschiedene Arten von Edelsteinbestand, darunter Einzelsteine, Partien, Paare und Sets. Organisieren Sie jede Position oder Gruppe so, wie Ihr Unternehmen sie einkauft, bearbeitet und verkauft.",
+                "CaratLogic unterstützt verschiedene Arten von Edelsteinbestand, darunter Einzelsteine, Partien, Paare und Sets. Organisieren Sie jede Position oder Gruppe so, wie Ihr Unternehmen sie einkauft, bearbeitet und verkauft.",
                 "Muss eine Partie aufgeteilt werden, teilen Sie sie in Einzelsteine oder kleinere Partien und ordnen den jeweiligen Anteil ihrer Kostenbasis zu. Werden ähnliche Restpartien zusammengeführt, bleiben Datensätze und Kostenabgleich mit dem Ausgangsbestand verknüpft."
             ]
         },
         {
             "title": "Zertifikate, Bilder und Kundenfreigaben an einem Ort",
             "body": [
-                "Hinterlegen Sie Zertifikatsangaben beim jeweiligen Edelstein, einschließlich Zertifikatsnummer und Ausstellungsdatum. Carat Logic unterstützt Zertifikate von GRS, GIA, Gübelin, SSEF, Lotus und AGL, mit herunterladbaren Prüflinks direkt im Datensatz.",
+                "Hinterlegen Sie Zertifikatsangaben beim jeweiligen Edelstein, einschließlich Zertifikatsnummer und Ausstellungsdatum. CaratLogic unterstützt Zertifikate von GRS, GIA, Gübelin, SSEF, Lotus und AGL, mit herunterladbaren Prüflinks direkt im Datensatz.",
                 "Fügen Sie hochauflösende Fotos, 360-Grad-Videos und Einschlussdiagramme hinzu, damit Ihr Team Steine prüfen und präsentieren kann. Ist eine Auswahl bereit, erstellen Sie einen Kundenlink in Ihrem Branding. Links können offen oder passwortgeschützt sein und zeigen Steindaten, Videos und Zertifikate, ohne interne Kosten- oder Lieferantendaten preiszugeben."
             ]
         },
@@ -70,15 +70,15 @@
         {
             "title": "Passende Edelstein-Layouts erstellen",
             "body": [
-                "Fassen Sie Edelsteine zu benannten Layouts für passende Paare, Colliers, Armbänder oder Verläufe zusammen. Carat Logic berechnet Gesamtkaratgewicht, durchschnittliche Steingröße, Gesamtkosten und Paketverkaufspreis des Layouts.",
+                "Fassen Sie Edelsteine zu benannten Layouts für passende Paare, Colliers, Armbänder oder Verläufe zusammen. CaratLogic berechnet Gesamtkaratgewicht, durchschnittliche Steingröße, Gesamtkosten und Paketverkaufspreis des Layouts.",
                 "Steine in einem Layout werden als reserviert markiert, damit sie nicht versehentlich einzeln verkauft werden. Mit einem Layout-Datenblatt und einem öffentlichen Präsentationslink teilen Sie die fertige Auswahl mit Ihrem Kunden."
             ]
         },
         {
             "title": "Roh-Edelsteine durch die Produktion verfolgen",
             "body": [
-                "Für Edelsteinhersteller verbindet Carat Logic den Bestand mit einem Produktionsablauf vom Rohstein zum geschliffenen Stein. Verfolgen Sie Rohsteinlose durch Stufen wie Eingang, Sortierung, Vorformen, Schleifen, Behandlung, Polieren, Graduierung, Zertifizierung und Endausbeute.",
-                "Erfassen Sie Gewicht und Bearbeitungskosten, während ein Los die Produktion durchläuft. Carat Logic berechnet Polierausbeute und Gewichtsverlust, und fertige Steine gehen mit ihren Produktionskosten in den aktiven Edelsteinbestand über. Teams können außerdem den verantwortlichen Handwerker, Auftragnehmer oder die Maschine einer Stufe erfassen, samt Bearbeitungszeit und Kosten."
+                "Für Edelsteinhersteller verbindet CaratLogic den Bestand mit einem Produktionsablauf vom Rohstein zum geschliffenen Stein. Verfolgen Sie Rohsteinlose durch Stufen wie Eingang, Sortierung, Vorformen, Schleifen, Behandlung, Polieren, Graduierung, Zertifizierung und Endausbeute.",
+                "Erfassen Sie Gewicht und Bearbeitungskosten, während ein Los die Produktion durchläuft. CaratLogic berechnet Polierausbeute und Gewichtsverlust, und fertige Steine gehen mit ihren Produktionskosten in den aktiven Edelsteinbestand über. Teams können außerdem den verantwortlichen Handwerker, Auftragnehmer oder die Maschine einer Stufe erfassen, samt Bearbeitungszeit und Kosten."
             ],
             "note": "So kann etwa ein Los Rohsaphire beim Eingang erfasst, durch Schleifen und Behandlung verfolgt und nach dem Polieren bewertet werden. Die fertigen Steine werden mit ihrem Endgewicht und ihren Produktionskosten in den Bestand übernommen."
         },
@@ -107,23 +107,23 @@
                 "Sie hilft Edelsteinunternehmen, gemmologische Angaben zu erfassen, Zertifikate und Medien zu verwalten, Preise und Lagerorte zu verfolgen und Steine in Partien, Paaren, Sets und Layouts zu organisieren."
             ],
             [
-                "Kann Carat Logic verschiedene Edelsteinvarietäten verwalten?",
-                "Ja. Carat Logic verwaltet Varietäten wie Rubine, Saphire, Smaragde, Spinelle, Alexandrite und Turmaline, mit Feldern für Angaben wie Herkunft, Behandlung, Farbe, Reinheit und Maße."
+                "Kann CaratLogic verschiedene Edelsteinvarietäten verwalten?",
+                "Ja. CaratLogic verwaltet Varietäten wie Rubine, Saphire, Smaragde, Spinelle, Alexandrite und Turmaline, mit Feldern für Angaben wie Herkunft, Behandlung, Farbe, Reinheit und Maße."
             ],
             [
                 "Kann ich Edelsteinpartien, Paare und Sets verwalten?",
-                "Ja. Carat Logic unterstützt Einzelsteine, Partien, Paare und Sets. Teams können Partien außerdem teilen oder zusammenführen und Steine zu Layouts gruppieren."
+                "Ja. CaratLogic unterstützt Einzelsteine, Partien, Paare und Sets. Teams können Partien außerdem teilen oder zusammenführen und Steine zu Layouts gruppieren."
             ],
             [
                 "Welche Edelsteinzertifikate kann ich hinterlegen?",
-                "Carat Logic unterstützt Zertifikatsangaben von GRS, GIA, Gübelin, SSEF, Lotus und AGL, einschließlich Zertifikatsnummern, Ausstellungsdaten und herunterladbarer Prüflinks."
+                "CaratLogic unterstützt Zertifikatsangaben von GRS, GIA, Gübelin, SSEF, Lotus und AGL, einschließlich Zertifikatsnummern, Ausstellungsdaten und herunterladbarer Prüflinks."
             ],
             [
                 "Kann ich Edelsteindaten mit einem Käufer teilen?",
                 "Ja. Erstellen Sie Kundenlinks in Ihrem Branding mit Steindaten, Bildern, 360-Grad-Videos und Zertifikaten. Links können offen oder passwortgeschützt sein und geben keine internen Kosten- oder Lieferantendaten preis."
             ],
             [
-                "Kann Carat Logic die Edelsteinfertigung verfolgen?",
+                "Kann CaratLogic die Edelsteinfertigung verfolgen?",
                 "Ja. Hersteller verfolgen Lose von Roh-Edelsteinen durch die Produktionsstufen, erfassen Gewicht und Bearbeitungskosten und übernehmen fertige Steine in den aktiven Bestand."
             ]
         ]

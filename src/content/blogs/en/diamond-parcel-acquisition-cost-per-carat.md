@@ -74,7 +74,7 @@ When a charge applies to more than one parcel, agree and document how it is allo
 
 Set a simple final check: reconcile the rounded unit cost back to a precise numerator and denominator, confirm the status is approved rather than provisional, and prove each addition is evidenced. If the three fields do not match the receiving and finance records, do not use the headline rate in purchasing analysis. Keep pricing separate. An accurate historical acquisition cost is useful for negotiating the next order or reviewing later margins, but it does not tell a seller what today’s buyer will pay.
 
-Carat Logic documents diamond parcel records, purchase-to-inventory receiving and the ability to account for certain landed costs and direct expenses against a stone or parcel. For a [Carat Logic demo](/contact-us?tab=demo), bring an anonymized purchase, receipt and freight bill. Ask to reproduce the confirmed 49.50 ct, show the original invoice and credit trail, and show what happens when an inbound charge arrives late. Verify how your team would handle tax, currency and unresolved exceptions rather than assuming these work automatically for every case.
+CaratLogic documents diamond parcel records, purchase-to-inventory receiving and the ability to account for certain landed costs and direct expenses against a stone or parcel. For a [CaratLogic demo](/contact-us?tab=demo), bring an anonymized purchase, receipt and freight bill. Ask to reproduce the confirmed 49.50 ct, show the original invoice and credit trail, and show what happens when an inbound charge arrives late. Verify how your team would handle tax, currency and unresolved exceptions rather than assuming these work automatically for every case.
 
 ## Frequently asked questions
 

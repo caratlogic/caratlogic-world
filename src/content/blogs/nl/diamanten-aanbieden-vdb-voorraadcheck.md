@@ -65,9 +65,9 @@ Een **go** betekent dat de gecontroleerde stenen overeenkomen met de verwachte w
 
 Meet bij herhaalde proeven niet alleen hoeveel regels je hebt aangeleverd. Tel ook hoeveel dossiers vóór aanlevering zijn tegengehouden, waarom een kanaalcontrole mislukte en hoe snel de voorraad na een bevestigde wijziging weer overeenkwam. Die cijfers zijn voor jullie eigen proces, niet voor een vergelijking met andere VDB-leveranciers. Vooral de reden is nuttig: een fout in rapportkoppeling vraagt iets anders van je team dan een vertraging tussen een statusbeslissing en de zichtbare weergave. Begin bij de meest voorkomende fout en voeg pas complexere controles toe wanneer de basis betrouwbaar is.
 
-## Waar past Carat Logic in dit proces?
+## Waar past CaratLogic in dit proces?
 
-De [diamantvoorraadfunctie van Carat Logic](/nl/features/diamond-inventory) beschrijft voorraadrecords met steenspecificaties, rapporten en exportmogelijkheden. [Carat Logic](/nl) noemt VDB als marktplaats in het overzicht van koppelingen. Gebruik dat als vertrekpunt om jullie eigen route te laten beoordelen: welke voorraadvelden en media worden ondersteund, waar controleert een medewerker ze en hoe wordt zichtbaar dat een statuswijziging goed is verwerkt? Neem een proef als VDB-061 mee naar een [demo van Carat Logic](/nl/contact-us?tab=demo). Vraag om het verschil te laten zien tussen brongegevens, het aanleverresultaat en de uiteindelijke informatie voor bevoegde kijkers.
+De [diamantvoorraadfunctie van CaratLogic](/nl/features/diamond-inventory) beschrijft voorraadrecords met steenspecificaties, rapporten en exportmogelijkheden. [CaratLogic](/nl) noemt VDB als marktplaats in het overzicht van koppelingen. Gebruik dat als vertrekpunt om jullie eigen route te laten beoordelen: welke voorraadvelden en media worden ondersteund, waar controleert een medewerker ze en hoe wordt zichtbaar dat een statuswijziging goed is verwerkt? Neem een proef als VDB-061 mee naar een [demo van CaratLogic](/nl/contact-us?tab=demo). Vraag om het verschil te laten zien tussen brongegevens, het aanleverresultaat en de uiteindelijke informatie voor bevoegde kijkers.
 
 Een vermelding van een koppeling zegt op zichzelf niet welke velden, media-opties of statusberichten voor jullie account zijn ingesteld. Ga ook niet uit van automatische reserveringen, een vaste verwerkingstijd of gegarandeerde verkoop. Het bruikbare resultaat is eenvoudiger: de voorraadbeheerder kan laten zien welke steen is goedgekeurd, welke informatie mag worden gedeeld en of die verwachting na verwerking is uitgekomen.
 
@@ -109,6 +109,6 @@ Deel die gegevens niet in ongecontroleerde velden of bestanden. Controleer de ge
 
 Vergelijk de werkelijk zichtbare gegevens, het beeld en de status met de goedgekeurde broninformatie. Controleer ook of de vermelding alléén op de bedoelde bestemming zichtbaar is.
 
-### Welke instellingen moet ik in een Carat Logic-demo laten bevestigen?
+### Welke instellingen moet ik in een CaratLogic-demo laten bevestigen?
 
 Vraag naar de aanleverroute, ondersteunde velden en media, zichtbaarheid en de opvolging van wijzigingen en aanvragen. Gebruik een proefsteen met minstens één uitzondering om te zien wat jouw team moet controleren.

@@ -15,6 +15,7 @@ import { Products } from "@/components/landing/Products";
 import { ProductsMobile } from "@/components/landing/ProductsMobile";
 import { Integrations } from "@/components/landing/Integrations";
 import { IntegrationsMobile } from "@/components/landing/IntegrationsMobile";
+import { Trust, TrustMobile } from "@/components/landing/Trust";
 import { Pricing } from "@/components/landing/Pricing";
 import { PricingMobile } from "@/components/landing/PricingMobile";
 import { FAQ } from "@/components/landing/FAQ";
@@ -43,6 +44,10 @@ export default async function Home({ params }: LocaleParams) {
                 <Responsive desktop={<Products />} mobile={<ProductsMobile />} />
                 <div id="integrations" className="scroll-mt-32">
                     <Responsive desktop={<Integrations />} mobile={<IntegrationsMobile />} />
+                </div>
+                {/* Trustpilot reviews and live system status */}
+                <div id="trust" className="scroll-mt-32">
+                    <Responsive desktop={<Trust />} mobile={<TrustMobile />} />
                 </div>
                 <Responsive desktop={<Pricing />} mobile={<PricingMobile />} />
                 <div id="faq" className="scroll-mt-32">

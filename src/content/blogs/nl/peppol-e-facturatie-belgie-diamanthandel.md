@@ -67,9 +67,9 @@ Een dossier met een verkeerd klantrecord kan pas verder wanneer de juiste rechts
 
 Oefen ook een geval waarin de verzendstatus tijdelijk ontbreekt. Laat een collega de bestaande factuur terugvinden zonder een nieuwe aan te maken. Vergelijk wat de verzendgeschiedenis werkelijk toont met het vervolg dat jullie dienstverlener adviseert. Zo is tijdens een drukke week sneller duidelijk welke factuur onderzoek nodig heeft en welke factuur alleen nog op betaling wacht.
 
-## Waar past Carat Logic in dat proces?
+## Waar past CaratLogic in dat proces?
 
-De [Peppol-koppeling van Carat Logic](/nl/integrations/peppol-e-invoicing) beschrijft het verzenden en ontvangen van elektronische facturen via Peppol vanuit de financiële werkwijze van het product. Dat is een vertrekpunt om met het team te kijken hoe jullie documenten door het proces lopen. Het is geen garantie dat elk boekhoudpakket automatisch synchroniseert, alle uitzonderingen zelfstandig worden behandeld of alle bewaareisen zonder aanvullende afspraken zijn gedekt. Neem PEPPOL-063 mee naar een [demo van Carat Logic](/nl/contact-us?tab=demo) en vraag wie welke gegevens kan controleren, welke statussen zichtbaar zijn en waar je het originele bestand met de juiste referentie kunt terugvinden.
+De [Peppol-koppeling van CaratLogic](/nl/integrations/peppol-e-invoicing) beschrijft het verzenden en ontvangen van elektronische facturen via Peppol vanuit de financiële werkwijze van het product. Dat is een vertrekpunt om met het team te kijken hoe jullie documenten door het proces lopen. Het is geen garantie dat elk boekhoudpakket automatisch synchroniseert, alle uitzonderingen zelfstandig worden behandeld of alle bewaareisen zonder aanvullende afspraken zijn gedekt. Neem PEPPOL-063 mee naar een [demo van CaratLogic](/nl/contact-us?tab=demo) en vraag wie welke gegevens kan controleren, welke statussen zichtbaar zijn en waar je het originele bestand met de juiste referentie kunt terugvinden.
 
 ## Veelgestelde vragen
 
@@ -109,6 +109,6 @@ Volgens de federale uitleg kan de verplichting tot ontvangst van gestructureerde
 
 Nee. Bewaar de gestructureerde factuur zelf en zorg dat ze leesbaar kan worden weergegeven. Stem de details van bewaring af met je financiële verantwoordelijke.
 
-### Welke vragen neem ik mee naar een Carat Logic-demo?
+### Welke vragen neem ik mee naar een CaratLogic-demo?
 
 Vraag hoe uitgaande en inkomende documenten worden gekoppeld, welke statussen zichtbaar zijn en hoe je factuurdata controleert en bewaart. Neem zowel een bevestigde verkoop als een inkomende afwijking mee.

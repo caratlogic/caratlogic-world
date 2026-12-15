@@ -74,7 +74,7 @@ Separare le autorizzazioni è utile soprattutto se il commerciale può vedere i 
 
 ## Cosa verificare nella demo del gestionale
 
-La pagina [Financial Operations di Carat Logic](/it/features/invoicing-transactions) descrive la ripartizione di un pagamento del cliente tra saldi aperti pertinenti. Nella [demo di Carat Logic](/it/contact-us?tab=demo) porta tre partite già emesse e un solo movimento come PAY-038. Prova a trovare le tre quote dal pagamento e a tornare al pagamento da ciascuna fattura. Verifica che la terza mostri ancora 500 euro e che il bonifico da 2.000 euro risulti una sola volta.
+La pagina [Financial Operations di CaratLogic](/it/features/invoicing-transactions) descrive la ripartizione di un pagamento del cliente tra saldi aperti pertinenti. Nella [demo di CaratLogic](/it/contact-us?tab=demo) porta tre partite già emesse e un solo movimento come PAY-038. Prova a trovare le tre quote dal pagamento e a tornare al pagamento da ciascuna fattura. Verifica che la terza mostri ancora 500 euro e che il bonifico da 2.000 euro risulti una sola volta.
 
 Chiedi dove si vede una somma non imputata, chi può confermare una rettifica di abbinamento e quali dati si possono esportare. Ripeti la prova con un riferimento bancario già usato e poi con due movimenti distinti dello stesso importo. Questi sono controlli da eseguire nella configurazione reale, non funzionalità da presumere. La descrizione pubblica non implica l’abbinamento automatico della banca o la disponibilità di una specifica integrazione.
 

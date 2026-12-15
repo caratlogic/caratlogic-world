@@ -1,5 +1,6 @@
 "use client";
 
+import { AccentText } from "@/components/landing/accent";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
@@ -7,6 +8,9 @@ import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion";
 import { FOOTER_COLUMNS } from "./footerLinks";
 import { useLinkText } from "./Header";
+import { FooterWordmark } from "./FooterWordmark";
+import { FooterGem } from "./FooterGem";
+import { FooterDots } from "./FooterDots";
 import "./footer-mobile.css";
 
 function ArrowUpRight({ stroke }: { stroke: string }) {
@@ -26,21 +30,24 @@ export function FooterMobile() {
     const t = reduce ? { duration: 0 } : { duration: 0.3, ease: EASE };
 
     return (
-        <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box" }}>
+        <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box", overflowX: "clip" }}>
+            {/* background layers: the dotted field behind the contact area, and the diamond; they take no space */}
+            <FooterDots compact />
+            <FooterGem compact />
             <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 {/* brand */}
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Link href="/" aria-label={tc("brand.home")} style={{ alignSelf: "flex-start" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="Carat Logic" style={{ height: 48, width: "auto", display: "block" }} />
+                        <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="CaratLogic" style={{ height: 48, width: "auto", display: "block" }} />
                     </Link>
                     <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: "rgba(255,255,255,0.72)" }}>{tc("footer.tagline")}</p>
                 </Reveal>
 
-                {/* contact */}
-                <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+                {/* contact (its class only marks where the dotted background ends) */}
+                <div className="ftm-contact" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                     <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}>{tc("footer.questions")}</span>
+                        <span style={{ fontSize: 22, fontWeight: 600, letterSpacing: "-0.02em", color: "#ffffff" }}><AccentText text={tc("footer.questions")} accent={tc("footer.questionsAccent")} light /></span>
                         <span style={{ fontSize: 14, color: "rgba(255,255,255,0.6)" }}>{tc("footer.replyTime")}</span>
                     </Reveal>
                     <Stagger style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: 10 }} stagger={0.08}>
@@ -143,8 +150,21 @@ export function FooterMobile() {
 
                 {/* bottom */}
                 <Reveal y={12} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-                    <span style={{ fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>{tc("footer.copyright")}</span>
+                    <span style={{ display: "flex", flexDirection: "column", gap: 4, fontSize: 12, letterSpacing: "0.04em", color: "rgba(255,255,255,0.5)" }}>
+                        <span>{tc("footer.copyright")}</span>
+                        <span className="ft-powered">
+                            {tc.rich("footer.poweredBy", {
+                                link: () => (
+                                    <a className="ft-keval" href="https://www.kevalai.com/" target="_blank" rel="noopener noreferrer">
+                                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                                        <img src="/keval-ai-logo-white.png" alt="Keval AI" width={88} height={16} decoding="async" />
+                                    </a>
+                                ),
+                            })}
+                        </span>
+                    </span>
                 </Reveal>
+                <FooterWordmark compact />
             </div>
         </footer>
     );

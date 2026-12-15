@@ -74,11 +74,11 @@ Definieren Sie die Freigabekriterien vor dem Vergleich. Beispielsweise darf kein
 
 Ein zweites Augenpaar ist am hilfreichsten, wenn es die Auswahl und die Quellen nachvollziehen kann. Lassen Sie die prüfende Person die korrigierten Exportzeilen selbst gegen die Ursprungsliste und gegebenenfalls gegen den Memo-Beleg prüfen. Nach der Freigabe kontrollieren Sie an repräsentativen Beispielen, ob die freigegebenen Verkaufskanäle dieselbe Verfügbarkeit anzeigen. Diese kurze Kontrolle nach Aktivierung ist nicht dasselbe wie das Öffnen eines ungeprüften Feeds, um mögliche Fehler erst im Verkauf zu entdecken.
 
-## Wie Carat Logic in den Abgleich passt
+## Wie CaratLogic in den Abgleich passt
 
-[Diamond Inventory von Carat Logic](/de/features/diamond-inventory) bietet nach Produktbeschreibung CSV-Import mit Spaltenzuordnung sowie Exporte mit auswählbaren Spalten. Nutzen Sie das für einen kleinen Testlauf mit Ihren Lagerdaten und für einen Vergleich des Ziel-Exports. Prüfen Sie im Test, welche Felder für Eigenschaften und Verfügbarkeit in Ihrer Konfiguration verwendet werden. Der Händler entscheidet, was bei ihm als eindeutige Position gilt und welche Nachweise eine Statusänderung tragen.
+[Diamond Inventory von CaratLogic](/de/features/diamond-inventory) bietet nach Produktbeschreibung CSV-Import mit Spaltenzuordnung sowie Exporte mit auswählbaren Spalten. Nutzen Sie das für einen kleinen Testlauf mit Ihren Lagerdaten und für einen Vergleich des Ziel-Exports. Prüfen Sie im Test, welche Felder für Eigenschaften und Verfügbarkeit in Ihrer Konfiguration verwendet werden. Der Händler entscheidet, was bei ihm als eindeutige Position gilt und welche Nachweise eine Statusänderung tragen.
 
-Leiten Sie daraus keine automatische Bereinigung oder Abnahme ab. Auch eine importierte Spalte beweist ihre korrekte Bedeutung nicht. Für eine [Carat Logic Demo](/de/contact-us?tab=demo) eignet sich eine anonymisierte CSV mit einer Kennung mit führender Null, einem Memo-Ausgang, einem einzelnen Naturdiamanten und einer Partie. Fragen Sie nach dem Importweg sowie nach einer Exportansicht, die genau die für Ihren Abgleich erforderlichen Felder enthält. Bringen Sie dazu die erwarteten Werte und nicht nur eine optisch gut ausgefüllte Beispieltabelle mit.
+Leiten Sie daraus keine automatische Bereinigung oder Abnahme ab. Auch eine importierte Spalte beweist ihre korrekte Bedeutung nicht. Für eine [CaratLogic Demo](/de/contact-us?tab=demo) eignet sich eine anonymisierte CSV mit einer Kennung mit führender Null, einem Memo-Ausgang, einem einzelnen Naturdiamanten und einer Partie. Fragen Sie nach dem Importweg sowie nach einer Exportansicht, die genau die für Ihren Abgleich erforderlichen Felder enthält. Bringen Sie dazu die erwarteten Werte und nicht nur eine optisch gut ausgefüllte Beispieltabelle mit.
 
 ## Häufige Fragen
 

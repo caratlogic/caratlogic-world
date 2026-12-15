@@ -69,11 +69,11 @@ Un indice essenziale può includere l’identificativo del controllo, la version
 
 Controlla la fruibilità prima che qualcuno chieda il programma: una persona autorizzata, che non abbia costruito l’archivio, deve poter aprire la versione pertinente e seguire i rimandi senza dipendere dalla casella di posta dell’autore. Limita i dati visibili in base alla funzione, separa l’indice operativo dai documenti sensibili e proteggi le eventuali esportazioni. Definisci la conservazione secondo la disciplina applicabile e le regole approvate dalla tua impresa. La disponibilità tecnica di un file o il termine di esportazione di un servizio non determinano il periodo legale di conservazione.
 
-## Dove si colloca Carat Logic
+## Dove si colloca CaratLogic
 
-La funzione [KYC Review di Carat Logic](/it/features/kyc-review) può aiutare a organizzare la raccolta delle informazioni, il riesame e le attività da seguire. La distinzione pratica: la scheda operativa aiuta le persone a sapere quale elemento manca e chi lo sta trattando; la valutazione del rischio, le decisioni, la verifica indipendente e i relativi registri restano in capo all’impresa. Non usare lo stato della pratica come prova automatica della conformità dell’intero programma.
+La funzione [KYC Review di CaratLogic](/it/features/kyc-review) può aiutare a organizzare la raccolta delle informazioni, il riesame e le attività da seguire. La distinzione pratica: la scheda operativa aiuta le persone a sapere quale elemento manca e chi lo sta trattando; la valutazione del rischio, le decisioni, la verifica indipendente e i relativi registri restano in capo all’impresa. Non usare lo stato della pratica come prova automatica della conformità dell’intero programma.
 
-I [termini del servizio](/it/terms) chiariscono che Carat Logic non verifica identità, non esegue controlli contro le liste di sanzioni e non fornisce consulenza di conformità. Per valutare l’organizzazione delle revisioni, [richiedi una demo](/it/contact-us?tab=demo) e prova un caso fittizio come KYC-079: chiedi come distinguere un dato mancante, un’attività assegnata e una decisione completata. La prova è più utile se il team arriva con un criterio chiaro su che cosa debba essere visibile a ogni funzione.
+I [termini del servizio](/it/terms) chiariscono che CaratLogic non verifica identità, non esegue controlli contro le liste di sanzioni e non fornisce consulenza di conformità. Per valutare l’organizzazione delle revisioni, [richiedi una demo](/it/contact-us?tab=demo) e prova un caso fittizio come KYC-079: chiedi come distinguere un dato mancante, un’attività assegnata e una decisione completata. La prova è più utile se il team arriva con un criterio chiaro su che cosa debba essere visibile a ogni funzione.
 
 ## Domande frequenti
 
@@ -113,6 +113,6 @@ No. Dimostra che qualcuno ha svolto determinate verifiche, entro un ambito e con
 
 Questa guida non ne stabilisce uno. Identifica le categorie documentali e fai verificare gli obblighi applicabili e la politica dell’impresa. Una durata derivata da un altro ordinamento o dal contratto del software non dovrebbe essere usata come termine legale.
 
-### Carat Logic conduce i test indipendenti o rende il programma conforme?
+### CaratLogic conduce i test indipendenti o rende il programma conforme?
 
-No. Carat Logic supporta il flusso operativo di raccolta e riesame; non conduce le verifiche indipendenti e non determina la conformità dell’impresa. Le persone autorizzate devono poter motivare e documentare ciascuna decisione sulla base di evidenze valutate, non soltanto dello stato mostrato sulla piattaforma.
+No. CaratLogic supporta il flusso operativo di raccolta e riesame; non conduce le verifiche indipendenti e non determina la conformità dell’impresa. Le persone autorizzate devono poter motivare e documentare ciascuna decisione sulla base di evidenze valutate, non soltanto dello stato mostrato sulla piattaforma.

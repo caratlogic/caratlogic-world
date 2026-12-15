@@ -91,7 +91,7 @@ Si trabajas con varias divisas, no sumes directamente euros y dólares. Puedes t
 
 El comprador necesita la descripción aprobada de la gema, las piezas o el peso aplicable, los datos de tratamiento que correspondan y las referencias que se puedan compartir. La tarifa interna, el coste, los datos del proveedor y los términos de otro depósito no deberían viajar por defecto. Crea una copia nueva con una lista expresa de columnas autorizadas y valores estáticos. No envíes la hoja maestra con columnas ocultas: quien recibe una copia editable podría volver a mostrarlas. Si incluyes enlaces a informes o fotos, abre el archivo de salida con un perfil sin permisos internos y comprueba tanto qué se puede ver como qué enlaces siguen funcionando.
 
-Antes de estrenar la plantilla, pide a otra persona que registre una entrada con tratamiento pendiente y una devolución, con los cuatro registros ficticios. Comprueba que pueda explicar qué total cambia en cada caso y qué dato habilita la oferta. La comparación descubre diferencias de criterio que una hoja visualmente ordenada puede ocultar. Si la revisión de depósitos, fichas gemológicas y ubicaciones ya exige conciliar varias copias, [solicita una demostración de Carat Logic](/es/contact-us?tab=demo) y lleva ese caso. Pide que se muestre cómo se registran las piedras individuales, los lotes y las parejas, y cómo se distinguen las entradas y salidas en depósito.
+Antes de estrenar la plantilla, pide a otra persona que registre una entrada con tratamiento pendiente y una devolución, con los cuatro registros ficticios. Comprueba que pueda explicar qué total cambia en cada caso y qué dato habilita la oferta. La comparación descubre diferencias de criterio que una hoja visualmente ordenada puede ocultar. Si la revisión de depósitos, fichas gemológicas y ubicaciones ya exige conciliar varias copias, [solicita una demostración de CaratLogic](/es/contact-us?tab=demo) y lleva ese caso. Pide que se muestre cómo se registran las piedras individuales, los lotes y las parejas, y cómo se distinguen las entradas y salidas en depósito.
 
 ## Preguntas frecuentes
 
@@ -131,6 +131,6 @@ Anota la fecha de entrada o salida y, en otra celda, la fecha acordada de devolu
 
 Envía una copia independiente con los campos autorizados. Revisa también notas, hojas adicionales, fórmulas, enlaces y nombres que puedan revelar información del proveedor o de otra operación.
 
-### ¿La plantilla de Excel está lista para importar a Carat Logic?
+### ¿La plantilla de Excel está lista para importar a CaratLogic?
 
 Es un ejemplo editorial para organizar el trabajo. La correspondencia de columnas y los requisitos de importación deben comprobarse con el producto antes de cargar datos reales. Usa los códigos ficticios para mostrar cómo quieres que funcionen tus vistas.

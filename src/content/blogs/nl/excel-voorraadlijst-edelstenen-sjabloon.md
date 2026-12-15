@@ -109,7 +109,7 @@ Exporteer alleen regels die voor het beoogde aanbod zijn vrijgegeven. Neem in de
 
 Zet een exportdatum op de kopie. Wanneer een klant terugmailt met een selectie, controleer de IDs en vrijgave opnieuw in de master voordat je beschikbaarheid bevestigt. Laat de retourproef onderdeel zijn van je periodieke controle: als een collega alleen het retourvakje aanvinkt en de steen meteen in het verkoopbestand terechtkomt, doet de werkmap iets anders dan het proces vereist.
 
-Gebruik de testgegevens ook als je wilt zien hoe een centrale voorraadoplossing met dezelfde situaties omgaat. Carat Logic documenteert ondersteuning voor losse edelstenen, partijen en paren, en beschrijft inkomende en uitgaande memo’s. [Vraag een demo aan](/nl/contact-us?tab=demo) en laat zien welke vier tellingen je intern moet kunnen onderscheiden. De kolommen in dit artikel zijn een startersmodel voor Excel, geen voorgeschreven importformaat.
+Gebruik de testgegevens ook als je wilt zien hoe een centrale voorraadoplossing met dezelfde situaties omgaat. CaratLogic documenteert ondersteuning voor losse edelstenen, partijen en paren, en beschrijft inkomende en uitgaande memo’s. [Vraag een demo aan](/nl/contact-us?tab=demo) en laat zien welke vier tellingen je intern moet kunnen onderscheiden. De kolommen in dit artikel zijn een startersmodel voor Excel, geen voorgeschreven importformaat.
 
 ## Veelgestelde vragen
 

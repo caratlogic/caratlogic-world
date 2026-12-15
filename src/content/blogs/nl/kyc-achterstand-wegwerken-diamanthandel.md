@@ -66,9 +66,9 @@ Kies een herkenbaar moment waarop de lijnorganisatie het werk overneemt. Voorkom
 
 Leg vast hoe nieuwe gevolgen worden opgepakt als een klant, leverancier of broker een wijziging meldt. Als er een wijziging binnenkomt terwijl de vorige herstelactie nog loopt, laat de dossiereigenaar die in dezelfde geschiedenis vastleggen en laat opnieuw naar de prioriteit kijken. Het is niet nodig om daarvoor elk oud dossier te heropenen. Wel moet duidelijk zijn wie kijkt naar nieuwe informatie, welke datum voor opvolging geldt en wie wordt ingeschakeld wanneer de normale eigenaar afwezig is.
 
-Controleer in de [uitleg over KYC-beoordeling en statusopvolging in Carat Logic](/nl/features/kyc-review) welke activiteiten het product beschrijft: inzendingen en stukken bekijken, de voortgang volgen, notities bijhouden en gericht ontbrekende informatie opvragen. Je eigen beleid en beoordelaars bepalen dossierprioriteit en uitkomst. De openbare beschrijving bevestigt geen automatische prioriteitsberekening, bulkherstel of automatische handelsbeperkingen. Gebruik een hersteloverzicht naast de aanvraagstatussen als je voor die tijdelijke werkstroom extra beslisvelden nodig hebt, en leg vast waar medewerkers de gezaghebbende uitkomst vinden.
+Controleer in de [uitleg over KYC-beoordeling en statusopvolging in CaratLogic](/nl/features/kyc-review) welke activiteiten het product beschrijft: inzendingen en stukken bekijken, de voortgang volgen, notities bijhouden en gericht ontbrekende informatie opvragen. Je eigen beleid en beoordelaars bepalen dossierprioriteit en uitkomst. De openbare beschrijving bevestigt geen automatische prioriteitsberekening, bulkherstel of automatische handelsbeperkingen. Gebruik een hersteloverzicht naast de aanvraagstatussen als je voor die tijdelijke werkstroom extra beslisvelden nodig hebt, en leg vast waar medewerkers de gezaghebbende uitkomst vinden.
 
-Neem de drie fictieve dossiers mee naar een [Carat Logic-demo](/nl/contact-us?tab=demo). Laat zien dat de actieve relatie met een gewijzigde eigendomsstructuur een aangewezen beoordelaar nodig heeft, dat de stabiele leverancier een specifieke aanvulvraag krijgt en dat de beëindigde relatie geen nieuwe uitnodiging krijgt. Vraag waar je de uitkomst of bewijsverwijzing vastlegt en hoe het team kan zien wanneer een aanvulling nog op een beslissing wacht. Gebruik hiervoor verzonnen namen en documenten; het doel is te toetsen hoe het werk wordt overgedragen, niet een echt dossier te behandelen.
+Neem de drie fictieve dossiers mee naar een [CaratLogic-demo](/nl/contact-us?tab=demo). Laat zien dat de actieve relatie met een gewijzigde eigendomsstructuur een aangewezen beoordelaar nodig heeft, dat de stabiele leverancier een specifieke aanvulvraag krijgt en dat de beëindigde relatie geen nieuwe uitnodiging krijgt. Vraag waar je de uitkomst of bewijsverwijzing vastlegt en hoe het team kan zien wanneer een aanvulling nog op een beslissing wacht. Gebruik hiervoor verzonnen namen en documenten; het doel is te toetsen hoe het werk wordt overgedragen, niet een echt dossier te behandelen.
 
 ## Veelgestelde vragen
 
@@ -108,6 +108,6 @@ Zij kunnen tijdgevoelige handelscontext geven, zoals een geplande levering of ee
 
 Bekijk de toegevoegde instroom, inhoudelijk beoordeelde dossiers, gegronde escalaties en gedocumenteerde sluitingen afzonderlijk. Zo zie je of een nieuw gevonden archief het totaal verhoogt terwijl de werkvoorraad met hoge prioriteit juist krimpt.
 
-### Ruimt Carat Logic de KYC-achterstand automatisch op?
+### Ruimt CaratLogic de KYC-achterstand automatisch op?
 
 De beschreven functies ondersteunen inzage, voortgang, notities en gerichte opvolging. De volgorde, bewijswaardering, escalatie en besluitvorming blijven in handen van je organisatie. Toets in een demo hoe de afzonderlijke taken binnen je eigen werkwijze gevolgd worden.

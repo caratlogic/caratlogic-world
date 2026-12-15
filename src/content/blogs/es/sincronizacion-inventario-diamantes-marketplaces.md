@@ -66,11 +66,11 @@ Ensaya también una carga incremental y un reemplazo con pocos registros fictici
 
 Para revisar la operación ordinaria, mide cuántas referencias no coinciden con el maestro, cuáles siguen comprables pese a estar reservadas y cuánto tiempo permanece cada incidencia abierta. Separa las exclusiones previstas por reglas del canal de los errores reales. Asigna responsables para incidencias de identidad, disponibilidad y publicación. Una lista breve de discrepancias con prueba y seguimiento sirve mejor que un porcentaje de éxito calculado sobre transmisiones sin verificar.
 
-## Cómo encaja Carat Logic
+## Cómo encaja CaratLogic
 
-El [inventario de diamantes de Carat Logic](/es/features/diamond-inventory) documenta el registro de especificaciones, disponibilidad y correspondencia de columnas en importaciones CSV. La [página de Carat Logic](/es) explica que la plataforma puede enviar existencias y recibir actualizaciones mediante conexiones con marketplaces. Para evaluar un canal concreto, confirma qué campos admite en cada sentido, qué resultado te devuelve por fila y cómo verificarías una retirada. La descripción pública no garantiza sincronización instantánea, bloqueo simultáneo entre plataformas ni un comportamiento idéntico de todos los conectores.
+El [inventario de diamantes de CaratLogic](/es/features/diamond-inventory) documenta el registro de especificaciones, disponibilidad y correspondencia de columnas en importaciones CSV. La [página de CaratLogic](/es) explica que la plataforma puede enviar existencias y recibir actualizaciones mediante conexiones con marketplaces. Para evaluar un canal concreto, confirma qué campos admite en cada sentido, qué resultado te devuelve por fila y cómo verificarías una retirada. La descripción pública no garantiza sincronización instantánea, bloqueo simultáneo entre plataformas ni un comportamiento idéntico de todos los conectores.
 
-Si la disponibilidad no coincide, abre la conversación con datos útiles: referencia interna, canal, estado previsto, acción enviada y lo que sigue viendo el comprador. Puedes [pedir una demo de Carat Logic](/es/contact-us?tab=demo) con un ejemplo anonimizado de reserva, rechazo y verificación posterior. Así podrás comprobar si la operativa, incluidas las comprobaciones manuales que resulten necesarias, encaja con la forma de reservar y atender pedidos de tu empresa.
+Si la disponibilidad no coincide, abre la conversación con datos útiles: referencia interna, canal, estado previsto, acción enviada y lo que sigue viendo el comprador. Puedes [pedir una demo de CaratLogic](/es/contact-us?tab=demo) con un ejemplo anonimizado de reserva, rechazo y verificación posterior. Así podrás comprobar si la operativa, incluidas las comprobaciones manuales que resulten necesarias, encaja con la forma de reservar y atender pedidos de tu empresa.
 
 ## Preguntas frecuentes
 

@@ -57,7 +57,7 @@ Se una parte non è disponibile nel formato richiesto, la squadra documenta la l
 
 Cerca la data esatta che fa partire il conto alla rovescia: richiesta di disdetta, fine del periodo pagato o altra data definita. Poi chiedi se, dopo tale data, potrai entrare nel gestionale, richiedere un export o usare entrambe le opzioni. Chiarisci il formato, i dati inclusi, il canale di consegna, il tempo di preparazione ed eventuali costi. Un termine entro cui puoi chiedere i dati non equivale sempre a un tempo massimo entro cui li riceverai.
 
-Alla verifica editoriale del 1º dicembre 2026, la sezione 15 dei [termini pubblici di Carat Logic](/it/terms) indica che, dopo la data di fine, i dati restano disponibili per l’esportazione su richiesta per 30 giorni. La [privacy policy](/it/privacy-policy) precisa che dati cancellati possono restare per un tempo limitato nelle copie di backup fino alla loro sovrascrittura. Per pianificare, tratta la finestra come periodo per richiedere l’export, non come conferma di download autonomo, copertura di tutti gli allegati o consegna entro una certa data. Leggi le condizioni applicabili al contratto in esame e verifica a parte che cosa accade alle copie residue.
+Alla verifica editoriale del 1º dicembre 2026, la sezione 15 dei [termini pubblici di CaratLogic](/it/terms) indica che, dopo la data di fine, i dati restano disponibili per l’esportazione su richiesta per 30 giorni. La [privacy policy](/it/privacy-policy) precisa che dati cancellati possono restare per un tempo limitato nelle copie di backup fino alla loro sovrascrittura. Per pianificare, tratta la finestra come periodo per richiedere l’export, non come conferma di download autonomo, copertura di tutti gli allegati o consegna entro una certa data. Leggi le condizioni applicabili al contratto in esame e verifica a parte che cosa accade alle copie residue.
 
 Definisci chi invia la richiesta e chi accerta di avere ricevuto tutti i dati concordati. Pianifica una verifica prima della fine del servizio, non soltanto dopo. La persona che firma l’uscita deve sapere dove trovare l’inventario dei file consegnati, quali controlli sono passati, quali lacune sono state approvate e quali copie vanno protette o eliminate secondo le regole dell’azienda. Evita di esportare dati non pertinenti «nel dubbio»: più copie non controllate non migliorano la possibilità di recuperare il lavoro.
 
@@ -67,11 +67,11 @@ Prima della prova assegna un referente a ciascun controllo. Il magazzino verific
 
 Se il risultato è parziale, separa i limiti conosciuti dalle questioni ancora aperte. Un campo assente ma non necessario può essere accettato; un identificativo alterato che impedisce di riconciliare più memo richiede una soluzione verificabile. Fai approvare l’alternativa prima dell’acquisto e stabilisci quando ripetere il test, per esempio dopo una modifica del formato di esportazione rilevante. Conserva il verbale insieme alle condizioni applicabili, senza credenziali né dati reali del campione.
 
-## Cosa verificare con Carat Logic
+## Cosa verificare con CaratLogic
 
-[Carat Logic](/it) presenta archiviazione cloud cifrata e backup automatici nelle proprie informazioni pubbliche. La [funzione inventario diamanti](/it/features/diamond-inventory) descrive la scelta delle colonne da includere negli export di magazzino. Queste informazioni indicano due funzioni diverse e non bastano per stabilire frequenza, tempo di ripristino, possibilità di recupero autonomo o contenuto di un pacchetto di uscita. Non presumere che lo storico dei memo e gli allegati viaggino con l’export della lista.
+[CaratLogic](/it) presenta archiviazione cloud cifrata e backup automatici nelle proprie informazioni pubbliche. La [funzione inventario diamanti](/it/features/diamond-inventory) descrive la scelta delle colonne da includere negli export di magazzino. Queste informazioni indicano due funzioni diverse e non bastano per stabilire frequenza, tempo di ripristino, possibilità di recupero autonomo o contenuto di un pacchetto di uscita. Non presumere che lo storico dei memo e gli allegati viaggino con l’export della lista.
 
-Per la [demo di Carat Logic](/it/contact-us?tab=demo), prepara un campione fittizio con stock, memo e file, una persona autorizzata a ricevere l’export e un criterio scritto per dichiarare la prova superata. Chiedi di distinguere ciò che l’utente può fare in autonomia da ciò che richiede assistenza. A fine incontro annota cosa hai visto, cosa è stato soltanto descritto e cosa resta da confermare prima dell’acquisto. È un modo concreto per scegliere senza attribuire al sistema promesse che il test non ha verificato.
+Per la [demo di CaratLogic](/it/contact-us?tab=demo), prepara un campione fittizio con stock, memo e file, una persona autorizzata a ricevere l’export e un criterio scritto per dichiarare la prova superata. Chiedi di distinguere ciò che l’utente può fare in autonomia da ciò che richiede assistenza. A fine incontro annota cosa hai visto, cosa è stato soltanto descritto e cosa resta da confermare prima dell’acquisto. È un modo concreto per scegliere senza attribuire al sistema promesse che il test non ha verificato.
 
 ## Domande frequenti
 
@@ -107,7 +107,7 @@ Pianificalo secondo i termini applicabili e prova il percorso prima che il contr
 
 Non necessariamente. Verifica le politiche del fornitore per copie residue e sovrascrittura. La finestra di export e la durata delle copie di backup sono elementi distinti.
 
-### Cosa indica la finestra di 30 giorni di Carat Logic?
+### Cosa indica la finestra di 30 giorni di CaratLogic?
 
 La sezione 15 indica che i dati sono disponibili per esportazione su richiesta per 30 giorni dopo la fine. Non usarla come promessa di consegna, download indefinito o inclusione di qualunque allegato.
 

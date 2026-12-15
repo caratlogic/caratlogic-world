@@ -63,11 +63,11 @@ Auch ein Zugang zum vollständigen Profil ist nicht gleichbedeutend mit einer um
 
 KYC ist außerdem nicht die einzige Erwägung bei einem Exportvorgang. Produktbezogene Nachweise, die Abwicklung einer Zahlung und weitere für den Handel maßgebliche Prüfungen sind gegebenenfalls getrennt zu dokumentieren. Verwenden Sie MyKYCBank nicht als Beleg dafür, dass eine bestimmte Ware einen bestimmten Ursprung hat oder ein konkreter Versand sämtliche Voraussetzungen erfüllt. Kennzeichnen Sie, wofür eine Akte verwendet wurde. Das macht Fragen aus dem Einkauf oder Vertrieb leichter beantwortbar, ohne den Umfang eines vorhandenen Nachweises zu überschätzen.
 
-## Wo Carat Logic bei der internen Bearbeitung helfen kann
+## Wo CaratLogic bei der internen Bearbeitung helfen kann
 
-Die [Carat-Logic-Seite zur KYC-Prüfung](/de/features/kyc-review) beschreibt den Umgang mit eingereichten Informationen, gezielte Nachforderungen, Statusverfolgung und Notizen zur Prüfung. Das sind Funktionen für den internen Arbeitsablauf. Laut [Abschnitt 10 der veröffentlichten Bedingungen](/de/terms) sammelt und verfolgt das Produkt KYC-Informationen und unterstützt die Prüfung durch das Team; es verifiziert keine Identitäten und prüft nicht gegen Sanktionslisten. Ein Eintrag in Carat Logic bestätigt auch nicht, dass das Team ein vollständiges externes Profil eingesehen oder eine Geschäftsbeziehung genehmigt hat.
+Die [CaratLogic-Seite zur KYC-Prüfung](/de/features/kyc-review) beschreibt den Umgang mit eingereichten Informationen, gezielte Nachforderungen, Statusverfolgung und Notizen zur Prüfung. Das sind Funktionen für den internen Arbeitsablauf. Laut [Abschnitt 10 der veröffentlichten Bedingungen](/de/terms) sammelt und verfolgt das Produkt KYC-Informationen und unterstützt die Prüfung durch das Team; es verifiziert keine Identitäten und prüft nicht gegen Sanktionslisten. Ein Eintrag in CaratLogic bestätigt auch nicht, dass das Team ein vollständiges externes Profil eingesehen oder eine Geschäftsbeziehung genehmigt hat.
 
-Für den hier beschriebenen Ablauf ist keine technische Schnittstelle zwischen MyKYCBank und Carat Logic vorausgesetzt. Ein Team kann, soweit seine Regeln es zulassen, in der internen Akte Quelle und Abrufdatum angeben und den offenen Prüfschritt verfolgen. Es sollte jedoch keine Synchronisierung, automatische Übernahme von Belegen oder Freigabe aufgrund eines Portalstatus erwarten. In einer [Carat-Logic-Demo](/de/contact-us?tab=demo) können Sie KYC-077 mit fiktiven Daten nachstellen. Lassen Sie zeigen, wo eine fehlende Information notiert wird, wer den nächsten Schritt übernehmen kann und wie das Team eine extern entstandene Information getrennt von der internen Entscheidung darstellt.
+Für den hier beschriebenen Ablauf ist keine technische Schnittstelle zwischen MyKYCBank und CaratLogic vorausgesetzt. Ein Team kann, soweit seine Regeln es zulassen, in der internen Akte Quelle und Abrufdatum angeben und den offenen Prüfschritt verfolgen. Es sollte jedoch keine Synchronisierung, automatische Übernahme von Belegen oder Freigabe aufgrund eines Portalstatus erwarten. In einer [CaratLogic-Demo](/de/contact-us?tab=demo) können Sie KYC-077 mit fiktiven Daten nachstellen. Lassen Sie zeigen, wo eine fehlende Information notiert wird, wer den nächsten Schritt übernehmen kann und wie das Team eine extern entstandene Information getrennt von der internen Entscheidung darstellt.
 
 ## Häufige Fragen
 
@@ -103,10 +103,10 @@ Nicht automatisch. Prüfen Sie den zulässigen Umfang und ob eine nachvollziehba
 
 Aus den Portalbedingungen lässt sich keine einheitliche Pflicht für alle Exporteure ableiten. Bestimmen Sie die für Ihre Tätigkeit und den konkreten Fall anwendbaren Verfahren mit der dafür zuständigen Stelle.
 
-### Kann Carat Logic Unterlagen automatisch aus MyKYCBank übernehmen?
+### Kann CaratLogic Unterlagen automatisch aus MyKYCBank übernehmen?
 
 Der hier beschriebene Ablauf setzt keine Verbindung voraus. Eine Schnittstelle oder automatische Übertragung wird nicht behauptet. Prüfen Sie eine solche Anforderung vor einer Einführung ausdrücklich.
 
-### Verifiziert Carat Logic Identitäten oder prüft es Sanktionslisten?
+### Verifiziert CaratLogic Identitäten oder prüft es Sanktionslisten?
 
-Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt Identitätsverifizierung und Prüfung gegen Sanktionslisten aus. Carat Logic unterstützt Sammlung, Prüfung durch das Team und Nachverfolgung.
+Nein. Abschnitt 10 der veröffentlichten Bedingungen schließt Identitätsverifizierung und Prüfung gegen Sanktionslisten aus. CaratLogic unterstützt Sammlung, Prüfung durch das Team und Nachverfolgung.

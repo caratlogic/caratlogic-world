@@ -67,11 +67,11 @@ Si vous suivez la performance interne, comptez aussi les dossiers qui ont un pro
 
 Une balance âgée est une photographie : elle ne prévoit pas les encaissements et ne tranche pas une question de dépréciation comptable. Elle ne fixe pas non plus de délai légal, de pénalité ni de procédure applicable à un marché. Utilisez-la pour orienter la prochaine action interne vers la bonne personne et les bonnes pièces, sans transformer les seuils du tableau en conclusions automatiques.
 
-## Vérifier la chaîne facture, paiement et solde dans Carat Logic
+## Vérifier la chaîne facture, paiement et solde dans CaratLogic
 
-La page [Carat Logic dédiée aux opérations financières](/fr/features/invoicing-transactions) décrit la gestion des factures et des avoirs, les soldes clients ainsi que l’enregistrement et l’affectation des paiements. Elle présente aussi le suivi des sorties en confié et la facturation des articles acceptés, ce qui permet de poser, en démonstration, la question de la séparation entre biens confiés et factures émises.
+La page [CaratLogic dédiée aux opérations financières](/fr/features/invoicing-transactions) décrit la gestion des factures et des avoirs, les soldes clients ainsi que l’enregistrement et l’affectation des paiements. Elle présente aussi le suivi des sorties en confié et la facturation des articles acceptés, ce qui permet de poser, en démonstration, la question de la séparation entre biens confiés et factures émises.
 
-Pour une [démonstration Carat Logic](/fr/contact-us?tab=demo), apportez un export anonymisé avec une échéance, un paiement partiel, un compte avec litige et un mouvement postérieur à l’arrêté. Demandez comment vérifier le solde par facture et quelles données peuvent alimenter votre méthode de revue. Faites préciser si vos tranches, dates de référence, indicateurs de litige et responsables peuvent être traités dans votre configuration ou dans un rapport séparé. L’existence de fonctions de facturation et d’affectation ne garantit pas qu’un scénario de relance ou d’escalade soit automatisé.
+Pour une [démonstration CaratLogic](/fr/contact-us?tab=demo), apportez un export anonymisé avec une échéance, un paiement partiel, un compte avec litige et un mouvement postérieur à l’arrêté. Demandez comment vérifier le solde par facture et quelles données peuvent alimenter votre méthode de revue. Faites préciser si vos tranches, dates de référence, indicateurs de litige et responsables peuvent être traités dans votre configuration ou dans un rapport séparé. L’existence de fonctions de facturation et d’affectation ne garantit pas qu’un scénario de relance ou d’escalade soit automatisé.
 
 ## Questions fréquentes
 

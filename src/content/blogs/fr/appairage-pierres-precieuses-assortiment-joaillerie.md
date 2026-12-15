@@ -72,11 +72,11 @@ Le client peut acheter la composition en bloc. La fiche commerciale et l’offre
 
 Pour la remise à l’atelier, joignez la vue d’ensemble, la table des emplacements et la référence de chaque sachet. Un lot transmis en une seule boîte ne devient pas anonyme pour autant. Avant l’envoi, comparez les références physiques à la fiche approuvée, recomptez les 17 composants et rangez les secours à part. Si le plan est corrigé à réception, demandez au destinataire de signaler l’écart et envoyez un relevé révisé plutôt que de valider une modification seulement à l’oral. Cela évite de découvrir au retour qu’un rubis prévu pour une autre position a été monté.
 
-## Tester ce flux dans Carat Logic avant de l’adopter
+## Tester ce flux dans CaratLogic avant de l’adopter
 
-[Carat Logic présente le suivi des assortiments dans Gem Inventory](/fr/features/gem-inventory) : création d’une composition nommée, calcul du poids cumulé, de la taille moyenne, du coût total et du prix de vente de la composition, réservation signalée pour les composants, fiche détaillée et lien de présentation. Utilisez les 17 références de l’exemple pour montrer ce que la fiche fait réellement apparaître, et vérifiez au passage que le destinataire ne voit pas d’informations internes indésirables.
+[CaratLogic présente le suivi des assortiments dans Gem Inventory](/fr/features/gem-inventory) : création d’une composition nommée, calcul du poids cumulé, de la taille moyenne, du coût total et du prix de vente de la composition, réservation signalée pour les composants, fiche détaillée et lien de présentation. Utilisez les 17 références de l’exemple pour montrer ce que la fiche fait réellement apparaître, et vérifiez au passage que le destinataire ne voit pas d’informations internes indésirables.
 
-[Demandez une démonstration de Carat Logic](/fr/contact-us?tab=demo). Faites afficher la v1, changer le composant R1, contrôler le poids et retrouver les réservations. Demandez comment votre configuration gère le lien partagé après modification, l’ancienne fiche, une date de réservation et l’enregistrement de l’accord acheteur et atelier. Si un élément n’est pas conservé ou verrouillé comme l’exige votre procédure, gardez une fiche ou un relevé externe daté et relié à la transaction. Ne présumez pas que le logiciel approuve ou libère les pierres pour vous.
+[Demandez une démonstration de CaratLogic](/fr/contact-us?tab=demo). Faites afficher la v1, changer le composant R1, contrôler le poids et retrouver les réservations. Demandez comment votre configuration gère le lien partagé après modification, l’ancienne fiche, une date de réservation et l’enregistrement de l’accord acheteur et atelier. Si un élément n’est pas conservé ou verrouillé comme l’exige votre procédure, gardez une fiche ou un relevé externe daté et relié à la transaction. Ne présumez pas que le logiciel approuve ou libère les pierres pour vous.
 
 ## Questions fréquentes
 

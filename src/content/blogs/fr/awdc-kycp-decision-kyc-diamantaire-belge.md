@@ -47,13 +47,13 @@ Le plus utile est de distinguer la note passée de l’action actuelle. Si le cl
 
 Si votre entreprise conserve une note de travail en dehors de KYCP, définissez quelles données y sont nécessaires. Souvent, une référence au dossier d’origine, le périmètre du contrôle et le nom de la personne responsable suffisent pour le suivi courant. La duplication systématique des pièces augmente le nombre d’endroits où les informations doivent être protégées et mises à jour. N’engagez ni copie ni import sans vérifier les droits d’accès, la procédure applicable et la possibilité technique réellement disponible. Gardez un mode opératoire clair pour qu’un collègue autorisé puisse retrouver les preuves si l’activité l’exige.
 
-## Quelle place pour Carat Logic dans l’organisation du suivi ?
+## Quelle place pour CaratLogic dans l’organisation du suivi ?
 
-La page [revue KYC et suivi des statuts de Carat Logic](/fr/features/kyc-review) décrit la possibilité d’examiner des réponses et des pièces reçues, de demander des informations manquantes, de garder des notes et de suivre l’avancement. Ces fonctions aident à organiser le travail de collecte et de revue. Elles ne doivent pas être assimilées aux contrôles de KYCP ou à une vérification externe. L’[article 10 des conditions de Carat Logic](/fr/terms) précise que Carat Logic ne vérifie pas les identités, ne procède pas au filtrage sur les listes de sanctions et ne fournit pas de conseil juridique ou de conformité.
+La page [revue KYC et suivi des statuts de CaratLogic](/fr/features/kyc-review) décrit la possibilité d’examiner des réponses et des pièces reçues, de demander des informations manquantes, de garder des notes et de suivre l’avancement. Ces fonctions aident à organiser le travail de collecte et de revue. Elles ne doivent pas être assimilées aux contrôles de KYCP ou à une vérification externe. L’[article 10 des conditions de CaratLogic](/fr/terms) précise que CaratLogic ne vérifie pas les identités, ne procède pas au filtrage sur les listes de sanctions et ne fournit pas de conseil juridique ou de conformité.
 
-On peut donc étudier les deux outils à partir de besoins différents. Si KYCP est utilisé, l’équipe détermine où retrouver le résultat produit par le portail et décide comment le documenter dans son circuit de travail. Si elle utilise Carat Logic pour recueillir ou revoir certains éléments, elle définit les états et les notes qui permettent de reprendre le dossier sans reproduire un résultat externe non vérifié. Rien ici ne promet une intégration, une synchronisation, un partage de documents ni une mise à jour automatique entre les deux services. Un statut fonctionnel n’est pas une décision juridique ou commerciale par lui-même.
+On peut donc étudier les deux outils à partir de besoins différents. Si KYCP est utilisé, l’équipe détermine où retrouver le résultat produit par le portail et décide comment le documenter dans son circuit de travail. Si elle utilise CaratLogic pour recueillir ou revoir certains éléments, elle définit les états et les notes qui permettent de reprendre le dossier sans reproduire un résultat externe non vérifié. Rien ici ne promet une intégration, une synchronisation, un partage de documents ni une mise à jour automatique entre les deux services. Un statut fonctionnel n’est pas une décision juridique ou commerciale par lui-même.
 
-Lors d’une [démonstration de Carat Logic](/fr/contact-us?tab=demo), prenez un dossier fictif inspiré de KYC-076. Demandez comment un réviseur peut retrouver une demande de pièce, consulter la réponse et consigner le suivi. Déterminez ensuite ce que votre équipe doit conserver à part pour le filtrage externe et la décision interne. Cette mise en situation est plus instructive qu’une liste de fonctionnalités : elle montre ce qu’un commercial peut comprendre du dossier au moment où il doit agir, et ce qui reste du ressort de la procédure validée.
+Lors d’une [démonstration de CaratLogic](/fr/contact-us?tab=demo), prenez un dossier fictif inspiré de KYC-076. Demandez comment un réviseur peut retrouver une demande de pièce, consulter la réponse et consigner le suivi. Déterminez ensuite ce que votre équipe doit conserver à part pour le filtrage externe et la décision interne. Cette mise en situation est plus instructive qu’une liste de fonctionnalités : elle montre ce qu’un commercial peut comprendre du dossier au moment où il doit agir, et ce qui reste du ressort de la procédure validée.
 
 ## Questions fréquentes
 
@@ -89,10 +89,10 @@ Non. La notification signale une actualisation à traiter. L’équipe vérifie 
 
 Communiquez l’état de la décision et l’action qu’il peut ou non entreprendre selon la procédure, sans lui transmettre des pièces sensibles dont il n’a pas besoin. Un dossier reçu doit rester distinct d’un compte accepté.
 
-### Carat Logic vérifie-t-il l’identité ou filtre-t-il les listes de sanctions ?
+### CaratLogic vérifie-t-il l’identité ou filtre-t-il les listes de sanctions ?
 
 Non. Ses conditions décrivent un outil de collecte, de revue et de suivi, sans vérification d’identité ni filtrage sur les listes de sanctions. Ces vérifications relèvent des processus et services autorisés de l’entreprise.
 
-### Les résultats de KYCP sont-ils synchronisés avec Carat Logic ?
+### Les résultats de KYCP sont-ils synchronisés avec CaratLogic ?
 
 Ne supposez pas l’existence d’une synchronisation. Le cas présenté décrit un mode de suivi indépendant : le négociant sait où retrouver le résultat externe et où la décision interne a été consignée, sans présumer de connecteur.

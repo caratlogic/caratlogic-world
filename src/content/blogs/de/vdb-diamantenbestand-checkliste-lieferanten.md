@@ -72,11 +72,11 @@ Für den laufenden Betrieb sollte jedes Angebot einen klaren Verantwortlichen ha
 
 Sobald mehrere Personen Angebote bearbeiten, hilft ein kurzer Übergabevermerk. Er nennt den letzten bestätigten Stand und die noch offene Entscheidung. So kann der Vertrieb bei einer Nachfrage Auskunft geben, ohne vorschnell eine Zusage zu machen oder dieselbe Korrektur zweimal anzustoßen.
 
-## Wo Carat Logic in diesen Ablauf passt
+## Wo CaratLogic in diesen Ablauf passt
 
-Eine zentrale [Diamantverwaltung](/de/features/diamond-inventory) kann die Ausgangsdaten für solche Kontrollen bündeln. Carat Logic beschreibt die Verwaltung von Diamantdatensätzen, Spezifikationen und Zertifikaten sowie Exportmöglichkeiten. Das Unternehmen nennt VDB als Marktplatzanbindung. Welche Felder und Arbeitsabläufe Ihr Konto konkret unterstützt, sollte sich das Team anhand eines überprüfbaren Beispiels zeigen lassen. Eine Anbindung ersetzt weder die Medienfreigabe noch die Entscheidung, ob ein Stein noch angeboten werden darf.
+Eine zentrale [Diamantverwaltung](/de/features/diamond-inventory) kann die Ausgangsdaten für solche Kontrollen bündeln. CaratLogic beschreibt die Verwaltung von Diamantdatensätzen, Spezifikationen und Zertifikaten sowie Exportmöglichkeiten. Das Unternehmen nennt VDB als Marktplatzanbindung. Welche Felder und Arbeitsabläufe Ihr Konto konkret unterstützt, sollte sich das Team anhand eines überprüfbaren Beispiels zeigen lassen. Eine Anbindung ersetzt weder die Medienfreigabe noch die Entscheidung, ob ein Stein noch angeboten werden darf.
 
-Nehmen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) einen anonymisierten Beispielbestand mit. Lassen Sie sich zeigen, wie eine Position mit Bericht und korrekter Kategorie vorbereitet wird, wie das Team unpassende Medien ausnimmt und wie es eine Abweichung nach dem Übergang prüft. Fragen Sie auch, ob und wie Rückmeldungen zu einer Halteanfrage im vorgesehenen Ablauf sichtbar sind. So lässt sich der Funktionsumfang für Ihren Betrieb beurteilen, ohne ihn aus einer Mustervorlage abzuleiten.
+Nehmen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) einen anonymisierten Beispielbestand mit. Lassen Sie sich zeigen, wie eine Position mit Bericht und korrekter Kategorie vorbereitet wird, wie das Team unpassende Medien ausnimmt und wie es eine Abweichung nach dem Übergang prüft. Fragen Sie auch, ob und wie Rückmeldungen zu einer Halteanfrage im vorgesehenen Ablauf sichtbar sind. So lässt sich der Funktionsumfang für Ihren Betrieb beurteilen, ohne ihn aus einer Mustervorlage abzuleiten.
 
 ## Häufige Fragen
 

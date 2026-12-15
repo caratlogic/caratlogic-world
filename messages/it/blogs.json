@@ -1,10 +1,12 @@
 {
     "meta": {
-        "title": "Blog | Carat Logic",
-        "description": "Articoli su inventario di diamanti e gemme, gestione dei memo, KYC, fatturazione e organizzazione di un team commerciale con Carat Logic."
+        "title": "Blog | CaratLogic",
+        "description": "Articoli su inventario di diamanti e gemme, gestione dei memo, KYC, fatturazione e organizzazione di un team commerciale con CaratLogic."
     },
     "title": "Blog",
     "search": "Cerca nel blog",
+    "all": "Tutti",
+    "read": "Leggi l’articolo",
     "empty": "Nessun articolo corrisponde a “{query}”.",
     "readTime": "{minutes} min di lettura",
     "showMore": "Mostra altri",
@@ -12,9 +14,9 @@
     "article": {
         "breadcrumb": "Percorso di navigazione",
         "onThisPage": "In questa pagina",
-        "demoTitle": "Scopra come Carat Logic KYC organizza l’onboarding di clienti e fornitori",
+        "demoTitle": "Scopra come CaratLogic KYC organizza l’onboarding di clienti e fornitori",
         "more": "Altri articoli",
         "allBlogs": "Tutti gli articoli",
-        "demoTitleInventory": "Scopra come Carat Logic Inventory riunisce pietre, memo e fatture in un unico posto"
+        "demoTitleInventory": "Scopra come CaratLogic Inventory riunisce pietre, memo e fatture in un unico posto"
     }
 }

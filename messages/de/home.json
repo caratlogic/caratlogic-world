@@ -8,9 +8,8 @@
         "title": "Diamant- und Edelsteinbestand, Verkauf & KYC.",
         "titleMuted": "Alles an einem Ort.",
         "lead": "Verfolgen Sie jeden Stein, verwalten Sie Memos und Aufträge, behalten Sie Zahlungen im Blick und binden Sie Kunden und Lieferanten mit <dark>anpassbaren KYC-Abläufen</dark> ein.",
-        "getStartedFree": "Kostenlos starten",
-        "dashboardAlt": "Carat Logic Dashboard Geschäftsübersicht mit Bestandswert, Memo-Volumen, Forderungen und Kapitalposition",
-        "phoneAlt": "Carat Logic Geschäftsübersicht auf dem Smartphone mit Nettovermögen, Kapitalposition und Partnerengagement",
+        "dashboardAlt": "CaratLogic Dashboard Geschäftsübersicht mit Bestandswert, Memo-Volumen, Forderungen und Kapitalposition",
+        "phoneAlt": "CaratLogic Geschäftsübersicht auf dem Smartphone mit Nettovermögen, Kapitalposition und Partnerengagement",
         "chips": {
             "totalCost": "Eigenbestand zu Kosten",
             "stockSummary": "{stock} Bestand · {carats} ct",
@@ -18,15 +17,52 @@
             "memos": "{count} Memos",
             "invoicePaid": "Rechnung bezahlt",
             "receivablesUpdated": "Forderungen aktualisiert"
-        }
+        },
+        "live": "Live-Aktivität",
+        "justNow": "Gerade eben",
+        "toasts": [
+            {
+                "title": "Memo #M-1042 zurückgegeben",
+                "text": "8 Steine · 12.40 ct wieder im Bestand"
+            },
+            {
+                "title": "Rechnung #INV-2321 bezahlt",
+                "text": "$6,840 · Forderungen aktualisiert"
+            },
+            {
+                "title": "KYC genehmigt",
+                "text": "Shah Diamonds · 5 von 5 Dokumenten"
+            },
+            {
+                "title": "RapNet-Synchronisierung abgeschlossen",
+                "text": "309 Steine aktualisiert"
+            },
+            {
+                "title": "Stein hinzugefügt",
+                "text": "RD 1.02 ct · F · VS1 · GIA"
+            }
+        ],
+        "field": [
+            "DM-2041 · Verfügbar",
+            "#M-1042 · In Memo",
+            "#SO-2320 · Versandt",
+            "Rechnung bezahlt",
+            "KYC genehmigt",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Bald fällig",
+            "OV 0.90ct · G · VVS2"
+        ]
     },
     "logos": {
-        "title": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns"
+        "title": "Diamanten- und Edelsteinunternehmen weltweit vertrauen uns",
+        "reviewed": "Bewertet auf Trustpilot",
+        "reviewAria": "Was {name} über CaratLogic sagt"
     },
     "platform": {
-        "pill": "Die Carat Logic Plattform",
+        "pill": "Die CaratLogic Plattform",
         "title": "Mehr Kontrolle über jeden Stein, jeden Verkauf und jede Zahlung.",
-        "lead": "Verfügbaren Bestand finden, Transaktionen verwalten, mit Käufern in Kontakt bleiben und Ihr Geschäft im Blick behalten – alles in Carat Logic.",
+        "titleAccent": "jeden",
+        "lead": "Verfügbaren Bestand finden, Transaktionen verwalten, mit Käufern in Kontakt bleiben und Ihr Geschäft im Blick behalten – alles in CaratLogic.",
         "cards": [
             {
                 "title": "Den richtigen Stein schneller finden",
@@ -48,11 +84,29 @@
                 "title": "Daten schützen. Teamzugriff steuern.",
                 "desc": "Legen Sie mit Rollen und Berechtigungen fest, wer Ihre Geschäftsdaten sehen und ändern darf. Verschlüsselter Cloud-Speicher und automatische Backups schützen Ihre Daten."
             }
-        ]
+        ],
+        "viz": {
+            "quote": "Angebot",
+            "memo": "Memo",
+            "invoice": "Rechnung",
+            "memoDue": "Memo #M-1042 ist in 2 Tagen fällig",
+            "seen": "Gesehen",
+            "reply": "Sieht toll aus. Können Sie ihn für mich reservieren?",
+            "revenue": "Umsatz",
+            "outstanding": "Offen",
+            "owner": "Inhaber",
+            "sales": "Vertrieb",
+            "accounts": "Buchhaltung",
+            "costPrices": "Einkaufspreise",
+            "encrypted": "Verschlüsselt",
+            "backedUp": "Vor 2 Min. gesichert",
+            "found": "{count} gefunden"
+        }
     },
     "section2": {
         "title": "Schluss mit dem Hinterherlaufen bei Bestand, Memos und Zahlungen.",
-        "lead": "Carat Logic bringt Bestand, Geschäftskontakte und Transaktionen zusammen – so wissen Sie, was verfügbar ist, was in Memo ist und was offen ist.",
+        "titleAccent": "Hinterherlaufen",
+        "lead": "CaratLogic bringt Bestand, Geschäftskontakte und Transaktionen zusammen – so wissen Sie, was verfügbar ist, was in Memo ist und was offen ist.",
         "steps": [
             {
                 "title": "Bestand organisieren",
@@ -116,6 +170,7 @@
     "products": {
         "inventory": {
             "title": "Bestand, Memos und Verkäufe an einem Ort verwalten.",
+            "titleAccent": "Ort",
             "intro": "Halten Sie Diamant- und Edelsteindaten, Geschäftskontakte und Transaktionen geordnet – mit klarem Blick auf Ihren Bestand und offene Zahlungen.",
             "features": [
                 {
@@ -134,6 +189,7 @@
         },
         "kyc": {
             "title": "KYC von der ersten Anfrage bis zur Genehmigung.",
+            "titleAccent": "Genehmigung.",
             "intro": "Erstellen Sie Formulare, sammeln Sie Dokumente und begleiten Sie das Onboarding von Kunden und Lieferanten durch Prüfung, Genehmigung und Erneuerung.",
             "features": [
                 {
@@ -149,15 +205,12 @@
                     "desc": "Begleiten Sie jede Einreichung durch Ihren Prüf- und Genehmigungsablauf. Erinnerungen helfen beim Nachfassen unvollständiger Formulare und beim Verfolgen von Erneuerungsanfragen."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Edelsteinbestand",
-            "diamond": "Diamantbestand"
         }
     },
     "integrations": {
         "title": "Ihre Marktplätze und E-Rechnungen. In beide Richtungen verbunden.",
-        "lead": "Senden Sie Daten aus Carat Logic Inventory und empfangen Sie sie zurück. Teilen Sie Bestand und Rechnungen mit Marktplätzen und E-Rechnungsnetzwerken und übernehmen Sie Updates und eingehende E-Rechnungen direkt in Ihren Ablauf.",
+        "titleAccent": "beide Richtungen",
+        "lead": "Senden Sie Daten aus CaratLogic Inventory und empfangen Sie sie zurück. Teilen Sie Bestand und Rechnungen mit Marktplätzen und E-Rechnungsnetzwerken und übernehmen Sie Updates und eingehende E-Rechnungen direkt in Ihren Ablauf.",
         "extra": {
             "moreMarketplaces": {
                 "label": "Weitere Marktplätze",
@@ -182,11 +235,67 @@
         "ctaDetails": "Details ansehen",
         "tapHint": "Tippen Sie auf eine Anbindung, um Details zu sehen"
     },
+    "trust": {
+        "pill": "Vertrauen",
+        "title": "Von der Branche bewertet.",
+        "titleAccent": "Branche",
+        "lead": "Echte Bewertungen von Diamant- und Edelsteinunternehmen, die ihr Geschäft mit CaratLogic führen.",
+        "reviews": {
+            "heading": "Trustpilot TrustScore",
+            "great": "Gut",
+            "count": "{count, plural, =1 {# Bewertung} other {# Bewertungen}}",
+            "on": "auf Trustpilot",
+            "readAll": "Alle Bewertungen lesen",
+            "original": "Auf Englisch verfasst",
+            "wall": "Bewertungen von CaratLogic-Kunden",
+            "from": "Bewertet von Teams aus"
+        },
+        "status": {
+            "heading": "Systemstatus",
+            "operational": "Alle Systeme betriebsbereit",
+            "degraded": "Einige Systeme sind beeinträchtigt",
+            "outage": "Störung",
+            "checked": "Geprüft {time}",
+            "uptime": "Verfügbarkeit",
+            "view": "Statusseite ansehen",
+            "loading": "Dienste werden geprüft…",
+            "unavailable": "Der Live-Status steht auf unserer Statusseite.",
+            "services": {
+                "inventory": "Bestand",
+                "identity": "Anmeldung & Identität",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Betriebsbereit",
+                "degraded": "Beeinträchtigt",
+                "outage": "Störung",
+                "maintenance": "Wartung",
+                "unknown": "Keine Daten"
+            },
+            "live": "Live",
+            "servicesUp": "{up}/{total} Dienste online",
+            "daysAgo": "Vor 90 Tagen",
+            "today": "Heute",
+            "historyAria": "{name}: Verfügbarkeit der letzten 90 Tage, ein Balken pro Tag",
+            "day": {
+                "up": "Kein Ausfall",
+                "minor": "Unter 20 Minuten Ausfall",
+                "partial": "20 bis 60 Minuten Ausfall",
+                "major": "1 Stunde oder mehr Ausfall",
+                "maintenance": "Wartung",
+                "none": "Keine Daten"
+            }
+        }
+    },
     "pricing": {
         "title": "Einfache Preise.",
+        "titleAccent": "Preise.",
         "titleMuted": "Wählen Sie, was Ihr Unternehmen braucht.",
         "lead": "Jedes Paket enthält ein Bestandsmodul und 1 kostenlosen API-Schlüssel. Weitere Module für €50, zusätzliche API-Schlüssel und Benutzer für je €25 pro Monat.",
         "perMonth": "/ Monat",
+        "billedAnnually": "Jährliche Abrechnung",
+        "bands": ["Ideal für eine Person", "Ideal für kleine Teams", "Meiste Benutzer & Medien"],
+        "includes": "Enthält:",
         "users": "{count, plural, =1 {1 aktiver Benutzer} other {Bis zu # aktive Benutzer}}",
         "choosePackage": "Paket wählen",
         "plans": [
@@ -229,6 +338,7 @@
                     "10 Bilder und 5 Videos pro Stein (je bis 100 MB)",
                     "1 kostenloser API-Schlüssel",
                     "Alle 17 Plattformfunktionen",
+                    "Eigene Rollen und Berechtigungen",
                     "Unbegrenzt Steine und Dokumente"
                 ]
             }
@@ -249,7 +359,7 @@
             },
             {
                 "name": "KYC-Anwendung",
-                "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €50 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen."
+                "desc": "KYC für Kunden und Lieferanten ist eine separate Erweiterung mit einem Tarif für jedes Paket: €79 pro Monat für Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen."
             }
         ],
         "modulesLabel": "Verfügbare Bestandsmodule",
@@ -258,6 +368,34 @@
             "Bestand natürliche Diamanten",
             "Bestand Labordiamanten"
         ],
+        "config": {
+            "title": "Stellen Sie Ihr Paket zusammen",
+            "lead": "Zu jedem Paket hinzufügbar, Preis pro Monat.",
+            "add": "Hinzufügen",
+            "on": "Hinzugefügt",
+            "total": "Zusatzoptionen",
+            "reset": "Zurücksetzen",
+            "breakdown": "{base} Paket + {extra} Erweiterungen",
+            "less": "Eins weniger",
+            "more": "Eins mehr",
+            "kyc": "Onboarding-Formulare, Dokumente, Prüfungen und Erneuerungen",
+            "users": "Mehr Personen, als Ihr Paket enthält",
+            "apiKeys": "Zusätzlich zum 1 kostenlosen API-Schlüssel",
+            "added": {
+                "title": "Zu diesem Paket hinzugefügt",
+                "kyc": "KYC-Anwendung",
+                "modules": "{count, plural, =1 {# zusätzliches Bestandsmodul} other {# zusätzliche Bestandsmodule}}",
+                "users": "{count, plural, =1 {# zusätzlicher Benutzer} other {# zusätzliche Benutzer}}",
+                "apiKeys": "{count, plural, =1 {# zusätzlicher API-Schlüssel} other {# zusätzliche API-Schlüssel}}"
+            },
+            "upFrom": "statt {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Bestandsmodul",
+                "user": "Benutzer",
+                "apiKey": "API-Schlüssel"
+            }
+        },
         "unlimited": {
             "title": "Unbegrenzt Steine und Dokumente in jedem Paket.",
             "text": "Wählen Sie Ihr Paket nach Benutzerzahl und Onboarding-Werkzeugen und ergänzen Sie dann die Bestandsmodule, API-Schlüssel und Benutzer, die Ihr Unternehmen braucht."
@@ -270,36 +408,37 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Häufig gestellte Fragen",
-        "lead": "Antworten zur Diamantbestandssoftware von Carat Logic, zu KYC für Kunden und Lieferanten, Integrationen und Preisen.",
+        "titleAccent": "Fragen",
+        "lead": "Antworten zur Diamantbestandssoftware von CaratLogic, zu KYC für Kunden und Lieferanten, Integrationen und Preisen.",
         "helpTitle": "Eine Frage zu Ihrem Unternehmen?",
         "helpText": "Sehen Sie in einer Produktdemo die Abläufe, die für Ihr Team wichtig sind.",
         "items": [
             [
-                "Was ist Carat Logic und für wen ist es gedacht?",
-                "Carat Logic bietet Bestandsverwaltungs- und KYC-Software für Diamanten- und Edelsteinunternehmen. Händler, Großhändler und Handelsteams organisieren damit ihren Bestand, verwalten Memos und Verkäufe, behalten Zahlungen im Blick und wickeln das Onboarding von Kunden und Lieferanten ab."
+                "Was ist CaratLogic und für wen ist es gedacht?",
+                "CaratLogic bietet Bestandsverwaltungs- und KYC-Software für Diamanten- und Edelsteinunternehmen. Händler, Großhändler und Handelsteams organisieren damit ihren Bestand, verwalten Memos und Verkäufe, behalten Zahlungen im Blick und wickeln das Onboarding von Kunden und Lieferanten ab."
             ],
             [
-                "Was ist der Unterschied zwischen Carat Logic Inventory und Carat Logic KYC?",
-                "Carat Logic Inventory verwaltet Steindaten, Preise, Verfügbarkeit, Memos, Aufträge und Zahlungen. Carat Logic KYC verwaltet Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen. KYC ist eine separate Erweiterung, die für jedes Paket für €50 pro Monat verfügbar ist."
+                "Was ist der Unterschied zwischen CaratLogic Inventory und CaratLogic KYC?",
+                "CaratLogic Inventory verwaltet Steindaten, Preise, Verfügbarkeit, Memos, Aufträge und Zahlungen. CaratLogic KYC verwaltet Onboarding-Formulare, Dokumentenerfassung, Prüfungen, Genehmigungen und Erneuerungen. KYC ist eine separate Erweiterung, die für jedes Paket für €79 pro Monat verfügbar ist."
             ],
             [
                 "Kann ich Steine in Memo und offene Zahlungen verfolgen?",
-                "Ja. Mit Carat Logic Inventory verfolgen Sie Steine in Memo, behalten ihren Status im Blick und verwalten zugehörige Aufträge und Rechnungen. Außerdem prüfen Sie Zahlungen und offene Posten, um zu sehen, welche Transaktionen Aufmerksamkeit brauchen."
+                "Ja. Mit CaratLogic Inventory verfolgen Sie Steine in Memo, behalten ihren Status im Blick und verwalten zugehörige Aufträge und Rechnungen. Außerdem prüfen Sie Zahlungen und offene Posten, um zu sehen, welche Transaktionen Aufmerksamkeit brauchen."
             ],
             [
                 "Kann ich KYC-Formulare für Kunden und Lieferanten anpassen?",
                 "Ja. Erstellen Sie mehrseitige KYC-Formulare mit den Feldern und Dokumentanforderungen, die Ihr Unternehmen braucht. Weisen Sie veröffentlichte Formulare Geschäftskontakten zu, senden Sie E-Mail-Einladungen und verfolgen Sie Einreichungen durch Prüfung und Genehmigung. Kontakte können ihren Fortschritt speichern und das Formular später abschließen."
             ],
             [
-                "Welche Marktplatz- und E-Rechnungs-Integrationen bietet Carat Logic?",
-                "Carat Logic bietet Anbindungen an Rapaport Trade / RapNet, VDB, Nivoda und IDEX sowie Integrationen für Peppol und die indische GST-E-Rechnung. In Ihrer Demo besprechen wir die benötigten Anbindungen, was jede abdeckt und welche Einrichtung Ihr Unternehmen braucht."
+                "Welche Marktplatz- und E-Rechnungs-Integrationen bietet CaratLogic?",
+                "CaratLogic bietet Anbindungen an Rapaport Trade / RapNet, VDB, Nivoda und IDEX sowie Integrationen für Peppol, KSeF und die indische GST-E-Rechnung. In Ihrer Demo besprechen wir die benötigten Anbindungen, was jede abdeckt und welche Einrichtung Ihr Unternehmen braucht."
             ],
             [
-                "Was kostet Carat Logic und welches Paket sollte ich wählen?",
-                "Jedes Paket enthält ein Bestandsmodul Ihrer Wahl (Edelsteine, natürliche Diamanten oder Labordiamanten), alle 17 Plattformfunktionen, 1 kostenlosen API-Schlüssel sowie unbegrenzt Steine und Dokumente. Standard kostet €150 pro Monat für 1 aktiven Benutzer, mit 2 Bildern und 1 Video (bis 50 MB) pro Stein. Premium kostet €200 pro Monat für bis zu 3 aktive Benutzer, mit 5 Bildern und 2 Videos (je bis 50 MB) pro Stein. Enterprise kostet €250 pro Monat für bis zu 5 aktive Benutzer, mit 10 Bildern und 5 Videos (je bis 100 MB) pro Stein. Die KYC-Anwendung ist eine Erweiterung für €50 pro Monat mit einem Tarif für jedes Paket. Weitere Bestandsmodule kosten je €50 pro Monat, zusätzliche API-Schlüssel und Benutzer je €25 pro Monat."
+                "Was kostet CaratLogic und welches Paket sollte ich wählen?",
+                "Jedes Paket enthält ein Bestandsmodul Ihrer Wahl (Edelsteine, natürliche Diamanten oder Labordiamanten), alle 17 Plattformfunktionen, 1 kostenlosen API-Schlüssel sowie unbegrenzt Steine und Dokumente. Standard kostet €150 pro Monat für 1 aktiven Benutzer, mit 2 Bildern und 1 Video (bis 50 MB) pro Stein. Premium kostet €200 pro Monat für bis zu 3 aktive Benutzer, mit 5 Bildern und 2 Videos (je bis 50 MB) pro Stein. Enterprise kostet €250 pro Monat für bis zu 5 aktive Benutzer, mit 10 Bildern und 5 Videos (je bis 100 MB) pro Stein. Die KYC-Anwendung ist eine Erweiterung für €79 pro Monat mit einem Tarif für jedes Paket. Weitere Bestandsmodule kosten je €50 pro Monat, zusätzliche API-Schlüssel und Benutzer je €25 pro Monat."
             ],
             [
-                "Kann ich Carat Logic vor der Paketwahl ansehen?",
+                "Kann ich CaratLogic vor der Paketwahl ansehen?",
                 "Ja. Buchen Sie eine Demo für Inventory, KYC oder beides. Sagen Sie uns, womit Sie handeln, wie viele Personen Zugang brauchen und welche Integrationen für Ihr Unternehmen wichtig sind – so konzentriert sich die Vorführung auf Ihre Anforderungen."
             ]
         ]

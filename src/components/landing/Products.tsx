@@ -1,56 +1,114 @@
 "use client";
 
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { EASE, Reveal, Stagger, StaggerItem } from "./motion";
-import { SCREENS, ScreenImage, ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
+import { ScrubHeading } from "./section2-fx";
+import { SCREENS, ScreenImage } from "@/components/site/ScreenShot";
 import "./products.css";
+
+/*
+ * Products (desktop, and mobile through `compact`): two product stories, Inventory and KYC.
+ *
+ * - Scrolling through a story fills the rail beside its three features and lights up the one being read
+ *   (hovering a feature lights it up too).
+ * - On desktop the screenshot stays pinned beside the features and follows along: it zooms towards the
+ *   part of the app that feature is about and spotlights it with a labelled frame.
+ * - The screenshot frame swings in from its side as it comes up the page.
+ */
 
 /* ---------- shared styles ---------- */
 
 const badge: CSSProperties = { alignSelf: "flex-start", padding: "6px 14px", borderRadius: 999, border: "1px solid rgba(49,122,81,0.35)", background: "#eef6f0", fontSize: 13, fontWeight: 600, color: "#245c3e" };
-const h2: CSSProperties = { margin: 0, fontSize: "clamp(32px, 3.6vw, 48px)", lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" };
+const h2Style = (compact: boolean): CSSProperties => ({ margin: 0, fontSize: compact ? 30 : "clamp(32px, 3.6vw, 48px)", lineHeight: compact ? 1.12 : 1.08, fontWeight: 600, letterSpacing: "-0.03em", color: "#0c0c10" });
 const lead: CSSProperties = { margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" };
 const detailsLink: CSSProperties = { alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: 8, marginTop: 8, fontSize: 16, fontWeight: 600, color: "#245c3e", borderBottom: "1px solid rgba(36,92,62,0.4)", paddingBottom: 3 };
-const frame: CSSProperties = { borderRadius: 18, padding: 8, background: "#ffffff", border: "1px solid #e3e6e5", boxShadow: "0 24px 50px rgba(16,24,20,0.14)" };
 
-function Icon({ size, stroke, width, children }: { size: number; stroke: string; width: number; children: ReactNode }) {
+function Icon({ children }: { children: ReactNode }) {
     return (
-        <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <svg width={22} height={22} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             {children}
         </svg>
     );
 }
 
-/* ---------- feature list ---------- */
+/* ---------- features ---------- */
 
-type Feature = { icon: ReactNode; title: string; desc: string };
+/** Where in the screenshot each feature lives, as fractions of the image (x, y, w, h). */
+type Region = { x: number; y: number; w: number; h: number };
+type Feature = { icon: ReactNode; title: string; desc: string; region: Region };
 
-/** Feature copy from home.products.<product>.features, zipped with its icons. */
-function useFeatures(product: "inventory" | "kyc", icons: ReactNode[]): Feature[] {
+/** Feature copy from home.products.<product>.features, zipped with its icons and screenshot regions. */
+function useFeatures(product: "inventory" | "kyc", icons: ReactNode[], regions: Region[]): Feature[] {
     const t = useTranslations("home.products");
-    return (t.raw(`${product}.features`) as { title: string; desc: string }[]).map((f, i) => ({ ...f, icon: icons[i] }));
+    return (t.raw(`${product}.features`) as { title: string; desc: string }[]).map((f, i) => ({ ...f, icon: icons[i], region: regions[i] }));
 }
 
-function FeatureList({ items }: { items: Feature[] }) {
+/** Which feature is being read: -1 before the list, then 0..n-1 as it scrolls up the screen. */
+/** Where the desktop screenshot pins (px from the top of the viewport), and how much longer the pin lasts. */
+const PIN_TOP = 120;
+// a little room under the features so the last step still plays while the screenshot is pinned
+const PIN_EXTRA = 180;
+
+/**
+ * Which feature is being read: the steps follow the feature list itself as it scrolls up the screen, so the
+ * tour paces with the reading (about a third of a screen per step) and needs no empty space beside it.
+ * Desktop (pinned screenshot) finishes a little lower on the screen, while the screenshot is still pinned.
+ */
+function useActiveFeature(ref: React.RefObject<HTMLElement | null>, count: number, pinned: boolean) {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any -- motion's offset type is a template-literal union
+    const offset: any = pinned ? ["start 0.78", "end 0.6"] : ["start 0.72", "end 0.5"];
+    const { scrollYProgress } = useScroll({ target: ref, offset });
+    const fill = useSpring(scrollYProgress, { stiffness: 220, damping: 32, restDelta: 0.001 });
+    const [active, setActive] = useState(-1);
+    const sync = (v: number) => setActive(v <= 0.001 ? -1 : Math.min(count - 1, Math.floor(v * count)));
+    useMotionValueEvent(scrollYProgress, "change", sync);
+    useEffect(() => {
+        const id = requestAnimationFrame(() => sync(scrollYProgress.get()));
+        return () => cancelAnimationFrame(id);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+    return { fill, active };
+}
+
+function FeatureList({ items, fill, active, onHover, compact }: { items: Feature[]; fill: MotionValue<number>; active: number; onHover: (i: number | null) => void; compact: boolean }) {
+    const reduce = useReducedMotion();
     return (
-        <Stagger style={{ display: "flex", flexDirection: "column", marginTop: 12 }} stagger={0.12}>
+        <Stagger style={{ position: "relative", display: "flex", flexDirection: "column", marginTop: 12 }} stagger={0.12}>
+            {/* the rail fills down as the features are read */}
+            <span aria-hidden="true" style={{ position: "absolute", left: 0, top: 4, bottom: 6, width: 2, borderRadius: 2, background: "#e3e9e5" }} />
+            <motion.span
+                aria-hidden="true"
+                style={{ position: "absolute", left: 0, top: 4, bottom: 6, width: 2, borderRadius: 2, background: "linear-gradient(180deg, #7fc88f, #317a51)", transformOrigin: "50% 0%", scaleY: reduce ? 1 : fill }}
+            />
             {items.map((f, i) => {
-                const first = i === 0;
+                const on = reduce || active === -1 ? i === 0 : i === active;
                 const last = i === items.length - 1;
                 return (
-                    <StaggerItem key={f.title} style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : "4px 0 26px 22px", borderLeft: `2px solid ${first ? "#317a51" : "#dfe7e2"}` }}>
-                        <span style={{ flex: "none", width: 44, height: 44, borderRadius: 12, background: first ? "#e3f1e7" : "#f1f5f2", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <Icon size={22} stroke="#2c6f4b" width={2}>
-                                {f.icon}
-                            </Icon>
-                        </span>
-                        <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                            <h3 style={{ margin: 0, fontSize: 21, fontWeight: 600, color: "#0c0c10" }}>{f.title}</h3>
-                            <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{f.desc}</p>
-                        </div>
+                    <StaggerItem key={f.title}>
+                        <motion.div
+                            onPointerEnter={(e) => e.pointerType === "mouse" && onHover(i)}
+                            onPointerLeave={() => onHover(null)}
+                            initial={false}
+                            animate={{ opacity: on || active === -1 ? 1 : 0.42, x: on && !reduce ? 4 : 0 }}
+                            transition={{ duration: 0.45, ease: EASE }}
+                            style={{ display: "flex", gap: 18, padding: last ? "4px 0 6px 22px" : `4px 0 ${compact ? 26 : 56}px 22px` }}
+                        >
+                            <motion.span
+                                initial={false}
+                                animate={{ backgroundColor: on ? "#317a51" : "#f1f5f2", color: on ? "#ffffff" : "#2c6f4b", scale: on ? 1.06 : 1 }}
+                                transition={{ duration: 0.4, ease: EASE }}
+                                style={{ flex: "none", width: 44, height: 44, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: on ? "0 8px 18px rgba(49,122,81,0.28)" : "none" }}
+                            >
+                                <Icon>{f.icon}</Icon>
+                            </motion.span>
+                            <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                                <h3 style={{ margin: 0, fontSize: compact ? 18 : 21, fontWeight: 600, color: "#0c0c10" }}>{f.title}</h3>
+                                <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{f.desc}</p>
+                            </div>
+                        </motion.div>
                     </StaggerItem>
                 );
             })}
@@ -58,23 +116,99 @@ function FeatureList({ items }: { items: Feature[] }) {
     );
 }
 
-function TextColumn({ tag, title, intro, features, href }: { tag: string; title: string; intro: string; features: Feature[]; href: string }) {
+function TextColumn({ tag, title, accent, intro, href, compact, children }: { tag: string; title: string; accent?: string; intro: string; href: string; compact: boolean; children: ReactNode }) {
     const tc = useTranslations("common.cta");
     return (
         <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
             <Reveal as="span" style={badge}>
                 {tag}
             </Reveal>
-            <Reveal delay={0.05}>
-                <h2 style={h2}>{title}</h2>
-            </Reveal>
+            <ScrubHeading text={title} accent={accent} style={h2Style(compact)} offset={compact ? ["start 0.95", "start 0.55"] : ["start 0.9", "start 0.45"]} />
             <Reveal delay={0.1}>
                 <p style={lead}>{intro}</p>
             </Reveal>
-            <FeatureList items={features} />
+            {children}
             <Link href={href} style={detailsLink}>
                 {tc("viewDetails")} <span aria-hidden="true">→</span>
             </Link>
+        </div>
+    );
+}
+
+/* ---------- screenshot that follows the features ---------- */
+
+/**
+ * The device frame: swings in from `side` as it rises into view, then (desktop) zooms towards the active
+ * feature's region and spotlights it. The zoom and the spotlight share one transformed layer, so they
+ * always line up with the image.
+ */
+function FocusFrame({ side, aspect, focus, label, compact, children, below }: { side: "left" | "right"; aspect: string; focus: Region | null; label?: string; compact: boolean; children: ReactNode; below?: ReactNode }) {
+    const reduce = useReducedMotion();
+    const ref = useRef<HTMLDivElement>(null);
+    const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", compact ? "start 0.55" : "start 0.35"] });
+    const p = useSpring(scrollYProgress, { stiffness: 160, damping: 30, restDelta: 0.001 });
+    const turn = side === "right" ? -1 : 1;
+    const rotateY = useTransform(p, [0, 1], [turn * (compact ? 10 : 18), 0]);
+    const rotateX = useTransform(p, [0, 1], [8, 0]);
+    const scale = useTransform(p, [0, 1], [0.9, 1]);
+    const opacity = useTransform(p, [0, 0.35], [0, 1]);
+
+    const f = !compact && focus ? focus : null;
+    const zoom = f ? Math.min(1.32, Math.max(1.06, 0.9 / Math.max(f.w, f.h))) : 1;
+    // Pan + zoom from the top-left corner: centre the region, but never past the image's own edges, so a
+    // region on the edge of the screenshot stays whole inside the frame.
+    const pan = (start: number, size: number) => Math.min(0, Math.max(1 - zoom, 0.5 - zoom * (start + size / 2)));
+    const tx = f ? pan(f.x, f.w) : 0;
+    const ty = f ? pan(f.y, f.h) : 0;
+    // where the box lands in the frame: labels on the right half hang from the box's right edge
+    const labelRight = f ? tx + zoom * f.x > 0.5 : false;
+    const labelBelow = f ? f.y < 0.15 : false;
+    return (
+        <div ref={ref} style={{ perspective: 1800 }}>
+            <motion.div style={reduce ? undefined : { rotateY, rotateX, scale, opacity, transformOrigin: side === "right" ? "100% 50%" : "0% 50%" }}>
+                {/* the screenshot alone, no frame lines: just rounded corners and a soft shadow */}
+                <div style={{ position: "relative", borderRadius: compact ? 14 : 16, boxShadow: "0 0 0 1px rgba(16,24,20,0.05), 0 30px 70px -24px rgba(16,24,20,0.3), 0 12px 24px -16px rgba(16,24,20,0.16)" }}>
+                    <div style={{ position: "relative", borderRadius: compact ? 14 : 16, overflow: "hidden", background: "#ffffff", aspectRatio: aspect }}>
+                        <motion.div
+                            style={{ position: "absolute", inset: 0, originX: 0, originY: 0 }}
+                            initial={false}
+                            animate={{ scale: zoom, x: `${tx * 100}%`, y: `${ty * 100}%` }}
+                            transition={{ type: "spring", stiffness: 90, damping: 20, mass: 0.9 }}
+                        >
+                            {children}
+                            {/* spotlight on the feature's part of the app */}
+                            <motion.div
+                                className="pr-focus"
+                                aria-hidden="true"
+                                initial={false}
+                                animate={
+                                    f
+                                        ? { left: `${f.x * 100}%`, top: `${f.y * 100}%`, width: `${f.w * 100}%`, height: `${f.h * 100}%`, opacity: 1 }
+                                        : { left: "0%", top: "0%", width: "100%", height: "100%", opacity: 0 }
+                                }
+                                transition={{ type: "spring", stiffness: 120, damping: 22 }}
+                            >
+                                <AnimatePresence mode="popLayout" initial={false}>
+                                    {f && label && (
+                                        <motion.span
+                                            key={label}
+                                            className={`pr-focus-label${labelBelow ? " pr-focus-label-below" : ""}${labelRight ? " pr-focus-label-right" : ""}`}
+                                            style={{ scale: 1 / zoom, transformOrigin: `${labelRight ? "100%" : "0%"} ${labelBelow ? "0%" : "100%"}` }}
+                                            initial={{ opacity: 0, y: 6 }}
+                                            animate={{ opacity: 1, y: 0 }}
+                                            exit={{ opacity: 0, y: -4 }}
+                                            transition={{ duration: 0.3, ease: EASE, delay: 0.15 }}
+                                        >
+                                            {label}
+                                        </motion.span>
+                                    )}
+                                </AnimatePresence>
+                            </motion.div>
+                        </motion.div>
+                    </div>
+                </div>
+            </motion.div>
+            {below}
         </div>
     );
 }
@@ -100,6 +234,13 @@ const INVENTORY_ICONS: ReactNode[] = [
         </>
     ),
 ];
+/** Inventory screenshot regions (Gem Inventory): the stock table, the actions and filters bar, the Cost Price/Carat column. */
+const INVENTORY_REGIONS: Region[] = [
+    { x: 0.25, y: 0.345, w: 0.745, h: 0.565 },
+    { x: 0.25, y: 0.08, w: 0.745, h: 0.235 },
+    { x: 0.762, y: 0.345, w: 0.155, h: 0.565 },
+];
+
 
 /** Feature icons; titles and descriptions are home.products.kyc.features (same order). */
 const KYC_ICONS: ReactNode[] = [
@@ -124,117 +265,92 @@ const KYC_ICONS: ReactNode[] = [
         </>
     ),
 ];
-
-/* ---------- inventory slider (gem + diamond inventory screenshots) ---------- */
-
-const SLIDES: { id: "gem" | "diamond"; shot: ScreenKey }[] = [
-    { id: "gem", shot: "gemInventory" },
-    { id: "diamond", shot: "diamondInventory" },
+/** KYC screenshot regions: the forms menu, the status counters, the contacts under review. */
+const KYC_REGIONS: Region[] = [
+    { x: 0.008, y: 0.09, w: 0.155, h: 0.33 },
+    { x: 0.168, y: 0.09, w: 0.83, h: 0.175 },
+    { x: 0.168, y: 0.405, w: 0.83, h: 0.51 },
 ];
 
-function InventorySlider({ autoplay = true }: { autoplay?: boolean }) {
-    const reduce = useReducedMotion();
-    const t = useTranslations("home.products.slides");
-    const [slide, setSlide] = useState(0);
-    const [paused, setPaused] = useState(false);
+/* ---------- inventory screenshot ---------- */
 
-    useEffect(() => {
-        if (!autoplay || paused) return;
-        const timer = setInterval(() => setSlide((s) => (s + 1) % SLIDES.length), 5000);
-        return () => clearInterval(timer);
-    }, [autoplay, paused]);
-
-    const fast = reduce ? { duration: 0 } : { duration: 0.45, ease: EASE };
-    const first = SCREENS[SLIDES[0].shot];
-
+function InventoryVisual({ focus, label, compact }: { focus: Region | null; label?: string; compact: boolean }) {
+    const s = SCREENS.gemInventory;
     return (
-        <Reveal delay={0.1} style={{ position: "relative", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: 18 }}>
-            <div style={{ position: "relative", ...frame }}>
-                {/* the first screenshot's aspect ratio sizes the frame; slides crossfade on top of each other */}
-                <div style={{ position: "relative", borderRadius: 12, overflow: "hidden", background: "#ffffff", aspectRatio: `${first.w} / ${first.h}` }}>
-                    <AnimatePresence initial={false}>
-                        <motion.div
-                            key={slide}
-                            initial={{ opacity: 0, scale: 1.02 }}
-                            animate={{ opacity: 1, scale: 1 }}
-                            exit={{ opacity: 0 }}
-                            transition={fast}
-                            style={{ position: "absolute", inset: 0, transformOrigin: "left top" }}
-                        >
-                            <ScreenImage k={SLIDES[slide].shot} style={{ height: "100%", objectFit: "cover", objectPosition: "left top" }} />
-                        </motion.div>
-                    </AnimatePresence>
-                </div>
-            </div>
-
-            <div style={{ display: "flex", justifyContent: "center", gap: 2 }}>
-                {SLIDES.map((s, i) => {
-                    const on = i === slide;
-                    return (
-                        <button
-                            key={s.id}
-                            type="button"
-                            aria-label={t(s.id)}
-                            aria-pressed={on}
-                            onClick={() => {
-                                setSlide(i);
-                                setPaused(true);
-                            }}
-                            style={{ display: "flex", alignItems: "center", justifyContent: "center", minWidth: 32, height: 24, padding: "0 4px", border: "none", background: "transparent", cursor: "pointer" }}
-                        >
-                            <motion.span initial={false} animate={{ width: on ? 24 : 8, backgroundColor: on ? "#111827" : "#c9cfcc" }} transition={fast} style={{ display: "block", height: 8, borderRadius: 999 }} />
-                        </button>
-                    );
-                })}
-            </div>
-        </Reveal>
+        <FocusFrame side="right" aspect={`${s.w} / ${s.h}`} focus={focus} label={label} compact={compact}>
+            <ScreenImage k="gemInventory" style={{ position: "absolute", inset: 0, height: "100%", objectFit: "cover", objectPosition: "left top" }} />
+        </FocusFrame>
     );
 }
 
-/* ---------- KYC visual (dashboard screenshot) ---------- */
-
-function KycVisual() {
+function KycVisual({ focus, label, compact }: { focus: Region | null; label?: string; compact: boolean }) {
+    const s = SCREENS.kycDashboard;
     return (
-        <Reveal delay={0.1} style={{ position: "relative", boxSizing: "border-box" }}>
-            <ScreenShot k="kycDashboard" />
-        </Reveal>
+        <FocusFrame side="left" aspect={`${s.w} / ${s.h}`} focus={focus} label={label} compact={compact}>
+            <ScreenImage k="kycDashboard" style={{ position: "absolute", inset: 0, height: "100%", objectFit: "cover" }} />
+        </FocusFrame>
+    );
+}
+
+/* ---------- one product story ---------- */
+
+function Story({
+    product,
+    reverse,
+    compact,
+    tag,
+    href,
+}: {
+    product: "inventory" | "kyc";
+    reverse: boolean;
+    compact: boolean;
+    tag: string;
+    href: string;
+}) {
+    const t = useTranslations("home.products");
+    const features = useFeatures(product, product === "inventory" ? INVENTORY_ICONS : KYC_ICONS, product === "inventory" ? INVENTORY_REGIONS : KYC_REGIONS);
+    const listRef = useRef<HTMLDivElement>(null);
+    const { fill, active } = useActiveFeature(listRef, features.length, !compact);
+    const [hover, setHover] = useState<number | null>(null);
+    const shown = hover ?? active;
+    const focus = shown >= 0 ? features[shown].region : null;
+    const label = shown >= 0 ? features[shown].title : undefined;
+
+    const text = (
+        <TextColumn tag={tag} title={t(`${product}.title`)} accent={t(`${product}.titleAccent`)} intro={t(`${product}.intro`)} href={href} compact={compact}>
+            <div ref={listRef}>
+                <FeatureList items={features} fill={fill} active={shown} onHover={setHover} compact={compact} />
+            </div>
+        </TextColumn>
+    );
+    // Desktop: the screenshot stays pinned beside the features while they are read.
+    const visual = (
+        <div className={compact ? undefined : "cl-pin"} style={compact ? undefined : { top: PIN_TOP }}>
+            {product === "inventory" ? <InventoryVisual focus={focus} label={label} compact={compact} /> : <KycVisual focus={focus} label={label} compact={compact} />}
+        </div>
+    );
+    return (
+        <div className={reverse ? "cl-prod cl-prod-rev" : "cl-prod"} style={compact ? undefined : { ["--pin-extra" as string]: `${PIN_EXTRA}px` }}>
+            {reverse ? visual : text}
+            {reverse ? text : visual}
+        </div>
     );
 }
 
 /* ---------- section ---------- */
 
-export function Products({ autoplay = true }: { autoplay?: boolean }) {
-    const t = useTranslations("home.products");
+export function ProductsView({ compact = false }: { compact?: boolean }) {
     const tl = useTranslations("common.links");
-    const inventoryFeatures = useFeatures("inventory", INVENTORY_ICONS);
-    const kycFeatures = useFeatures("kyc", KYC_ICONS);
     return (
-        <section className="lp-products" style={{ padding: "120px 24px" }}>
-            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 140 }}>
-                {/* ================= INVENTORY ================= */}
-                <div className="cl-prod">
-                    <TextColumn
-                        tag={tl("inventory")}
-                        title={t("inventory.title")}
-                        intro={t("inventory.intro")}
-                        features={inventoryFeatures}
-                        href="/inventory"
-                    />
-                    <InventorySlider autoplay={autoplay} />
-                </div>
-
-                {/* ================= KYC ================= */}
-                <div className="cl-prod cl-prod-rev">
-                    <KycVisual />
-                    <TextColumn
-                        tag={tl("kyc")}
-                        title={t("kyc.title")}
-                        intro={t("kyc.intro")}
-                        features={kycFeatures}
-                        href="/kyc"
-                    />
-                </div>
+        <section className={compact ? "lp-products-m" : "lp-products"} style={{ padding: compact ? "48px 20px 56px" : "40px 24px 72px" }}>
+            <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", flexDirection: "column", gap: compact ? 80 : 24 }}>
+                <Story product="inventory" reverse={false} compact={compact} tag={tl("inventory")} href="/inventory" />
+                <Story product="kyc" reverse compact={compact} tag={tl("kyc")} href="/kyc" />
             </div>
         </section>
     );
+}
+
+export function Products() {
+    return <ProductsView />;
 }

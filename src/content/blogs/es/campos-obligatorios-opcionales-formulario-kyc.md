@@ -59,11 +59,11 @@ Prueba también la versión activa del formulario desde la posición del destina
 
 Tras las primeras solicitudes, revisa los motivos de los bloqueos, los valores de relleno y las preguntas que llegan al equipo de soporte. El objetivo no es reducir los campos a cualquier precio ni aumentar el porcentaje de formularios completos a base de asteriscos. Busca menos respuestas inventadas, mejor clasificación inicial y evidencias útiles para el revisor. Si varias personas se detienen en el mismo campo, averigua si la duda está en la etiqueta, en el tipo de respuesta o en que la pregunta no debería estar en ese recorrido.
 
-## Cómo preparar los recorridos en Carat Logic
+## Cómo preparar los recorridos en CaratLogic
 
-La documentación de [formularios KYC de Carat Logic](/es/features/kyc-forms) describe ajustes para la etiqueta, el ejemplo, la descripción, el carácter obligatorio, la visibilidad y la edición de un campo. También explica que el equipo puede publicar formularios y seleccionar un formulario y una versión publicados al asignarlo a un contacto. Son controles útiles para representar diferencias entre proveedor directo e intermediario, pero la documentación consultada no justifica prometer ramificaciones automáticas, validaciones específicas ni aprobaciones por rellenar casillas.
+La documentación de [formularios KYC de CaratLogic](/es/features/kyc-forms) describe ajustes para la etiqueta, el ejemplo, la descripción, el carácter obligatorio, la visibilidad y la edición de un campo. También explica que el equipo puede publicar formularios y seleccionar un formulario y una versión publicados al asignarlo a un contacto. Son controles útiles para representar diferencias entre proveedor directo e intermediario, pero la documentación consultada no justifica prometer ramificaciones automáticas, validaciones específicas ni aprobaciones por rellenar casillas.
 
-Para una [demostración de Carat Logic](/es/contact-us?tab=demo), prepara dos expedientes ficticios. En el primero, comprueba cómo se envía un formulario de proveedor directo sin añadir una web y cómo se distingue después el estado de la revisión. En el segundo, muestra al representante una solicitud de evidencia solo si se aplica a la relación elegida. Verifica qué comportamiento procede de la configuración publicada y qué decisión corresponde a las personas que administran y revisan los expedientes. Lleva un ejemplo de cada caso límite, no documentos de clientes reales.
+Para una [demostración de CaratLogic](/es/contact-us?tab=demo), prepara dos expedientes ficticios. En el primero, comprueba cómo se envía un formulario de proveedor directo sin añadir una web y cómo se distingue después el estado de la revisión. En el segundo, muestra al representante una solicitud de evidencia solo si se aplica a la relación elegida. Verifica qué comportamiento procede de la configuración publicada y qué decisión corresponde a las personas que administran y revisan los expedientes. Lleva un ejemplo de cada caso límite, no documentos de clientes reales.
 
 ## Preguntas frecuentes
 
@@ -103,6 +103,6 @@ No si las relaciones requieren datos distintos. Puedes empezar con una base en c
 
 Que el formulario permite enviar solicitudes válidas, explica los bloqueos justificados y no bloquea por campos opcionales. También que una persona puede revisar después lo recibido, reconocer un dato pendiente y decidir sin confundir el estado de envío con la aprobación.
 
-### ¿Qué ajustes de campos documenta Carat Logic?
+### ¿Qué ajustes de campos documenta CaratLogic?
 
-Carat Logic describe ajustes de etiquetas, texto de ejemplo, descripciones, obligatoriedad, visibilidad y edición. Permite elegir un formulario y una versión publicados al asignarlo a un contacto. Comprueba el funcionamiento concreto de tu recorrido y no presupongas una validación avanzada o una decisión automática.
+CaratLogic describe ajustes de etiquetas, texto de ejemplo, descripciones, obligatoriedad, visibilidad y edición. Permite elegir un formulario y una versión publicados al asignarlo a un contacto. Comprueba el funcionamiento concreto de tu recorrido y no presupongas una validación avanzada o una decisión automática.

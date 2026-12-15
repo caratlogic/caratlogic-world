@@ -1,10 +1,10 @@
 {
     "meta": {
-        "title": "Formularios KYC personalizados | Carat Logic",
+        "title": "Formularios KYC personalizados | CaratLogic",
         "description": "Cree formularios KYC de varias páginas con las preguntas y los documentos que necesita su proceso, para clientes, proveedores, brókeres y socios."
     },
     "title": "Formularios KYC personalizados para empresas de joyería, diamantes y gemas",
-    "intro": "Cree formularios KYC de varias páginas con las preguntas y solicitudes de documentos que necesita su proceso. Carat Logic KYC ayuda a equipos B2B, B2C y de fabricación a adaptar el alta de clientes, proveedores, brókeres y socios.",
+    "intro": "Cree formularios KYC de varias páginas con las preguntas y solicitudes de documentos que necesita su proceso. CaratLogic KYC ayuda a equipos B2B, B2C y de fabricación a adaptar el alta de clientes, proveedores, brókeres y socios.",
     "sections": [
         {
             "toc": "Formularios predeterminados y personalizados",
@@ -36,7 +36,7 @@
     ],
     "faq": [
         [
-            "¿Qué puedo personalizar en un formulario de Carat Logic KYC?",
+            "¿Qué puedo personalizar en un formulario de CaratLogic KYC?",
             "Puede organizar un formulario en varias páginas, elegir entre más de 15 tipos de campo y configurar la etiqueta, el texto de ejemplo, la descripción, el carácter obligatorio, la visibilidad y la posibilidad de edición de cada campo."
         ],
         [
@@ -56,5 +56,5 @@
             "No. El formulario recopila información para que su equipo la revise. Es su equipo quien toma y registra la decisión KYC."
         ]
     ],
-    "ctaTitle": "Descubra cómo Carat Logic KYC se adapta a su proceso de alta"
+    "ctaTitle": "Descubra cómo CaratLogic KYC se adapta a su proceso de alta"
 }

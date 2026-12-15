@@ -5,6 +5,7 @@ import { AnimatePresence, motion, useAnimationFrame, useInView, useReducedMotion
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { EASE, Reveal } from "./motion";
+import { ScrubHeading } from "./section2-fx";
 import { integrationHref, useIntegrationText } from "@/components/site/integrations";
 import "./integrations-mobile.css";
 
@@ -54,8 +55,8 @@ const LINES = NODES.map(({ x, y }) => {
 /*
  * Two-way data flow (design used SMIL animateMotion; here driven per frame). Each motion path runs node → hub
  * (same d as that node's connector) and carries two pulses, all with dur 2.6s:
- *  - out: green pulse (data sent from Carat Logic), hub → node (design: keyPoints="1;0")
- *  - in:  dark pulse (data received into Carat Logic), node → hub
+ *  - out: green pulse (data sent from CaratLogic), hub → node (design: keyPoints="1;0")
+ *  - in:  dark pulse (data received into CaratLogic), node → hub
  * begin < 0 = phase offset, copied from the design. The two "request" nodes have no pulses.
  */
 const DUR = 2.6;
@@ -128,11 +129,11 @@ export function IntegrationsMobile() {
     const stageState = reduce || entered ? "show" : "hidden";
 
     return (
-        <section className="lp-integrations-m" style={{ width: "100%", color: "#111114", background: "#fafafa", padding: "64px 20px 72px", boxSizing: "border-box" }}>
+        <section className="lp-integrations-m" style={{ position: "relative", width: "100%", color: "#111114", background: "#ffffff", padding: "48px 20px 56px", boxSizing: "border-box" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
                 {/* heading */}
                 <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-                    <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h2>
+                    <ScrubHeading text={t("title")} accent={t("titleAccent")} offset={["start 0.95", "start 0.55"]} style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }} />
                     <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("lead")}</p>
                 </Reveal>
 
@@ -177,7 +178,7 @@ export function IntegrationsMobile() {
                     {/* centre hub */}
                     <motion.div className="cl-hub" variants={hubVariants} style={{ position: "absolute", left: `${(HX / W) * 100}%`, top: `${(HY / H) * 100}%`, x: "-50%", y: "-50%", width: 84, height: 84, borderRadius: 24, background: "#ffffff", border: "1px solid #dfe8e2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/design/0fc523af826128299a3c79d997fe5e16.png" alt="Carat Logic" style={{ width: "58%", height: "auto", display: "block" }} />
+                        <img src="/design/0fc523af826128299a3c79d997fe5e16.png" alt="CaratLogic" style={{ width: "58%", height: "auto", display: "block" }} />
                     </motion.div>
 
                     {/* nodes */}

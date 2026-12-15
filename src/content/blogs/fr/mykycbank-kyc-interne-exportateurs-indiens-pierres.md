@@ -49,13 +49,13 @@ Lorsque le détail manquant présente un intérêt limité pour les achats ou le
 
 Enfin, traitez la mise à jour comme un événement identifiable, pas comme une simple modification d’une ligne. Si une entreprise reçoit une information nouvelle après sa décision, elle détermine s’il faut rouvrir la revue et à qui l’attribuer. Elle ne réécrit pas l’historique de façon à faire disparaître les éléments qui fondaient la décision précédente. Les conditions de la plateforme décrivent son propre fonctionnement ; elles ne suffisent pas à fixer les obligations, le calendrier de revue interne ou les durées de conservation d’un négociant. Faites valider ces règles pour votre activité et votre situation particulières.
 
-## Où Carat Logic peut aider, sans remplacer le portail
+## Où CaratLogic peut aider, sans remplacer le portail
 
-[La revue KYC et le suivi des statuts dans Carat Logic](/fr/features/kyc-review) couvrent l’examen des réponses et des documents reçus, les notes de revue, les demandes d’informations complémentaires et le suivi du dossier. Une équipe peut s’appuyer sur ce type de fonctionnement pour garder une trace des questions ouvertes et de la prochaine action. Il faut garder l’origine des éléments lisible et distinguer un résultat externe, une note interne et la décision de l’entreprise. Ne présentez pas le fait d’avoir copié une référence comme une vérification indépendante de son contenu.
+[La revue KYC et le suivi des statuts dans CaratLogic](/fr/features/kyc-review) couvrent l’examen des réponses et des documents reçus, les notes de revue, les demandes d’informations complémentaires et le suivi du dossier. Une équipe peut s’appuyer sur ce type de fonctionnement pour garder une trace des questions ouvertes et de la prochaine action. Il faut garder l’origine des éléments lisible et distinguer un résultat externe, une note interne et la décision de l’entreprise. Ne présentez pas le fait d’avoir copié une référence comme une vérification indépendante de son contenu.
 
-L’[article 10 des conditions de Carat Logic](/fr/terms) distingue l’aide à la collecte, à la revue et au suivi de la vérification d’identité et du filtrage sur les listes de sanctions, qui ne sont pas fournis. Cette présentation n’affirme pas l’existence d’un connecteur MyKYCBank, d’un transfert de pièces ou d’une synchronisation de statuts. Fluidifier les étapes internes et connaître les limites de chaque service sont deux choses compatibles : le responsable sait où examiner une preuve et où consigner la suite sans demander à un outil de rendre une décision pour lui.
+L’[article 10 des conditions de CaratLogic](/fr/terms) distingue l’aide à la collecte, à la revue et au suivi de la vérification d’identité et du filtrage sur les listes de sanctions, qui ne sont pas fournis. Cette présentation n’affirme pas l’existence d’un connecteur MyKYCBank, d’un transfert de pièces ou d’une synchronisation de statuts. Fluidifier les étapes internes et connaître les limites de chaque service sont deux choses compatibles : le responsable sait où examiner une preuve et où consigner la suite sans demander à un outil de rendre une décision pour lui.
 
-Lors d’une [démonstration de Carat Logic](/fr/contact-us?tab=demo), demandez à voir un dossier fictif KYC-077 : profil de base consulté, accès complet accepté, mais justificatif actuel encore manquant. Vérifiez comment votre équipe peut repérer le point ouvert, demander un complément et distinguer la revue de l’issue enregistrée. Utilisez des données fictives. L’exercice doit montrer si les collègues comprennent le prochain pas, non si le logiciel reproduit exactement l’écran d’un service externe.
+Lors d’une [démonstration de CaratLogic](/fr/contact-us?tab=demo), demandez à voir un dossier fictif KYC-077 : profil de base consulté, accès complet accepté, mais justificatif actuel encore manquant. Vérifiez comment votre équipe peut repérer le point ouvert, demander un complément et distinguer la revue de l’issue enregistrée. Utilisez des données fictives. L’exercice doit montrer si les collègues comprennent le prochain pas, non si le logiciel reproduit exactement l’écran d’un service externe.
 
 ## Questions fréquentes
 
@@ -91,9 +91,9 @@ Une autorisation de consulter des pièces n’autorise pas toute redistribution.
 
 Pas nécessairement. Les conditions décrivent des modalités séparées pour certaines catégories et certains accès. Ne transposez pas automatiquement à ces acteurs les règles d’une demande ordinaire entre deux membres.
 
-### Carat Logic reçoit-il automatiquement les informations MyKYCBank ?
+### CaratLogic reçoit-il automatiquement les informations MyKYCBank ?
 
-Rien dans ce mode d’emploi n’établit de connecteur ni de synchronisation. Carat Logic décrit des fonctions de collecte et de revue internes. Vérifiez toute capacité d’échange distinctement avant de la supposer.
+Rien dans ce mode d’emploi n’établit de connecteur ni de synchronisation. CaratLogic décrit des fonctions de collecte et de revue internes. Vérifiez toute capacité d’échange distinctement avant de la supposer.
 
 ### MyKYCBank impose-t-il un seul délai de revue à tous les exportateurs ?
 

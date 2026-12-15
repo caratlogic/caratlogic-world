@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Recorrido por el producto | Carat Logic",
-        "description": "Un breve recorrido por Carat Logic para empresas de diamantes, gemas y joyería: lea sobre cada función y después véala en acción."
+        "title": "Recorrido por el producto | CaratLogic",
+        "description": "Un breve recorrido por CaratLogic para empresas de diamantes, gemas y joyería: lea sobre cada función y después véala en acción."
     },
     "hero": {
         "pill": "{count} vídeos cortos",
-        "title": "Recorrido por el producto Carat Logic",
-        "lead": "Un breve recorrido, función por función, por todo lo que Carat Logic hace para las empresas de diamantes, gemas y joyería. Lea un poco sobre cada función y véala en acción."
+        "title": "Recorrido por el producto CaratLogic",
+        "lead": "Un breve recorrido, función por función, por todo lo que CaratLogic hace para las empresas de diamantes, gemas y joyería. Lea un poco sobre cada función y véala en acción."
     },
     "chaptersNav": "Capítulos del recorrido",
     "chapters": {
@@ -20,7 +20,7 @@
                 "Certificados, precios e imágenes en cada piedra",
                 "Ubicaciones de stock, etiquetas de código de barras y recuentos físicos"
             ],
-            "link": "Descubra Carat Logic Inventory"
+            "link": "Descubra CaratLogic Inventory"
         },
         "memo": {
             "nav": "Memo",
@@ -62,7 +62,7 @@
             "nav": "Facturación",
             "kicker": "05 · Facturación",
             "title": "Facturación sin hojas de cálculo",
-            "text": "Elija un cliente, defina la divisa, añada piedras desde una lista, un memo o un escaneo de código de barras, y deje que Carat Logic calcule impuestos, descuentos y totales. Después, siga cada factura y envíe un PDF con su marca.",
+            "text": "Elija un cliente, defina la divisa, añada piedras desde una lista, un memo o un escaneo de código de barras, y deje que CaratLogic calcule impuestos, descuentos y totales. Después, siga cada factura y envíe un PDF con su marca.",
             "points": [
                 "Cualquier divisa y tipo de cambio",
                 "Venda parte de un lote, con el precio calculado",
@@ -86,7 +86,7 @@
             "nav": "Personalización",
             "kicker": "07 · Personalización",
             "title": "Una configuración a la medida de su negocio",
-            "text": "Adapte Carat Logic a su forma de trabajar: sus propios datos maestros de gemas y diamantes, diseños de etiquetas, numeración de documentos, plantillas por región, columnas de exportación, plantillas de correo y registro de auditoría.",
+            "text": "Adapte CaratLogic a su forma de trabajar: sus propios datos maestros de gemas y diamantes, diseños de etiquetas, numeración de documentos, plantillas por región, columnas de exportación, plantillas de correo y registro de auditoría.",
             "points": [
                 "Datos maestros de gemas y diamantes",
                 "Etiquetas de código de barras, numeración y plantillas de documentos",
@@ -97,18 +97,18 @@
         "kyc": {
             "nav": "KYC",
             "kicker": "08 · KYC",
-            "title": "Carat Logic KYC",
+            "title": "CaratLogic KYC",
             "text": "Cree un formulario KYC, envíelo a un cliente o proveedor, recopile sus documentos y revise la solicitud hasta verificar el contacto comercial.",
             "points": [
                 "Formularios KYC personalizados",
                 "Alta de contactos comerciales y recopilación de documentos",
                 "Revisión y seguimiento del estado"
             ],
-            "link": "Descubra Carat Logic KYC"
+            "link": "Descubra CaratLogic KYC"
         }
     },
     "closing": {
-        "title": "Vea Carat Logic con su propio stock",
+        "title": "Vea CaratLogic con su propio stock",
         "text": "Reserve una demo y le mostraremos las funciones más importantes para su negocio."
     }
 }

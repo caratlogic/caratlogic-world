@@ -66,9 +66,9 @@ Use the same packet to record any chosen action, such as revisiting supplier ord
 
 ## Fit the calculation into a gemstone inventory workflow
 
-[Carat Logic Gemstone Inventory](/features/gem-inventory) describes records for individual gemstones, parcels, pairs and sets, with cost basis, stock locations, transfer history and selectable export columns. It also describes parcel splitting and linking stock activities to records. These capabilities can provide some of the source evidence for a turnover worksheet. The ratio still needs the right finance cost of sales and comparable historical snapshots.
+[CaratLogic Gemstone Inventory](/features/gem-inventory) describes records for individual gemstones, parcels, pairs and sets, with cost basis, stock locations, transfer history and selectable export columns. It also describes parcel splitting and linking stock activities to records. These capabilities can provide some of the source evidence for a turnover worksheet. The ratio still needs the right finance cost of sales and comparable historical snapshots.
 
-At a [Carat Logic demo](/contact-us?tab=demo), bring a redacted list with one standalone gem, one sold parcel component and one owned stone with a customer on memo. Ask which records and exports can support your defined cohort and historical dates, and compare those records with finance. Verify whether a ratio report is available in the intended configuration rather than assuming automatic calculation from the product description. A good test result is that someone else can reproduce TR-042’s inputs and explain why inventory, cost of sales and status match.
+At a [CaratLogic demo](/contact-us?tab=demo), bring a redacted list with one standalone gem, one sold parcel component and one owned stone with a customer on memo. Ask which records and exports can support your defined cohort and historical dates, and compare those records with finance. Verify whether a ratio report is available in the intended configuration rather than assuming automatic calculation from the product description. A good test result is that someone else can reproduce TR-042’s inputs and explain why inventory, cost of sales and status match.
 
 ## Frequently asked questions
 

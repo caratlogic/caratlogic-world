@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Gestione dei layout per gioielli e gemme | Carat Logic",
+        "title": "Gestione dei layout per gioielli e gemme | CaratLogic",
         "description": "Componga le pietre dell’inventario in collane, bracciali, orecchini o selezioni per i clienti, veda il valore di ogni layout e lo condivida in un clic."
     },
     "doc": {
         "key": "layouts",
         "title": "Gestione dei layout per collezioni di gioielli, diamanti e gemme",
-        "intro": "Componga le pietre del Suo inventario in una collana, un bracciale, un paio di orecchini o una selezione per un cliente. Carat Logic mostra ogni layout con immagine, pietre e valore totale, e Le permette di condividerlo con chiunque in un clic.",
+        "intro": "Componga le pietre del Suo inventario in una collana, un bracciale, un paio di orecchini o una selezione per un cliente. CaratLogic mostra ogni layout con immagine, pietre e valore totale, e Le permette di condividerlo con chiunque in un clic.",
         "video": "layouts",
         "sections": [
             {
@@ -64,7 +64,7 @@
                 "toc": "Una vista pubblica per i clienti",
                 "title": "Una vista pubblica per chi riceve il layout",
                 "paragraphs": [
-                    "Le persone con cui condivide un layout vedono una vista pubblica pulita, con l’immagine del pezzo e ogni pietra che lo compone. Per consultarla non serve un account Carat Logic."
+                    "Le persone con cui condivide un layout vedono una vista pubblica pulita, con l’immagine del pezzo e ogni pietra che lo compone. Per consultarla non serve un account CaratLogic."
                 ]
             }
         ],
@@ -75,7 +75,7 @@
         },
         "faq": [
             [
-                "Che cos’è un layout in Carat Logic?",
+                "Che cos’è un layout in CaratLogic?",
                 "Un layout è un gruppo di pietre del Suo inventario composto come pezzo o selezione, ad esempio una collana, un bracciale, un paio di orecchini o un set scelto per un cliente."
             ],
             [

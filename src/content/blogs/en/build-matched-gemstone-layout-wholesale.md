@@ -76,11 +76,11 @@ Keep one row per approved position, plus a separate change log. Before sending, 
 
 Before the setter receives any goods, reconcile physical packets and the reservations against the approved 17. Ask a second person to check the previous version is marked superseded and isn't still in a workshop purchase folder or attached to the current shipment. If the buyer wants one extra ruby as a backup, document it in a separate line with separately agreed terms. That avoids ambiguity about whether the eighteenth stone is part of the matched sale or needs to come back.
 
-## What to test in Carat Logic
+## What to test in CaratLogic
 
-[Carat Logic Gem Inventory](/features/gem-inventory) documents named gemstone layouts, aggregate carat weight, average size, total cost and package selling price. It says included stones are marked as reserved and that a detail sheet and presentation link can be used with a buyer. Those are the relevant capabilities to check with the team's own records.
+[CaratLogic Gem Inventory](/features/gem-inventory) documents named gemstone layouts, aggregate carat weight, average size, total cost and package selling price. It says included stones are marked as reserved and that a detail sheet and presentation link can be used with a buyer. Those are the relevant capabilities to check with the team's own records.
 
-[Book a Carat Logic demo](/contact-us?tab=demo) and bring a sample layout, two candidates for one position, and one report the buyer requires. Ask to see where the selected components, total and buyer-facing view appear. Then check version history, how the reservation moves to the new ID, when the removed stone is released, which information the buyer can see and what approval steps the team performs outside the system. Revision locking and automated approval are not assumed in this example.
+[Book a CaratLogic demo](/contact-us?tab=demo) and bring a sample layout, two candidates for one position, and one report the buyer requires. Ask to see where the selected components, total and buyer-facing view appear. Then check version history, how the reservation moves to the new ID, when the removed stone is released, which information the buyer can see and what approval steps the team performs outside the system. Revision locking and automated approval are not assumed in this example.
 
 ## Frequently asked questions
 

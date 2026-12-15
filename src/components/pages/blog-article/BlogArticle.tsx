@@ -4,10 +4,12 @@ import { blogHref, type BlogMeta } from "@/content/blogs";
 import { BLOG_DATE_FORMAT, blogDate } from "@/components/pages/blogs/posts";
 import { headingsOf, renderInline, type MdBlock } from "@/lib/markdown";
 import { Reveal } from "@/components/landing/motion";
+import { ArticleToc } from "./ArticleToc";
 
 /*
  * Blog article page (text only). No artboard exists for it, so it reuses the site's feature-page language:
- * centred header, sticky "On this page" list, and the dark "Book a demo" card. Styled with Tailwind.
+ * centred header (the category as a green chip), a sticky "On this page" list that follows the reading, and the
+ * brand-green "Book a demo" card. Styled with Tailwind.
  */
 
 const LINK = "font-medium text-[#245c3e] underline decoration-[#245c3e]/35 underline-offset-[3px] transition-colors hover:text-[#163d29] hover:decoration-[#245c3e]";
@@ -105,7 +107,7 @@ export function BlogArticle({ post, blocks, more }: { post: BlogMeta; blocks: Md
                             {t("title")}
                         </Link>
                         <span aria-hidden="true">/</span>
-                        <span className="text-[#245c3e]">{tc(`links.${post.category}`)}</span>
+                        <span className="rounded-full border border-[#cfe2d6] bg-[#eef6f0] px-3 py-1 text-[#245c3e]">{tc(`links.${post.category}`)}</span>
                     </nav>
                     <h1 className="text-[34px] font-semibold leading-[1.08] tracking-[-0.035em] text-[#0c0c10] md:text-[52px]">{post.title}</h1>
                     <p className="max-w-[720px] text-[17px] leading-[1.6] text-[#5f6663] md:text-[19px]">{post.description}</p>
@@ -121,14 +123,7 @@ export function BlogArticle({ post, blocks, more }: { post: BlogMeta; blocks: Md
             <div className="mx-auto grid max-w-[1120px] gap-12 border-t border-[#eceeed] px-5 pb-24 pt-12 md:px-6 md:pt-16 lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-16">
                 {toc.length > 1 && (
                     <aside className="hidden lg:block">
-                        <nav aria-label={t("article.onThisPage")} className="sticky top-32 flex flex-col gap-1">
-                            <span className="mb-2 px-3 text-[12px] font-semibold uppercase tracking-[0.18em] text-[#6b736f]">{t("article.onThisPage")}</span>
-                            {toc.map((h) => (
-                                <a key={h.id} href={`#${h.id}`} className="rounded-[10px] px-3 py-2 text-[14px] leading-[1.4] text-[#4f5753] transition-colors hover:bg-[#f6f7f7] hover:text-[#245c3e]">
-                                    {h.text}
-                                </a>
-                            ))}
-                        </nav>
+                        <ArticleToc items={toc.map((h) => ({ id: h.id, text: h.text }))} label={t("article.onThisPage")} />
                     </aside>
                 )}
 
@@ -137,12 +132,12 @@ export function BlogArticle({ post, blocks, more }: { post: BlogMeta; blocks: Md
                         <Block key={i} block={b} />
                     ))}
 
-                    {/* demo card (feature-page style) */}
-                    <section className="mt-16 flex flex-col items-start gap-6 rounded-[22px] bg-[#111827] p-7 md:flex-row md:items-center md:justify-between md:p-8">
+                    {/* demo card (brand green, as on the feature pages) */}
+                    <section className="mt-16 flex flex-col items-start gap-6 rounded-[22px] bg-[linear-gradient(135deg,#1f5236_0%,#245c3e_50%,#2f7650_100%)] p-7 md:flex-row md:items-center md:justify-between md:p-8">
                         <h2 className="max-w-[420px] text-[22px] font-semibold leading-[1.25] tracking-[-0.02em] text-white md:text-[24px]">{t(post.category === "kycCompliance" ? "article.demoTitle" : "article.demoTitleInventory")}</h2>
-                        <Link href="/contact-us?tab=demo" className="group flex flex-none items-center gap-3.5 rounded-full bg-white py-[7px] pl-6 pr-[7px] text-[16px] font-semibold text-[#111827] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#317a51]">
+                        <Link href="/contact-us?tab=demo" className="group flex flex-none items-center gap-3.5 rounded-full bg-white py-[7px] pl-6 pr-[7px] text-[16px] font-semibold text-[#0c0c10] focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-[#317a51]">
                             {tc("cta.bookDemo")}
-                            <span className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-[#317a51] text-white transition-transform group-hover:translate-x-0.5">
+                            <span className="flex h-[38px] w-[38px] items-center justify-center rounded-full bg-[#245c3e] text-white transition-transform group-hover:translate-x-0.5">
                                 <Arrow />
                             </span>
                         </Link>

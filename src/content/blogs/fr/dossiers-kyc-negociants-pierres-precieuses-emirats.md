@@ -53,11 +53,11 @@ Une modification de la personne autorisée, de la société de facturation ou du
 
 Donnez aussi un contexte à la prochaine revue. Une nouvelle échéance administrative n’est pas toujours le même événement qu’un changement de contrôle ou de pouvoir. Il peut être utile de garder un journal des déclencheurs avec leur source, la date de signalement et l’action attribuée. Le but n’est pas d’ajouter des dates pour remplir un tableau : il est de montrer qui doit agir et quelle question doit être résolue. En cas de doute sur une obligation de vigilance ou un autre contrôle réglementaire, suivez le circuit validé et gardez distinctes les étapes d’examen, de renvoi et de décision.
 
-## Ce que Carat Logic peut prendre en charge
+## Ce que CaratLogic peut prendre en charge
 
-La page [revue KYC et suivi des statuts de Carat Logic](/fr/features/kyc-review) présente la revue des réponses et des pièces reçues, les notes de suivi, les demandes de complément et le suivi des états. Ces fonctions peuvent faciliter le classement des éléments et la reprise du dossier par l’équipe. Les [conditions de Carat Logic, article 10](/fr/terms), distinguent collecte, revue et suivi de la vérification d’identité et du filtrage sur listes de sanctions, que le service ne fournit pas. Elles ne décrivent pas un mécanisme de dépôt réglementaire, une conservation légale automatique ni une garantie de conformité.
+La page [revue KYC et suivi des statuts de CaratLogic](/fr/features/kyc-review) présente la revue des réponses et des pièces reçues, les notes de suivi, les demandes de complément et le suivi des états. Ces fonctions peuvent faciliter le classement des éléments et la reprise du dossier par l’équipe. Les [conditions de CaratLogic, article 10](/fr/terms), distinguent collecte, revue et suivi de la vérification d’identité et du filtrage sur listes de sanctions, que le service ne fournit pas. Elles ne décrivent pas un mécanisme de dépôt réglementaire, une conservation légale automatique ni une garantie de conformité.
 
-Pour une [démonstration de Carat Logic](/fr/contact-us?tab=demo), utilisez un dossier fictif inspiré de KYC-078. Demandez comment retrouver la licence déjà examinée, repérer la pièce de représentation qui manque et suivre la relance sans exposer de données sensibles aux ventes. Vérifiez ensuite comment l’équipe consignerait le résultat du contrôle et qui serait chargé de prendre la décision, selon votre fonctionnement. La démonstration est réussie si chacun peut expliquer l’état du dossier et le prochain pas, pas si un écran affiche simplement une coche.
+Pour une [démonstration de CaratLogic](/fr/contact-us?tab=demo), utilisez un dossier fictif inspiré de KYC-078. Demandez comment retrouver la licence déjà examinée, repérer la pièce de représentation qui manque et suivre la relance sans exposer de données sensibles aux ventes. Vérifiez ensuite comment l’équipe consignerait le résultat du contrôle et qui serait chargé de prendre la décision, selon votre fonctionnement. La démonstration est réussie si chacun peut expliquer l’état du dossier et le prochain pas, pas si un écran affiche simplement une coche.
 
 ## Questions fréquentes
 
@@ -97,6 +97,6 @@ Suivez les événements et délais définis dans votre procédure. Un changement
 
 Appliquez les règles confirmées pour l’entreprise, les types de documents et le cadre concerné. Ni un rappel dans un outil ni une date d’expiration sur une licence ne fixe une durée légale de conservation.
 
-### Carat Logic vérifie-t-il automatiquement l’identité ou la conformité ?
+### CaratLogic vérifie-t-il automatiquement l’identité ou la conformité ?
 
-Non. Carat Logic décrit des fonctions de collecte, de revue et de suivi. Ses conditions excluent la vérification d’identité et le filtrage sur les listes de sanctions, ainsi que le conseil juridique ou de conformité.
+Non. CaratLogic décrit des fonctions de collecte, de revue et de suivi. Ses conditions excluent la vérification d’identité et le filtrage sur les listes de sanctions, ainsi que le conseil juridique ou de conformité.

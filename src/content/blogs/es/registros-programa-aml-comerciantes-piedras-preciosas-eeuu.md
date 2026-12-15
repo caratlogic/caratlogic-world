@@ -69,11 +69,11 @@ No construyas el calendario de conservación a partir de un plazo que aparece en
 
 Para dar el primer paso, elige una observación de una prueba anterior y pide a otra persona autorizada que intente encontrar, en el orden correcto, el programa aplicable, la decisión de corrección y su verificación. Si solo puede seguir la historia preguntando a quien estuvo presente, hay una brecha de localización aunque exista la evidencia. Si puede abrir un archivo pero no reconocer su versión, hay una brecha de identificación. Ambas se pueden corregir sin crear otra carpeta con copias.
 
-## Qué puede aportar Carat Logic
+## Qué puede aportar CaratLogic
 
-Un equipo puede utilizar la [revisión KYC de Carat Logic](/es/features/kyc-review) para apoyar tareas de recepción y revisión dentro del flujo comercial. Para saber si encaja, compara qué puede registrar en ese flujo con lo que el programa exige conservar en otros lugares. No es necesario poner en una misma plataforma el informe de la prueba independiente, la documentación original de todos los proveedores y el material de formación. Sí hace falta poder localizar y relacionar lo pertinente según los permisos y las responsabilidades de la empresa.
+Un equipo puede utilizar la [revisión KYC de CaratLogic](/es/features/kyc-review) para apoyar tareas de recepción y revisión dentro del flujo comercial. Para saber si encaja, compara qué puede registrar en ese flujo con lo que el programa exige conservar en otros lugares. No es necesario poner en una misma plataforma el informe de la prueba independiente, la documentación original de todos los proveedores y el material de formación. Sí hace falta poder localizar y relacionar lo pertinente según los permisos y las responsabilidades de la empresa.
 
-Las [condiciones de Carat Logic](/es/terms) delimitan el servicio: el software no verifica identidades ni realiza cribado de sanciones, y no garantiza el cumplimiento ni proporciona asesoramiento en esa materia. Tampoco debe considerarse que la herramienta realice por el comerciante una prueba independiente o una presentación regulatoria. Si quieres valorar el flujo para compras o revisiones de contraparte, [solicita una demo](/es/contact-us?tab=demo) y plantea un caso ficticio que incluya una tarea abierta, una prueba disponible y una decisión pendiente. Sirve para ver qué puede encontrar el equipo y dónde tendrá que recurrir al repositorio autorizado.
+Las [condiciones de CaratLogic](/es/terms) delimitan el servicio: el software no verifica identidades ni realiza cribado de sanciones, y no garantiza el cumplimiento ni proporciona asesoramiento en esa materia. Tampoco debe considerarse que la herramienta realice por el comerciante una prueba independiente o una presentación regulatoria. Si quieres valorar el flujo para compras o revisiones de contraparte, [solicita una demo](/es/contact-us?tab=demo) y plantea un caso ficticio que incluya una tarea abierta, una prueba disponible y una decisión pendiente. Sirve para ver qué puede encontrar el equipo y dónde tendrá que recurrir al repositorio autorizado.
 
 ## Preguntas frecuentes
 
@@ -113,6 +113,6 @@ Corregir es aplicar la medida acordada. Cerrar supone documentar que cuenta con 
 
 No. Una política de conservación debe identificar el registro, la obligación que le corresponda y el evento que active el plazo. Las reglas de una plataforma o el ejemplo KYC-079 no determinan el periodo legal.
 
-### ¿Puede Carat Logic asumir la prueba independiente del programa?
+### ¿Puede CaratLogic asumir la prueba independiente del programa?
 
 No. Su revisión KYC puede apoyar el flujo operativo; la empresa mantiene sus responsabilidades y la prueba corresponde a una persona elegible e independiente. La herramienta no verifica identidades, criba sanciones ni garantiza cumplimiento.

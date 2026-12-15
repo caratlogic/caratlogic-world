@@ -76,9 +76,9 @@ Un grossista può prevedere propri controlli per decidere se affidare gemme in v
 
 ## Che cosa può aiutare a gestire il software
 
-La funzione [raccolta documenti KYC di Carat Logic](/it/features/kyc-documents) consente di impostare campi di caricamento obbligatori o facoltativi nei moduli, raccogliere i documenti con le risposte, registrare date di scadenza e impostare solleciti per documenti prossimi alla scadenza o richieste incomplete. La documentazione del prodotto distingue l’invio dei documenti dal loro esame: un file acquisito non è un file verificato, e un promemoria non costituisce un esito.
+La funzione [raccolta documenti KYC di CaratLogic](/it/features/kyc-documents) consente di impostare campi di caricamento obbligatori o facoltativi nei moduli, raccogliere i documenti con le risposte, registrare date di scadenza e impostare solleciti per documenti prossimi alla scadenza o richieste incomplete. La documentazione del prodotto distingue l’invio dei documenti dal loro esame: un file acquisito non è un file verificato, e un promemoria non costituisce un esito.
 
-In una [demo di Carat Logic](/it/contact-us?tab=demo), porta un esempio fittizio in cui l’anagrafica societaria è riscontrata ma l’autorità del referente e il pagamento di un’affiliata sono ancora aperti. Chiedi come il team possa vedere i documenti insieme al modulo e sollecitare il riscontro giusto. Verifica a parte come le persone autorizzate comunichino l’esito a vendite e logistica. Non presumere che il prodotto verifichi automaticamente registri o liste, produca una valutazione legale o blocchi da sé una spedizione in assenza di una funzionalità dimostrata.
+In una [demo di CaratLogic](/it/contact-us?tab=demo), porta un esempio fittizio in cui l’anagrafica societaria è riscontrata ma l’autorità del referente e il pagamento di un’affiliata sono ancora aperti. Chiedi come il team possa vedere i documenti insieme al modulo e sollecitare il riscontro giusto. Verifica a parte come le persone autorizzate comunichino l’esito a vendite e logistica. Non presumere che il prodotto verifichi automaticamente registri o liste, produca una valutazione legale o blocchi da sé una spedizione in assenza di una funzionalità dimostrata.
 
 ## Domande frequenti
 

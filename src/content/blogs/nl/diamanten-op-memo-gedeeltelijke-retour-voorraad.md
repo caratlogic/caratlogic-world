@@ -70,9 +70,9 @@ Kijk daarna naar uitzonderingen die de kale som niet verklaart. Bij een pakket z
 
 Gebruik een herhaalbare overdracht. Geef per actieve regel hooguit één huidige uitkomst, met daaronder de historische gebeurtenissen die nodig zijn om die uitkomst te verklaren. Een notitie als ‘retour, geregeld’ is onvoldoende. ‘R2, steen C geïdentificeerd, conditiecontrole open, geblokkeerd op ontvangstlocatie’ vertelt de collega wat er werkelijk is gebeurd en wat eerst moet gebeuren voordat C weer in een offerte kan worden opgenomen.
 
-## Wat je in een Carat Logic-demo kunt toetsen
+## Wat je in een CaratLogic-demo kunt toetsen
 
-De pagina [Financial Operations van Carat Logic](/nl/features/invoicing-transactions) beschrijft dat teams uitgaande memo’s vastleggen, gedeeltelijke retouren verwerken, uitstaande stenen volgen en goedgekeurde stenen factureren. De pagina [Diamond Inventory](/nl/features/diamond-inventory) beschrijft onder meer kenmerken, rapportgegevens, voorraadlocaties en labels voor diamanten. Gebruik die productinformatie als vertrekpunt en neem een klein, geanonimiseerd praktijkvoorbeeld mee naar een [Carat Logic-demo](/nl/contact-us?tab=demo).
+De pagina [Financial Operations van CaratLogic](/nl/features/invoicing-transactions) beschrijft dat teams uitgaande memo’s vastleggen, gedeeltelijke retouren verwerken, uitstaande stenen volgen en goedgekeurde stenen factureren. De pagina [Diamond Inventory](/nl/features/diamond-inventory) beschrijft onder meer kenmerken, rapportgegevens, voorraadlocaties en labels voor diamanten. Gebruik die productinformatie als vertrekpunt en neem een klein, geanonimiseerd praktijkvoorbeeld mee naar een [CaratLogic-demo](/nl/contact-us?tab=demo).
 
 Laat in de demo dezelfde memo twee keer gedeeltelijk ontvangen en vraag vervolgens om het voorraadbeeld en het restsaldo naast elkaar te tonen. Test welke status een nog niet vrijgegeven steen krijgt en of jouw verkoopoverzicht die status correct interpreteert. Vraag hoe jullie een eerder verwerkte ontvangstreferentie herkennen, welke waarschuwing of handmatige controle nodig is en hoe je een correctie terugvindt. Dat zijn tests voor de concrete inrichting. De openbare beschrijving belooft niet dat een dubbele scan automatisch wordt geblokkeerd of dat iedere status, vervangingsroute of verkooplijst precies zo is geconfigureerd.
 

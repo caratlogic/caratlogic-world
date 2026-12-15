@@ -72,7 +72,7 @@ Require the case record to identify the counterparty, what triggered review, sou
 
 Keep the decision separate from record disposal. A closed case may still need review under the organization’s retention policy. Confirm where the authoritative record and relevant historical evidence live. Avoid archiving new evidence in a way that hides the documents supporting the old decision. The goal is to be able to explain both what the firm knew then and why it changed course now.
 
-[Carat Logic’s KYC review documentation](/features/kyc-review) describes reviewing submitted information, tracking submission status, recording review outcomes and notes, and asking for missing evidence. These tools can support parts of a remediation workflow. They are not described as automatically prioritizing, scoring or closing legacy cases. The [published terms](/terms) also distinguish document collection and review from identity verification and sanctions screening. During a [Carat Logic demo](/contact-us?tab=demo), test the three synthetic KYC-073 cases and ask where an owner, request, outcome and escalation reference would be recorded in your actual setup.
+[CaratLogic’s KYC review documentation](/features/kyc-review) describes reviewing submitted information, tracking submission status, recording review outcomes and notes, and asking for missing evidence. These tools can support parts of a remediation workflow. They are not described as automatically prioritizing, scoring or closing legacy cases. The [published terms](/terms) also distinguish document collection and review from identity verification and sanctions screening. During a [CaratLogic demo](/contact-us?tab=demo), test the three synthetic KYC-073 cases and ask where an owner, request, outcome and escalation reference would be recorded in your actual setup.
 
 ## Frequently asked questions
 
@@ -112,6 +112,6 @@ Show starting and current unique open counts, eligible additions and duplicate r
 
 Mark the transfer and decision owner, preserve the evidence reference and document whether the remediation queue still owns any action. Do not count a handoff as approval or imply the separate review has already concluded.
 
-### Does Carat Logic perform the screening or decide which case to approve?
+### Does CaratLogic perform the screening or decide which case to approve?
 
 No. It provides tools for KYC collection, review, status tracking and follow-up. Its published terms exclude identity verification and sanctions-list screening. The business follows its own applicable review and approval procedure.

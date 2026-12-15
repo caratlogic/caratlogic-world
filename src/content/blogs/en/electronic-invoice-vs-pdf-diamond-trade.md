@@ -72,9 +72,9 @@ Record the expected behaviour for three failure cases. If a routing identifier i
 
 For a hybrid or optional visual copy, inspect both views after a correction. Compare the unit, rate, allowance, total and invoice identity, not just the date printed on the page. Where the buyer uses an import, ask them to inspect the resulting payable or provide a test readback. A copy can be useful when two teams need to discuss the same transaction, but it should not carry different terms from the structured record. Track any mismatch as an exception rather than assuming whichever view looks more polished is right.
 
-## What to verify in a Carat Logic demo
+## What to verify in a CaratLogic demo
 
-The [Carat Logic Peppol integration page](/integrations/peppol-e-invoicing) describes sending and receiving structured invoices. That does not establish that each configured connection displays every buyer response, posts all invoices to accounting, detects duplicates automatically or matches bank settlement. In a [Carat Logic demo](/contact-us?tab=demo), ask to walk through both units in INV-029, then inspect the structured result and any available response with the accounts team.
+The [CaratLogic Peppol integration page](/integrations/peppol-e-invoicing) describes sending and receiving structured invoices. That does not establish that each configured connection displays every buyer response, posts all invoices to accounting, detects duplicates automatically or matches bank settlement. In a [CaratLogic demo](/contact-us?tab=demo), ask to walk through both units in INV-029, then inspect the structured result and any available response with the accounts team.
 
 Bring a buyer's permitted test specification, no credentials or confidential invoices. Ask where operators can see the payload, how exceptions are handled, ways to keep a rendered view aligned with the original, and what has to be verified in another tool. Before switching a real trading partner, confirm which parties own the failure and correction procedures. A usable walkthrough should leave staff knowing how to recognize that an invoice was sent, how to verify the buyer's decision, and where to look for actual payment.
 

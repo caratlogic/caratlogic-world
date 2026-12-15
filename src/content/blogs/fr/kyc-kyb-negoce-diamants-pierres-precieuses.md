@@ -62,7 +62,7 @@ Les principes de [minimisation](https://www.cnil.fr/fr/definition/minimisation) 
 
 ## Ce qu’un outil peut prendre en charge
 
-La fonction de [collecte de documents KYC de Carat Logic](/fr/features/kyc-documents) permet de configurer des champs de dépôt obligatoires ou facultatifs, de conserver les pièces avec le formulaire, d’enregistrer des dates d’expiration et d’effectuer des relances pour les informations manquantes ou arrivant à échéance. L’équipe examine les pièces et enregistre le résultat de sa revue. Une relance aboutie indique qu’un document est revenu, pas qu’un registre a été vérifié ni qu’un mandat a été validé.
+La fonction de [collecte de documents KYC de CaratLogic](/fr/features/kyc-documents) permet de configurer des champs de dépôt obligatoires ou facultatifs, de conserver les pièces avec le formulaire, d’enregistrer des dates d’expiration et d’effectuer des relances pour les informations manquantes ou arrivant à échéance. L’équipe examine les pièces et enregistre le résultat de sa revue. Une relance aboutie indique qu’un document est revenu, pas qu’un registre a été vérifié ni qu’un mandat a été validé.
 
 Pour une [démonstration](/fr/contact-us?tab=demo), présentez un dossier fictif où la société est bien identifiée mais le pouvoir du contact et le payeur restent à confirmer. Demandez à voir comment l’équipe distingue l’état du formulaire, la décision de vérification et l’information utile à l’expédition. Vérifiez séparément toute intégration attendue avec un registre, un service de filtrage ou une règle de blocage au départ des pierres. Le guide de collecte ne permet pas de présumer que ces fonctions sont déployées dans votre environnement ni que le logiciel garantit votre conformité.
 

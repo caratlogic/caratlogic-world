@@ -70,11 +70,11 @@ Bei einer späteren Änderung der Firmierung, Vertretung oder Eigentumsstruktur 
 
 Eine Stichprobe hilft, die Regeln im Arbeitsalltag zu prüfen. Wählen Sie einen entschiedenen Fall aus und fragen Sie, ob eine befugte Vertretung den zeitlichen Ablauf rekonstruieren kann: Welche Unterlage war am Tag der Entscheidung verfügbar, welche Frage stand noch aus und wann wurde sie beantwortet? Prüfen Sie anschließend einen offenen Fall. Der nächste Prüftermin sollte genauso leicht auffindbar sein wie der zugrunde liegende Beleg. Dabei lässt sich auch erkennen, ob eine Teamansicht versehentlich sensible Angaben zeigt, obwohl dort nur der Status und die verantwortliche Person benötigt werden.
 
-## Was Carat Logic für die interne Akte unterstützt
+## Was CaratLogic für die interne Akte unterstützt
 
-[Carat Logic unterstützt die KYC-Prüfung und Statusverfolgung](/de/features/kyc-review). Das Team kann Informationen und Dokumente zur Prüfung organisieren, eine fehlende Angabe nachfordern und den Stand einer Bearbeitung festhalten. Die [veröffentlichten Bedingungen, Abschnitt 10](/de/terms), unterscheiden diese Unterstützung von einer unabhängigen Identitätsverifizierung oder Prüfung gegen Sanktionslisten, die das Produkt nicht durchführt. Es ersetzt weder die Regeln für eine konkrete Geschäftsbeziehung noch fachliche Entscheidungen, anwendbare Meldungen oder die gesonderte Beurteilung der Aufbewahrung.
+[CaratLogic unterstützt die KYC-Prüfung und Statusverfolgung](/de/features/kyc-review). Das Team kann Informationen und Dokumente zur Prüfung organisieren, eine fehlende Angabe nachfordern und den Stand einer Bearbeitung festhalten. Die [veröffentlichten Bedingungen, Abschnitt 10](/de/terms), unterscheiden diese Unterstützung von einer unabhängigen Identitätsverifizierung oder Prüfung gegen Sanktionslisten, die das Produkt nicht durchführt. Es ersetzt weder die Regeln für eine konkrete Geschäftsbeziehung noch fachliche Entscheidungen, anwendbare Meldungen oder die gesonderte Beurteilung der Aufbewahrung.
 
-In einer [Carat-Logic-Demo](/de/contact-us?tab=demo) können Sie mit einem erfundenen Auftrag wie KYC-078 testen, wie ein fehlender Vertretungsnachweis kenntlich gemacht wird. Lassen Sie sich zeigen, welche Ansichten für Ihre Konfiguration verfügbar sind und wie Prüfer und Vertrieb die ihnen zugedachten Informationen erkennen. Fragen Sie auch, welche Aufgaben außerhalb des Produkts verbleiben. Setzen Sie kein bestimmtes Freigabe- oder Berechtigungsverhalten voraus, das nicht dokumentiert und für Ihre Einrichtung geprüft wurde.
+In einer [CaratLogic-Demo](/de/contact-us?tab=demo) können Sie mit einem erfundenen Auftrag wie KYC-078 testen, wie ein fehlender Vertretungsnachweis kenntlich gemacht wird. Lassen Sie sich zeigen, welche Ansichten für Ihre Konfiguration verfügbar sind und wie Prüfer und Vertrieb die ihnen zugedachten Informationen erkennen. Fragen Sie auch, welche Aufgaben außerhalb des Produkts verbleiben. Setzen Sie kein bestimmtes Freigabe- oder Berechtigungsverhalten voraus, das nicht dokumentiert und für Ihre Einrichtung geprüft wurde.
 
 ## Häufige Fragen
 
@@ -110,9 +110,9 @@ Das lässt sich nicht pauschal beantworten. Prüfen Sie die einschlägigen Regel
 
 Das Wirtschafts- und Tourismusministerium der VAE veröffentlicht eine ergänzende DPMS-Branchenleitlinie aus dem Jahr 2026. Prüfen Sie die aktuelle Fassung und Anwendbarkeit für Ihren Betrieb.
 
-### Verifiziert Carat Logic den Kunden automatisch?
+### Verifiziert CaratLogic den Kunden automatisch?
 
-Nein. Carat Logic unterstützt Sammlung, menschliche Prüfung und Nachverfolgung. Nach Abschnitt 10 der veröffentlichten Bedingungen verifiziert es keine Identitäten und prüft nicht gegen Sanktionslisten.
+Nein. CaratLogic unterstützt Sammlung, menschliche Prüfung und Nachverfolgung. Nach Abschnitt 10 der veröffentlichten Bedingungen verifiziert es keine Identitäten und prüft nicht gegen Sanktionslisten.
 
 ### Welche Testfälle eignen sich für die Einführung?
 

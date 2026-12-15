@@ -72,11 +72,11 @@ Genauso wichtig sind Aktualisierung und Löschung. Ein sinnvoller Ablauf nennt d
 
 ## Was die Software-Demo zeigen sollte
 
-[Carat Logic dokumentiert konfigurierbare KYC-Formulare](/de/features/kyc-forms), deren Felder je nach Entwurf als erforderlich, sichtbar oder bearbeitbar eingestellt werden können. Für einen Geschäftskontakt kann das Team laut [Produktdokumentation zum Onboarding](/de/features/kyc-onboarding) eine veröffentlichte Formularversion auswählen, den Kontakt einordnen und dessen Einreichung zur Prüfung aufnehmen. Weder die Anlage des Kontakts noch der Versand oder die Einreichung eines Formulars ist automatisch eine Freigabe.
+[CaratLogic dokumentiert konfigurierbare KYC-Formulare](/de/features/kyc-forms), deren Felder je nach Entwurf als erforderlich, sichtbar oder bearbeitbar eingestellt werden können. Für einen Geschäftskontakt kann das Team laut [Produktdokumentation zum Onboarding](/de/features/kyc-onboarding) eine veröffentlichte Formularversion auswählen, den Kontakt einordnen und dessen Einreichung zur Prüfung aufnehmen. Weder die Anlage des Kontakts noch der Versand oder die Einreichung eines Formulars ist automatisch eine Freigabe.
 
 Lassen Sie in der Demo die drei Fälle mit fiktiven Daten durchspielen. Beginnen Sie mit dem Privatkauf, der kein Firmenformular benötigt. Suchen Sie für den zweiten Fall die GmbH, ordnen Sie ihr den zuständigen Kontakt und die veröffentlichte Formularversion zu und speichern Sie eine Entscheidung, deren Umfang Händlerpreise erlaubt, aber kein Kreditlimit eröffnet. Prüfen Sie im dritten Fall, wie sich der Vorgang für Maya als Privatperson mit begrenzter Datenerhebung und anschließender manueller Entscheidung abbilden lässt. Trennen Sie die dokumentierten Formular- und Prüffunktionen von Schnittstellen zum Shop, Zahlungsdienst und zur Auftragsfreigabe. Ob diese Systeme einen gewünschten Status automatisiert übernehmen oder Bestellungen zurückhalten können, ist eine eigene Demo-Frage.
 
-Für den Abnahmetest genügt nicht, dass der Bildschirm im ersten Versuch plausibel aussieht. Öffnen Sie die drei Fälle erneut und lassen Sie eine andere Person erklären, wer geprüft wurde und was jetzt erlaubt ist. Zeigen Sie dabei auch eine nachträgliche Änderung: Der Händler beantragt später Kauf auf Rechnung. Lässt sich dieser neue Antrag prüfen, ohne die alte Freigabe umzudeuten? Genau dort zeigt sich, ob die Zustände für den Alltag brauchbar unterschieden sind. [Demo für Carat Logic anfragen](/de/contact-us?tab=demo).
+Für den Abnahmetest genügt nicht, dass der Bildschirm im ersten Versuch plausibel aussieht. Öffnen Sie die drei Fälle erneut und lassen Sie eine andere Person erklären, wer geprüft wurde und was jetzt erlaubt ist. Zeigen Sie dabei auch eine nachträgliche Änderung: Der Händler beantragt später Kauf auf Rechnung. Lässt sich dieser neue Antrag prüfen, ohne die alte Freigabe umzudeuten? Genau dort zeigt sich, ob die Zustände für den Alltag brauchbar unterschieden sind. [Demo für CaratLogic anfragen](/de/contact-us?tab=demo).
 
 ## Häufige Fragen
 
@@ -116,6 +116,6 @@ Als Entscheidungen mit getrenntem Umfang, einem Datum und einer verantwortlichen
 
 Nur wenn die Verwendung für den neuen Zweck zulässig ist und die Angaben sachlich noch passen, aktuell und ausreichend sind. Ein bestehender Nachweis sollte weder grundsätzlich ignoriert noch blind kopiert werden. Dokumentieren Sie die Grundlage der erneuten Verwendung.
 
-### Kann ein eingereichtes KYC-Formular in Carat Logic automatisch als Freigabe gelten?
+### Kann ein eingereichtes KYC-Formular in CaratLogic automatisch als Freigabe gelten?
 
 Nein. Die öffentlichen Produktseiten beschreiben eine Prüfung durch das zuständige Team. Lassen Sie sich zeigen, wie Formulare zugeordnet, Einreichungen und Rückfragen behandelt und Entscheidungen im jeweiligen Prozess festgehalten werden.

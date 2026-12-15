@@ -77,7 +77,7 @@ Vóór goedkeuring heeft de beoordelaar toegang nodig tot de originele factuur, 
 
 Let op dat een opmerking naast een factuur geen aanpassing van de bron is. De interne beoordeling kan een toerekening, nieuwe ontvangst of foutieve leverancier identificeren zonder de gestructureerde brondata te herschrijven. Als een document opnieuw wordt aangeleverd, moet zichtbaar blijven of het om een duplicaat, een echte opvolger of een nieuw document gaat. Vraag welke relaties de leverancier kan bevestigen en welk intern besluit daaruit volgt.
 
-[Carat Logic beschrijft bij financiële processen](/nl/features/invoicing-transactions) onder meer inkooporders, ontvangsten en kosten rond inkoop. Gebruik die onderdelen om de interne informatie voor de vergelijking terug te vinden. Ga er niet automatisch van uit dat inkomende facturen op elk netwerk worden ingelezen, gematcht of geboekt. Vraag bij een [Carat Logic-demo](/nl/contact-us?tab=demo) of je MATCH-087 met fictieve voorraad en documenten kunt uitvoeren. Laat zien hoe je de volledige factuur, gedeeltelijke ontvangst en open afwijking zou volgen.
+[CaratLogic beschrijft bij financiële processen](/nl/features/invoicing-transactions) onder meer inkooporders, ontvangsten en kosten rond inkoop. Gebruik die onderdelen om de interne informatie voor de vergelijking terug te vinden. Ga er niet automatisch van uit dat inkomende facturen op elk netwerk worden ingelezen, gematcht of geboekt. Vraag bij een [CaratLogic-demo](/nl/contact-us?tab=demo) of je MATCH-087 met fictieve voorraad en documenten kunt uitvoeren. Laat zien hoe je de volledige factuur, gedeeltelijke ontvangst en open afwijking zou volgen.
 
 ## Veelgestelde vragen
 

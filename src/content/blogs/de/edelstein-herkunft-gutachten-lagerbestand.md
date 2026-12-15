@@ -63,7 +63,7 @@ Wählen Sie für einen kurzen Probelauf vier Positionen: einen Stein ohne Herkun
 
 Der Test lohnt sich auch beim Datenabgleich zwischen Lager und Shop. Manchmal zieht ein Kanal den geprüften Käufertext, während ein zweiter ein älteres Länderfeld verwendet. Kontrollieren Sie deshalb nicht nur das erste Angebot, sondern auch die Liste, mit der Vertretungen arbeiten, und den nächsten turnusmäßigen Export. Stichproben sollten Quellbeleg, Lagerdatensatz und Kundenansicht zusammen betrachten. Wo ein Prüfschritt ausnahmsweise nicht möglich ist, kennzeichnen Sie die Ausgabe so, dass kein ungeprüfter Länderwert als sicher erscheint. Eine bewusst zurückgehaltene Angabe ist leichter nachzureichen als eine scheinbar gesicherte Herkunft wieder einzufangen.
 
-Die öffentliche Übersicht zum [Edelsteinbestand in Carat Logic](/de/features/gem-inventory) beschreibt Herkunftsdaten, verknüpfte Zertifikate, Bestandsdatensätze, benutzerdefinierte Felder und Exporte. Das ist ein Ausgangspunkt, um die Ablage und Ausgabe anhand Ihrer eigenen Fälle zu besprechen. Daraus ergibt sich keine automatische Bewertung oder Verifizierung von Herkunftsaussagen. Nehmen Sie zur [Carat-Logic-Demo](/de/contact-us?tab=demo) eine anonymisierte Position mit mehreren Quellen mit. Lassen Sie sich zeigen, wie Ihre gewünschten Felder abgebildet werden und welche Angaben in der konkret vorgesehenen Exportvorlage beim Käufer landen.
+Die öffentliche Übersicht zum [Edelsteinbestand in CaratLogic](/de/features/gem-inventory) beschreibt Herkunftsdaten, verknüpfte Zertifikate, Bestandsdatensätze, benutzerdefinierte Felder und Exporte. Das ist ein Ausgangspunkt, um die Ablage und Ausgabe anhand Ihrer eigenen Fälle zu besprechen. Daraus ergibt sich keine automatische Bewertung oder Verifizierung von Herkunftsaussagen. Nehmen Sie zur [CaratLogic-Demo](/de/contact-us?tab=demo) eine anonymisierte Position mit mehreren Quellen mit. Lassen Sie sich zeigen, wie Ihre gewünschten Felder abgebildet werden und welche Angaben in der konkret vorgesehenen Exportvorlage beim Käufer landen.
 
 ## Käuferanfragen ohne missverständliche Zusagen beantworten
 
@@ -109,6 +109,6 @@ Nein. Farbe und Behandlung ersetzen weder eine tatsächliche Laborbeurteilung no
 
 Halten Sie die vorherigen Unterlagen und den damaligen Freigabestand fest. Prüfen Sie Identität, Umfang und geänderte Aussage, bevor Sie einen neuen Wortlaut für künftige Ausgaben genehmigen.
 
-### Prüft Carat Logic Herkunftsaussagen automatisch?
+### Prüft CaratLogic Herkunftsaussagen automatisch?
 
 Die öffentliche Beschreibung der Bestandsfunktionen bestätigt keine automatische Prüfung der Herkunft. Lassen Sie in einer Demo zeigen, wie Ihr Team Belege, getrennte Felder und die Kundenansicht im Bestand abbilden kann.

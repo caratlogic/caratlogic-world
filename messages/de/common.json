@@ -4,7 +4,7 @@
         "description": "Cloudbasiertes Diamant-ERP für Großhändler, Schmuckhersteller und Edelsteinhändler. Bestand, Memos, Verkäufe und KYC auf einer Plattform verwalten."
     },
     "brand": {
-        "home": "Carat Logic Startseite"
+        "home": "CaratLogic Startseite"
     },
     "cta": {
         "getStarted": "Jetzt starten",
@@ -26,8 +26,8 @@
         "contact": "Kontakt"
     },
     "links": {
-        "inventory": "Carat Logic Inventory",
-        "kyc": "Carat Logic KYC",
+        "inventory": "CaratLogic Inventory",
+        "kyc": "CaratLogic KYC",
         "pricing": "Preise",
         "demo": "Demo buchen",
         "contact": "Kontakt",
@@ -85,7 +85,7 @@
             "kycKicker": "KYC-Funktionen",
             "exploreAll": "Alle Funktionen entdecken",
             "viewAllIntegrations": "Alle Integrationen ansehen",
-            "banner": "Jedes Paket enthält alle Plattformfunktionen. KYC lässt sich jedem Paket für €50 pro Monat hinzufügen.",
+            "banner": "Jedes Paket enthält alle Plattformfunktionen. KYC lässt sich jedem Paket für €79 pro Monat hinzufügen.",
             "compare": "Pakete vergleichen →"
         },
         "resources": {
@@ -97,9 +97,9 @@
             "viewAllArticles": "Alle Artikel ansehen",
             "minRead": "{minutes} Min. Lesezeit",
             "featured": "Empfohlen",
-            "featuredAlt": "Carat Logic Geschäftsübersicht (Dashboard)",
+            "featuredAlt": "CaratLogic Geschäftsübersicht (Dashboard)",
             "featuredBadge": "Inventory · KYC",
-            "featuredTitle": "Sehen Sie, wie Carat Logic zu Ihrem Unternehmen passt",
+            "featuredTitle": "Sehen Sie, wie CaratLogic zu Ihrem Unternehmen passt",
             "featuredText": "Eine kurze Produkttour durch Bestand, Memos, Zahlungen und KYC.",
             "watch": "Tour ansehen"
         },
@@ -126,10 +126,13 @@
     "footer": {
         "tagline": "Bestandsverwaltung und KYC-Software für Diamanten- und Edelsteinunternehmen.",
         "questions": "Fragen? Sprechen wir darüber.",
+        "questionsAccent": "darüber.",
         "replyTime": "Wir antworten in der Regel innerhalb eines Werktags.",
         "emailUs": "E-Mail senden",
         "callUs": "Anrufen",
-        "copyright": "© 2026 Carat Logic",
+        "copyright": "© 2026 CaratLogic",
+        "poweredBy": "CaratLogic wird betrieben von <link>Keval AI</link>",
+        "backToTop": "Nach oben",
         "cols": {
             "products": "Produkte",
             "inventoryFeatures": "Bestandsfunktionen",
@@ -140,12 +143,12 @@
     },
     "notFound": {
         "meta": {
-            "title": "Seite nicht gefunden | Carat Logic"
+            "title": "Seite nicht gefunden | CaratLogic"
         },
         "pill": "Fehler 404",
         "title": "Diese Seite ist nicht in unserem Bestand.",
         "titleMuted": "Wir bringen Sie zurück auf Kurs.",
-        "lead": "Die gesuchte Seite wurde möglicherweise verschoben, oder der Link ist veraltet. Kehren Sie zur Startseite zurück oder entdecken Sie Carat Logic unten.",
+        "lead": "Die gesuchte Seite wurde möglicherweise verschoben, oder der Link ist veraltet. Kehren Sie zur Startseite zurück oder entdecken Sie CaratLogic unten.",
         "home": "Zur Startseite",
         "contact": "Kontakt",
         "popular": "Beliebte Seiten"
@@ -158,7 +161,7 @@
         "invoicing": "Video-Tour: Rechnungsstellung",
         "transactions": "Video-Tour: Angebote, Proformarechnungen, Gutschriften und Lastschriften",
         "customisations": "Video-Tour: Einstellungen und Anpassungen",
-        "kyc": "Video-Tour: Carat Logic KYC"
+        "kyc": "Video-Tour: CaratLogic KYC"
     },
     "video": {
         "mute": "Video stummschalten",
@@ -167,7 +170,7 @@
     "integrations": {
         "rapnet": {
             "category": "Diamantmarktplatz",
-            "desc": "Senden Sie Bestand an Rapaport Trade / RapNet und übernehmen Sie Marktplatz-Updates zurück in Carat Logic."
+            "desc": "Senden Sie Bestand an Rapaport Trade / RapNet und übernehmen Sie Marktplatz-Updates zurück in CaratLogic."
         },
         "vdb": {
             "category": "Diamantmarktplatz",
@@ -175,15 +178,15 @@
         },
         "nivoda": {
             "category": "Diamantmarktplatz",
-            "desc": "Listen Sie Bestand auf Nivoda und halten Sie Ihren Carat Logic Bestand laufend aktuell."
+            "desc": "Listen Sie Bestand auf Nivoda und halten Sie Ihren CaratLogic Bestand laufend aktuell."
         },
         "idex": {
             "category": "Diamantmarktplatz",
-            "desc": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in Carat Logic."
+            "desc": "Senden Sie Bestand an IDEX und erhalten Sie Handels-Updates zurück in CaratLogic."
         },
         "peppol": {
             "category": "E-Rechnung · Europa",
-            "desc": "Senden Sie E-Rechnungen an europäische Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in Carat Logic."
+            "desc": "Senden Sie E-Rechnungen an europäische Handelspartner und empfangen Sie deren eingehende E-Rechnungen direkt in CaratLogic."
         },
         "ksef": {
             "category": "E-Rechnung · Polen",
@@ -200,13 +203,13 @@
         "faqTitle": "Häufig gestellte Fragen"
     },
     "screens": {
-        "diamondInventory": "Carat Logic Diamantbestand mit Diamanten, Bild, Form, verfügbarem Karat und Status auf Lager oder in Kommission",
-        "gemInventory": "Carat Logic Edelsteinbestand mit Edelsteinen, Form, Bild, Edelsteinart und Einkaufspreis pro Karat",
-        "layoutDetails": "Carat Logic Layout-Details mit einem Ohrring-Layout aus Saphiren und Diamanten, seinen Spezifikationen und seinem Wert",
-        "inventoryTally": "Carat Logic Inventur-Bildschirm mit Barcode-Scanfeld, Fortschritt der Zählung und einer Liste offener Steine nach Stock-ID, Bestandsart und Form",
-        "kycDashboard": "Carat Logic KYC-Dashboard mit der Anzahl der Kontakte pro Status und einer Liste von Geschäftskontakten mit ihrer Kontaktart",
-        "kycForms": "Carat Logic Formularverwaltung mit KYC-Formularen, ihrer neuesten Version, Versionsverlauf, Ersteller und letzter Änderung",
-        "kycActivityLog": "Carat Logic KYC-Aktivitätsprotokoll mit einer Zeitleiste für einen Geschäftskontakt: Einladung gesendet, OTP angefordert und bestätigt, KYC-Formular eingereicht",
-        "kycReview": "Carat Logic KYC-Prüfung mit einem eingereichten KYC-Formular eines Kunden nach Abschnitten, einem hochgeladenen Ausweisdokument und Prüfaktionen"
+        "diamondInventory": "CaratLogic Diamantbestand mit Diamanten, Bild, Form, verfügbarem Karat und Status auf Lager oder in Kommission",
+        "gemInventory": "CaratLogic Edelsteinbestand mit Edelsteinen, Form, Bild, Edelsteinart und Einkaufspreis pro Karat",
+        "layoutDetails": "CaratLogic Layout-Details mit einem Ohrring-Layout aus Saphiren und Diamanten, seinen Spezifikationen und seinem Wert",
+        "inventoryTally": "CaratLogic Inventur-Bildschirm mit Barcode-Scanfeld, Fortschritt der Zählung und einer Liste offener Steine nach Stock-ID, Bestandsart und Form",
+        "kycDashboard": "CaratLogic KYC-Dashboard mit der Anzahl der Kontakte pro Status und einer Liste von Geschäftskontakten mit ihrer Kontaktart",
+        "kycForms": "CaratLogic Formularverwaltung mit KYC-Formularen, ihrer neuesten Version, Versionsverlauf, Ersteller und letzter Änderung",
+        "kycActivityLog": "CaratLogic KYC-Aktivitätsprotokoll mit einer Zeitleiste für einen Geschäftskontakt: Einladung gesendet, OTP angefordert und bestätigt, KYC-Formular eingereicht",
+        "kycReview": "CaratLogic KYC-Prüfung mit einem eingereichten KYC-Formular eines Kunden nach Abschnitten, einem hochgeladenen Ausweisdokument und Prüfaktionen"
     }
 }

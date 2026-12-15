@@ -73,9 +73,9 @@ El [artículo 1453 del Código Civil](https://www.boe.es/buscar/act.php?id=BOE-A
 
 Antes de usar el formulario de forma habitual, separa las decisiones de logística, cobertura, venta y facturación. Cuando un cliente acepte una línea, vincula la autorización al documento comercial que proceda según la operación y las reglas aplicables. El [Reglamento de facturación](https://www.boe.es/buscar/act.php?id=BOE-A-2012-14696) es una referencia distinta del Código Civil; una plantilla que explica el movimiento no determina por sí sola todas las obligaciones fiscales, de transporte o aduaneras. Confirma con tus asesores qué documentos y menciones corresponden al caso.
 
-## Cómo probar el circuito con Carat Logic
+## Cómo probar el circuito con CaratLogic
 
-[Operaciones financieras de Carat Logic](/es/features/invoicing-transactions) describe el envío en memo, el seguimiento de piedras aún fuera, la gestión de devoluciones parciales y la conversión de artículos aprobados en factura. Para evaluar el circuito, carga MO-020 como prueba: registra el envío, separa las decisiones y deja G-203 pendiente después del escaneo de entrega. Comprueba cómo conservarías ambos plazos, la revisión original y los documentos de retorno en la configuración disponible. Son criterios de demostración, no afirmaciones de automatización.
+[Operaciones financieras de CaratLogic](/es/features/invoicing-transactions) describe el envío en memo, el seguimiento de piedras aún fuera, la gestión de devoluciones parciales y la conversión de artículos aprobados en factura. Para evaluar el circuito, carga MO-020 como prueba: registra el envío, separa las decisiones y deja G-203 pendiente después del escaneo de entrega. Comprueba cómo conservarías ambos plazos, la revisión original y los documentos de retorno en la configuración disponible. Son criterios de demostración, no afirmaciones de automatización.
 
 Después genera la factura de prueba y concilia las dos unidades de cobro con sus líneas de origen. Repite con un sobre incorrecto para ver quién detecta la incidencia y quién puede cerrar el retorno. Pide que te muestren qué información llega a cada equipo, incluida la hora registrada y el estado visible en inventario. [Solicita una demostración](/es/contact-us?tab=demo) con un envío pequeño y un retorno parcial; la prueba es más reveladora que limitarse a imprimir un albarán.
 

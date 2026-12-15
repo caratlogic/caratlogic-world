@@ -64,9 +64,9 @@ Set a clear owner for the revised statement or portal copy. If a buyer received 
 
 ## Test the workflow before relying on it
 
-[Carat Logic Financial Operations](/features/invoicing-transactions) describes tools for sales invoices, credit notes and payment records. Use the fictitious case to test the screens your team would use: find the original invoice, select the correct item, record the approved reduction, and compare the customer balance with the return record. Ask what stays visible once the credit is posted. Have another user repeat the same request and find out how your team would recognise the duplicate before posting a second credit.
+[CaratLogic Financial Operations](/features/invoicing-transactions) describes tools for sales invoices, credit notes and payment records. Use the fictitious case to test the screens your team would use: find the original invoice, select the correct item, record the approved reduction, and compare the customer balance with the return record. Ask what stays visible once the credit is posted. Have another user repeat the same request and find out how your team would recognise the duplicate before posting a second credit.
 
-At a [Carat Logic demo](/contact-us?tab=demo), bring two redacted cases: one involving an actual diamond return and one involving a non-price error after invoice issue. Ask to see which document records the correction and which supporting proofs remain available afterwards. Treat the test as a check on your workflow, not as a promise that the software decides the applicable tax treatment or covers every market’s filing. The outcome to verify is practical: a colleague can reconstruct what was billed, what changed, who approved it and how the final balance was reached.
+At a [CaratLogic demo](/contact-us?tab=demo), bring two redacted cases: one involving an actual diamond return and one involving a non-price error after invoice issue. Ask to see which document records the correction and which supporting proofs remain available afterwards. Treat the test as a check on your workflow, not as a promise that the software decides the applicable tax treatment or covers every market’s filing. The outcome to verify is practical: a colleague can reconstruct what was billed, what changed, who approved it and how the final balance was reached.
 
 ## Frequently asked questions
 

@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Memo-Verwaltung für Diamanthändler | Carat Logic",
+        "title": "Memo-Verwaltung für Diamanthändler | CaratLogic",
         "description": "Verfolgen Sie Steine in Kommission, zur Ansicht erhaltene oder für Kunden reservierte Steine – vom Ausgang bis zur Rückgabe oder zum Verkauf."
     },
     "doc": {
         "key": "memo",
         "title": "Memo-Verwaltung",
-        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. Carat Logic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment, in dem sie bewegt werden, bis sie zurückkommen oder verkauft sind.",
+        "intro": "Nicht jeder Stein, der Ihren Tresor verlässt, ist verkauft. CaratLogic verfolgt Steine, die Sie Kunden in Kommission geben, Steine, die Sie von Lieferanten zur Ansicht erhalten, und Steine, die Sie für einen Kunden reservieren – vom Moment, in dem sie bewegt werden, bis sie zurückkommen oder verkauft sind.",
         "video": "memo",
         "sections": [
             {
@@ -66,7 +66,7 @@
                 "toc": "Nummerierung und Exporte",
                 "title": "Memo-Nummern und Exporte in Ihrem Format",
                 "paragraphs": [
-                    "Legen Sie Ihr eigenes Nummernformat für Memos fest, mit Platzhaltern für Jahr, Monat und laufende Nummer. Wenn Sie ein Memo nach Excel exportieren, enthält die Tabelle nur die gewählten Spalten, sodass interne Angaben wie Einkaufspreise in Carat Logic bleiben."
+                    "Legen Sie Ihr eigenes Nummernformat für Memos fest, mit Platzhaltern für Jahr, Monat und laufende Nummer. Wenn Sie ein Memo nach Excel exportieren, enthält die Tabelle nur die gewählten Spalten, sodass interne Angaben wie Einkaufspreise in CaratLogic bleiben."
                 ]
             }
         ],
@@ -77,7 +77,7 @@
         },
         "faq": [
             [
-                "Was ist die Memo-Verwaltung in Carat Logic?",
+                "Was ist die Memo-Verwaltung in CaratLogic?",
                 "Sie verfolgt Steine, die bewegt werden, ohne verkauft zu sein: Memo aus für Steine, die Sie Kunden in Kommission geben, Memo ein für Steine, die Sie von Lieferanten zur Ansicht erhalten, und Reservierung für Steine, die Sie für einen Kunden zurückhalten."
             ],
             [

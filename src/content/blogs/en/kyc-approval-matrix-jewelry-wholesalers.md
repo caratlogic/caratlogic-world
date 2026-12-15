@@ -69,9 +69,9 @@ Watch for avoidable friction. If routine cases take the same path as exceptions,
 
 ## Use software for the workflow, not as the decision-maker
 
-[Carat Logic’s business-contact onboarding documentation](/features/kyc-onboarding) describes working with counterparties such as customers, suppliers, brokers and partners. The [KYC review and status tracking page](/features/kyc-review) describes document review, outcome notes, status tracking and targeted follow-up. These are useful places to test how your team works through the scenarios. The documentation does not establish that your approval matrix can be enforced automatically or that the product supplies dual authorization, an automated escalation or a trading restriction.
+[CaratLogic’s business-contact onboarding documentation](/features/kyc-onboarding) describes working with counterparties such as customers, suppliers, brokers and partners. The [KYC review and status tracking page](/features/kyc-review) describes document review, outcome notes, status tracking and targeted follow-up. These are useful places to test how your team works through the scenarios. The documentation does not establish that your approval matrix can be enforced automatically or that the product supplies dual authorization, an automated escalation or a trading restriction.
 
-Its [published terms](/terms) distinguish evidence collection and review support from identity verification and sanctions-list screening. Keep those functions separate in the matrix too. A [Carat Logic demo](/contact-us?tab=demo) is a practical place to ask how the standard case, the broker conflict and the absent-owner case would be represented. Look for a visible decision, the evidence reference and a next step when the file is incomplete. Confirm which authority controls are technical and which the team must apply as part of its own procedure.
+Its [published terms](/terms) distinguish evidence collection and review support from identity verification and sanctions-list screening. Keep those functions separate in the matrix too. A [CaratLogic demo](/contact-us?tab=demo) is a practical place to ask how the standard case, the broker conflict and the absent-owner case would be represented. Look for a visible decision, the evidence reference and a next step when the file is incomplete. Confirm which authority controls are technical and which the team must apply as part of its own procedure.
 
 ## Frequently asked questions
 
@@ -111,6 +111,6 @@ Record the counterparty, outcome, decision-maker, date, evidence and reason. Add
 
 Only if the company’s actual delegation explicitly covers that separate decision. Many businesses apply different authority and controls to shipping, credit, memo releases and other commercial actions. Do not infer authority from an onboarding status.
 
-### Does Carat Logic automatically enforce the matrix?
+### Does CaratLogic automatically enforce the matrix?
 
 The documented KYC workflow supports collection, review, status tracking and follow-up. Do not assume native dual approval, required assignments or automated trading gates. Verify your configured controls in a test and retain a policy for manual decisions.

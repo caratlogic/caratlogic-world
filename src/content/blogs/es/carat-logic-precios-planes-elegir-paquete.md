@@ -14,7 +14,7 @@ La tercera pregunta es qué información necesita una ficha para que el equipo p
 
 ## Qué incluyen Standard, Premium y Enterprise
 
-La [página de precios de Carat Logic](/es/pricing), consultada el 1 de diciembre de 2026, publica estos importes mensuales y límites para los paquetes de pago. Comprueba si la propuesta actual mantiene esas cifras y cómo se aplican los impuestos. Los importes de la tabla no incluyen complementos.
+La [página de precios de CaratLogic](/es/pricing), consultada el 1 de diciembre de 2026, publica estos importes mensuales y límites para los paquetes de pago. Comprueba si la propuesta actual mantiene esas cifras y cómo se aplican los impuestos. Los importes de la tabla no incluyen complementos.
 
 | **Concepto** | **Standard** | **Premium** | **Enterprise** |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Standard puede ser suficiente si un equipo pequeño gestiona un solo tipo de mer
 
 Con los importes publicados en la fecha indicada, un módulo de inventario adicional cuesta 50 EUR al mes. El KYC para clientes y proveedores cuesta 50 EUR al mes como complemento en la tabla de los tres paquetes de pago. Una clave API adicional cuesta 25 EUR al mes y cada usuario activo adicional cuesta 25 EUR al mes. Añade solo los complementos que tu operación necesite y verifica cómo se contratan. Una mención a KYC en el acceso de prueba o en material promocional no equivale a que esté incluido en el precio base de los planes de pago.
 
-Para construir un presupuesto mensual, parte del precio del paquete. Añade 50 EUR por cada módulo extra, 50 EUR si se contrata el complemento KYC, 25 EUR por cada usuario activo por encima del límite incluido y 25 EUR por cada clave adicional. Anota qué módulos has contado para no cobrar dos veces el que ya está incluido. El cálculo es previo a impuestos; revisa la sección 5 de los [términos de Carat Logic](/es/terms) y la propuesta aplicable a tu cuenta. No presupongas una regla fiscal a partir de este artículo.
+Para construir un presupuesto mensual, parte del precio del paquete. Añade 50 EUR por cada módulo extra, 50 EUR si se contrata el complemento KYC, 25 EUR por cada usuario activo por encima del límite incluido y 25 EUR por cada clave adicional. Anota qué módulos has contado para no cobrar dos veces el que ya está incluido. El cálculo es previo a impuestos; revisa la sección 5 de los [términos de CaratLogic](/es/terms) y la propuesta aplicable a tu cuenta. No presupongas una regla fiscal a partir de este artículo.
 
 No confundas una clave con una integración terminada. Si quieres conectar un catálogo o un sistema interno, pregunta qué acceso, datos y operaciones permite la clave para el uso previsto. Verifica quién configura y mantiene esa conexión. Un segundo sistema puede necesitar otra clave por razones operativas o de control, pero comprueba cómo se administra el acceso antes de asumir un coste. Del mismo modo, un módulo que permite gestionar un tipo de mercancía no sustituye una prueba de cómo se migra, clasifica o mueve ese stock.
 
@@ -58,7 +58,7 @@ A continuación, carga las imágenes y vídeos que definen el requisito. Ensaya 
 
 Para KYC, verifica qué tareas quieres cubrir: petición de datos y archivos, asignación de revisión, seguimiento y decisión. Asegúrate de que sus responsables tienen una cuenta con acceso apropiado y de que el equipo comercial no necesita recibir cada documento. Verifica el alcance con los términos y con quien lleva el proceso. Contratar el módulo no equivale a obtener verificación de identidad o consulta de listas de sanciones; estas comprobaciones aparecen excluidas en los términos publicados.
 
-Carat Logic describe un acceso de prueba que el equipo puede preparar tras una demostración. Pregunta por su duración, alcance y límites concretos, además de cuáles de los complementos se pueden ensayar. No deduzcas de esa modalidad qué está incluido en una cuenta de pago ni qué pasará con los datos de prueba al decidir. En una [demo de Carat Logic](/es/contact-us?tab=demo), lleva una lista corta de condiciones y pide la confirmación del total por escrito.
+CaratLogic describe un acceso de prueba que el equipo puede preparar tras una demostración. Pregunta por su duración, alcance y límites concretos, además de cuáles de los complementos se pueden ensayar. No deduzcas de esa modalidad qué está incluido en una cuenta de pago ni qué pasará con los datos de prueba al decidir. En una [demo de CaratLogic](/es/contact-us?tab=demo), lleva una lista corta de condiciones y pide la confirmación del total por escrito.
 
 ## Prevé los cambios del equipo sin pagar por supuestos
 

@@ -14,12 +14,22 @@
 }
 .lp-products .cl-prod {
     display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: 64px;
+    /* the screenshot gets the larger share so the app reads at a real size */
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: 56px;
     align-items: center;
 }
 .lp-products .cl-prod-rev {
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    grid-template-columns: minmax(0, 1.28fr) minmax(0, 0.72fr);
+}
+/* the screenshot pins beside the features; the extra room at the foot lets the last step play while pinned */
+/* (inside the row: a sticky grid item is held by its own grid area, not the container's padding) */
+.lp-products .cl-prod > :not(.cl-pin) {
+    padding-bottom: var(--pin-extra, 0px);
+}
+.lp-products .cl-pin {
+    position: sticky;
+    align-self: start;
 }
 .lp-products .cl-call {
     display: flex;
@@ -30,7 +40,44 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 40px;
     }
+    .lp-products .cl-prod > :not(.cl-pin) {
+        padding-bottom: 0;
+    }
+    .lp-products .cl-pin {
+        position: static;
+    }
     .lp-products .cl-call {
         display: none;
     }
+}
+
+/* spotlight on the part of the app the active feature is about: the rest of the screenshot dims slightly,
+   no outline (the zoom and the label already point at it) */
+.pr-focus {
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 0 0 0 9999px rgba(12, 22, 16, 0.14);
+    pointer-events: none;
+    box-sizing: border-box;
+}
+.pr-focus-label {
+    position: absolute;
+    left: -2px;
+    bottom: calc(100% + 8px);
+    padding: 5px 10px;
+    border-radius: 8px;
+    background: #317a51;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(49, 122, 81, 0.35);
+}
+.pr-focus-label-right {
+    left: auto;
+    right: -2px;
+}
+.pr-focus-label-below {
+    bottom: auto;
+    top: calc(100% + 8px);
 }

@@ -76,9 +76,9 @@ De inkoper rekent hier een beslisprijs. Dat is niet per definitie de boekhoudkun
 
 ## Koppel inkoop, bewerking en ontvangst aan dezelfde partij
 
-[Carat Logic Financial Operations](/nl/features/invoicing-transactions) beschrijft inkooporders, ontvangst en registratie van inkoopgerelateerde kosten. In de [productieworkflow](/nl/features/manufacturing) kunnen teams onder meer bewerkingsstadia, kosten en afgewerkte output volgen. De [edelsteenvoorraad](/nl/features/gem-inventory) ondersteunt het bijhouden van voorraadgegevens voor edelstenen. Gebruik die onderdelen om bij een demonstratie één inkoop, één productietraject en de feitelijke acceptatie met elkaar in verband te brengen. Vergelijk de output daarna met de oorspronkelijke inkoopstaat. Dat is iets anders dan beweren dat de software toekomstige slijpopbrengst of het beste bod voorspelt.
+[CaratLogic Financial Operations](/nl/features/invoicing-transactions) beschrijft inkooporders, ontvangst en registratie van inkoopgerelateerde kosten. In de [productieworkflow](/nl/features/manufacturing) kunnen teams onder meer bewerkingsstadia, kosten en afgewerkte output volgen. De [edelsteenvoorraad](/nl/features/gem-inventory) ondersteunt het bijhouden van voorraadgegevens voor edelstenen. Gebruik die onderdelen om bij een demonstratie één inkoop, één productietraject en de feitelijke acceptatie met elkaar in verband te brengen. Vergelijk de output daarna met de oorspronkelijke inkoopstaat. Dat is iets anders dan beweren dat de software toekomstige slijpopbrengst of het beste bod voorspelt.
 
-Neem voor een [Carat Logic-demo](/nl/contact-us?tab=demo) een geanonimiseerde order en twee vergelijkbare offertes mee. Laat zien hoe jij afwijkende stenen terug wilt vinden en welke controle formele vrijgave bepaalt. Een goede demonstratie begint niet bij een algemeen voorraadscherm, maar bij de vraag of iemand later kan reconstrueren waarom € 600 werd geboden, hoeveel bruikbaar materiaal die inkoop opleverde en welke partij een vervangende aankoop nodig maakte.
+Neem voor een [CaratLogic-demo](/nl/contact-us?tab=demo) een geanonimiseerde order en twee vergelijkbare offertes mee. Laat zien hoe jij afwijkende stenen terug wilt vinden en welke controle formele vrijgave bepaalt. Een goede demonstratie begint niet bij een algemeen voorraadscherm, maar bij de vraag of iemand later kan reconstrueren waarom € 600 werd geboden, hoeveel bruikbaar materiaal die inkoop opleverde en welke partij een vervangende aankoop nodig maakte.
 
 ## Veelgestelde vragen
 
@@ -118,6 +118,6 @@ Dat hangt af van ontvangstcontrole, retours en vervanging. Reken de offerte om n
 
 Houd vertraging en alternatieve leveringskosten eerst zichtbaar als aankooprisico. Bespreek met finance welke werkelijke uitgaven volgens de toepasselijke regels voor de voorraadwaardering in aanmerking komen.
 
-### Voorspelt Carat Logic bruikbare opbrengst of het maximale bod?
+### Voorspelt CaratLogic bruikbare opbrengst of het maximale bod?
 
 De openbare productinformatie beschrijft registratie van inkoop, bewerking en voorraad. Zij bevestigt geen automatische opbrengstvoorspelling of bodsimulatie. Bereken eerst je scenario en toets in een demo hoe je raming en werkelijke uitkomst naast elkaar houdt.

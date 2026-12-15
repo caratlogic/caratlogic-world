@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Customisations | Carat Logic Inventory",
-        "description": "Set your own master data, barcode labels, document numbering, templates and export columns. Configure Carat Logic once and it follows your rules daily."
+        "title": "Customisations | CaratLogic Inventory",
+        "description": "Set your own master data, barcode labels, document numbering, templates and export columns. Configure CaratLogic once and it follows your rules daily."
     },
     "doc": {
         "key": "customisations",
-        "title": "Customise Carat Logic Around the Way Your Business Works",
-        "intro": "Set your own gem and diamond master data, barcode labels, document numbering, document and email templates, export columns and audit logging. Set it up once, and Carat Logic follows your rules every day.",
+        "title": "Customise CaratLogic Around the Way Your Business Works",
+        "intro": "Set your own gem and diamond master data, barcode labels, document numbering, document and email templates, export columns and audit logging. Set it up once, and CaratLogic follows your rules every day.",
         "video": "customisations",
         "sections": [
             {
@@ -56,7 +56,7 @@
                 "toc": "Excel export columns",
                 "title": "Export exactly what you choose",
                 "paragraphs": [
-                    "Excel Export Columns decide exactly which fields leave the system. Export a memo, and the spreadsheet contains only the columns you chose, so internal details such as cost prices can stay inside Carat Logic."
+                    "Excel Export Columns decide exactly which fields leave the system. Export a memo, and the spreadsheet contains only the columns you chose, so internal details such as cost prices can stay inside CaratLogic."
                 ]
             },
             {
@@ -64,7 +64,7 @@
                 "toc": "Email templates",
                 "title": "Write emails in your own voice",
                 "paragraphs": [
-                    "Edit the greeting, message, highlights and notes of the emails Carat Logic sends, with a live preview. The email your customer receives looks exactly like the preview."
+                    "Edit the greeting, message, highlights and notes of the emails CaratLogic sends, with a live preview. The email your customer receives looks exactly like the preview."
                 ]
             },
             {
@@ -83,7 +83,7 @@
         },
         "faq": [
             [
-                "What can I customise in Carat Logic?",
+                "What can I customise in CaratLogic?",
                 "You can set gem and diamond master data, barcode label layouts, document numbering formats, document templates, Excel export columns, email templates and which features are recorded in the audit log."
             ],
             [

@@ -67,7 +67,7 @@ Prima dell’invio verifica anche il destinatario e la versione del documento ch
 
 ## Cosa chiedere nella demo del gestionale
 
-La pagina [Financial Operations di Carat Logic](/it/features/invoicing-transactions) descrive le funzioni relative a fatture e note di credito. Nella [demo di Carat Logic](/it/contact-us?tab=demo), usa INV-037 e CN-037 per verificare se puoi partire dal documento originale, selezionare solo B, trovare la relazione fra i due documenti e leggere il residuo senza alterare la riga A. Chiedi anche di provare un caso già pagato e di vedere dove si distingue il credito dalla sua eventuale allocazione o dal rimborso.
+La pagina [Financial Operations di CaratLogic](/it/features/invoicing-transactions) descrive le funzioni relative a fatture e note di credito. Nella [demo di CaratLogic](/it/contact-us?tab=demo), usa INV-037 e CN-037 per verificare se puoi partire dal documento originale, selezionare solo B, trovare la relazione fra i due documenti e leggere il residuo senza alterare la riga A. Chiedi anche di provare un caso già pagato e di vedere dove si distingue il credito dalla sua eventuale allocazione o dal rimborso.
 
 Per l’operatività quotidiana conviene verificare i permessi per rettificare, le informazioni esportate e cosa mostra la vista di magazzino dopo il rientro. Prova pure un caso in cui B non sia ancora stata rilasciata. Non dare per scontato che un’etichetta di stato corrisponda alle regole della tua azienda o che l’applicazione garantisca l’adempimento fiscale. Verifica configurazione, canali e responsabilità prima di usare il flusso con documenti reali.
 

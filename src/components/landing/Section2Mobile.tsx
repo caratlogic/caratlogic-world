@@ -1,9 +1,10 @@
 "use client";
 
 import { useRef, type CSSProperties, type ReactNode } from "react";
-import { motion, useInView, useReducedMotion } from "motion/react";
+import { motion, useInView, useMotionTemplate, useReducedMotion, useScroll, useSpring, useTransform, type Variants } from "motion/react";
 import { useTranslations } from "next-intl";
-import { EASE, Reveal, Stagger, StaggerItem } from "./motion";
+import { EASE, Reveal } from "./motion";
+import { ScrubHeading } from "./section2-fx";
 import "./section2-mobile.css";
 
 const card: CSSProperties = {
@@ -32,10 +33,21 @@ function Pill({ bg, color, children }: { bg: string; color: string; children: Re
     return <span style={{ padding: "2px 8px", borderRadius: 999, background: bg, color, fontWeight: 600, fontSize: 11 }}>{children}</span>;
 }
 
-function Step({ n, title, text, active, children }: { n: number; title: string; text: string; active?: boolean; children: ReactNode }) {
+const cardTransition = { default: { type: "spring", stiffness: 220, damping: 22 }, opacity: { duration: 0.35 }, filter: { duration: 0.45 } } as const;
+
+/** One step of the flow: its number lights up and its card swings in once the green line reaches it. */
+function Step({ n, title, text, children }: { n: number; title: string; text: string; children: ReactNode }) {
+    const reduce = useReducedMotion();
+    const ref = useRef<HTMLDivElement>(null);
+    // "Reached" once the step's top passes ~62% of the screen, about where the line's head is.
+    const reached = useInView(ref, { once: true, margin: "0px 0px -38% 0px" });
+    const on = !!reduce || reached;
     return (
-        <Reveal y={20} style={{ position: "relative", display: "flex", gap: 16 }}>
-            <span
+        <div ref={ref} style={{ position: "relative", display: "flex", gap: 16 }}>
+            <motion.span
+                initial={false}
+                animate={on ? { backgroundColor: "#317a51", color: "#ffffff", scale: [1, 1.25, 1] } : { backgroundColor: "#ffffff", color: "#245c3e", scale: 1 }}
+                transition={{ duration: 0.45, ease: EASE }}
                 style={{
                     position: "relative",
                     zIndex: 2,
@@ -43,9 +55,7 @@ function Step({ n, title, text, active, children }: { n: number; title: string; 
                     width: 32,
                     height: 32,
                     borderRadius: 999,
-                    background: active ? "#317a51" : "#ffffff",
                     border: "2px solid #317a51",
-                    color: active ? "#ffffff" : "#245c3e",
                     fontSize: 13,
                     fontWeight: 700,
                     display: "flex",
@@ -56,15 +66,29 @@ function Step({ n, title, text, active, children }: { n: number; title: string; 
                 }}
             >
                 {n}
-            </span>
+            </motion.span>
             <div style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 14, paddingBottom: 36 }}>
-                <div style={{ display: "flex", flexDirection: "column", gap: 6, paddingTop: 4 }}>
+                <motion.div
+                    style={{ display: "flex", flexDirection: "column", gap: 6, paddingTop: 4 }}
+                    initial={false}
+                    animate={{ opacity: on ? 1 : 0.4 }}
+                    transition={{ duration: 0.5 }}
+                >
                     <h3 style={{ margin: 0, fontSize: 18, fontWeight: 600, color: "#0c0c10", lineHeight: 1.3 }}>{title}</h3>
                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: "#5f6663" }}>{text}</p>
+                </motion.div>
+                <div style={{ perspective: 900 }}>
+                    <motion.div
+                        style={{ transformOrigin: "0% 50%" }}
+                        initial={false}
+                        animate={on ? { opacity: 1, x: 0, rotateY: 0, filter: "blur(0px)" } : { opacity: 0, x: 36, rotateY: -24, filter: "blur(6px)" }}
+                        transition={cardTransition}
+                    >
+                        {children}
+                    </motion.div>
                 </div>
-                {children}
             </div>
-        </Reveal>
+        </div>
     );
 }
 
@@ -192,9 +216,11 @@ const BENEFIT_ICONS: ReactNode[] = [
 
 type Copy = { title: string; text: string };
 
-/** Tube draws downwards via clip-path (negative insets keep the pulses' ring visible); pulses are not distorted. */
-const TUBE_HIDDEN = "inset(-12px -12px 100% -12px)";
-const TUBE_SHOWN = "inset(-12px -12px -2% -12px)";
+const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
+const benefitIn: Variants = {
+    hidden: { opacity: 0, y: 32, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
+    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.7, ease: EASE } },
+};
 
 export function Section2Mobile() {
     const reduce = useReducedMotion();
@@ -202,23 +228,33 @@ export function Section2Mobile() {
     const steps = t.raw("steps") as Copy[];
     const benefits = t.raw("benefits") as Copy[];
     const flowRef = useRef<HTMLDivElement>(null);
-    // Observe the flow wrapper, not the fully clipped tube: a clipped element never registers as in view.
-    const flowInView = useInView(flowRef, { once: true, amount: 0.1 });
+    // The tube fills downwards with the reader's scroll (clip on the tube; its glowing head rides the edge).
+    const { scrollYProgress } = useScroll({ target: flowRef, offset: ["start 0.62", "end 0.62"] });
+    const fill = useSpring(scrollYProgress, { stiffness: 160, damping: 30, restDelta: 0.001 });
+    const clipBottom = useTransform(fill, [0, 1], [100, -2]);
+    const tubeClip = useMotionTemplate`inset(-12px -12px ${clipBottom}% -12px)`;
+    const headTop = useTransform(fill, [0, 1], ["0%", "100%"]);
+    const headOpacity = useTransform(fill, [0, 0.03, 0.97, 1], [0, 1, 1, 0]);
 
     return (
-        <section className="lp-section2-m" style={{ boxSizing: "border-box", color: "#111114", background: "#ffffff", padding: "64px 20px 72px" }}>
+        <section className="lp-section2-m" style={{ boxSizing: "border-box", overflowX: "clip", color: "#111114", background: "#ffffff", padding: "44px 20px 56px" }}>
             {/* heading */}
-            <Reveal style={{ textAlign: "center", display: "flex", flexDirection: "column", gap: 14 }}>
-                <h2 style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}>
-                    {t("title")}
-                </h2>
-                <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>
-                    {t("lead")}
-                </p>
-            </Reveal>
+            <div style={{ textAlign: "center", display: "flex", flexDirection: "column", gap: 14 }}>
+                <ScrubHeading
+                    text={t("title")}
+                    accent={t("titleAccent")}
+                    offset={["start 0.95", "start 0.55"]}
+                    style={{ margin: 0, fontSize: 32, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.035em", color: "#0c0c10" }}
+                />
+                <Reveal delay={0.1}>
+                    <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{t("lead")}</p>
+                </Reveal>
+            </div>
 
             {/* vertical connected flow */}
             <div ref={flowRef} style={{ position: "relative", marginTop: 48 }}>
+                {/* the faint track the tube fills */}
+                <span aria-hidden="true" style={{ position: "absolute", left: 13, top: 16, bottom: 60, width: 6, borderRadius: 999, background: "#eef4f0" }} />
                 <motion.div
                     aria-hidden="true"
                     style={{
@@ -229,14 +265,18 @@ export function Section2Mobile() {
                         width: 6,
                         borderRadius: 999,
                         background: "linear-gradient(180deg, #dcefe0 0%, #a7d7b2 35%, #5fae7a 70%, #2c6f4b 100%)",
+                        clipPath: reduce ? "none" : tubeClip,
                     }}
-                    initial={reduce ? false : { clipPath: TUBE_HIDDEN }}
-                    animate={reduce || flowInView ? { clipPath: TUBE_SHOWN } : { clipPath: TUBE_HIDDEN }}
-                    transition={{ duration: 1.8, ease: EASE, delay: 0.2 }}
                 >
                     <span className="cl-pulse" style={{ position: "absolute", left: -1, width: 8, height: 8, borderRadius: 999, background: "#ffffff", boxShadow: "0 0 0 2px rgba(49,122,81,0.35)" }} />
                     <span className="cl-pulse2" style={{ position: "absolute", left: -1, width: 8, height: 8, borderRadius: 999, background: "#ffffff", boxShadow: "0 0 0 2px rgba(49,122,81,0.35)" }} />
                 </motion.div>
+                {/* the glowing head of the filling tube */}
+                {!reduce && (
+                    <div aria-hidden="true" style={{ position: "absolute", left: 13, top: 16, bottom: 60, width: 6, pointerEvents: "none" }}>
+                        <motion.span className="s2m-head" style={{ position: "absolute", left: "50%", top: headTop, opacity: headOpacity }} />
+                    </div>
+                )}
 
                 {/* 1 Inventory */}
                 <Step n={1} title={steps[0].title} text={steps[0].text}>
@@ -312,29 +352,32 @@ export function Section2Mobile() {
                 </Step>
 
                 {/* 5 Financial overview */}
-                <Step n={5} active title={steps[4].title} text={steps[4].text}>
+                <Step n={5} title={steps[4].title} text={steps[4].text}>
                     <ReceivablesCard />
                 </Step>
             </div>
 
             {/* benefit cards */}
-            <Stagger style={{ display: "flex", flexDirection: "column", gap: 14, marginTop: 64 }} stagger={0.1}>
+            <motion.div
+                style={{ display: "flex", flexDirection: "column", gap: 14, marginTop: 56 }}
+                variants={benefitGroup}
+                initial={reduce ? false : "hidden"}
+                whileInView="show"
+                viewport={{ once: true, amount: 0.15 }}
+            >
                 {benefits.map((b, i) => (
-                    <StaggerItem key={i} style={benefitCard}>
-                        <span style={{ width: 44, height: 44, borderRadius: 12, background: "#eef6f0", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#245c3e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <motion.div key={i} style={benefitCard} variants={benefitIn}>
+                        <span className="s2-icon" style={{ width: 44, height: 44, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                 {BENEFIT_ICONS[i]}
                             </svg>
                         </span>
                         <h3 style={{ margin: "8px 0 0", fontSize: 21, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{b.title}</h3>
                         <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: "#5f6663" }}>{b.text}</p>
-                        <span
-                            aria-hidden="true"
-                            style={{ position: "absolute", left: 22, right: 22, bottom: 16, height: 2, background: "repeating-linear-gradient(90deg, rgba(36,92,62,0.22) 0 6px, rgba(36,92,62,0) 6px 12px)" }}
-                        />
-                    </StaggerItem>
+                        <span aria-hidden="true" className="s2-dash" style={{ position: "absolute", left: 22, right: 22, bottom: 16, height: 2 }} />
+                    </motion.div>
                 ))}
-            </Stagger>
+            </motion.div>
         </section>
     );
 }

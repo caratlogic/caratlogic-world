@@ -11,22 +11,47 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 48px 32px;
 }
-.pg-guides .cl-post .cl-pt {
-    transition: color 0.15s ease;
+/* header: pill, serif-accented title, lead and the product filter (cards and chips: blogs/blog-parts.css) */
+.pg-guides .gd-hero {
+    position: relative;
+    padding: 88px 24px 56px;
+    overflow-x: clip;
 }
-.pg-guides .cl-post:hover .cl-pt {
-    color: #245c3e;
+.pg-guides .gd-glow {
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    width: min(900px, 80vw);
+    height: 320px;
+    translate: -50% 0;
+    pointer-events: none;
+    background: radial-gradient(closest-side, rgba(143, 224, 165, 0.24), rgba(143, 224, 165, 0));
+    filter: blur(16px);
 }
-.pg-guides .cl-post img {
-    transition: transform 0.4s ease;
+.pg-guides .gd-hero-in {
+    position: relative;
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
 }
-.pg-guides .cl-post:hover img {
-    transform: scale(1.04);
+.pg-guides .gd-hero h1 {
+    margin: 0;
+    font-size: 72px;
+    line-height: 1.02;
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    color: #0c0c10;
 }
-.pg-guides .cl-post:focus-visible {
-    outline: 3px solid #317a51;
-    outline-offset: 6px;
-    border-radius: 20px;
+.pg-guides .gd-lead {
+    margin: 0;
+    max-width: 660px;
+    font-size: 19px;
+    line-height: 1.6;
+    color: #5f6663;
 }
 @media (max-width: 1040px) {
     .pg-guides .cl-blog {

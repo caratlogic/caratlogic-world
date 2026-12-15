@@ -54,11 +54,11 @@ No todos los trabajadores necesitan ver todos los documentos del expediente. Com
 
 También conviene acordar qué cambios activan una nueva revisión. Una nueva persona de contacto no demuestra que haya cambiado la titularidad. El aviso de una transmisión de acciones o de un cambio de derechos sí puede afectar a la conclusión vigente y merece el tratamiento previsto. No borres de oficio la decisión histórica ni marques una nueva como concluida solo porque recibiste un archivo. Documenta por qué se reabrió la comprobación, qué cuestión se revisó y qué fecha corresponde al nuevo resultado.
 
-## Qué comprobar en Carat Logic
+## Qué comprobar en CaratLogic
 
-Los [formularios KYC de Carat Logic](/es/features/kyc-forms) permiten configurar preguntas y solicitudes de documentos. La [función de revisión de expedientes](/es/features/kyc-review) describe la evaluación de respuestas y documentos por el equipo, la solicitud de información adicional y el registro de estados. Estas funciones ayudan a estructurar la recogida y revisión, pero no prueban que el producto calcule participaciones, consulte registros automáticamente o determine quién es titular real.
+Los [formularios KYC de CaratLogic](/es/features/kyc-forms) permiten configurar preguntas y solicitudes de documentos. La [función de revisión de expedientes](/es/features/kyc-review) describe la evaluación de respuestas y documentos por el equipo, la solicitud de información adicional y el registro de estados. Estas funciones ayudan a estructurar la recogida y revisión, pero no prueban que el producto calcule participaciones, consulte registros automáticamente o determine quién es titular real.
 
-En una [demostración de Carat Logic](/es/contact-us?tab=demo), utiliza un expediente ficticio como KYC-068. Muestra cómo recoger referencias de la cadena, distinguir derechos de nombramiento y poder de firma y plantear una solicitud concreta cuando no se conoce la vigencia del pacto. Pide al equipo que enseñe dónde deja la decisión y qué parte del trabajo se realiza en el control interno que hayas definido. Un resultado convincente es que otra persona pueda entender la evidencia y la conclusión sin tener que deducirlas de un formulario presentado.
+En una [demostración de CaratLogic](/es/contact-us?tab=demo), utiliza un expediente ficticio como KYC-068. Muestra cómo recoger referencias de la cadena, distinguir derechos de nombramiento y poder de firma y plantear una solicitud concreta cuando no se conoce la vigencia del pacto. Pide al equipo que enseñe dónde deja la decisión y qué parte del trabajo se realiza en el control interno que hayas definido. Un resultado convincente es que otra persona pueda entender la evidencia y la conclusión sin tener que deducirlas de un formulario presentado.
 
 ## Preguntas frecuentes
 
@@ -98,6 +98,6 @@ Solo cuando corresponda de acuerdo con las reglas aplicables y el procedimiento 
 
 Sigue el procedimiento aplicable ante cambios que puedan afectar a la cadena o al control, como nuevas participaciones o un pacto modificado. Una persona de contacto nueva no demuestra por sí sola un cambio de titularidad. Actualiza lo pertinente sin perder el fundamento de la decisión anterior.
 
-### ¿Carat Logic verifica por sí solo la titularidad real?
+### ¿CaratLogic verifica por sí solo la titularidad real?
 
 La documentación pública describe la recogida configurable y la revisión humana. El producto no debe presentarse como un verificador automático de titularidad por esas funciones. El equipo compara evidencias, aplica el criterio correspondiente y deja constancia de la decisión.

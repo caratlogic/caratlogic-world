@@ -66,11 +66,11 @@ Then test a permissions change. Remove one buyer’s future access under the app
 
 Finally test a correction. Imagine that an approved export had a price typo or was sent with the wrong set of public fields. Locate the release reference, separate current portal state from historic copies, and follow your internal procedure for correcting it. The ability to explain what a buyer saw on Tuesday morning is as important as being able to display the corrected price today. Document the person who owns these checks so changes to templates, feeds, or account settings are reviewed again.
 
-## Connect the decision to Carat Logic
+## Connect the decision to CaratLogic
 
-The [Carat Logic homepage](/) describes sharing live stock through a client portal and controlling price visibility. [Carat Logic Inventory](/inventory) also describes branded stock links that keep internal cost and supplier information private. Treat these as documented product capabilities and check the specific permissions, update timing, exports, and customer-link behavior in your configuration. Do not infer that a forwarded email copy can be reversed or that all buyers see the same information.
+The [CaratLogic homepage](/) describes sharing live stock through a client portal and controlling price visibility. [CaratLogic Inventory](/inventory) also describes branded stock links that keep internal cost and supplier information private. Treat these as documented product capabilities and check the specific permissions, update timing, exports, and customer-link behavior in your configuration. Do not infer that a forwarded email copy can be reversed or that all buyers see the same information.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring an anonymized pair of buyer accounts and a diamond whose status changes from available to reserved. Ask to reproduce the 09:00 export, 11:00 change, and later customer lookup. Confirm what each buyer can see, what the sales person must verify before committing the stone, and what a previously downloaded file still contains. That test is more informative than seeing one portal dashboard with the administrator already signed in.
+For a [CaratLogic demo](/contact-us?tab=demo), bring an anonymized pair of buyer accounts and a diamond whose status changes from available to reserved. Ask to reproduce the 09:00 export, 11:00 change, and later customer lookup. Confirm what each buyer can see, what the sales person must verify before committing the stone, and what a previously downloaded file still contains. That test is more informative than seeing one portal dashboard with the administrator already signed in.
 
 ## Frequently asked questions
 

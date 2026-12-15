@@ -29,7 +29,7 @@ const t = useTranslations("inventory");      // or a sub-path: useTranslations("
   hrefs, image paths) in code and zip it with the translated array by index or by an `id` key.
 - Shared strings (buttons, nav, footer, 404, video labels) are in `common`
   (`useTranslations("common")`, e.g. `common.cta.bookDemo`). Do not duplicate them per page.
-- Brand and product names stay in English: Carat Logic, Carat Logic Inventory/KYC (as a product name),
+- Brand and product names stay in English: CaratLogic, CaratLogic Inventory/KYC (as a product name),
   RapNet, VDB, Nivoda, IDEX, Peppol, KSeF, GST, WhatsApp, Excel, PDF, QR, RFID, CSV, API.
 - Demo data inside product mock-ups (company names like "Shah Diamonds", stock IDs like "DM-1042",
   prices, carats) stays as is; their UI labels ("Approved", "In review", column headers) are translated.

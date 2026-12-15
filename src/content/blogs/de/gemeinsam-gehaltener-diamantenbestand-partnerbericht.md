@@ -80,7 +80,7 @@ Kennzeichnen Sie freigegebene Berichte mit Stichtag und Fassung. Legen Sie bei B
 
 ## Was eine Warenwirtschaft dabei leisten kann
 
-Die [Partner- und Bestandsfunktionen in Carat Logic](/de/features/business-contacts) beschreiben Geschäftspartnerdatensätze, Standorte einschließlich Partner-Tresoren und die Möglichkeit, gemeinsam gehaltenen Bestand in Verbindung mit der Partnerbeziehung im Blick zu behalten. Prüfen Sie in einer [Carat-Logic-Demo](/de/contact-us?tab=demo), wie sich Verwahrung, Partnerbezug und die freigegebenen Berichtsdaten in Ihrem Ablauf abbilden lassen. Diese Funktionen belegen weder Eigentum noch eine automatische Aufteilung oder Abrechnung nach Ihrer Vereinbarung. Nutzen Sie einen Fall wie PART-086 und bitten Sie um eine nachvollziehbare Darstellung der offenen Zustimmung und der zulässigen Ausgabe an einen Partner.
+Die [Partner- und Bestandsfunktionen in CaratLogic](/de/features/business-contacts) beschreiben Geschäftspartnerdatensätze, Standorte einschließlich Partner-Tresoren und die Möglichkeit, gemeinsam gehaltenen Bestand in Verbindung mit der Partnerbeziehung im Blick zu behalten. Prüfen Sie in einer [CaratLogic-Demo](/de/contact-us?tab=demo), wie sich Verwahrung, Partnerbezug und die freigegebenen Berichtsdaten in Ihrem Ablauf abbilden lassen. Diese Funktionen belegen weder Eigentum noch eine automatische Aufteilung oder Abrechnung nach Ihrer Vereinbarung. Nutzen Sie einen Fall wie PART-086 und bitten Sie um eine nachvollziehbare Darstellung der offenen Zustimmung und der zulässigen Ausgabe an einen Partner.
 
 ## Häufige Fragen
 

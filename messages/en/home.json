@@ -8,9 +8,8 @@
         "title": "Diamond and Gem Inventory, Sales & KYC.",
         "titleMuted": "All in One Place.",
         "lead": "Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with <dark>customizable KYC workflows.</dark>",
-        "getStartedFree": "Get started free",
-        "dashboardAlt": "Carat Logic Business Overview dashboard showing stock value, memo exposure, receivables and capital position",
-        "phoneAlt": "Carat Logic Business Overview on mobile, showing net worth, capital position and partner exposure",
+        "dashboardAlt": "CaratLogic Business Overview dashboard showing stock value, memo exposure, receivables and capital position",
+        "phoneAlt": "CaratLogic Business Overview on mobile, showing net worth, capital position and partner exposure",
         "chips": {
             "totalCost": "Total owned at cost",
             "stockSummary": "{stock} stock · {carats} ct",
@@ -18,15 +17,52 @@
             "memos": "{count} memos",
             "invoicePaid": "Invoice paid",
             "receivablesUpdated": "Receivables updated"
-        }
+        },
+        "live": "Live activity",
+        "justNow": "Just now",
+        "toasts": [
+            {
+                "title": "Memo #M-1042 returned",
+                "text": "8 stones · 12.40 ct back in stock"
+            },
+            {
+                "title": "Invoice #INV-2321 paid",
+                "text": "$6,840 · Receivables updated"
+            },
+            {
+                "title": "KYC approved",
+                "text": "Shah Diamonds · 5 of 5 documents"
+            },
+            {
+                "title": "RapNet sync complete",
+                "text": "309 stones updated"
+            },
+            {
+                "title": "Stone added",
+                "text": "RD 1.02 ct · F · VS1 · GIA"
+            }
+        ],
+        "field": [
+            "DM-2041 · Available",
+            "#M-1042 · Out on memo",
+            "#SO-2320 · Shipped",
+            "Invoice paid",
+            "KYC approved",
+            "RD 1.02ct · F · VS1",
+            "#M-1039 · Due soon",
+            "OV 0.90ct · G · VVS2"
+        ]
     },
     "logos": {
-        "title": "Trusted by diamond and gemstone businesses worldwide"
+        "title": "Trusted by diamond and gemstone businesses worldwide",
+        "reviewed": "Reviewed on Trustpilot",
+        "reviewAria": "What {name} says about CaratLogic"
     },
     "platform": {
-        "pill": "The Carat Logic Platform",
+        "pill": "The CaratLogic Platform",
         "title": "More Control Over Every Stone, Sale and Payment.",
-        "lead": "Find available stock, manage transactions, stay connected with buyers and monitor your business—all within Carat Logic.",
+        "titleAccent": "Every",
+        "lead": "Find available stock, manage transactions, stay connected with buyers and monitor your business—all within CaratLogic.",
         "cards": [
             {
                 "title": "Find the Right Stone Faster",
@@ -48,11 +84,29 @@
                 "title": "Protect Your Data. Control Team Access.",
                 "desc": "Manage who can view and update your business records with roles and permissions. Keep your data protected with encrypted cloud storage and automatic backups."
             }
-        ]
+        ],
+        "viz": {
+            "quote": "Quote",
+            "memo": "Memo",
+            "invoice": "Invoice",
+            "memoDue": "Memo #M-1042 is due in 2 days",
+            "seen": "Seen",
+            "reply": "Looks great. Can you hold it for me?",
+            "revenue": "Revenue",
+            "outstanding": "Outstanding",
+            "owner": "Owner",
+            "sales": "Sales",
+            "accounts": "Accounts",
+            "costPrices": "Cost prices",
+            "encrypted": "Encrypted",
+            "backedUp": "Backed up 2 min ago",
+            "found": "{count} found"
+        }
     },
     "section2": {
         "title": "Stop Chasing Stock Updates, Memos and Payments.",
-        "lead": "Carat Logic brings your inventory, business contacts and transactions together—so you know what’s available, what’s out on memo and what’s owed.",
+        "titleAccent": "Chasing",
+        "lead": "CaratLogic brings your inventory, business contacts and transactions together—so you know what’s available, what’s out on memo and what’s owed.",
         "steps": [
             {
                 "title": "Organise Your Inventory",
@@ -116,6 +170,7 @@
     "products": {
         "inventory": {
             "title": "Manage Your Stock, Memos and Sales in One Place.",
+            "titleAccent": "Place.",
             "intro": "Keep diamond and gemstone records, business contacts and transactions organised, with a clear view of your stock and outstanding payments.",
             "features": [
                 {
@@ -134,6 +189,7 @@
         },
         "kyc": {
             "title": "Manage KYC From First Request to Approval.",
+            "titleAccent": "Approval.",
             "intro": "Create forms, collect documents and track customer and supplier onboarding through review, approval and renewal.",
             "features": [
                 {
@@ -149,15 +205,12 @@
                     "desc": "Follow each submission through your review and approval workflow. Use reminders to follow up on incomplete forms and track renewal requests."
                 }
             ]
-        },
-        "slides": {
-            "gem": "Gem Inventory",
-            "diamond": "Diamond Inventory"
         }
     },
     "integrations": {
         "title": "Your Marketplaces and E-Invoicing. Connected Both Ways.",
-        "lead": "Send data out from Carat Logic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.",
+        "titleAccent": "Both Ways.",
+        "lead": "Send data out from CaratLogic Inventory and receive it back in. Share stock and invoices with marketplaces and e-invoicing networks, and bring updates and incoming e-invoices straight into your workflow.",
         "extra": {
             "moreMarketplaces": {
                 "label": "More marketplaces",
@@ -182,11 +235,67 @@
         "ctaDetails": "View details",
         "tapHint": "Tap a connection to see details"
     },
+    "trust": {
+        "pill": "Trust",
+        "title": "Rated by the Trade.",
+        "titleAccent": "Trade.",
+        "lead": "Real reviews from diamond and gemstone businesses that run their trade on CaratLogic.",
+        "reviews": {
+            "heading": "Trustpilot TrustScore",
+            "great": "Great",
+            "count": "{count, plural, =1 {# review} other {# reviews}}",
+            "on": "on Trustpilot",
+            "readAll": "Read all reviews",
+            "original": "Written in English",
+            "wall": "Reviews from CaratLogic customers",
+            "from": "Reviewed by teams in"
+        },
+        "status": {
+            "heading": "System status",
+            "operational": "All systems operational",
+            "degraded": "Some systems are degraded",
+            "outage": "Service disruption",
+            "checked": "Checked {time}",
+            "uptime": "uptime",
+            "view": "View status page",
+            "loading": "Checking services…",
+            "unavailable": "Live status is published on our status page.",
+            "services": {
+                "inventory": "Inventory",
+                "identity": "Sign-in & identity",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operational",
+                "degraded": "Degraded",
+                "outage": "Outage",
+                "maintenance": "Maintenance",
+                "unknown": "No data"
+            },
+            "live": "Live",
+            "servicesUp": "{up}/{total} services up",
+            "daysAgo": "90 days ago",
+            "today": "Today",
+            "historyAria": "{name}: uptime over the last 90 days, one bar per day",
+            "day": {
+                "up": "No downtime",
+                "minor": "Under 20 minutes of downtime",
+                "partial": "20 to 60 minutes of downtime",
+                "major": "1 hour or more of downtime",
+                "maintenance": "Maintenance",
+                "none": "No data"
+            }
+        }
+    },
     "pricing": {
         "title": "Simple Pricing.",
+        "titleAccent": "Pricing.",
         "titleMuted": "Choose What Your Business Needs.",
         "lead": "Every package includes one inventory module and 1 free API key. Add more modules for €50, or extra API keys and users for €25 each a month.",
         "perMonth": "/ month",
+        "billedAnnually": "Billed annually",
+        "bands": ["Ideal for one person", "Ideal for small teams", "Most users and media"],
+        "includes": "Includes:",
         "users": "{count, plural, =1 {1 active user} other {Up to # active users}}",
         "choosePackage": "Choose a package",
         "plans": [
@@ -229,6 +338,7 @@
                     "10 images and 5 videos per stone (up to 100 MB each)",
                     "1 free API key",
                     "All 17 platform features",
+                    "Custom roles and permissions",
                     "Unlimited stones and documents"
                 ]
             }
@@ -249,7 +359,7 @@
             },
             {
                 "name": "KYC application",
-                "desc": "Customer and supplier KYC is a separate add-on with one plan for every package: €50 per month for onboarding forms, document collection, reviews, approvals and renewals."
+                "desc": "Customer and supplier KYC is a separate add-on with one plan for every package: €79 per month for onboarding forms, document collection, reviews, approvals and renewals."
             }
         ],
         "modulesLabel": "Available inventory modules",
@@ -258,6 +368,34 @@
             "Natural Diamond Inventory",
             "Lab Grown Diamond Inventory"
         ],
+        "config": {
+            "title": "Build your plan",
+            "lead": "Add to any package, priced per month.",
+            "add": "Add",
+            "on": "Added",
+            "total": "Add-ons",
+            "reset": "Reset",
+            "breakdown": "{base} package + {extra} add-ons",
+            "less": "Remove one",
+            "more": "Add one",
+            "kyc": "Onboarding forms, documents, reviews and renewals",
+            "users": "More people than your package includes",
+            "apiKeys": "On top of the 1 free API key",
+            "added": {
+                "title": "Added to this package",
+                "kyc": "KYC application",
+                "modules": "{count, plural, =1 {# extra inventory module} other {# extra inventory modules}}",
+                "users": "{count, plural, =1 {# extra user} other {# extra users}}",
+                "apiKeys": "{count, plural, =1 {# extra API key} other {# extra API keys}}"
+            },
+            "upFrom": "up from {count}",
+            "short": {
+                "kyc": "KYC",
+                "module": "Inventory module",
+                "user": "User",
+                "apiKey": "API key"
+            }
+        },
         "unlimited": {
             "title": "Unlimited Stones and Documents Across Every Package.",
             "text": "Choose your package based on user capacity and onboarding tools, then add the inventory modules, API keys and users your business needs."
@@ -270,36 +408,37 @@
     "faq": {
         "eyebrow": "FAQ",
         "title": "Frequently Asked Questions",
-        "lead": "Find answers about Carat Logic’s diamond inventory software, customer and supplier KYC, integrations and pricing.",
+        "titleAccent": "Questions",
+        "lead": "Find answers about CaratLogic’s diamond inventory software, customer and supplier KYC, integrations and pricing.",
         "helpTitle": "Have a Question About Your Business?",
         "helpText": "See the workflows that matter to your team in a product demo.",
         "items": [
             [
-                "What is Carat Logic, and who is it for?",
-                "Carat Logic provides inventory management and KYC software for diamond and gemstone businesses. It helps dealers, wholesalers and trading teams organise stock, manage memos and sales, monitor payments, and handle customer and supplier onboarding."
+                "What is CaratLogic, and who is it for?",
+                "CaratLogic provides inventory management and KYC software for diamond and gemstone businesses. It helps dealers, wholesalers and trading teams organise stock, manage memos and sales, monitor payments, and handle customer and supplier onboarding."
             ],
             [
-                "What is the difference between Carat Logic Inventory and Carat Logic KYC?",
-                "Carat Logic Inventory manages stone records, pricing, availability, memos, orders and payments. Carat Logic KYC manages onboarding forms, document collection, reviews, approvals and renewals. KYC is a separate add-on available on any package for €50 per month."
+                "What is the difference between CaratLogic Inventory and CaratLogic KYC?",
+                "CaratLogic Inventory manages stone records, pricing, availability, memos, orders and payments. CaratLogic KYC manages onboarding forms, document collection, reviews, approvals and renewals. KYC is a separate add-on available on any package for €79 per month."
             ],
             [
                 "Can I track stones out on memo and outstanding payments?",
-                "Yes. Carat Logic Inventory lets you track stones sent on memo, follow their status and manage related orders and invoices. You can also review payments and outstanding balances to see which transactions need attention."
+                "Yes. CaratLogic Inventory lets you track stones sent on memo, follow their status and manage related orders and invoices. You can also review payments and outstanding balances to see which transactions need attention."
             ],
             [
                 "Can I customise KYC forms for customers and suppliers?",
                 "Yes. Build multi-page KYC forms with the fields and document requests your business needs. Assign published forms to business contacts, send email invitations and track submissions through review and approval. Contacts can save their progress and return to complete the form."
             ],
             [
-                "Which marketplace and e-invoicing integrations does Carat Logic offer?",
-                "Carat Logic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."
+                "Which marketplace and e-invoicing integrations does CaratLogic offer?",
+                "CaratLogic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol, KSeF and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."
             ],
             [
-                "How much does Carat Logic cost, and which package should I choose?",
-                "Every package includes one inventory module of your choice (Gem, Natural Diamond or Lab Grown Diamond), all 17 platform features, 1 free API key and unlimited stones and documents. Standard costs €150 per month for 1 active user, with 2 images and 1 video (up to 50 MB) per stone. Premium costs €200 per month for up to 3 active users, with 5 images and 2 videos (up to 50 MB each) per stone. Enterprise costs €250 per month for up to 5 active users, with 10 images and 5 videos (up to 100 MB each) per stone. The KYC application is a €50 per month add-on with one plan for every package. Extra inventory modules are €50 per month each and extra API keys and extra users are €25 per month each."
+                "How much does CaratLogic cost, and which package should I choose?",
+                "Every package includes one inventory module of your choice (Gem, Natural Diamond or Lab Grown Diamond), all 17 platform features, 1 free API key and unlimited stones and documents. Standard costs €150 per month for 1 active user, with 2 images and 1 video (up to 50 MB) per stone. Premium costs €200 per month for up to 3 active users, with 5 images and 2 videos (up to 50 MB each) per stone. Enterprise costs €250 per month for up to 5 active users, with 10 images and 5 videos (up to 100 MB each) per stone. The KYC application is a €79 per month add-on with one plan for every package. Extra inventory modules are €50 per month each and extra API keys and extra users are €25 per month each."
             ],
             [
-                "Can I see Carat Logic before choosing a package?",
+                "Can I see CaratLogic before choosing a package?",
                 "Yes. Book a demo to explore Inventory, KYC or both. Tell us what you trade, how many people need access and which integrations matter to your business, so the walkthrough focuses on your requirements."
             ]
         ]

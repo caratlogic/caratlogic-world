@@ -36,7 +36,7 @@ Los tiempos son orientativos. Si faltan minutos, no suprimas la verificación de
 
 Prepara un CSV pequeño, abre el paso de asignación de columnas y registra cómo se corresponden los encabezados con identificador, peso y ubicación. Comprueba el separador decimal y el tratamiento del código de texto. No basta con que la aplicación diga que cargó tres filas: busca A, B y C como las encontraría ventas. Si la carga no admite un valor o lo interpreta de otra forma, conserva el mensaje y verifica qué registro llegó a guardarse.
 
-La [página de inventario de diamantes de Carat Logic](/es/features/diamond-inventory) describe la importación CSV con asignación de columnas y la consulta por características y disponibilidad. Usa esa descripción para pedir una prueba con tus encabezados ficticios. No presupongas que se aceptarán todos tus formatos ni que el sistema podrá corregir silenciosamente cada dato mal formado. Marca los campos que requieren preparación y quién se encargará de ella si compras el sistema.
+La [página de inventario de diamantes de CaratLogic](/es/features/diamond-inventory) describe la importación CSV con asignación de columnas y la consulta por características y disponibilidad. Usa esa descripción para pedir una prueba con tus encabezados ficticios. No presupongas que se aceptarán todos tus formatos ni que el sistema podrá corregir silenciosamente cada dato mal formado. Marca los campos que requieren preparación y quién se encargará de ella si compras el sistema.
 
 ### Minutos 10–22: memo de salida para A y B
 
@@ -74,7 +74,7 @@ Registra para cada etapa el usuario, el momento, el estado esperado, lo observad
 
 La decisión puede ser apto, condicionado o no apto. Apto significa que las transiciones críticas, el archivo para el comprador y los permisos coinciden con lo esperado. Condicionado significa que queda una diferencia con solución concreta, responsable, fecha y repetición de la prueba. No apto corresponde a un fallo de control que no tiene una alternativa operativa aceptable: por ejemplo, una piedra facturada se sigue ofreciendo o una persona sin autorización puede extraer costes de compra. Una prueba pendiente no debe convertir una diferencia crítica en una aprobación.
 
-Si quieres hacer este recorrido en una [demo de Carat Logic](/es/contact-us?tab=demo), comparte el guion y los datos inventados antes de la cita. Indica qué pasos harás tú, cuáles hará el proveedor y qué recursos se deben preparar en el entorno. Si hay condiciones específicas por módulo, revisión o perfil, documenta la respuesta y prueba lo que esté disponible. El objetivo es salir con evidencia de compra, no con una lista de funciones nombradas.
+Si quieres hacer este recorrido en una [demo de CaratLogic](/es/contact-us?tab=demo), comparte el guion y los datos inventados antes de la cita. Indica qué pasos harás tú, cuáles hará el proveedor y qué recursos se deben preparar en el entorno. Si hay condiciones específicas por módulo, revisión o perfil, documenta la respuesta y prueba lo que esté disponible. El objetivo es salir con evidencia de compra, no con una lista de funciones nombradas.
 
 ## Preguntas frecuentes
 

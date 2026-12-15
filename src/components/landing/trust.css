@@ -1,0 +1,895 @@
+/* Trust (Trust.tsx): the Trustpilot reviews across the whole width, then the live system status as one strip */
+.lp-trust {
+    position: relative;
+    padding: 72px 24px 84px;
+    background: #ffffff;
+    color: #111114;
+    font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+    box-sizing: border-box;
+    overflow-x: clip;
+}
+.tr-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+.tr-head {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+.tr-lead {
+    margin: 0;
+    max-width: 620px;
+    font-size: clamp(17px, 1.5vw, 19px);
+    line-height: 1.55;
+    color: #5f6663;
+}
+
+.tr-link {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #245c3e;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(36, 92, 62, 0.3);
+    padding-bottom: 2px;
+    transition:
+        color 0.15s ease,
+        border-color 0.15s ease;
+}
+.tr-link:hover {
+    color: #163d29;
+    border-color: #163d29;
+}
+.tr-kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #317a51;
+}
+
+/* ---- stars */
+.tr-stars {
+    display: inline-flex;
+    gap: 3px;
+}
+.tr-star {
+    position: relative;
+    display: grid;
+    place-items: center;
+    border-radius: 4px;
+    background: #dfe5e1;
+    overflow: hidden;
+}
+.tr-star-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background: #317a51;
+}
+.tr-star svg {
+    position: relative;
+}
+
+/* ---- the stage: the score on the left, the drifting wall on the right */
+.tr-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+}
+.tr-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 32px 28px;
+    border-radius: 28px;
+    background:
+        radial-gradient(120% 80% at 0% 0%, rgba(143, 224, 165, 0.22), transparent 60%),
+        linear-gradient(180deg, #f5faf7, #ffffff);
+    border: 1px solid #e3ece6;
+    box-shadow: 0 30px 60px -40px rgba(16, 24, 20, 0.3);
+}
+.tr-score {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.tr-score-num {
+    font-size: 88px;
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+    color: #0c0c10;
+    font-variant-numeric: tabular-nums;
+}
+.tr-score-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+.tr-score-text {
+    font-size: 14px;
+    color: #5f6663;
+}
+.tr-score-text strong {
+    color: #0c0c10;
+}
+/* stars fill one after another once the score is seen */
+.tr-summary .tr-star-fill {
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.tr-summary .tr-star:nth-child(2) .tr-star-fill {
+    transition-delay: 0.12s;
+}
+.tr-summary .tr-star:nth-child(3) .tr-star-fill {
+    transition-delay: 0.24s;
+}
+.tr-summary .tr-star:nth-child(4) .tr-star-fill {
+    transition-delay: 0.36s;
+}
+.tr-summary .tr-star:nth-child(5) .tr-star-fill {
+    transition-delay: 0.48s;
+}
+.tr-from {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    border-top: 1px solid #e3ece6;
+}
+.tr-from-label {
+    font-size: 13px;
+    color: #6b736f;
+}
+.tr-flags {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.tr-flag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1px solid #e3ece6;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #2b302e;
+}
+.tr-brand {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    background: #245c3e;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+    transition:
+        background-color 0.15s ease,
+        transform 0.2s ease;
+}
+.tr-brand svg {
+    color: #8fe0a5;
+}
+.tr-brand:hover {
+    background: #1b4a31;
+    transform: translateY(-1px);
+}
+
+/* two lanes of cards drifting up and down; soft fades at the top and bottom; paused while hovered */
+.tr-wall {
+    position: relative;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    height: 600px; /* a fixed window: never grows with the (doubled) cards inside */
+    margin: 0 -8px;
+    padding: 0 8px;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+}
+.tr-lane {
+    min-width: 0;
+}
+.tr-lane-track {
+    display: flex;
+    flex-direction: column;
+    animation: trUp 40s linear infinite;
+}
+.tr-lane-rev {
+    animation-name: trDown;
+}
+.tr-wall:hover .tr-lane-track {
+    animation-play-state: paused;
+}
+.tr-lane-item {
+    padding: 9px 4px;
+}
+@keyframes trUp {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-50%);
+    }
+}
+@keyframes trDown {
+    from {
+        transform: translateY(-50%);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+/* phones: one row drifting sideways */
+.tr-wall-x {
+    display: block;
+    height: auto;
+    margin: 0 -18px;
+    padding: 0;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+}
+.tr-lane-x .tr-lane-track {
+    flex-direction: row;
+    width: max-content;
+    animation-name: trLeft;
+}
+.tr-lane-x .tr-lane-item {
+    display: flex; /* every card in the row takes the tallest one's height */
+    width: 280px;
+    padding: 10px 6px;
+}
+.tr-lane-x .tr-review {
+    flex: 1;
+}
+.tr-lane-x .tr-review-by {
+    margin-top: auto;
+}
+@keyframes trLeft {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.tr-review {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 22px 22px 18px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e3e9e5;
+    box-shadow: 0 12px 26px -18px rgba(16, 24, 20, 0.28);
+    transition:
+        rotate 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+.tr-review:hover {
+    rotate: 0deg !important;
+    border-color: #b9dcc5;
+    box-shadow: 0 18px 34px -18px rgba(36, 92, 62, 0.35);
+}
+/* each card is a link to its review on Trustpilot; a small arrow at the end of the byline turns green on hover */
+.tr-review-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.tr-lane-x .tr-review-link {
+    display: flex;
+    flex: 1;
+}
+.tr-review-link:focus-visible {
+    outline: 2px solid #317a51;
+    outline-offset: 3px;
+}
+.tr-review-go {
+    flex: none;
+    margin-left: auto;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #6b736f;
+    background: #f3f5f4;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+.tr-review-link:hover .tr-review-go {
+    color: #ffffff;
+    background: #317a51;
+    transform: translate(1px, -1px);
+}
+.tr-review-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.tr-review-title {
+    font-size: 16.5px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    color: #0c0c10;
+}
+.tr-review-quote {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #3a403d;
+}
+/* a highlighter stroke behind the key phrase */
+.tr-mark {
+    color: inherit;
+    /* solid to the edges and cloned per line, so a wrapped phrase is lit to its last letter */
+    background: linear-gradient(100deg, rgba(143, 224, 165, 0.5), rgba(127, 200, 143, 0.42));
+    background-size: 100% 62%;
+    background-position: 0 92%;
+    background-repeat: no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    border-radius: 3px;
+    padding: 0 2px;
+    margin: 0 -1px;
+}
+.tr-review-by {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #eef0ef;
+}
+.tr-avatar {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #245c3e, #3f9463);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+}
+.tr-review-who {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    font-size: 12.5px;
+    color: #6b736f;
+}
+.tr-review-who strong {
+    font-size: 13.5px;
+    color: #0c0c10;
+}
+.tr-review-lang {
+    flex: none;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #f3f5f4;
+    font-size: 11px;
+    color: #6b736f;
+}
+
+/* ---- live status under the reviews, compact: a summary card, then a small card per service with its uptime and
+   last 90 days as slim bars. The cards rise in, the bars grow left to right, the beacon ripples. */
+.tr-live {
+    --tone: #3fae6c;
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(250px, 1.05fr) minmax(0, 3fr);
+    gap: 12px;
+    padding: 12px;
+    border-radius: 24px;
+    background: linear-gradient(180deg, #ffffff, #f6f9f7);
+    border: 1px solid #e3ece6;
+    box-shadow: 0 20px 44px -32px rgba(16, 24, 20, 0.35);
+    overflow: hidden;
+}
+.tr-state-warn,
+.tr-state-maint {
+    --tone: #e3a12f;
+}
+.tr-state-down {
+    --tone: #e5484d;
+}
+.tr-state-none {
+    --tone: #b9c3be;
+}
+/* a soft light passes along the top edge now and then: the panel is live */
+.tr-live::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--tone), transparent);
+    animation: trScan 6s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+@keyframes trScan {
+    0% {
+        transform: translateX(-100%);
+    }
+    55%,
+    100% {
+        transform: translateX(260%);
+    }
+}
+
+/* the summary card */
+.tr-live-sum {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    background:
+        radial-gradient(120% 120% at 0% 0%, color-mix(in srgb, var(--tone) 12%, #ffffff), rgba(255, 255, 255, 0) 65%),
+        #ffffff;
+    border: 1px solid color-mix(in srgb, var(--tone) 22%, #e3ece6);
+}
+.tr-live-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #4b524e;
+}
+.tr-live-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--tone) 14%, #ffffff);
+    font-size: 11px;
+    font-weight: 600;
+    color: color-mix(in srgb, var(--tone) 70%, #000000);
+}
+.tr-live-chip i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--tone);
+    animation: trBlink 1.6s ease-in-out infinite;
+}
+@keyframes trBlink {
+    50% {
+        opacity: 0.25;
+    }
+}
+.tr-live-main {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.tr-live-main strong {
+    font-size: 17px;
+    line-height: 1.25;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    color: #0c0c10;
+}
+.tr-live-sub {
+    font-size: 12.5px;
+    color: #5f6663;
+}
+.tr-live-sum .tr-link {
+    margin-top: auto;
+    padding-top: 4px;
+    font-size: 13px;
+}
+/* a live beacon: a solid core and two rings rippling out from it */
+.tr-beacon {
+    position: relative;
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--tone) 16%, #ffffff);
+    display: grid;
+    place-items: center;
+}
+.tr-beacon::before,
+.tr-beacon::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1.5px solid var(--tone);
+    opacity: 0;
+    animation: trRing 2.4s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+.tr-beacon::after {
+    animation-delay: 1.2s;
+}
+.tr-beacon span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--tone);
+    box-shadow:
+        0 0 0 2px #ffffff,
+        0 0 10px 1px color-mix(in srgb, var(--tone) 55%, transparent);
+}
+@keyframes trRing {
+    0% {
+        opacity: 0.7;
+        transform: scale(0.55);
+    }
+    80%,
+    100% {
+        opacity: 0;
+        transform: scale(1.7);
+    }
+}
+
+/* the service cards */
+.tr-svcs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+.tr-svc {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    padding: 14px 16px 12px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1px solid #e6ebe8;
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        transform 0.25s ease;
+}
+.tr-svc:hover {
+    border-color: #c8ddd0;
+    box-shadow: 0 12px 24px -16px rgba(16, 24, 20, 0.3);
+    transform: translateY(-2px);
+}
+.tr-live:not(.tr-live-in) .tr-svc {
+    opacity: 0;
+    transform: translateY(10px);
+}
+.tr-live-in .tr-svc {
+    animation: trCardIn 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes trCardIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+}
+.tr-svc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.tr-svc-name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #0c0c10;
+}
+.tr-svc-state {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: #ecf7f0;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #2f7650;
+}
+.tr-svc-state i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #3fae6c;
+}
+.tr-svc-warn .tr-svc-state,
+.tr-svc-maint .tr-svc-state {
+    background: #fdf3df;
+    color: #a8700f;
+}
+.tr-svc-warn .tr-svc-state i,
+.tr-svc-maint .tr-svc-state i {
+    background: #e3a12f;
+}
+.tr-svc-down .tr-svc-state {
+    background: #fdeaea;
+    color: #c22e33;
+}
+.tr-svc-down .tr-svc-state i {
+    background: #e5484d;
+}
+.tr-svc-none .tr-svc-state {
+    background: #f1f3f2;
+    color: #6b736f;
+}
+.tr-svc-none .tr-svc-state i {
+    background: #b9c3be;
+}
+/* 90 days as slim bars */
+.tr-days {
+    display: flex;
+    gap: 1.5px;
+    height: 26px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.tr-days li {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    border-radius: 2px;
+    transform-origin: 50% 100%;
+    transition:
+        filter 0.15s ease,
+        scale 0.15s ease;
+}
+.tr-live:not(.tr-live-in) .tr-days li {
+    opacity: 0;
+}
+.tr-live-in .tr-days li {
+    animation: trBar 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+@keyframes trBar {
+    from {
+        transform: scaleY(0.15);
+        opacity: 0;
+    }
+}
+.tr-days li:hover {
+    scale: 1 1.18;
+    filter: brightness(0.9);
+}
+.tr-d-up {
+    background: linear-gradient(180deg, #5bc78a, #3fae6c);
+}
+.tr-d-minor {
+    background: #f2c14e;
+}
+.tr-d-partial {
+    background: #ef8a3c;
+}
+.tr-d-major {
+    background: #e5484d;
+}
+.tr-d-maintenance {
+    background: #3b9ad9;
+}
+.tr-d-none {
+    background: #e8ede9;
+}
+/* a day's tip exists only while it is hovered (so it never widens the page) */
+.tr-days li::after {
+    content: attr(data-tip);
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 9px);
+    translate: -50% 0;
+    display: none;
+    padding: 5px 8px;
+    border-radius: 8px;
+    background: #0f2a1c;
+    color: #ffffff;
+    font-size: 11.5px;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 5;
+    box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.35);
+}
+.tr-days li.tr-tip-l::after {
+    left: 0;
+    translate: 0 0;
+}
+.tr-days li.tr-tip-r::after {
+    left: auto;
+    right: 0;
+    translate: 0 0;
+}
+.tr-days li:hover::after {
+    display: block;
+}
+.tr-svc-foot {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11.5px;
+    color: #6b736f;
+    white-space: nowrap;
+}
+.tr-svc-foot b {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #1f5236;
+    font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1100px) {
+    .tr-live {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .tr-live-sum {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 6px 16px;
+    }
+    .tr-live-sum .tr-link {
+        margin: 0 0 0 auto;
+        padding: 0;
+    }
+}
+
+.tr-link:focus-visible,
+.tr-brand:focus-visible {
+    outline: 2px solid #317a51;
+    outline-offset: 3px;
+}
+
+/* ---- narrower screens and phones */
+@media (max-width: 900px) {
+    .tr-stage {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+.lp-trust-m {
+    padding: 48px 16px 56px;
+}
+.lp-trust-m .tr-inner {
+    gap: 24px;
+}
+.lp-trust-m .tr-stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+}
+.lp-trust-m .tr-summary {
+    padding: 22px 20px;
+    gap: 16px;
+    border-radius: 24px;
+}
+.lp-trust-m .tr-score {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+}
+.lp-trust-m .tr-score-num {
+    font-size: 56px;
+}
+.lp-trust-m .tr-from {
+    padding-top: 14px;
+}
+.lp-trust-m .tr-review-lang {
+    display: none;
+}
+.lp-trust-m .tr-review {
+    padding: 18px 18px 16px;
+}
+.lp-trust-m .tr-review-title {
+    font-size: 15.5px;
+}
+.lp-trust-m .tr-review-quote {
+    font-size: 14px;
+}
+.lp-trust-m .tr-live {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 10px;
+    gap: 10px;
+    border-radius: 22px;
+}
+.lp-trust-m .tr-live-sum {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px 16px;
+}
+.lp-trust-m .tr-live-sum .tr-link {
+    margin: 2px 0 0;
+}
+.lp-trust-m .tr-svcs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+}
+.lp-trust-m .tr-svc {
+    padding: 10px 12px 9px;
+    gap: 7px;
+    border-radius: 14px;
+}
+.lp-trust-m .tr-svc-name {
+    font-size: 14px;
+}
+.lp-trust-m .tr-days {
+    height: 18px;
+    gap: 1px;
+}
+.lp-trust-m .tr-days li {
+    border-radius: 1px;
+}
+.lp-trust-m .tr-svc-foot {
+    font-size: 11px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tr-lane-track,
+    .tr-live::before,
+    .tr-live-chip i,
+    .tr-beacon::before,
+    .tr-beacon::after,
+    .tr-live-in .tr-days li,
+    .tr-live-in .tr-svc {
+        animation: none;
+    }
+    .tr-live:not(.tr-live-in) .tr-svc,
+    .tr-live:not(.tr-live-in) .tr-days li {
+        opacity: 1;
+        transform: none;
+    }
+    /* without the drift, the wall scrolls by hand */
+    .tr-wall {
+        overflow-y: auto;
+    }
+    .tr-wall-x {
+        overflow-x: auto;
+    }
+    .tr-review,
+    .tr-link,
+    .tr-brand,
+    .tr-summary .tr-star-fill {
+        transition: none;
+    }
+}

@@ -59,7 +59,7 @@ Convenez des plages acceptables pour les interventions et les mises à jour. Un 
 
 Comparez les coûts à périmètre identique. Dans les offres cloud, relevez l’abonnement, les utilisateurs ou options nécessaires, l’accompagnement, les équipements et la connexion de secours. Dans les offres installées, ajoutez les licences éventuelles, le matériel ou l’hébergement, l’assistance, les renouvellements, l’accès distant et le temps d’administration. Pour les deux, incluez le coût du changement de version, des intégrations, de la formation et des interruptions. Construisez plusieurs hypothèses de croissance au lieu de déduire le meilleur choix d’un prix affiché ou du seul coût du premier mois.
 
-[Carat Logic](/fr) présente une offre cloud de gestion des stocks de diamants et de pierres, des mémos et des accès par rôles. Si elle fait partie des options, présentez le cas du salon et celui du coffre lors d’une [démonstration Carat Logic](/fr/contact-us?tab=demo). Demandez à voir l’opération avec les appareils et les contraintes prévus. La présentation des fonctionnalités ne remplace pas le test de continuité de votre équipe.
+[CaratLogic](/fr) présente une offre cloud de gestion des stocks de diamants et de pierres, des mémos et des accès par rôles. Si elle fait partie des options, présentez le cas du salon et celui du coffre lors d’une [démonstration CaratLogic](/fr/contact-us?tab=demo). Demandez à voir l’opération avec les appareils et les contraintes prévus. La présentation des fonctionnalités ne remplace pas le test de continuité de votre équipe.
 
 ## Décider avec un essai et un seuil d’acceptation
 

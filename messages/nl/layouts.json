@@ -1,12 +1,12 @@
 {
     "meta": {
-        "title": "Layoutbeheer voor juwelen en edelstenen | Carat Logic",
+        "title": "Layoutbeheer voor juwelen en edelstenen | CaratLogic",
         "description": "Stel stenen uit uw voorraad samen tot halssnoeren, armbanden, oorbellen of klantselecties, zie de totale waarde van elke layout en deel hem met één klik."
     },
     "doc": {
         "key": "layouts",
         "title": "Layoutbeheer voor juwelen-, diamant- en edelsteencollecties",
-        "intro": "Stel stenen uit uw voorraad samen tot een halssnoer, een armband, een paar oorbellen of een selectie voor een klant. Carat Logic toont elke layout met afbeelding, stenen en totale waarde, en u deelt hem met één klik.",
+        "intro": "Stel stenen uit uw voorraad samen tot een halssnoer, een armband, een paar oorbellen of een selectie voor een klant. CaratLogic toont elke layout met afbeelding, stenen en totale waarde, en u deelt hem met één klik.",
         "video": "layouts",
         "sections": [
             {
@@ -64,7 +64,7 @@
                 "toc": "Een publieke weergave voor klanten",
                 "title": "Een publieke weergave voor iedereen met wie u deelt",
                 "paragraphs": [
-                    "Wie u een layout stuurt, ziet een overzichtelijke publieke weergave met de afbeelding van het stuk en elke steen erin. Een Carat Logic-account is daarvoor niet nodig."
+                    "Wie u een layout stuurt, ziet een overzichtelijke publieke weergave met de afbeelding van het stuk en elke steen erin. Een CaratLogic-account is daarvoor niet nodig."
                 ]
             }
         ],
@@ -75,7 +75,7 @@
         },
         "faq": [
             [
-                "Wat is een layout in Carat Logic?",
+                "Wat is een layout in CaratLogic?",
                 "Een layout is een groep stenen uit uw voorraad, samengesteld als stuk of selectie, zoals een halssnoer, een armband, een paar oorbellen of een set die voor een klant is gekozen."
             ],
             [

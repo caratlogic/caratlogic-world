@@ -61,9 +61,9 @@ Para limitar errores de tirada, revisa una muestra al principio y después de ca
 
 ## Cómo validar la plantilla con el equipo
 
-La [gestión de inventario de gemas de Carat Logic](/es/features/gem-inventory) describe campos seleccionables para etiquetas con códigos de barras o QR y controles por roles. Antes de elegir la plantilla, comprueba qué impresoras y lectores intervienen, qué formatos están disponibles y qué valor se envía al escanear. Los campos impresos y el dato codificado no tienen por qué coincidir. Tampoco debe darse por hecho que una plantilla ya probada en un dispositivo funcionará igual en toda la operación.
+La [gestión de inventario de gemas de CaratLogic](/es/features/gem-inventory) describe campos seleccionables para etiquetas con códigos de barras o QR y controles por roles. Antes de elegir la plantilla, comprueba qué impresoras y lectores intervienen, qué formatos están disponibles y qué valor se envía al escanear. Los campos impresos y el dato codificado no tienen por qué coincidir. Tampoco debe darse por hecho que una plantilla ya probada en un dispositivo funcionará igual en toda la operación.
 
-Lleva a una [demostración de Carat Logic](/es/contact-us?tab=demo) una muestra anonimizada de D-054, otra de G-054 y una etiqueta de comprador. Pide ver qué se imprime, qué recibe el lector y qué permisos tiene cada persona para consultar, cambiar y reimprimir. Prueba también una bolsa dañada y un lote retirado. El resultado que buscas no es que la etiqueta tenga más campos, sino que alguien pueda identificar la unidad correcta y detectar una excepción antes de operar sobre ella.
+Lleva a una [demostración de CaratLogic](/es/contact-us?tab=demo) una muestra anonimizada de D-054, otra de G-054 y una etiqueta de comprador. Pide ver qué se imprime, qué recibe el lector y qué permisos tiene cada persona para consultar, cambiar y reimprimir. Prueba también una bolsa dañada y un lote retirado. El resultado que buscas no es que la etiqueta tenga más campos, sino que alguien pueda identificar la unidad correcta y detectar una excepción antes de operar sobre ella.
 
 ## Preguntas frecuentes
 

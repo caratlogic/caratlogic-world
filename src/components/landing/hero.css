@@ -1,4 +1,4 @@
-/* Hero — Desktop (from Carat Logic design canvas) */
+/* Hero — Desktop (from CaratLogic design canvas) */
 .cl-root {
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
     color: #111114;
@@ -49,4 +49,270 @@
     .cl-root .cl-links {
         display: none;
     }
+}
+
+/* ------------------------------------------------------------------------------------------------
+ * Premium hero effects (hx-), shared with the mobile hero. Every looping effect stops for
+ * prefers-reduced-motion (see the block at the end).
+ * ---------------------------------------------------------------------------------------------- */
+
+/* Fine grid that fades out from the top centre */
+
+/* Soft brand-green aura drifting behind the copy */
+.hx-aura {
+    position: absolute;
+    pointer-events: none;
+    border-radius: 999px;
+    filter: blur(80px);
+    opacity: 0.5;
+}
+.hx-aura-a {
+    width: 520px;
+    height: 360px;
+    left: 8%;
+    top: 40px;
+    background: radial-gradient(closest-side, rgba(127, 200, 143, 0.55), transparent);
+    animation: hxDrift 18s ease-in-out infinite alternate;
+}
+.hx-aura-b {
+    width: 560px;
+    height: 380px;
+    right: 6%;
+    top: 160px;
+    background: radial-gradient(closest-side, rgba(159, 216, 176, 0.45), rgba(190, 210, 255, 0.2) 60%, transparent);
+    animation: hxDrift 22s ease-in-out -6s infinite alternate-reverse;
+}
+@keyframes hxDrift {
+    0% {
+        translate: 0 0;
+        scale: 1;
+    }
+    100% {
+        translate: 60px 40px;
+        scale: 1.12;
+    }
+}
+
+/* "Diamond fire": spectral light the product frame rises out of */
+.hx-fire {
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    top: -70px;
+    height: 300px;
+    pointer-events: none;
+    border-radius: 50%;
+    background: conic-gradient(
+        from 200deg at 50% 70%,
+        rgba(127, 200, 143, 0.8),
+        rgba(160, 220, 255, 0.7),
+        rgba(190, 170, 255, 0.65),
+        rgba(255, 200, 220, 0.6),
+        rgba(255, 228, 170, 0.6),
+        rgba(127, 200, 143, 0.8)
+    );
+    filter: blur(70px);
+    opacity: 0.55;
+    animation: hxFire 14s ease-in-out infinite alternate;
+}
+@keyframes hxFire {
+    0% {
+        transform: rotate(-4deg) scale(1);
+        opacity: 0.45;
+    }
+    100% {
+        transform: rotate(4deg) scale(1.06);
+        opacity: 0.65;
+    }
+}
+
+/* Product frame: frosted bezel with a lit top rim */
+.hx-frame {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(240, 244, 242, 0.85));
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 1) inset, 0 0 0 1px rgba(16, 40, 28, 0.07), 0 40px 80px -20px rgba(16, 40, 28, 0.25),
+        0 20px 40px -24px rgba(16, 40, 28, 0.2);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+.hx-frame::before {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    top: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(63, 148, 99, 0.9), rgba(159, 216, 176, 1), rgba(63, 148, 99, 0.9), transparent);
+}
+
+/* Pulsing "live" dot */
+.hx-live {
+    position: relative;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: #2fa36b;
+}
+.hx-live::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 999px;
+    border: 2px solid rgba(47, 163, 107, 0.5);
+    animation: hxPing 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+@keyframes hxPing {
+    0% {
+        transform: scale(0.6);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+/* Sparkles */
+.hx-glint {
+    position: absolute;
+    display: block;
+    opacity: 0;
+    animation: hxTwinkle 5.5s ease-in-out infinite;
+    filter: drop-shadow(0 0 6px rgba(127, 200, 143, 0.7));
+}
+.hx-glint svg {
+    display: block;
+}
+@keyframes hxTwinkle {
+    0%,
+    62%,
+    100% {
+        opacity: 0;
+        transform: scale(0.2) rotate(0deg);
+    }
+    74% {
+        opacity: 1;
+        transform: scale(1) rotate(45deg);
+    }
+    86% {
+        opacity: 0;
+        transform: scale(0.3) rotate(90deg);
+    }
+}
+
+/* Buttons: a sheen crossing on hover, the arrow knob nudging forward */
+.cl-root .hx-cta {
+    position: relative;
+    overflow: hidden;
+    transition:
+        transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 0.35s ease,
+        translate 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cl-root .hx-cta::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -60%;
+    width: 45%;
+    background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+    transform: skewX(-18deg);
+    transition: left 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+}
+.cl-root .hx-cta:hover {
+    transform: translateY(-2px);
+}
+.cl-root .hx-cta:hover::after {
+    left: 120%;
+}
+.cl-root .hx-cta .hx-knob {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.cl-root .hx-cta:hover .hx-knob {
+    transform: translateX(3px) rotate(-8deg);
+}
+.cl-root a.hx-cta:hover {
+    color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hx-aura-a,
+    .hx-aura-b,
+    .hx-fire,
+    .hx-live::after,
+    .hx-glint {
+        animation: none;
+    }
+}
+
+/* Mobile hero variants */
+.hx-aura-m {
+    width: 320px;
+    height: 260px;
+    left: -40px;
+    top: 20px;
+}
+
+/* The diamond-dot field behind the hero copy (HeroField.tsx) */
+.hx-field {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1080px;
+    pointer-events: none;
+    will-change: transform, opacity;
+}
+.hx-field-m {
+    height: 760px;
+}
+
+/* The hero's top pill: a dark gem badge, the line and a chevron, in a solid green outline */
+.hx-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 14px 5px 5px;
+    border-radius: 999px;
+    background: #ffffff;
+    border: 1.5px solid #3f9463;
+    color: #0c0c10;
+    font-weight: 600;
+    box-shadow: 0 10px 28px -16px rgba(49, 122, 81, 0.7);
+    transition:
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+.hx-badge:hover {
+    color: #0c0c10;
+    box-shadow: 0 12px 32px -12px rgba(49, 122, 81, 0.8);
+    transform: translateY(-1px);
+}
+.hx-badge-gem {
+    flex: none;
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background: #07140d;
+    display: grid;
+    place-items: center;
+}
+.hx-badge-gem img {
+    width: 14px;
+    height: auto;
+    display: block;
+}
+.hx-badge-chev {
+    transition: transform 0.3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+    .hx-badge,
+    .hx-badge-chev {
+        transition: none;
+    }
+}
+.hx-badge:hover .hx-badge-chev {
+    transform: translateX(2px);
 }

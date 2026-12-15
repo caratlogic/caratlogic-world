@@ -2,7 +2,7 @@
 
 The Antwerp World Diamond Centre’s Know Your Customer Platform, known as AWDC KYCP, helps Belgian diamond traders collect and update counterparty information and carry out risk screening. AWDC describes a dashboard, document requests, update reminders and the option for a trader to record an acceptance or rejection. Access to the tool or the receipt of a screening result does not transfer the trader’s responsibility for the risk assessment or onboarding decision.
 
-Give each relevant check a place in the firm’s own process. Record which entity was reviewed, where the evidence came from, which question is still unresolved and who can make the decision. A sales colleague should be able to distinguish “the portal has a result” from “our authorized reviewer has decided what the business can do next.” Carat Logic can support collection, review and follow-up in its documented KYC workflow, but it does not verify identities or screen against sanctions lists. Do not assume either platform shares data with the other automatically.
+Give each relevant check a place in the firm’s own process. Record which entity was reviewed, where the evidence came from, which question is still unresolved and who can make the decision. A sales colleague should be able to distinguish “the portal has a result” from “our authorized reviewer has decided what the business can do next.” CaratLogic can support collection, review and follow-up in its documented KYC workflow, but it does not verify identities or screen against sanctions lists. Do not assume either platform shares data with the other automatically.
 
 ## What AWDC says KYCP does
 
@@ -61,13 +61,13 @@ First, have two people independently trace one synthetic counterparty from the s
 
 Second, simulate a returned information request. Make sure the original request, supplementary document and final rationale are recognizable as different events. A new file can be relevant without replacing every older record. Third, test decision communication: ask a salesperson to state what may happen next, without showing them restricted details. If they cannot tell whether the result applies to the buyer, the current transaction or both, narrow the wording and record scope explicitly.
 
-## Where Carat Logic fits and what not to assume
+## Where CaratLogic fits and what not to assume
 
-[Carat Logic’s KYC review documentation](/features/kyc-review) describes reviewing submitted information and documents, requesting specific missing information, and recording notes, outcomes and statuses. A business can evaluate these capabilities for its own operational review. The [published terms](/terms) explain in Section 10 that Carat Logic provides collection, review and tracking, and does not verify identities or screen against sanctions lists. The business remains responsible for the checks and decisions applicable to it.
+[CaratLogic’s KYC review documentation](/features/kyc-review) describes reviewing submitted information and documents, requesting specific missing information, and recording notes, outcomes and statuses. A business can evaluate these capabilities for its own operational review. The [published terms](/terms) explain in Section 10 that CaratLogic provides collection, review and tracking, and does not verify identities or screen against sanctions lists. The business remains responsible for the checks and decisions applicable to it.
 
-Do not describe KYCP as a Carat Logic integration or claim that Orbis information, KYCP screening results or final approval statuses move between the systems. Neither the AWDC overview nor the cited Carat Logic pages establish a connector. A company using both should assess each tool on its own and document any authorized manual reference, sharing or export procedure. Follow the applicable data-access rules. Do not improvise by copying files just to make a demo flow look smooth.
+Do not describe KYCP as a CaratLogic integration or claim that Orbis information, KYCP screening results or final approval statuses move between the systems. Neither the AWDC overview nor the cited CaratLogic pages establish a connector. A company using both should assess each tool on its own and document any authorized manual reference, sharing or export procedure. Follow the applicable data-access rules. Do not improvise by copying files just to make a demo flow look smooth.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring a synthetic KYC-076 case. Ask how a reviewer would note an outstanding authority document, request clarification and record the eventual outcome. Separately ask how the team could refer to the external check under its approved procedure without importing unnecessary personal data. Confirm which step is a product capability, which is an organizational procedure and which belongs exclusively to the external service.
+For a [CaratLogic demo](/contact-us?tab=demo), bring a synthetic KYC-076 case. Ask how a reviewer would note an outstanding authority document, request clarification and record the eventual outcome. Separately ask how the team could refer to the external check under its approved procedure without importing unnecessary personal data. Confirm which step is a product capability, which is an organizational procedure and which belongs exclusively to the external service.
 
 ## Frequently asked questions
 
@@ -95,9 +95,9 @@ A complete set of uploads does not settle the question. Record the discrepancy, 
 
 That depends on the firm’s procedure and requirements, including what can be retrieved and retained. Identify the source of record clearly and test access before relying on it.
 
-### Does Carat Logic perform the same screening as KYCP?
+### Does CaratLogic perform the same screening as KYCP?
 
-No. The published Carat Logic terms say it does not screen against sanctions lists or verify identities. Its KYC tools help with collection, review and tracking.
+No. The published CaratLogic terms say it does not screen against sanctions lists or verify identities. Its KYC tools help with collection, review and tracking.
 
 ### Can we sync the two products?
 

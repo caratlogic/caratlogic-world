@@ -1,4 +1,4 @@
-/* FAQ (from Carat Logic design canvas — FAQ.dc.html) */
+/* FAQ (from CaratLogic design canvas — FAQ.dc.html) */
 .lp-faq {
     font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
 }
@@ -28,5 +28,31 @@
     }
     .lp-faq .cl-phonewrap {
         order: 3;
+    }
+}
+
+/* the panel: a soft green glow follows the cursor (--mx / --my from spotlightMove) */
+.lp-faq .faq-panel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 0%), rgba(127, 200, 143, 0.16), rgba(127, 200, 143, 0) 65%);
+    transition: opacity 0.4s ease;
+}
+.lp-faq .faq-panel:hover::before {
+    opacity: 1;
+}
+/* a question nudges right on hover */
+.lp-faq .faq-q {
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.lp-faq .cl-q:hover .faq-q {
+    transform: translateX(4px);
+}
+@media (prefers-reduced-motion: reduce) {
+    .lp-faq .cl-q:hover .faq-q {
+        transform: none;
     }
 }

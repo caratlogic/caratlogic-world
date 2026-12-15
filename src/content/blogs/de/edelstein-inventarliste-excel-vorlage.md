@@ -120,7 +120,7 @@ Achten Sie bei einer erneuten Anfrage auf den aktuellen Status. Ein gestern expo
 
 Messen Sie den Nutzen an einer konkreten Frage aus Ihrem Alltag. Kann eine Kollegin ohne Rückfrage erkennen, ob ein Paar im eigenen Tresor zum Verkauf angeboten werden darf? Kann der Einkauf einen Einzelstein wieder zur Ursprungspartie zurückverfolgen? Kann der Vertrieb einen Kundenexport anfertigen, ohne interne Kosten zu zeigen? Wenn der Test mit einer kleinen Datei funktioniert, haben Sie eine Grundlage für ein gleichmäßiges Vorgehen, unabhängig davon, welches System Sie später nutzen.
 
-Carat Logic dokumentiert Bestandsdatensätze für einzelne Farbedelsteine, Partien, Paare und Zusammenstellungen sowie Abläufe für eingehende und ausgehende Ansichtsware. Vergleichen Sie beim [Demo-Termin](/de/contact-us?tab=demo) Ihre Angaben für Bestands-ID, Verwahrung und Freigabe anhand eines eigenen anonymisierten Beispiels. Die Felder dieses Artikels sind ein Arbeitsmuster und keine Zusage einer unveränderten Dateiübernahme.
+CaratLogic dokumentiert Bestandsdatensätze für einzelne Farbedelsteine, Partien, Paare und Zusammenstellungen sowie Abläufe für eingehende und ausgehende Ansichtsware. Vergleichen Sie beim [Demo-Termin](/de/contact-us?tab=demo) Ihre Angaben für Bestands-ID, Verwahrung und Freigabe anhand eines eigenen anonymisierten Beispiels. Die Felder dieses Artikels sind ein Arbeitsmuster und keine Zusage einer unveränderten Dateiübernahme.
 
 ## Häufige Fragen zur Edelstein-Inventarliste
 

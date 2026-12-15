@@ -92,7 +92,7 @@ Finally, do not let the process end at submission. Define what happens next: who
 ## How onboarding software can help
 When customer details arrive through emails, attachments, and spreadsheets, it can be difficult to see what has been received and what still needs review. Onboarding software can bring forms, uploaded documents, submission status, and follow-up reminders into a more organized workflow.
 
-Carat Logic’s KYC application supports customizable forms, email invitations with one-time passcodes, document uploads, progress saving, submission review, and reminders for incomplete forms or documents approaching expiry. An email passcode confirms access to the invited email account; it should not be described as proof of a person’s legal identity. The software helps organize an onboarding process, while your business remains responsible for deciding what information to request and how to review it.
+CaratLogic’s KYC application supports customizable forms, email invitations with one-time passcodes, document uploads, progress saving, submission review, and reminders for incomplete forms or documents approaching expiry. An email passcode confirms access to the invited email account; it should not be described as proof of a person’s legal identity. The software helps organize an onboarding process, while your business remains responsible for deciding what information to request and how to review it.
 
 ## Frequently asked questions
 ### What information should a diamond business collect from a new customer?

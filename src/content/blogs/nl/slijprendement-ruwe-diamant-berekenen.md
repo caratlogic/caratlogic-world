@@ -81,11 +81,11 @@ Vergelijk daarnaast partijen op een manier die een beslissing mogelijk maakt. Ee
 
 Laat een tweede medewerker bij de eerstvolgende afsluiting het voorbeeld opnieuw doorrekenen met alleen de bronregels. Die persoon hoeft niet de hele bewerking opnieuw te beoordelen, maar moet wel tot dezelfde teller en noemer kunnen komen. Kan dat niet, herstel dan eerst de vastlegging voordat je een externe leverancier of een specifieke processtap op basis van het percentage beoordeelt.
 
-## Wat kun je in een Carat Logic-demo testen?
+## Wat kun je in een CaratLogic-demo testen?
 
-De [manufacturing-pagina van Carat Logic](/nl/features/manufacturing) beschrijft het volgen van partijen van ruwe ontvangst tot kwaliteitscontrole, het vastleggen van betrokken medewerkers of onderaannemers, vergelijking van ruw en geslepen gewicht en het overbrengen van afgeronde stenen naar de voorraad. Dat maakt de partijkaart en stapgegevens een logisch vertrekpunt voor het gesprek. Het bewijst niet dat iedere weegopstelling, kwaliteitsregel of aparte categorie uit dit werkblad vooraf is geconfigureerd.
+De [manufacturing-pagina van CaratLogic](/nl/features/manufacturing) beschrijft het volgen van partijen van ruwe ontvangst tot kwaliteitscontrole, het vastleggen van betrokken medewerkers of onderaannemers, vergelijking van ruw en geslepen gewicht en het overbrengen van afgeronde stenen naar de voorraad. Dat maakt de partijkaart en stapgegevens een logisch vertrekpunt voor het gesprek. Het bewijst niet dat iedere weegopstelling, kwaliteitsregel of aparte categorie uit dit werkblad vooraf is geconfigureerd.
 
-Neem voor een [Carat Logic-demo](/nl/contact-us?tab=demo) een geanonimiseerd voorbeeld mee dat qua structuur op R-031 lijkt. Vraag eerst hoe de originele inweging en verschillende planversies worden bewaard. Laat vervolgens de twee geslepen stukken, het reststuk en het onverklaarde verschil terugvinden. Vraag welk gewicht op welk moment de voorraad in kan en hoe een nieuwe weging wordt getoond. Laat expliciet verifiëren welke controles het systeem aanbiedt, welke inrichting nodig is en welke besluiten door een medewerker moeten worden genomen.
+Neem voor een [CaratLogic-demo](/nl/contact-us?tab=demo) een geanonimiseerd voorbeeld mee dat qua structuur op R-031 lijkt. Vraag eerst hoe de originele inweging en verschillende planversies worden bewaard. Laat vervolgens de twee geslepen stukken, het reststuk en het onverklaarde verschil terugvinden. Vraag welk gewicht op welk moment de voorraad in kan en hoe een nieuwe weging wordt getoond. Laat expliciet verifiëren welke controles het systeem aanbiedt, welke inrichting nodig is en welke besluiten door een medewerker moeten worden genomen.
 
 ## Veelgestelde vragen
 

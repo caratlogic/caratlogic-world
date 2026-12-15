@@ -74,11 +74,11 @@ Planen Sie die Pflege nach der Einführung. Zuständigkeiten können sich änder
 
 Halten Sie auch fest, wann Sie einen vorübergehenden Arbeitsweg aufgeben. Kann eine Schnittstelle einen erforderlichen Zustand zunächst nicht übergeben, kommt unter Umständen eine eng begrenzte manuelle Prüfung in Betracht. Sie braucht einen dokumentierten Auslöser, eine Vertretung und ein Ende. Andernfalls entsteht neben den beiden geplanten Anwendungen eine dritte, ungeprüfte Statusliste. Beobachten Sie vor der Abnahme, ob der Vertrieb und die Prüfrolle denselben offenen Fall unter derselben gemeinsam bestätigten Referenz finden und ob die manuelle Entscheidung später für Vertretungen nachvollziehbar bleibt. Ist dies nicht möglich, sollten Sie die Übergabe vereinfachen oder die Einführung begrenzen, nicht den veralteten Status als verlässlich behandeln.
 
-## Was Carat Logic anbietet und was Ihr Betrieb noch prüfen muss
+## Was CaratLogic anbietet und was Ihr Betrieb noch prüfen muss
 
-[Carat Logic Inventory](/de/inventory) beschreibt Bestands- und Handelsvorgänge für Diamanten und Edelsteine. [Carat Logic KYC](/de/kyc) bietet Funktionen für Anfragen, Unterlagen und die Bearbeitung von Prüffällen. Abschnitt 10 der [Nutzungsbedingungen](/de/terms) grenzt die Leistung unter anderem von Identitätsverifizierung und Sanktionslistenprüfung ab. Leiten Sie weder eine bestimmte automatische Übertragung zwischen Systemen noch die Prüfung eines Geschäftskontakts aus der bloßen Produktbezeichnung ab.
+[CaratLogic Inventory](/de/inventory) beschreibt Bestands- und Handelsvorgänge für Diamanten und Edelsteine. [CaratLogic KYC](/de/kyc) bietet Funktionen für Anfragen, Unterlagen und die Bearbeitung von Prüffällen. Abschnitt 10 der [Nutzungsbedingungen](/de/terms) grenzt die Leistung unter anderem von Identitätsverifizierung und Sanktionslistenprüfung ab. Leiten Sie weder eine bestimmte automatische Übertragung zwischen Systemen noch die Prüfung eines Geschäftskontakts aus der bloßen Produktbezeichnung ab.
 
-In einer [Carat-Logic-Demo](/de/contact-us?tab=demo) können Sie mit erfundenen Kontakten zeigen, welche Referenz, welcher Status und welche Sicht für Ihre Rollen nötig sind. Prüfen Sie, was in der vorgesehenen Konfiguration wirklich verfügbar ist, welche Informationen bei einer Störung angezeigt werden und wie Fehler berichtigt werden. Die Entscheidung bleibt beim Händler und den für den jeweiligen Arbeitsablauf zuständigen Stellen.
+In einer [CaratLogic-Demo](/de/contact-us?tab=demo) können Sie mit erfundenen Kontakten zeigen, welche Referenz, welcher Status und welche Sicht für Ihre Rollen nötig sind. Prüfen Sie, was in der vorgesehenen Konfiguration wirklich verfügbar ist, welche Informationen bei einer Störung angezeigt werden und wie Fehler berichtigt werden. Die Entscheidung bleibt beim Händler und den für den jeweiligen Arbeitsablauf zuständigen Stellen.
 
 ## Häufige Fragen
 
@@ -114,7 +114,7 @@ Nicht allein, weil er noch sichtbar ist. Ihre Regel sollte festlegen, wie die G�
 
 Nutzen Sie nur die freigegebenen Angaben, etwa gemeinsame Kundenkennung, nötigen Status, passenden Fallbezug und Zeitpunkt der bestätigten Änderung.
 
-### Führt Carat Logic eine Identitätsprüfung oder Sanktionslistenprüfung durch?
+### Führt CaratLogic eine Identitätsprüfung oder Sanktionslistenprüfung durch?
 
 Abschnitt 10 der veröffentlichten Nutzungsbedingungen schließt diese Leistungen aus. Das Produkt unterstützt die Organisation des Prüfprozesses, nicht dessen fachliche Entscheidung.
 

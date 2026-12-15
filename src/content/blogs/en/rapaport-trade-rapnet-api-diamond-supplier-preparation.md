@@ -65,11 +65,11 @@ Test the publishing process from the perspective of the person who will operate 
 
 Keep a copy of the field map with the actual versions and dates used in the pilot. If the provider updates its guidance, compare the affected rules against the exact fields your supplier uses. A name may change without a change in meaning; a revised price or treatment rule can materially change whether a row should be released. Run the affected test cases again before widening the scope of the next sync.
 
-## Verify the documented Carat Logic workflow
+## Verify the documented CaratLogic workflow
 
-The [Carat Logic homepage](/) describes sending stock to Rapaport Trade and bringing marketplace updates back. Its [Diamond Inventory page](/features/diamond-inventory) describes diamond attributes, certificates, sales availability, and related pricing reference functions. These product pages do not establish the exact API fields, account eligibility, orchestration, or error behavior for a particular connection. Ask to see the actual supported workflow and compare it against the current marketplace instructions for your account.
+The [CaratLogic homepage](/) describes sending stock to Rapaport Trade and bringing marketplace updates back. Its [Diamond Inventory page](/features/diamond-inventory) describes diamond attributes, certificates, sales availability, and related pricing reference functions. These product pages do not establish the exact API fields, account eligibility, orchestration, or error behavior for a particular connection. Ask to see the actual supported workflow and compare it against the current marketplace instructions for your account.
 
-For a [Carat Logic demo](/contact-us?tab=demo), bring an anonymized mapping and an example like D-059. Ask to see where the unit is configured, how the data reaches the receiving view, and what happens when the stock becomes unavailable or fails a validation check. Confirm which actions the connector supports, which still need review, and what evidence the operator can use to reconcile them. Leave with a pilot decision rather than a promise that all existing spreadsheets can be sent without changes.
+For a [CaratLogic demo](/contact-us?tab=demo), bring an anonymized mapping and an example like D-059. Ask to see where the unit is configured, how the data reaches the receiving view, and what happens when the stock becomes unavailable or fails a validation check. Confirm which actions the connector supports, which still need review, and what evidence the operator can use to reconcile them. Leave with a pilot decision rather than a promise that all existing spreadsheets can be sent without changes.
 
 ## Frequently asked questions
 
