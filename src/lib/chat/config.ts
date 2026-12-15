@@ -53,7 +53,7 @@ export const CHAT_CAPS = {
     facts: () => num("CHAT_MAX_FACTS", 6),
     factsChars: () => num("CHAT_MAX_FACTS_CHARS", 10000),
     /** Longest answer the AI may write, as JSON. */
-    answerTokens: () => num("CHAT_MAX_ANSWER_TOKENS", 800),
+    answerTokens: () => num("CHAT_MAX_ANSWER_TOKENS", 500),
     /** AI answers per visitor per day, and for the whole site per day (per server instance). */
     visitorDaily: () => num("CHAT_DAILY_LIMIT_PER_VISITOR", 30),
     siteDaily: () => num("CHAT_DAILY_LIMIT_TOTAL", 1500),

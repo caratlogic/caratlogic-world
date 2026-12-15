@@ -16,7 +16,10 @@
         "explore": "Ontdekken"
     },
     "home": {
-        "hello": "Hallo, ik ben Emmy. Waarmee kan ik u helpen?",
+        "hello": "Hallo, ik ben Emmy 💎 Waarmee kan ik u vandaag helpen?",
+        "hi": "Hallo, ik ben <name>Emmy</name>",
+        "intro": "Vraag mij naar Inventory, KYC, prijzen of integraties.",
+        "invite": "Typ hieronder uw eerste vraag. Ik help u graag!",
         "placeholder": "Vraag over Inventory, KYC of prijzen",
         "quick": {
             "findPackage": "Vind mijn pakket",
@@ -28,6 +31,7 @@
         },
         "findPackageQuestion": "Welk pakket past bij mijn bedrijf?",
         "continueLabel": "Ga verder met uw laatste gesprek",
+        "recentLabel": "Recente gesprekken",
         "popularLabel": "Veelgestelde vragen",
         "popular": ["Welke marktplaatsen kan ik koppelen?", "Wat zit er in elk pakket?", "Kunnen we KYC zonder Inventory gebruiken?"]
     },

@@ -1,27 +1,29 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { usePathname } from "@/i18n/navigation";
 import type { ChatLocale, ChatResponseBody, ChatStatusBody, ChatTurn } from "@/lib/chat/contract";
 import { CHATS_KEY, historyOf, markGreeted, newId, readChats, saveChats, spokenText, updateChat, wasGreeted, type Chat, type Msg } from "./chats";
-import { Icon, Mark, type IconName } from "./icons";
+import { Icon, Mark } from "./icons";
 import { NoticeCard } from "./reply";
-import { ChatsView, Conversation, ExploreView, HomeView } from "./views";
+import { Conversation, HistoryView } from "./views";
 import "./chat.css";
 
 /**
  * The CaratLogic Assistant: a launcher at the bottom right of every page and a chat panel (a card on
- * desktop, the whole screen on phones) with Home, Chats, Explore and the conversation. Answers come from
- * /api/chat. There are no forms in the chat: demos and questions for the team are buttons to the contact
+ * desktop, the whole screen on phones): one conversation that opens with Emmy's hello, and past chats behind
+ * the history button. The launcher opens to "Ask Emmy" now and then. Answers come from /api/chat. There are no forms in the chat: demos and questions for the team are buttons to the contact
  * page. When the chat isn't configured, the panel offers the contact options instead.
  */
 
-type Tab = "home" | "chats" | "explore";
-type View = Tab | "chat";
-const TABS: Tab[] = ["home", "chats", "explore"];
+type View = "chat" | "history";
 const GREETING_DELAY = 6000;
+/** The launcher's "Ask Emmy" cycle: first shown after FIRST_PEEK, held PEEK_HOLD, then again after 5 to 7 seconds. */
+const FIRST_PEEK = 2500;
+const PEEK_HOLD = 2600;
+const peekGap = () => 5000 + Math.random() * 2000;
 const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
 
 export function ChatWidget() {
@@ -33,9 +35,10 @@ export function ChatWidget() {
     const [status, setStatus] = useState<ChatStatusBody | null>(null);
     const [open, setOpen] = useState(false);
     const [greeting, setGreeting] = useState(false);
-    const [view, setView] = useState<View>("home");
-    const [tab, setTab] = useState<Tab>("home");
-    const [menu, setMenu] = useState(false);
+    const [peek, setPeek] = useState(false);
+    const [view, setView] = useState<View>("chat");
+    /** The hello has scrolled away: the header shows Emmy's name. */
+    const [named, setNamed] = useState(false);
     const [chats, setChats] = useState<Chat[]>([]);
     /** The open conversation; null is a new one that has no question yet. */
     const [activeId, setActiveId] = useState<string | null>(null);
@@ -67,6 +70,25 @@ export function ChatWidget() {
         return () => clearTimeout(timer);
     }, [status]);
 
+    // "Ask Emmy": the launcher opens for a moment, closes, and opens again a few seconds later, while the chat is closed.
+    useEffect(() => {
+        if (!status?.enabled || open || reduce) return;
+        let timer: ReturnType<typeof setTimeout>;
+        const show = () => {
+            setPeek(true);
+            timer = setTimeout(hide, PEEK_HOLD);
+        };
+        const hide = () => {
+            setPeek(false);
+            timer = setTimeout(show, peekGap());
+        };
+        timer = setTimeout(show, FIRST_PEEK);
+        return () => {
+            clearTimeout(timer);
+            setPeek(false);
+        };
+    }, [status, open, reduce]);
+
     useEffect(() => {
         if (loaded.current) saveChats(chats);
     }, [chats]);
@@ -96,7 +118,6 @@ export function ChatWidget() {
 
     const closePanel = useCallback(() => {
         setOpen(false);
-        setMenu(false);
         setWriting(null);
         requestAnimationFrame(() => launcher.current?.focus({ preventScroll: true }));
     }, []);
@@ -123,17 +144,14 @@ export function ChatWidget() {
         };
     }, [open, closePanel]);
 
-    const goTab = (next: Tab) => {
-        setTab(next);
-        setView(next);
-        setMenu(false);
+    const showHistory = () => {
+        setView("history");
         setWriting(null);
         setConfirming(null);
     };
     const openChat = (id: string | null) => {
         setActiveId(id);
         setView("chat");
-        setMenu(false);
         setWriting(null);
         setConfirming(null);
     };
@@ -186,51 +204,43 @@ export function ChatWidget() {
 
     if (!status?.enabled) return null;
 
-    const fade = { initial: { opacity: 0, y: reduce ? 0 : 4 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.18, ease: [0.2, 0, 0, 1] as const } };
-    const onMenuKey = (e: KeyboardEvent) => {
-        if (e.key !== "Escape" || !menu) return;
-        e.preventDefault();
-        setMenu(false);
-    };
+    const fade = { initial: { opacity: 0, y: reduce ? 0 : 4 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.2, ease: [0.2, 0, 0, 1] as const } };
+    const history = view === "history";
 
-    const chatHeader = (
-        <header className="clc-head clc-chat-head">
-            {status.available && (
-                <button type="button" className="clc-round" onClick={() => goTab(tab)} aria-label={t("back")}>
+    const header = (
+        <header className={`clc-head${history || named || !status.available ? " clc-named" : ""}`}>
+            {history ? (
+                <button type="button" className="clc-round" onClick={() => openChat(activeId)} aria-label={t("back")} title={t("back")}>
                     <Icon name="back" size={17} />
                 </button>
-            )}
-            <Mark size={36} tint />
-            <span className="clc-name">
-                <h2>{t("title")}</h2>
-                <span>{t("subtitle")}</span>
-            </span>
-            {status.available && active && (
-                <span className="clc-menu-wrap" onKeyDown={onMenuKey} onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && setMenu(false)}>
-                    <button type="button" className="clc-round" onClick={() => setMenu(!menu)} aria-label={t("menu")} aria-expanded={menu}>
-                        <Icon name="more" size={17} />
-                    </button>
-                    {menu && (
-                        <span className="clc-menu">
-                            <button type="button" onClick={() => openChat(null)}>
-                                <Icon name="plus" size={15} />
-                                {t("newChat")}
-                            </button>
-                            <button
-                                type="button"
-                                onClick={() => {
-                                    goTab("chats");
-                                    setConfirming(active.id);
-                                }}
-                            >
-                                <Icon name="trash" size={15} />
-                                {t("deleteChat")}
-                            </button>
-                        </span>
+            ) : (
+                <>
+                    {active && status.available && (
+                        <button type="button" className="clc-round clc-home" onClick={() => openChat(null)} aria-label={t("tabs.home")} title={t("tabs.home")}>
+                            <Icon name="back" size={17} />
+                        </button>
                     )}
+                <span className="clc-avatar">
+                    <Mark size={40} />
+                    {status.available && <span className="clc-online" aria-hidden="true" />}
                 </span>
+                </>
             )}
-            <button type="button" className="clc-round" onClick={closePanel} aria-label={t("close")}>
+            <span className="clc-name">
+                <h2>{history ? t("chats.title") : t("title")}</h2>
+                {!history && <span>{t("subtitle")}</span>}
+            </span>
+            {status.available && !history && (
+                <button type="button" className="clc-round" onClick={showHistory} aria-label={t("chats.title")} title={t("chats.title")}>
+                    <Icon name="chats" size={17} />
+                </button>
+            )}
+            {status.available && history && (
+                <button type="button" className="clc-round" onClick={() => openChat(null)} aria-label={t("newChat")} title={t("newChat")}>
+                    <Icon name="plus" size={17} />
+                </button>
+            )}
+            <button type="button" className="clc-round" onClick={closePanel} aria-label={t("close")} title={t("close")}>
                 <Icon name="close" size={16} />
             </button>
         </header>
@@ -239,37 +249,33 @@ export function ChatWidget() {
     let body: ReactNode;
     if (!status.available) {
         body = (
-            <>
-                {chatHeader}
-                <div className="clc-pad">
-                    <NoticeCard notice="unavailable" onNavigate={onNavigate} />
-                </div>
-            </>
+            <div className="clc-pad">
+                <NoticeCard notice="unavailable" onNavigate={onNavigate} />
+            </div>
         );
-    } else if (view === "chat") {
+    } else if (history) {
         body = (
-            <motion.div key={`chat-${activeId}`} className="clc-view" {...fade}>
-                {chatHeader}
-                <Conversation messages={active?.messages ?? []} busy={!!active && waiting.includes(active.id)} writing={writing} onWritten={onWritten} onAsk={(q) => send(q, active)} onRetry={retry} onNavigate={onNavigate} />
+            <motion.div key="history" className="clc-view" {...fade}>
+                <HistoryView chats={chats} confirming={confirming} onConfirm={setConfirming} onDelete={(id) => setChats((c) => c.filter((x) => x.id !== id))} onOpenChat={openChat} onNew={() => openChat(null)} />
             </motion.div>
         );
     } else {
         body = (
-            <>
-                <motion.div key={view} className="clc-view" {...fade}>
-                    {view === "home" && <HomeView pathname={pathname} last={chats[0]} onAsk={send} onOpenChat={openChat} onNavigate={onNavigate} onClose={closePanel} />}
-                    {view === "chats" && <ChatsView chats={chats} confirming={confirming} onConfirm={setConfirming} onDelete={(id) => setChats((c) => c.filter((x) => x.id !== id))} onOpenChat={openChat} onNew={() => openChat(null)} onClose={closePanel} />}
-                    {view === "explore" && <ExploreView pathname={pathname} onAsk={send} onClose={closePanel} />}
-                </motion.div>
-                <nav className="clc-tabs" aria-label={t("title")}>
-                    {TABS.map((x) => (
-                        <button key={x} type="button" onClick={() => goTab(x)} aria-current={view === x ? "page" : undefined}>
-                            <Icon name={x satisfies IconName} filled={view === x && x !== "explore"} />
-                            {t(`tabs.${x}`)}
-                        </button>
-                    ))}
-                </nav>
-            </>
+            <motion.div key={`chat-${activeId}`} className="clc-view" {...fade}>
+                <Conversation
+                    pathname={pathname}
+                    messages={active?.messages ?? []}
+                    recent={chats.slice(0, 4)}
+                    busy={!!active && waiting.includes(active.id)}
+                    writing={writing}
+                    onWritten={onWritten}
+                    onAsk={(q) => send(q, active)}
+                    onOpenChat={openChat}
+                    onRetry={retry}
+                    onNavigate={onNavigate}
+                    onHelloHidden={setNamed}
+                />
+            </motion.div>
         );
     }
 
@@ -292,6 +298,7 @@ export function ChatWidget() {
                         animate={{ opacity: 1, y: 0, scale: 1, transition: { duration: reduce ? 0.12 : 0.24, ease: [0.16, 1, 0.3, 1] } }}
                         exit={reduce ? { opacity: 0 } : { opacity: 0, y: 8, scale: 0.98, transition: { duration: 0.16, ease: [0.3, 0, 1, 1] } }}
                     >
+                        {header}
                         {body}
                     </motion.section>
                 )}
@@ -312,7 +319,7 @@ export function ChatWidget() {
                             </motion.div>
                         )}
                     </AnimatePresence>
-                    <button ref={launcher} type="button" className="clc-launcher-btn" onClick={openPanel} aria-label={t("open")} aria-expanded={false}>
+                    <button ref={launcher} type="button" className={`clc-launcher-btn${peek ? " clc-peek" : ""}`} onClick={openPanel} aria-label={t("open")} aria-expanded={false}>
                         <Mark size={36} />
                         <span className="clc-launcher-label">{t("launcher")}</span>
                     </button>

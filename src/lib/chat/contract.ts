@@ -24,13 +24,23 @@ export type ChatAction = "demo" | "query" | "pricing" | "email" | "phone";
 export const CHAT_INTEGRATIONS = ["rapnet", "vdb", "nivoda", "idex", "peppol", "ksef", "gst-e-invoicing"] as const;
 export type ChatIntegration = (typeof CHAT_INTEGRATIONS)[number];
 
+/**
+ * How an answer's points are laid out: none (text), what the visitor gets (highlights), how to do
+ * something in order (steps), or choices side by side (options).
+ */
+export const CHAT_LAYOUTS = ["text", "highlights", "steps", "options"] as const;
+export type ChatLayout = (typeof CHAT_LAYOUTS)[number];
+
 export type ChatQuoteLine = { kind: "plan" | "modules" | "apiKeys" | "users" | "kyc"; count: number; amount: number };
 /** users: the active users the package includes. */
 export type ChatQuote = { plan: "standard" | "premium" | "enterprise"; users: number; lines: ChatQuoteLine[]; total: number };
 
 export type ChatReply = {
     answer: string;
+    /** Each "**Label**: text", built by the server from the AI's label and text. */
     points: string[];
+    /** Missing on answers saved before layouts existed. */
+    layout?: ChatLayout;
     closing: string;
     /** Prices worked out by code for the setup the visitor asked about. */
     quotes: ChatQuote[];

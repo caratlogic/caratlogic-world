@@ -1,6 +1,6 @@
 import { chat, embedOne, type ChatMessage } from "./ai";
 import { CHAT_CAPS } from "./config";
-import { CHAT_INTEGRATIONS, type ChatAction, type ChatLocale, type ChatReply, type ChatTurn } from "./contract";
+import { CHAT_INTEGRATIONS, CHAT_LAYOUTS, type ChatAction, type ChatLayout, type ChatLocale, type ChatReply, type ChatTurn } from "./contract";
 import { loadKnowledge } from "./knowledge";
 import { pricingFacts, quotesFor, describeQuote, type QuoteRequest } from "./pricing";
 import { ANSWER_SCHEMA, systemPrompt } from "./prompts";
@@ -50,20 +50,35 @@ export async function buildMessages(input: AnswerInput, facts: Fact[]): Promise<
     ];
 }
 
-type RawReply = { answer: string; points: string[]; closing: string; offTopic: boolean; source: number; actions: string[]; quote: QuoteRequest | null; integrations: string[] };
+type RawReply = { answer: string; points: string[]; layout: string; closing: string; offTopic: boolean; source: number; actions: string[]; quote: QuoteRequest | null; integrations: string[] };
 
 const ACTIONS: readonly ChatAction[] = ["demo", "query", "pricing", "email", "phone"];
 
 /** Reads the AI's JSON; a reply that isn't valid JSON (e.g. cut off) is used as plain text. */
 export function readReply(raw: string): RawReply {
-    const empty: RawReply = { answer: "", points: [], closing: "", offTopic: false, source: 0, actions: [], quote: null, integrations: [] };
+    const empty: RawReply = { answer: "", points: [], layout: "text", closing: "", offTopic: false, source: 0, actions: [], quote: null, integrations: [] };
     const json = raw.trim().replace(/^```(?:json)?\s*|\s*```$/g, "");
     try {
-        const data = JSON.parse(json) as Partial<RawReply>;
+        const data = JSON.parse(json) as Partial<Omit<RawReply, "points">> & { points?: unknown };
         const list = (v: unknown) => (Array.isArray(v) ? v.map((i) => String(i ?? "").trim()).filter(Boolean) : []);
+        // Each point is { label, text }; it travels on as "**Label**: text".
+        const clean = (v: unknown) => String(v ?? "").replace(/\*\*/g, "").replace(/[\s.:;]+$/, "").trim();
+        const points = Array.isArray(data.points)
+            ? data.points
+                  .map((p) => {
+                      if (p && typeof p === "object") {
+                          const { label, text } = p as { label?: unknown; text?: unknown };
+                          const [l, t] = [clean(label), clean(text)];
+                          return l && t ? `**${l}**: ${t}` : l || t;
+                      }
+                      return String(p ?? "").trim();
+                  })
+                  .filter(Boolean)
+            : [];
         return {
             answer: String(data.answer ?? "").trim(),
-            points: list(data.points),
+            points,
+            layout: String(data.layout ?? ""),
             closing: String(data.closing ?? "").trim(),
             offTopic: data.offTopic === true,
             source: Number.isInteger(data.source) ? Number(data.source) : 0,
@@ -96,6 +111,13 @@ export function tidy(text: string, cutOff = false): string {
     return out.replace(/:\s*$/, ".");
 }
 
+/** The layout the AI picked, or the closest one when it picked none or one that doesn't fit its points. */
+function layoutOf(raw: RawReply): ChatLayout {
+    if (raw.offTopic || raw.points.length === 0) return "text";
+    const picked = (CHAT_LAYOUTS as readonly string[]).includes(raw.layout) ? (raw.layout as ChatLayout) : "highlights";
+    return picked === "text" ? "highlights" : picked;
+}
+
 export async function answerQuestion(input: AnswerInput): Promise<AnswerResult> {
     const vector = await embedOne(searchText(input.message, input.history));
     const facts = await findFacts(vector, CHAT_CAPS.facts());
@@ -110,7 +132,8 @@ export async function answerQuestion(input: AnswerInput): Promise<AnswerResult> 
     const source = raw.source > 0 ? facts[raw.source - 1] : undefined;
     const reply: ChatReply = {
         answer: tidy(raw.answer, result.cutOff),
-        points: raw.offTopic ? [] : raw.points.map((p) => tidy(p)).filter(Boolean).slice(0, 5),
+        points: raw.offTopic ? [] : raw.points.map((p) => tidy(p)).filter(Boolean).slice(0, 4),
+        layout: layoutOf(raw),
         closing: tidy(raw.closing),
         quotes,
         ...(source && !raw.offTopic && source.url !== "/" ? { link: { title: source.title, url: source.url } } : {}),

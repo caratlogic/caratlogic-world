@@ -16,7 +16,10 @@
         "explore": "Explore"
     },
     "home": {
-        "hello": "Hi, I'm Emmy. How can I help?",
+        "hello": "Hi there, I’m Emmy 💎 How can I help you today?",
+        "hi": "Hi, I’m <name>Emmy</name>",
+        "intro": "Ask me about Inventory, KYC, pricing or integrations.",
+        "invite": "Type your first question below. I’m happy to help!",
         "placeholder": "Ask about Inventory, KYC or pricing",
         "quick": {
             "findPackage": "Find my package",
@@ -28,6 +31,7 @@
         },
         "findPackageQuestion": "Which package fits my business?",
         "continueLabel": "Continue your last chat",
+        "recentLabel": "Recent chats",
         "popularLabel": "Popular questions",
         "popular": ["Which marketplaces can I connect?", "What is included in each package?", "Can we use KYC without Inventory?"]
     },

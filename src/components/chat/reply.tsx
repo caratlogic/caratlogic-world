@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 import type { LinkKey } from "@/components/site/Header";
 import { ROUTES } from "@/components/site/routes";
 import { INTEGRATIONS, INTEGRATIONS_INDEX_HREF, REQUEST_INTEGRATION_HREF, useIntegrationText } from "@/components/site/integrations";
-import type { ChatAction, ChatIntegration, ChatQuote, ChatReply } from "@/lib/chat/contract";
+import type { ChatAction, ChatIntegration, ChatLayout, ChatQuote, ChatReply } from "@/lib/chat/contract";
 import type { Notice } from "./chats";
 import { Icon, Mark, type IconName } from "./icons";
 
@@ -21,6 +21,12 @@ const WORDS_PER_SECOND = 45;
 /** **bold** → <strong>; the rest as text (no HTML from the AI is ever rendered). */
 function Rich({ text }: { text: string }) {
     return text.split(/(\*\*[^*\n]+\*\*)/g).map((part, i) => (part.startsWith("**") && part.endsWith("**") && part.length > 4 ? <strong key={i}>{part.slice(2, -2)}</strong> : <Fragment key={i}>{part}</Fragment>));
+}
+
+/** "**Keyword**: a few words" → the keyword and the rest, for the keyword pills under an answer. */
+function keyword(point: string): { key: string; rest: string } | null {
+    const m = point.match(/^\*\*([^*\n]{1,40})\*\*\s*[:–—-]?\s*([\s\S]*)$/);
+    return m ? { key: m[1].replace(/[:\s]+$/, ""), rest: m[2] } : null;
 }
 
 const wordsIn = (text: string): string[] => text.match(/\S+\s*/g) ?? [];
@@ -66,18 +72,24 @@ const ACTION_LINKS: Record<ChatAction, { href: string; tone: Tone }> = {
 };
 
 /** Buttons that open a page (or the visitor's mail or phone app). */
-function ActionLinks({ actions, onNavigate }: { actions: readonly ChatAction[]; onNavigate: () => void }) {
+function ActionLinks({ actions, onNavigate, links = false }: { actions: readonly ChatAction[]; onNavigate: () => void; links?: boolean }) {
     const t = useTranslations("chat");
     return actions.map((a) => {
         const { href, tone } = ACTION_LINKS[a];
-        const className = `clc-btn clc-${tone}`;
+        const className = links ? "clc-link" : `clc-btn clc-${tone}`;
+        const label = (
+            <>
+                {t(`actions.${a}`)}
+                {links && <Icon name="out" size={13} />}
+            </>
+        );
         return a === "email" || a === "phone" ? (
             <a key={a} className={className} href={href}>
-                {t(`actions.${a}`)}
+                {label}
             </a>
         ) : (
             <Link key={a} className={className} href={href} onClick={onNavigate}>
-                {t(`actions.${a}`)}
+                {label}
             </Link>
         );
     });
@@ -183,7 +195,7 @@ function IntegrationsCard({ slugs, onNavigate }: { slugs: readonly ChatIntegrati
                                 <strong>{i.name}</strong>
                                 <span>{text.category(i.slug)}</span>
                             </span>
-                            <Icon name="next" size={16} />
+                            <Icon name="out" size={15} />
                         </Link>
                     </li>
                 ))}
@@ -220,6 +232,73 @@ type ReplyProps = {
     onNavigate: () => void;
 };
 
+/** One point: its label and text, from "**Label**: text" (or all text when it has no label). */
+function Point({ point }: { point: string }) {
+    const k = keyword(point);
+    return k ? (
+        <>
+            <strong>{k.key}</strong>
+            <span className="clc-sep">: </span>
+            <Rich text={k.rest} />
+        </>
+    ) : (
+        <Rich text={point} />
+    );
+}
+
+/** The answer's points in the layout the AI picked: highlights (ticks), steps (numbers) or options (a card). */
+function Points({ points, layout }: { points: string[]; layout?: ChatLayout }) {
+    if (layout === "options") {
+        return (
+            <dl className="clc-options">
+                {points.map((p, i) => {
+                    const k = keyword(p);
+                    return (
+                        <div key={i}>
+                            <dt>{k ? k.key : <Rich text={p} />}</dt>
+                            {k && (
+                                <dd>
+                                    <Rich text={k.rest} />
+                                </dd>
+                            )}
+                        </div>
+                    );
+                })}
+            </dl>
+        );
+    }
+    if (layout === "steps") {
+        return (
+            <ol className="clc-steps">
+                {points.map((p, i) => (
+                    <li key={i}>
+                        <span className="clc-step-no" aria-hidden="true">
+                            {i + 1}
+                        </span>
+                        <p>
+                            <Point point={p} />
+                        </p>
+                    </li>
+                ))}
+            </ol>
+        );
+    }
+    return (
+        <ul className="clc-highlights">
+            {points.map((p, i) => (
+                <li key={i}>
+                    <span className="clc-tick" aria-hidden="true">
+                        <Icon name="check" size={11} />
+                    </span>
+                    <p>
+                        <Point point={p} />
+                    </p>
+                </li>
+            ))}
+        </ul>
+    );
+}
+
 export function AssistantReply({ reply, writing, onStep, onWritten, onNavigate }: ReplyProps) {
     const pageName = usePageName();
     const texts = [reply.answer, ...reply.points, reply.closing];
@@ -232,48 +311,42 @@ export function AssistantReply({ reply, writing, onStep, onWritten, onNavigate }
     // The price cards have their own demo and pricing buttons.
     const actions = reply.quotes.length ? reply.actions.filter((a) => a !== "demo" && a !== "pricing") : reply.actions;
 
+    // One clear next step: "Read more" only when there is no button under the answer.
+    const link = actions.length === 0 ? reply.link : undefined;
+
     return (
         <div className="clc-reply">
             <Mark size={28} tint />
             <div className="clc-reply-body">
-                <div className="clc-bubble">
-                    {answer && (
-                        <p>
-                            <Rich text={answer} />
-                        </p>
-                    )}
-                    {points.length > 0 && (
-                        <ul className="clc-points">
-                            {points.map((p, i) => (
-                                <li key={i}>
-                                    <Icon name="check" size={14} />
-                                    <span>
-                                        <Rich text={p} />
-                                    </span>
-                                </li>
-                            ))}
-                        </ul>
-                    )}
-                    {closing && (
-                        <p>
-                            <Rich text={closing} />
-                        </p>
-                    )}
-                    {!writing && reply.link && (
-                        <Link className="clc-more clc-ruled" href={reply.link.url} onClick={onNavigate}>
-                            {pageName(reply.link.url)}
-                            <Icon name="out" size={14} />
-                        </Link>
-                    )}
-                </div>
+                {answer && (
+                    <p className="clc-answer">
+                        <Rich text={answer} />
+                    </p>
+                )}
+                {points.length > 0 && <Points points={points} layout={reply.layout} />}
                 {!writing && (
                     <>
                         {reply.quotes.length === 1 && <PriceCard quote={reply.quotes[0]} onNavigate={onNavigate} />}
                         {reply.quotes.length > 1 && <CompareCard quotes={reply.quotes} onNavigate={onNavigate} />}
                         {reply.integrations.length > 0 && <IntegrationsCard slugs={reply.integrations} onNavigate={onNavigate} />}
-                        {actions.length > 0 && (
-                            <div className="clc-actions">
-                                <ActionLinks actions={actions} onNavigate={onNavigate} />
+                    </>
+                )}
+                {closing && (
+                    <p className="clc-closing">
+                        <Rich text={closing} />
+                    </p>
+                )}
+                {!writing && (
+                    <>
+                        {(actions.length > 0 || link) && (
+                            <div className="clc-links">
+                                <ActionLinks actions={actions} onNavigate={onNavigate} links />
+                                {link && (
+                                    <Link className="clc-link clc-link-quiet" href={link.url} onClick={onNavigate}>
+                                        {pageName(link.url)}
+                                        <Icon name="out" size={13} />
+                                    </Link>
+                                )}
                             </div>
                         )}
                     </>

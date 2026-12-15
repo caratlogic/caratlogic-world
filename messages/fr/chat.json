@@ -16,7 +16,10 @@
         "explore": "Explorer"
     },
     "home": {
-        "hello": "Bonjour, je suis Emmy. Comment puis-je vous aider ?",
+        "hello": "Bonjour, je suis Emmy 💎 Comment puis-je vous aider aujourd'hui ?",
+        "hi": "Bonjour, je suis <name>Emmy</name>",
+        "intro": "Posez-moi vos questions sur Inventory, le KYC, les tarifs ou les intégrations.",
+        "invite": "Écrivez votre première question ci-dessous. Je vous aide avec plaisir !",
         "placeholder": "Inventaire, KYC, tarifs…",
         "quick": {
             "findPackage": "Trouver ma formule",
@@ -28,6 +31,7 @@
         },
         "findPackageQuestion": "Quelle formule convient à mon entreprise ?",
         "continueLabel": "Reprendre votre dernière conversation",
+        "recentLabel": "Conversations récentes",
         "popularLabel": "Questions fréquentes",
         "popular": ["Quelles places de marché puis-je connecter ?", "Que comprend chaque formule ?", "Peut-on utiliser KYC sans Inventory ?"]
     },
