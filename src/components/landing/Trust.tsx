@@ -229,7 +229,7 @@ function useSystemStatus(ref: React.RefObject<HTMLElement | null>) {
         if (!inView) return;
         let alive = true;
         const load = () =>
-            fetch("/api/system-status")
+            fetch("/api/system-status", { cache: "no-store" })
                 .then((r) => (r.ok ? (r.json() as Promise<SystemStatus>) : Promise.reject(new Error(String(r.status)))))
                 .then((d) => {
                     if (!alive) return;
