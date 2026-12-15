@@ -3,7 +3,6 @@
 import { useRef, type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
 import { EASE } from "./motion";
 import { AccentLast, CountUp, Glint, RevealWords } from "./hero-fx";
@@ -51,15 +50,6 @@ const BAR_HEIGHTS: [string, string][] = [
     ["100%", ACCENT],
 ];
 
-function ArrowRight({ size, stroke }: { size: number; stroke: string }) {
-    return (
-        <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M5 12h14" />
-            <path d="m13 6 6 6-6 6" />
-        </svg>
-    );
-}
-
 type Pointer = { px: MotionValue<number>; py: MotionValue<number>; scrollY: MotionValue<number> };
 
 /**
@@ -88,7 +78,6 @@ function useFrameTilt() {
 export function HeroDesktop() {
     const reduce = useReducedMotion();
     const t = useTranslations("home.hero");
-    const tc = useTranslations("common.cta");
     const { ref: frameRef, scale: frameScale, rotateX: frameRotate } = useFrameTilt();
 
     // Pointer, as -0.5…0.5 across the hero (smoothed).
@@ -162,21 +151,6 @@ export function HeroDesktop() {
                     <motion.p {...rise(3)} style={{ margin: 0, maxWidth: 860, fontSize: "clamp(18px, 1.9vw, 28px)", lineHeight: 1.45, color: "#6b6b75", letterSpacing: "-0.01em" }}>
                         {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                     </motion.p>
-                    <motion.div {...rise(4)} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
-                        {/* the main action first and filled; pricing is the quiet second step (no free tier, so no "free") */}
-                        <Link href="/contact-us?tab=demo" className="hx-cta" data-magnetic style={{ display: "flex", alignItems: "center", gap: 16, background: `linear-gradient(90deg, #245c3e 0%, ${ACCENT} 55%, #3f9463 100%)`, padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
-                            <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
-                            <span className="hx-knob" style={{ width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                <ArrowRight size={18} stroke="#245c3e" />
-                            </span>
-                        </Link>
-                        <Link href="/pricing" className="hx-cta" data-magnetic style={{ display: "flex", alignItems: "center", gap: 16, background: "#ffffff", padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#245c3e", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe2d6, 0 12px 28px rgba(16,24,20,0.08)", border: "1px solid #cfe2d6" }}>
-                            <span style={{ color: "#245c3e" }}>{t("seePricing")}</span>
-                            <span className="hx-knob" style={{ width: 44, height: 44, borderRadius: 999, background: "#245c3e", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                <ArrowRight size={18} stroke="#ffffff" />
-                            </span>
-                        </Link>
-                    </motion.div>
                 </div>
 
                 {/* product frame: leans back, then straightens as it scrolls up */}
@@ -184,7 +158,7 @@ export function HeroDesktop() {
                     <div aria-hidden="true" className="hx-fire" />
 
                     {/* stat cards on either side of the product frame (they move with it, not with the headline) */}
-                    <Depth depth={0.9} pointer={pointer} style={{ left: CARD_SIDE, top: -72, zIndex: 5, pointerEvents: "none" }}>
+                    <Depth depth={0.9} pointer={pointer} style={{ left: CARD_SIDE, top: -8, zIndex: 5, pointerEvents: "none" }}>
                         <motion.div {...fade(0)} aria-hidden="true" data-field-avoid className="cl-float cl-bob cl-glass" style={{ ...chipBase, width: 264, padding: 20, flexDirection: "column", gap: 14, rotate: -6 }}>
                             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                                 <span style={{ fontSize: 15, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
