@@ -29,7 +29,7 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
         let rows = 0;
         let img: ImageData | null = null;
         let seeds = dotSeeds(0);
-        // the buttons and contact cards, in dots (with a margin): kept clear of dots
+        // the buttons and contact cards, in dots: kept clear of dots (only their own area, not the gaps between them)
         let keepClear: [number, number, number, number][] = [];
         // the diamond, as a circle (centre x, y, radius in dots): no dots drawn over it
         let gem: [number, number, number] | null = null;
@@ -38,7 +38,8 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
             const band = bandOf();
             if (!band) return;
             const fb = footer.getBoundingClientRect();
-            const pad = 14;
+            // just the buttons and cards themselves: the gaps between them keep their dots
+            const pad = 2;
             keepClear = [...band.querySelectorAll<HTMLElement>("a, button")].map((el) => {
                 const r = el.getBoundingClientRect();
                 return [(r.left - fb.left - pad) / cell, (r.top - fb.top - pad) / cell, (r.right - fb.left + pad) / cell, (r.bottom - fb.top + pad) / cell];
