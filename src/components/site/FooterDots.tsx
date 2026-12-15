@@ -7,7 +7,7 @@ import "./footer-gem.css";
 /*
  * The dotted background of the footer's contact band ("Have questions? Let's talk."): sparse, faint dots on a loose
  * grid, like a halftone screen, each twinkling slowly; thinner toward the band's edges. It never competes with what you
- * read or click: there are no dots behind the buttons and contact cards. Around the cursor the dots gather: finer dots
+ * read or click: there are no dots behind the buttons and contact cards, or over the diamond. Around the cursor the dots gather: finer dots
  * fill in, the grid's own dots show more often, and those closest take on a soft brand-green glow. It covers the footer
  * from its top to just below the contact band (desktop: .ft-top; phones: .ftm-contact).
  * Decorative (aria-hidden), a background layer that takes no space.
@@ -31,6 +31,8 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
         let seeds = dotSeeds(0);
         // the buttons and contact cards, in dots (with a margin): kept clear of dots
         let keepClear: [number, number, number, number][] = [];
+        // the diamond, as a circle (centre x, y, radius in dots): no dots drawn over it
+        let gem: [number, number, number] | null = null;
         let measuredAt = -1e9;
         const measureClear = () => {
             const band = bandOf();
@@ -41,6 +43,8 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                 const r = el.getBoundingClientRect();
                 return [(r.left - fb.left - pad) / cell, (r.top - fb.top - pad) / cell, (r.right - fb.left + pad) / cell, (r.bottom - fb.top + pad) / cell];
             });
+            const g = footer.querySelector<HTMLElement>(".fg-gem")?.getBoundingClientRect();
+            gem = g && g.width > 0 ? [(g.left + g.width / 2 - fb.left) / cell, (g.top + g.height / 2 - fb.top) / cell, (g.width * 0.4) / cell] : null;
         };
         const size = () => {
             const band = bandOf();
@@ -93,7 +97,8 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                     // the loose grid everywhere (like a halftone screen); near the cursor, finer dots fill in between
                     const finer = !onGrid && near > 0.12 && (x + y) % 2 === 0;
                     let on = false;
-                    if ((onGrid || finer) && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
+                    const overGem = gem !== null && (x - gem[0]) ** 2 + (y - gem[1]) ** 2 < gem[2] * gem[2];
+                    if ((onGrid || finer) && !overGem && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
                         const fx = Math.min(1, x / edgeX, (cols - 1 - x) / edgeX);
                         const edge = Math.max(0, Math.min(fx, fy));
                         // around the cursor the dots gather: the grid shows more of its dots, and finer ones appear
