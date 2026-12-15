@@ -128,7 +128,7 @@ export function HeroMobile() {
                     </motion.div>
 
                     {/* floating chips */}
-                    <motion.div {...fade(0)} className="cl-bob" aria-hidden="true" style={{ position: "absolute", left: -48, top: 150, width: 150, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", flexDirection: "column", gap: 6, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
+                    <motion.div {...fade(0)} className="cl-bob cl-glass" aria-hidden="true" style={{ position: "absolute", left: -48, top: 150, width: 150, padding: "10px 12px", borderRadius: 16, display: "flex", flexDirection: "column", gap: 6, transform: "rotate(-4deg)", boxSizing: "border-box" }}>
                         <span style={{ fontSize: 11, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
                         <span style={{ fontSize: 20, fontWeight: 700, letterSpacing: "-0.02em", color: "#0c0c10", lineHeight: 1, fontVariantNumeric: "tabular-nums" }}>
                             <CountUp to={2.1} prefix="$" suffix="M" decimals={1} delay={1} />
@@ -145,7 +145,7 @@ export function HeroMobile() {
                             ))}
                         </span>
                     </motion.div>
-                    <motion.div {...fade(1)} className="cl-bob2" aria-hidden="true" style={{ position: "absolute", right: -44, top: 310, width: 156, padding: "10px 12px", borderRadius: 16, background: "rgba(255,255,255,0.94)", border: "1px solid #e6e9e8", boxShadow: "0 18px 36px rgba(16,24,20,0.16)", display: "flex", alignItems: "center", gap: 10, transform: "rotate(4deg)", boxSizing: "border-box" }}>
+                    <motion.div {...fade(1)} className="cl-bob2 cl-glass" aria-hidden="true" style={{ position: "absolute", right: -44, top: 310, width: 156, padding: "10px 12px", borderRadius: 16, display: "flex", alignItems: "center", gap: 10, transform: "rotate(4deg)", boxSizing: "border-box" }}>
                         <span style={{ flex: "none", width: 30, height: 30, borderRadius: 9, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
                             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                                 <path d="m22 2-7 20-4-9-9-4z" />

@@ -73,6 +73,7 @@ export function HeroToasts({ width = 300, compact = false }: { width?: number; c
                     return (
                         <motion.div
                             key={item.id}
+                            className="cl-glass"
                             initial={{ opacity: 0, y: -26, scale: 1.04, filter: "blur(6px)" }}
                             animate={{
                                 opacity: hidden ? 0 : depth === 0 ? 1 : 0.62,
@@ -94,11 +95,6 @@ export function HeroToasts({ width = 300, compact = false }: { width?: number; c
                                 gap: compact ? 10 : 12,
                                 padding: pad,
                                 borderRadius: compact ? 16 : 18,
-                                background: "rgba(255,255,255,0.86)",
-                                border: "1px solid rgba(255,255,255,0.95)",
-                                boxShadow: "0 1px 0 rgba(255,255,255,0.9) inset, 0 22px 44px rgba(16,40,28,0.16), 0 3px 10px rgba(16,40,28,0.07)",
-                                backdropFilter: "blur(16px) saturate(1.4)",
-                                WebkitBackdropFilter: "blur(16px) saturate(1.4)",
                                 boxSizing: "border-box",
                             }}
                         >

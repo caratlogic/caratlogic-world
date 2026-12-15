@@ -25,14 +25,10 @@ const UNDER_NAV = 109;
 const CARD_SIDE = "max(-76px, calc((min(1180px, 100vw - 48px) - 100vw) / 2 + 12px))";
 const FRAME_GAP = "clamp(24px, calc(100vh - 828px), 72px)";
 
+/** The floating stat cards are glass (the cl-glass class in globals.css); this is just their shape. */
 const chipBase: CSSProperties = {
     boxSizing: "border-box",
     borderRadius: 20,
-    background: "rgba(255,255,255,0.8)",
-    border: "1px solid rgba(255,255,255,0.95)",
-    boxShadow: "0 1px 0 rgba(255,255,255,0.9) inset, 0 24px 48px rgba(28,72,48,0.16), 0 4px 12px rgba(28,72,48,0.08)",
-    backdropFilter: "blur(14px) saturate(1.3)",
-    WebkitBackdropFilter: "blur(14px) saturate(1.3)",
 };
 
 /** Sparkles around the title, within the 1416px artboard. */
@@ -189,7 +185,7 @@ export function HeroDesktop() {
 
                     {/* stat cards on either side of the product frame (they move with it, not with the headline) */}
                     <Depth depth={0.9} pointer={pointer} style={{ left: CARD_SIDE, top: -72, zIndex: 5, pointerEvents: "none" }}>
-                        <motion.div {...fade(0)} aria-hidden="true" data-field-avoid className="cl-float cl-bob" style={{ ...chipBase, width: 264, padding: 20, flexDirection: "column", gap: 14, rotate: -6 }}>
+                        <motion.div {...fade(0)} aria-hidden="true" data-field-avoid className="cl-float cl-bob cl-glass" style={{ ...chipBase, width: 264, padding: 20, flexDirection: "column", gap: 14, rotate: -6 }}>
                             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                                 <span style={{ fontSize: 15, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
                                 <span style={{ width: 34, height: 34, borderRadius: 10, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -212,7 +208,7 @@ export function HeroDesktop() {
                     </Depth>
 
                     <Depth depth={1.1} pointer={pointer} style={{ right: CARD_SIDE, top: 392, zIndex: 5, pointerEvents: "none" }}>
-                        <motion.div {...fade(1)} aria-hidden="true" data-field-avoid className="cl-float cl-bob2" style={{ ...chipBase, width: 276, padding: "18px 20px", flexDirection: "column", gap: 13, rotate: 5 }}>
+                        <motion.div {...fade(1)} aria-hidden="true" data-field-avoid className="cl-float cl-bob2 cl-glass" style={{ ...chipBase, width: 276, padding: "18px 20px", flexDirection: "column", gap: 13, rotate: 5 }}>
                             <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
                                 <span style={{ width: 44, height: 44, borderRadius: 12, background: ACCENT, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 6px 14px rgba(44,111,75,0.35)" }}>
                                     <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
