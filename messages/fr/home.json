@@ -55,7 +55,9 @@
         ]
     },
     "logos": {
-        "title": "Adopté par des entreprises du diamant et des pierres précieuses du monde entier"
+        "title": "Adopté par des entreprises du diamant et des pierres précieuses du monde entier",
+        "reviewed": "Avis publié sur Trustpilot",
+        "reviewAria": "Ce que {name} dit de CaratLogic"
     },
     "platform": {
         "pill": "La plateforme CaratLogic",
@@ -248,6 +250,42 @@
             "original": "Rédigé en anglais",
             "wall": "Avis de clients CaratLogic",
             "from": "Avis d’équipes basées en"
+        },
+        "status": {
+            "heading": "État des services",
+            "operational": "Tous les systèmes fonctionnent",
+            "degraded": "Certains systèmes sont ralentis",
+            "outage": "Interruption de service",
+            "checked": "Vérifié {time}",
+            "uptime": "de disponibilité",
+            "view": "Voir la page d’état",
+            "loading": "Vérification des services…",
+            "unavailable": "L’état en direct est publié sur notre page d’état.",
+            "services": {
+                "inventory": "Inventaire",
+                "identity": "Connexion et identité",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Opérationnel",
+                "degraded": "Ralenti",
+                "outage": "Interruption",
+                "maintenance": "Maintenance",
+                "unknown": "Aucune donnée"
+            },
+            "live": "En direct",
+            "servicesUp": "{up}/{total} services en ligne",
+            "daysAgo": "Il y a 90 jours",
+            "today": "Aujourd’hui",
+            "historyAria": "{name} : disponibilité des 90 derniers jours, une barre par jour",
+            "day": {
+                "up": "Aucune panne",
+                "minor": "Moins de 20 minutes de panne",
+                "partial": "20 à 60 minutes de panne",
+                "major": "1 heure ou plus de panne",
+                "maintenance": "Maintenance",
+                "none": "Aucune donnée"
+            }
         }
     },
     "pricing": {
@@ -333,6 +371,10 @@
         ],
         "config": {
             "title": "Composez votre offre",
+            "lead": "À ajouter à n’importe quelle offre, prix par mois.",
+            "add": "Ajouter",
+            "on": "Ajouté",
+            "total": "Options",
             "reset": "Réinitialiser",
             "breakdown": "{base} formule + {extra} options",
             "less": "Retirer un",

@@ -13,6 +13,11 @@
     opacity: 1;
     filter: none;
 }
+/* the logo under the pointer (and its review card) comes up in full colour */
+.lg-logo:not(.lg-logo-color):hover {
+    opacity: 1;
+    filter: none;
+}
 .lg-logo:not(.lg-logo-color):focus-visible {
     opacity: 1;
     filter: none;

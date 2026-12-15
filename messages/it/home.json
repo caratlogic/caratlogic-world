@@ -55,7 +55,9 @@
         ]
     },
     "logos": {
-        "title": "Scelto da aziende di diamanti e gemme in tutto il mondo"
+        "title": "Scelto da aziende di diamanti e gemme in tutto il mondo",
+        "reviewed": "Recensione su Trustpilot",
+        "reviewAria": "Cosa dice {name} di CaratLogic"
     },
     "platform": {
         "pill": "La piattaforma CaratLogic",
@@ -248,6 +250,42 @@
             "original": "Scritta in inglese",
             "wall": "Recensioni dei clienti CaratLogic",
             "from": "Recensito da team in"
+        },
+        "status": {
+            "heading": "Stato dei servizi",
+            "operational": "Tutti i sistemi operativi",
+            "degraded": "Alcuni sistemi sono rallentati",
+            "outage": "Interruzione del servizio",
+            "checked": "Verificato {time}",
+            "uptime": "di disponibilità",
+            "view": "Vedi la pagina di stato",
+            "loading": "Verifica dei servizi…",
+            "unavailable": "Lo stato in tempo reale è pubblicato sulla nostra pagina di stato.",
+            "services": {
+                "inventory": "Inventario",
+                "identity": "Accesso e identità",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operativo",
+                "degraded": "Rallentato",
+                "outage": "Interruzione",
+                "maintenance": "Manutenzione",
+                "unknown": "Nessun dato"
+            },
+            "live": "In tempo reale",
+            "servicesUp": "{up}/{total} servizi attivi",
+            "daysAgo": "90 giorni fa",
+            "today": "Oggi",
+            "historyAria": "{name}: disponibilità degli ultimi 90 giorni, una barra per giorno",
+            "day": {
+                "up": "Nessuna interruzione",
+                "minor": "Meno di 20 minuti di interruzione",
+                "partial": "Da 20 a 60 minuti di interruzione",
+                "major": "1 ora o più di interruzione",
+                "maintenance": "Manutenzione",
+                "none": "Nessun dato"
+            }
         }
     },
     "pricing": {
@@ -333,6 +371,10 @@
         ],
         "config": {
             "title": "Componga il Suo piano",
+            "lead": "Da aggiungere a qualsiasi pacchetto, prezzo al mese.",
+            "add": "Aggiungi",
+            "on": "Aggiunto",
+            "total": "Aggiunte",
             "reset": "Azzera",
             "breakdown": "{base} pacchetto + {extra} componenti aggiuntivi",
             "less": "Uno in meno",

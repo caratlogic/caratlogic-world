@@ -2,18 +2,23 @@
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { animate, motion, useInView } from "motion/react";
-import { useFormatter, useLocale, useTranslations } from "next-intl";
+import { useFormatter, useLocale, useNow, useTranslations } from "next-intl";
 import { EASE, Reveal } from "./motion";
 import { ScrubHeading } from "./section2-fx";
 import { PlatformPill } from "./Platform";
 import { REVIEWS, TRUSTPILOT_COUNT, TRUSTPILOT_SCORE, TRUSTPILOT_URL, type Review } from "./trustpilot";
+import type { DayState, SystemStatus } from "@/app/api/system-status/route";
 import "./trust.css";
 
 /*
  * Trust: the reviews take the whole width: the TrustScore on the left (counting up, the reviewers' countries, the way to
  * Trustpilot) and, on the right, two columns of the real reviews, slightly tilted, drifting at different speeds (paused
  * on hover), each with its key phrase marked. Phones get the score, then one drifting row.
+ * Under the reviews, the live status: the overall state, then each service with its uptime and last 90 days as bars
+ * (hover a day for its date and what happened), read from status.caratlogic.com through /api/system-status.
  */
+
+const STATUS_URL = "https://status.caratlogic.com/";
 
 /* ---------- small pieces ---------- */
 
@@ -191,12 +196,150 @@ function ReviewsStage({ compact }: { compact: boolean }) {
     );
 }
 
+/* ---------- live status ---------- */
+
+type Tone = "ok" | "warn" | "down" | "maint" | "none";
+function tone(state: string): Tone {
+    const s = state.toLowerCase();
+    if (s.includes("maint")) return "maint";
+    if (s.includes("major") || (s.includes("outage") && !s.includes("partial"))) return "down";
+    if (s.includes("partial") || s.includes("degrad")) return "warn";
+    if (s === "operational") return "ok";
+    return "none";
+}
+const STATE_KEY: Record<Tone, "operational" | "degraded" | "outage" | "maintenance" | "unknown"> = { ok: "operational", warn: "degraded", down: "outage", maint: "maintenance", none: "unknown" };
+/** The services by their name on the status page. */
+const SERVICE_KEY: Record<string, "inventory" | "identity" | "kyc"> = { "Inventory Service": "inventory", "Identity Service": "identity", "KYC Service": "kyc" };
+const DAYS = 90;
+
+/** Reads the live status once the section comes near, then every minute. */
+function useSystemStatus(ref: React.RefObject<HTMLElement | null>) {
+    const inView = useInView(ref, { once: true, margin: "400px 0px" });
+    const [data, setData] = useState<SystemStatus | null>(null);
+    const [failed, setFailed] = useState(false);
+    useEffect(() => {
+        if (!inView) return;
+        let alive = true;
+        const load = () =>
+            fetch("/api/system-status")
+                .then((r) => (r.ok ? (r.json() as Promise<SystemStatus>) : Promise.reject(new Error(String(r.status)))))
+                .then((d) => {
+                    if (!alive) return;
+                    setData(d);
+                    setFailed(false);
+                })
+                .catch(() => alive && setFailed(true));
+        load();
+        const id = window.setInterval(load, 60_000);
+        return () => {
+            alive = false;
+            window.clearInterval(id);
+        };
+    }, [inView]);
+    return { data, failed };
+}
+
+/** One service's last 90 days, a bar per day; the tip opens toward the middle so it stays inside the card. */
+function DayBars({ history, label }: { history: DayState[]; label: string }) {
+    const t = useTranslations("home.trust.status");
+    const format = useFormatter();
+    const days: DayState[] = [...Array.from({ length: Math.max(0, DAYS - history.length) }, () => "none" as const), ...history.slice(-DAYS)];
+    const today = new Date();
+    return (
+        <ol className="tr-days" aria-label={t("historyAria", { name: label })}>
+            {days.map((d, i) => {
+                const date = new Date(today);
+                date.setDate(today.getDate() - (days.length - 1 - i));
+                const tip = `${format.dateTime(date, { day: "numeric", month: "short" })} · ${t(`day.${d}`)}`;
+                const side = i < days.length / 3 ? " tr-tip-l" : i >= (days.length * 2) / 3 ? " tr-tip-r" : "";
+                return <li key={i} className={`tr-d-${d}${side}`} data-tip={tip} style={{ animationDelay: `${i * 6}ms` }} />;
+            })}
+        </ol>
+    );
+}
+
+/**
+ * The live status under the reviews: the answer first (a beacon, "All systems operational", when it was checked,
+ * how many services are up), then each service with its state, uptime and last 90 days, and the way to the status
+ * page.
+ */
+function LiveStatus({ data, failed }: { data: SystemStatus | null; failed: boolean }) {
+    const t = useTranslations("home.trust.status");
+    const format = useFormatter();
+    const now = useNow({ updateInterval: 15_000 });
+    const overall = data ? tone(data.overall) : "none";
+    const off = failed && !data;
+    const headline = off ? t("heading") : overall === "ok" ? t("operational") : overall === "down" ? t("outage") : overall === "warn" || overall === "maint" ? t("degraded") : t("loading");
+    const pct = (u: number) => format.number(u / 100, { style: "percent", maximumFractionDigits: 2 });
+    const comps = data?.components ?? [];
+    const rows = comps.length
+        ? comps.map((c) => ({ key: c.name, label: SERVICE_KEY[c.name] ? t(`services.${SERVICE_KEY[c.name]}`) : c.name, tn: tone(c.status), uptime: c.uptime, history: c.history ?? [] }))
+        : (["inventory", "identity", "kyc"] as const).map((k) => ({ key: k, label: t(`services.${k}`), tn: "none" as Tone, uptime: null, history: [] as DayState[] }));
+    const up = comps.filter((c) => tone(c.status) === "ok").length;
+    return (
+        <div className={`tr-live tr-state-${overall}${data ? "" : " tr-live-wait"}`}>
+            <div className="tr-live-top">
+                <div className="tr-live-main">
+                    <span className="tr-beacon" aria-hidden="true">
+                        <span />
+                    </span>
+                    <div className="tr-live-text">
+                        <span className="tr-live-kicker">
+                            {t("heading")}
+                            <span className="tr-live-chip">
+                                <i aria-hidden="true" />
+                                {t("live")}
+                            </span>
+                        </span>
+                        <strong aria-live="polite">{headline}</strong>
+                        <span className="tr-live-sub">
+                            {off ? t("unavailable") : data?.checkedAt ? t("checked", { time: format.relativeTime(new Date(data.checkedAt), now) }) : "\u00a0"}
+                            {data && comps.length ? (
+                                <>
+                                    <span aria-hidden="true"> · </span>
+                                    {t("servicesUp", { up, total: comps.length })}
+                                </>
+                            ) : null}
+                        </span>
+                    </div>
+                </div>
+                <a className="tr-link" href={STATUS_URL} target="_blank" rel="noopener noreferrer">
+                    {t("view")} <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+            {!off && (
+                <ul className="tr-svcs">
+                    {rows.map((r) => (
+                        <li key={r.key} className={`tr-svc tr-svc-${r.tn}`}>
+                            <div className="tr-svc-head">
+                                <span className="tr-svc-name">{r.label}</span>
+                                <span className="tr-svc-state">
+                                    <i aria-hidden="true" />
+                                    {t(`states.${STATE_KEY[r.tn]}`)}
+                                </span>
+                                <span className="tr-svc-up">{r.uptime != null ? `${pct(r.uptime)} ${t("uptime")}` : ""}</span>
+                            </div>
+                            <DayBars history={r.history} label={r.label} />
+                            <div className="tr-svc-foot" aria-hidden="true">
+                                <span>{t("daysAgo")}</span>
+                                <span>{t("today")}</span>
+                            </div>
+                        </li>
+                    ))}
+                </ul>
+            )}
+        </div>
+    );
+}
+
 /* ---------- section ---------- */
 
 export function Trust({ compact = false }: { compact?: boolean }) {
     const t = useTranslations("home.trust");
+    const ref = useRef<HTMLElement>(null);
+    const { data, failed } = useSystemStatus(ref);
     return (
-        <section className={compact ? "lp-trust lp-trust-m" : "lp-trust"}>
+        <section ref={ref} className={compact ? "lp-trust lp-trust-m" : "lp-trust"}>
             <div className="tr-inner">
                 <div className="tr-head">
                     <Reveal>
@@ -214,6 +357,9 @@ export function Trust({ compact = false }: { compact?: boolean }) {
                 </div>
                 <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.15 }} transition={{ duration: 0.7, ease: EASE }}>
                     <ReviewsStage compact={compact} />
+                </motion.div>
+                <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.3 }} transition={{ duration: 0.6, ease: EASE }}>
+                    <LiveStatus data={data} failed={failed} />
                 </motion.div>
             </div>
         </section>

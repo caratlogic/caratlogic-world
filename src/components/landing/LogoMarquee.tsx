@@ -1,10 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { animate, motion, useAnimationFrame, useInView, useMotionValue, useMotionTemplate, useReducedMotion, useScroll, useSpring, useVelocity, type Variants } from "motion/react";
-import { CLIENTS } from "@/components/site/clients";
+import { AnimatePresence, animate, motion, useAnimationFrame, useInView, useMotionValue, useMotionTemplate, useReducedMotion, useScroll, useSpring, useVelocity, type Variants } from "motion/react";
+import { useTranslations } from "next-intl";
+import { CLIENTS, type Client } from "@/components/site/clients";
 import { ClientChip } from "@/components/site/ClientChip";
 import { EASE } from "./motion";
+import { REVIEWS, type Review } from "./trustpilot";
+import "./logo-pop.css";
 
 /*
  * The "Trusted by" strip (desktop and mobile).
@@ -15,6 +18,8 @@ import { EASE } from "./motion";
  *   strip, and otherwise sweeps across now and then on its own (also on touch screens).
  *   Two copies of the track move together: the plain one carries the links, the coloured one on top is
  *   only drawn inside the loupe.
+ * - Clients who reviewed CaratLogic on Trustpilot open a small review card when hovered or focused (tapped once on
+ *   touch screens; a second tap follows the link). The strip stops while it is open, so the card stays under its logo.
  */
 
 type Size = "lg" | "sm";
@@ -29,7 +34,12 @@ const SWEEP_EVERY = 5.5;
 
 const edgeMask = (fade: number) => `linear-gradient(90deg, rgba(0,0,0,0) 0%, #000000 ${fade}%, #000000 ${100 - fade}%, rgba(0,0,0,0) 100%)`;
 
-function Track({ size, hidden, layer }: { size: Size; hidden: boolean; layer: "base" | "color" }) {
+type Pop = { client: Client; review: Review; left: number };
+type Handlers = { open: (c: Client, el: HTMLElement) => void; close: (soon?: boolean) => void; isOpen: (c: Client) => boolean };
+
+const reviewOf = (c: Client) => (c.review ? REVIEWS.find((r) => r.name === c.review) : undefined);
+
+function Track({ size, hidden, layer, on }: { size: Size; hidden: boolean; layer: "base" | "color"; on?: Handlers }) {
     const gap = GAP[size];
     return (
         <>
@@ -43,6 +53,21 @@ function Track({ size, hidden, layer }: { size: Size; hidden: boolean; layer: "b
                                 size={size}
                                 hidden={hidden || half === 1 || k > 0}
                                 className={layer === "base" ? "lg-logo" : "lg-logo lg-logo-color"}
+                                {...(on && reviewOf(c)
+                                    ? {
+                                          onPointerEnter: (e) => e.pointerType === "mouse" && on.open(c, e.currentTarget),
+                                          onPointerLeave: (e) => e.pointerType === "mouse" && on.close(true),
+                                          onFocus: (e) => on.open(c, e.currentTarget),
+                                          onBlur: () => on.close(),
+                                          onClick: (e) => {
+                                              // touch: the first tap shows the review, the next one follows the link
+                                              if (window.matchMedia("(hover: none)").matches && !on.isOpen(c)) {
+                                                  e.preventDefault();
+                                                  on.open(c, e.currentTarget);
+                                              }
+                                          },
+                                      }
+                                    : {})}
                             />
                         )),
                     )}
@@ -52,9 +77,91 @@ function Track({ size, hidden, layer }: { size: Size; hidden: boolean; layer: "b
     );
 }
 
+/** The review card under a logo: Trustpilot stars, the review's title, its quote with the key phrase marked, and who
+ *  wrote it for which business. */
+function ReviewPop({ pop, size, onEnter, onLeave }: { pop: Pop; size: Size; onEnter: () => void; onLeave: () => void }) {
+    const t = useTranslations("home.logos");
+    const { review: r, client } = pop;
+    const at = r.excerpt.indexOf(r.highlight);
+    return (
+        <motion.div
+            className={`lg-pop lg-pop-${size}`}
+            role="dialog"
+            aria-label={t("reviewAria", { name: client.name })}
+            onPointerEnter={onEnter}
+            onPointerLeave={onLeave}
+            initial={{ opacity: 0, y: -6, scale: 0.97 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: -4, scale: 0.98, transition: { duration: 0.12 } }}
+            transition={{ duration: 0.22, ease: EASE }}
+            style={{ left: pop.left }}
+        >
+            <span className="lg-pop-arrow" aria-hidden="true" />
+            <div className="lg-pop-head">
+                <span className="lg-pop-stars" aria-label={`${r.rating}/5`}>
+                    {Array.from({ length: 5 }, (_, i) => (
+                        <i key={i} className={i < r.rating ? "on" : undefined}>
+                            <svg width="10" height="10" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 2.5l2.9 6.2 6.6.7-5 4.5 1.4 6.6L12 17.2l-5.9 3.3 1.4-6.6-5-4.5 6.6-.7z" fill="#ffffff" />
+                            </svg>
+                        </i>
+                    ))}
+                </span>
+                <span className="lg-pop-src">{t("reviewed")}</span>
+            </div>
+            <p className="lg-pop-title">{r.title}</p>
+            <p className="lg-pop-quote">
+                “{at < 0 ? r.excerpt : <>{r.excerpt.slice(0, at)}<mark>{r.highlight}</mark>{r.excerpt.slice(at + r.highlight.length)}</>}”
+            </p>
+            <div className="lg-pop-who">
+                <span className="lg-pop-av" aria-hidden="true">
+                    {r.name.charAt(0)}
+                </span>
+                <span>
+                    <b>{r.name}</b>
+                    <small>{client.name}</small>
+                </span>
+            </div>
+        </motion.div>
+    );
+}
+
 export function LogoMarquee({ size }: { size: Size }) {
     const reduce = useReducedMotion();
+    const wrapRef = useRef<HTMLDivElement>(null);
     const stripRef = useRef<HTMLDivElement>(null);
+    const [pop, setPop] = useState<Pop | null>(null);
+    const closeTimer = useRef(0);
+    const popRef = useRef<Pop | null>(null);
+    popRef.current = pop;
+    const on: Handlers = {
+        open: (c, el) => {
+            const review = reviewOf(c);
+            const wrap = wrapRef.current;
+            if (!review || !wrap) return;
+            window.clearTimeout(closeTimer.current);
+            const w = wrap.getBoundingClientRect();
+            const r = el.getBoundingClientRect();
+            const half = (size === "lg" ? 340 : 300) / 2 + 8;
+            const centre = r.left + Math.min(r.width, size === "lg" ? 56 : 38) / 2 - w.left;
+            setPop({ client: c, review, left: Math.min(Math.max(centre, half), w.width - half) });
+        },
+        close: (soon) => {
+            window.clearTimeout(closeTimer.current);
+            if (soon) closeTimer.current = window.setTimeout(() => setPop(null), 160);
+            else setPop(null);
+        },
+        isOpen: (c) => popRef.current?.client.name === c.name,
+    };
+    // touch screens: a tap anywhere else closes the card
+    useEffect(() => {
+        if (!pop) return;
+        const away = (e: globalThis.PointerEvent) => {
+            if (!wrapRef.current?.contains(e.target as Node)) setPop(null);
+        };
+        document.addEventListener("pointerdown", away);
+        return () => document.removeEventListener("pointerdown", away);
+    }, [pop]);
     const trackRef = useRef<HTMLDivElement>(null);
     const inView = useInView(stripRef);
     const [hovering, setHovering] = useState(false);
@@ -76,7 +183,7 @@ export function LogoMarquee({ size }: { size: Size }) {
     const { scrollY } = useScroll();
     const velocity = useSpring(useVelocity(scrollY), { damping: 40, stiffness: 300 });
     const hoverFactor = useSpring(1, { damping: 30, stiffness: 120 });
-    useEffect(() => hoverFactor.set(hovering ? 0.22 : 1), [hovering, hoverFactor]);
+    useEffect(() => hoverFactor.set(pop ? 0 : hovering ? 0.22 : 1), [pop, hovering, hoverFactor]);
 
     useAnimationFrame((_, delta) => {
         if (reduce || !inView || !half.current) return;
@@ -120,6 +227,7 @@ export function LogoMarquee({ size }: { size: Size }) {
 
     const fade = size === "lg" ? 10 : 8;
     return (
+        <div ref={wrapRef} style={{ position: "relative", width: "100%" }}>
         <div
             ref={stripRef}
             className="lg-strip"
@@ -133,7 +241,7 @@ export function LogoMarquee({ size }: { size: Size }) {
             style={{ position: "relative", width: "100%", overflow: "hidden", padding: "10px 0", WebkitMaskImage: edgeMask(fade), maskImage: edgeMask(fade) }}
         >
             <motion.div ref={trackRef} style={{ display: "flex", width: "max-content", x }}>
-                <Track size={size} hidden={false} layer="base" />
+                <Track size={size} hidden={false} layer="base" on={on} />
             </motion.div>
             {/* coloured copy, drawn only inside the loupe */}
             <motion.div aria-hidden="true" style={{ position: "absolute", inset: 0, pointerEvents: "none", WebkitMaskImage: loupe, maskImage: loupe }}>
@@ -141,6 +249,8 @@ export function LogoMarquee({ size }: { size: Size }) {
                     <Track size={size} hidden layer="color" />
                 </motion.div>
             </motion.div>
+        </div>
+        <AnimatePresence>{pop ? <ReviewPop key={pop.client.name} pop={pop} size={size} onEnter={() => window.clearTimeout(closeTimer.current)} onLeave={() => on.close(true)} /> : null}</AnimatePresence>
         </div>
     );
 }

@@ -55,7 +55,9 @@
         ]
     },
     "logos": {
-        "title": "Trusted by diamond and gemstone businesses worldwide"
+        "title": "Trusted by diamond and gemstone businesses worldwide",
+        "reviewed": "Reviewed on Trustpilot",
+        "reviewAria": "What {name} says about CaratLogic"
     },
     "platform": {
         "pill": "The CaratLogic Platform",
@@ -248,6 +250,42 @@
             "original": "Written in English",
             "wall": "Reviews from CaratLogic customers",
             "from": "Reviewed by teams in"
+        },
+        "status": {
+            "heading": "System status",
+            "operational": "All systems operational",
+            "degraded": "Some systems are degraded",
+            "outage": "Service disruption",
+            "checked": "Checked {time}",
+            "uptime": "uptime",
+            "view": "View status page",
+            "loading": "Checking services…",
+            "unavailable": "Live status is published on our status page.",
+            "services": {
+                "inventory": "Inventory",
+                "identity": "Sign-in & identity",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operational",
+                "degraded": "Degraded",
+                "outage": "Outage",
+                "maintenance": "Maintenance",
+                "unknown": "No data"
+            },
+            "live": "Live",
+            "servicesUp": "{up}/{total} services up",
+            "daysAgo": "90 days ago",
+            "today": "Today",
+            "historyAria": "{name}: uptime over the last 90 days, one bar per day",
+            "day": {
+                "up": "No downtime",
+                "minor": "Under 20 minutes of downtime",
+                "partial": "20 to 60 minutes of downtime",
+                "major": "1 hour or more of downtime",
+                "maintenance": "Maintenance",
+                "none": "No data"
+            }
         }
     },
     "pricing": {
@@ -333,6 +371,10 @@
         ],
         "config": {
             "title": "Build your plan",
+            "lead": "Add to any package, priced per month.",
+            "add": "Add",
+            "on": "Added",
+            "total": "Add-ons",
             "reset": "Reset",
             "breakdown": "{base} package + {extra} add-ons",
             "less": "Remove one",

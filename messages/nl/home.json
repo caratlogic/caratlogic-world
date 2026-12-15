@@ -55,7 +55,9 @@
         ]
     },
     "logos": {
-        "title": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd"
+        "title": "Vertrouwd door diamant- en edelsteenbedrijven wereldwijd",
+        "reviewed": "Beoordeeld op Trustpilot",
+        "reviewAria": "Wat {name} over CaratLogic zegt"
     },
     "platform": {
         "pill": "Het CaratLogic-platform",
@@ -248,6 +250,42 @@
             "original": "Geschreven in het Engels",
             "wall": "Reviews van CaratLogic-klanten",
             "from": "Beoordeeld door teams in"
+        },
+        "status": {
+            "heading": "Systeemstatus",
+            "operational": "Alle systemen werken",
+            "degraded": "Sommige systemen zijn vertraagd",
+            "outage": "Storing",
+            "checked": "Gecontroleerd {time}",
+            "uptime": "uptime",
+            "view": "Statuspagina bekijken",
+            "loading": "Diensten controleren…",
+            "unavailable": "De live status staat op onze statuspagina.",
+            "services": {
+                "inventory": "Voorraad",
+                "identity": "Inloggen & identiteit",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operationeel",
+                "degraded": "Vertraagd",
+                "outage": "Storing",
+                "maintenance": "Onderhoud",
+                "unknown": "Geen gegevens"
+            },
+            "live": "Live",
+            "servicesUp": "{up}/{total} diensten online",
+            "daysAgo": "90 dagen geleden",
+            "today": "Vandaag",
+            "historyAria": "{name}: uptime van de laatste 90 dagen, één balk per dag",
+            "day": {
+                "up": "Geen uitval",
+                "minor": "Minder dan 20 minuten uitval",
+                "partial": "20 tot 60 minuten uitval",
+                "major": "1 uur of meer uitval",
+                "maintenance": "Onderhoud",
+                "none": "Geen gegevens"
+            }
         }
     },
     "pricing": {
@@ -333,6 +371,10 @@
         ],
         "config": {
             "title": "Stel uw abonnement samen",
+            "lead": "Voeg toe aan elk pakket, prijs per maand.",
+            "add": "Toevoegen",
+            "on": "Toegevoegd",
+            "total": "Add-ons",
             "reset": "Opnieuw",
             "breakdown": "{base} pakket + {extra} uitbreidingen",
             "less": "Eén minder",

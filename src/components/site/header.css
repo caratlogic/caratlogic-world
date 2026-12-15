@@ -333,6 +333,28 @@
 .site-header .cl-row:hover .cl-row-icon {
     transform: scale(1.06);
 }
+/* coloured icons: each has its own hue (--hue), a soft tint of it behind a deeper icon; on hover the tile fills
+   with the colour and the icon turns white */
+.site-header .cl-row-icon-hue {
+    color: color-mix(in srgb, var(--hue) 82%, #000000);
+    background: linear-gradient(150deg, color-mix(in srgb, var(--hue) 7%, #ffffff), color-mix(in srgb, var(--hue) 16%, #ffffff));
+    box-shadow:
+        inset 0 0 0 1px color-mix(in srgb, var(--hue) 22%, transparent),
+        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    transition:
+        transform 0.2s ease,
+        color 0.2s ease,
+        background 0.2s ease,
+        box-shadow 0.2s ease;
+}
+.site-header .cl-row:hover .cl-row-icon-hue,
+.site-header .cl-row:focus-visible .cl-row-icon-hue {
+    color: #ffffff;
+    background: linear-gradient(150deg, color-mix(in srgb, var(--hue) 72%, #ffffff), var(--hue));
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 6px 14px -4px color-mix(in srgb, var(--hue) 55%, transparent);
+}
 .site-header .cl-row-title {
     font-size: 14.5px;
     font-weight: 600;

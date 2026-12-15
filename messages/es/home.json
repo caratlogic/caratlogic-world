@@ -55,7 +55,9 @@
         ]
     },
     "logos": {
-        "title": "Con la confianza de empresas de diamantes y gemas de todo el mundo"
+        "title": "Con la confianza de empresas de diamantes y gemas de todo el mundo",
+        "reviewed": "Reseña en Trustpilot",
+        "reviewAria": "Lo que {name} dice de CaratLogic"
     },
     "platform": {
         "pill": "La plataforma CaratLogic",
@@ -248,6 +250,42 @@
             "original": "Escrita en inglés",
             "wall": "Reseñas de clientes de CaratLogic",
             "from": "Valorado por equipos de"
+        },
+        "status": {
+            "heading": "Estado del sistema",
+            "operational": "Todos los sistemas operativos",
+            "degraded": "Algunos sistemas van lentos",
+            "outage": "Interrupción del servicio",
+            "checked": "Comprobado {time}",
+            "uptime": "de disponibilidad",
+            "view": "Ver la página de estado",
+            "loading": "Comprobando servicios…",
+            "unavailable": "El estado en directo se publica en nuestra página de estado.",
+            "services": {
+                "inventory": "Inventario",
+                "identity": "Acceso e identidad",
+                "kyc": "KYC"
+            },
+            "states": {
+                "operational": "Operativo",
+                "degraded": "Lento",
+                "outage": "Interrupción",
+                "maintenance": "Mantenimiento",
+                "unknown": "Sin datos"
+            },
+            "live": "En directo",
+            "servicesUp": "{up}/{total} servicios activos",
+            "daysAgo": "Hace 90 días",
+            "today": "Hoy",
+            "historyAria": "{name}: disponibilidad de los últimos 90 días, una barra por día",
+            "day": {
+                "up": "Sin caídas",
+                "minor": "Menos de 20 minutos de caída",
+                "partial": "De 20 a 60 minutos de caída",
+                "major": "1 hora o más de caída",
+                "maintenance": "Mantenimiento",
+                "none": "Sin datos"
+            }
         }
     },
     "pricing": {
@@ -333,6 +371,10 @@
         ],
         "config": {
             "title": "Configure su plan",
+            "lead": "Añádalo a cualquier paquete, precio por mes.",
+            "add": "Añadir",
+            "on": "Añadido",
+            "total": "Complementos",
             "reset": "Restablecer",
             "breakdown": "{base} paquete + {extra} complementos",
             "less": "Quitar uno",

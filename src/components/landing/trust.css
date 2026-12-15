@@ -373,6 +373,321 @@
     color: #6b736f;
 }
 
+/* ---- live status under the reviews: the overall state, then each service with its uptime and last 90 days */
+.tr-live {
+    --tone: #3fae6c;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 24px 26px 20px;
+    border-radius: 26px;
+    background: #ffffff;
+    border: 1px solid #e3ece6;
+    box-shadow:
+        0 0 0 6px #f4f7f5,
+        0 24px 50px -34px rgba(16, 24, 20, 0.35);
+    overflow: hidden;
+}
+.tr-state-warn,
+.tr-state-maint {
+    --tone: #e3a12f;
+}
+.tr-state-down {
+    --tone: #e5484d;
+}
+.tr-state-none {
+    --tone: #b9c3be;
+}
+/* a soft light passes along the top edge now and then: the panel is live */
+.tr-live::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--tone), transparent);
+    animation: trScan 6s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+@keyframes trScan {
+    0% {
+        transform: translateX(-100%);
+    }
+    55%,
+    100% {
+        transform: translateX(260%);
+    }
+}
+.tr-live-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.tr-live-main {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.tr-live-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+.tr-live-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #4b524e;
+}
+.tr-live-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e7f5ec;
+    font-size: 11px;
+    font-weight: 600;
+    color: #23714a;
+}
+.tr-live-chip i {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--tone);
+    animation: trBlink 1.6s ease-in-out infinite;
+}
+@keyframes trBlink {
+    50% {
+        opacity: 0.25;
+    }
+}
+.tr-live-text strong {
+    font-size: 21px;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0c0c10;
+}
+.tr-live-sub {
+    font-size: 13.5px;
+    color: #5f6663;
+}
+/* a live beacon: a solid core and two rings rippling out from it */
+.tr-beacon {
+    position: relative;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--tone) 14%, #ffffff);
+    display: grid;
+    place-items: center;
+}
+.tr-beacon::before,
+.tr-beacon::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid var(--tone);
+    opacity: 0;
+    animation: trRing 2.4s cubic-bezier(0.2, 0.6, 0.3, 1) infinite;
+}
+.tr-beacon::after {
+    animation-delay: 1.2s;
+}
+.tr-beacon span {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--tone);
+    box-shadow:
+        0 0 0 3px #ffffff,
+        0 0 12px 2px color-mix(in srgb, var(--tone) 55%, transparent);
+}
+@keyframes trRing {
+    0% {
+        opacity: 0.7;
+        transform: scale(0.5);
+    }
+    80%,
+    100% {
+        opacity: 0;
+        transform: scale(1.6);
+    }
+}
+.tr-live .tr-link {
+    flex: none;
+}
+
+/* the services: one row each, with its 90 days */
+.tr-svcs {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #eef0ef;
+}
+.tr-svc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 0 12px;
+    border-bottom: 1px solid #eef0ef;
+}
+.tr-svc:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+}
+.tr-svc-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.tr-svc-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0c0c10;
+}
+.tr-svc-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2f7650;
+}
+.tr-svc-state i {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #3fae6c;
+    box-shadow: 0 0 0 3px rgba(63, 174, 108, 0.18);
+}
+.tr-svc-warn .tr-svc-state,
+.tr-svc-maint .tr-svc-state {
+    color: #a8700f;
+}
+.tr-svc-warn .tr-svc-state i,
+.tr-svc-maint .tr-svc-state i {
+    background: #e3a12f;
+    box-shadow: 0 0 0 3px rgba(227, 161, 47, 0.2);
+}
+.tr-svc-down .tr-svc-state {
+    color: #c22e33;
+}
+.tr-svc-down .tr-svc-state i {
+    background: #e5484d;
+    box-shadow: 0 0 0 3px rgba(229, 72, 77, 0.2);
+}
+.tr-svc-none .tr-svc-state {
+    color: #6b736f;
+}
+.tr-svc-none .tr-svc-state i {
+    background: #b9c3be;
+    box-shadow: none;
+}
+.tr-svc-up {
+    margin-left: auto;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #1f5236;
+    font-variant-numeric: tabular-nums;
+}
+.tr-days {
+    display: flex;
+    gap: 3px;
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.tr-days li {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    border-radius: 3px;
+    transform-origin: 50% 100%;
+    animation: trBar 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    transition:
+        filter 0.15s ease,
+        scale 0.15s ease;
+}
+@keyframes trBar {
+    from {
+        transform: scaleY(0.2);
+        opacity: 0;
+    }
+}
+.tr-days li:hover {
+    scale: 1 1.15;
+    filter: brightness(0.92);
+}
+.tr-d-up {
+    background: linear-gradient(180deg, #56c283, #3fae6c);
+}
+.tr-d-minor {
+    background: #f2c14e;
+}
+.tr-d-partial {
+    background: #ef8a3c;
+}
+.tr-d-major {
+    background: #e5484d;
+}
+.tr-d-maintenance {
+    background: #3b9ad9;
+}
+.tr-d-none {
+    background: #e9eeeb;
+}
+.tr-live-wait .tr-d-none {
+    background: #f1f4f2;
+}
+/* a day's tip exists only while it is hovered (so it never widens the page) */
+.tr-days li::after {
+    content: attr(data-tip);
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 10px);
+    translate: -50% 0;
+    display: none;
+    padding: 6px 9px;
+    border-radius: 9px;
+    background: #0f2a1c;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 5;
+    box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.35);
+}
+.tr-days li.tr-tip-l::after {
+    left: 0;
+    translate: 0 0;
+}
+.tr-days li.tr-tip-r::after {
+    left: auto;
+    right: 0;
+    translate: 0 0;
+}
+.tr-days li:hover::after {
+    display: block;
+}
+.tr-svc-foot {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #6b736f;
+}
+
 .tr-link:focus-visible,
 .tr-brand:focus-visible {
     outline: 2px solid #317a51;
@@ -423,9 +738,38 @@
 .lp-trust-m .tr-review-quote {
     font-size: 14px;
 }
+.lp-trust-m .tr-live {
+    padding: 20px 16px 16px;
+    border-radius: 24px;
+    gap: 14px;
+}
+.lp-trust-m .tr-live-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+.lp-trust-m .tr-live-text strong {
+    font-size: 18px;
+}
+.lp-trust-m .tr-svc-head {
+    flex-wrap: wrap;
+    gap: 4px 10px;
+}
+.lp-trust-m .tr-days {
+    gap: 1.5px;
+    height: 28px;
+}
+.lp-trust-m .tr-days li {
+    border-radius: 2px;
+}
 
 @media (prefers-reduced-motion: reduce) {
-    .tr-lane-track {
+    .tr-lane-track,
+    .tr-live::before,
+    .tr-live-chip i,
+    .tr-beacon::before,
+    .tr-beacon::after,
+    .tr-days li {
         animation: none;
     }
     /* without the drift, the wall scrolls by hand */
