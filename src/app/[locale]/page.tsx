@@ -45,7 +45,7 @@ export default async function Home({ params }: LocaleParams) {
                 <div id="integrations" className="scroll-mt-32">
                     <Responsive desktop={<Integrations />} mobile={<IntegrationsMobile />} />
                 </div>
-                {/* Trustpilot reviews and live system status */}
+                {/* Trustpilot reviews */}
                 <div id="trust" className="scroll-mt-32">
                     <Responsive desktop={<Trust />} mobile={<TrustMobile />} />
                 </div>

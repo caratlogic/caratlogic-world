@@ -8,7 +8,7 @@
         "title": "Diamond and Gem Inventory, Sales & KYC.",
         "titleMuted": "All in One Place.",
         "lead": "Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with <dark>customizable KYC workflows.</dark>",
-        "getStartedFree": "Get started free",
+        "seePricing": "See pricing",
         "dashboardAlt": "CaratLogic Business Overview dashboard showing stock value, memo exposure, receivables and capital position",
         "phoneAlt": "CaratLogic Business Overview on mobile, showing net worth, capital position and partner exposure",
         "chips": {
@@ -236,11 +236,11 @@
     },
     "trust": {
         "pill": "Trust",
-        "title": "Rated by the Trade. Running Around the Clock.",
-        "titleAccent": "Around the Clock.",
+        "title": "Rated by the Trade.",
+        "titleAccent": "Trade.",
         "lead": "Real reviews from diamond and gemstone businesses that run their trade on CaratLogic.",
         "reviews": {
-            "heading": "Customer reviews",
+            "heading": "Trustpilot TrustScore",
             "great": "Great",
             "count": "{count, plural, =1 {# review} other {# reviews}}",
             "on": "on Trustpilot",
@@ -301,6 +301,7 @@
                     "10 images and 5 videos per stone (up to 100 MB each)",
                     "1 free API key",
                     "All 17 platform features",
+                    "Custom roles and permissions",
                     "Unlimited stones and documents"
                 ]
             }
@@ -389,7 +390,7 @@
             ],
             [
                 "Which marketplace and e-invoicing integrations does CaratLogic offer?",
-                "CaratLogic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."
+                "CaratLogic offers connections with Rapaport Trade / RapNet, VDB, Nivoda and IDEX, alongside Peppol, KSeF and Indian GST e-invoicing integrations. During your demo, we can discuss the connections you need, what each handles and the setup required for your business."
             ],
             [
                 "How much does CaratLogic cost, and which package should I choose?",

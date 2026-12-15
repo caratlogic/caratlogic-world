@@ -145,9 +145,9 @@ export function FAQ() {
                         <Reveal delay={0.16} style={{ display: "flex", flexDirection: "column", gap: 10, maxWidth: 440, padding: "20px 22px", borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8" }}>
                             <span style={{ fontSize: 16, fontWeight: 600, color: "#0c0c10" }}>{t("helpTitle")}</span>
                             <span style={{ fontSize: 14, lineHeight: 1.55, color: "#5f6663" }}>{t("helpText")}</span>
-                            <Link href="/contact-us?tab=demo" style={{ alignSelf: "flex-start", marginTop: 4, display: "flex", alignItems: "center", gap: 12, padding: "5px 5px 5px 18px", borderRadius: 999, background: "#111827", color: "#ffffff", fontSize: 15, fontWeight: 600 }}>
+                            <Link href="/contact-us?tab=demo" style={{ alignSelf: "flex-start", marginTop: 4, display: "flex", alignItems: "center", gap: 12, padding: "5px 5px 5px 18px", borderRadius: 999, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", color: "#ffffff", fontSize: 15, fontWeight: 600, boxShadow: "0 8px 18px rgba(44,111,75,0.25)" }}>
                                 <span style={{ color: "#ffffff" }}>{tc("bookDemoTitle")}</span>
-                                <span style={{ width: 32, height: 32, borderRadius: 999, background: "#317a51", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                                <span style={{ width: 32, height: 32, borderRadius: 999, background: "rgba(255,255,255,0.18)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M5 12h14" />
                                         <path d="m13 6 6 6-6 6" />

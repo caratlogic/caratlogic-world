@@ -8,7 +8,7 @@
         "title": "Inventaire de diamants et de pierres précieuses, ventes et KYC.",
         "titleMuted": "Tout au même endroit.",
         "lead": "Suivez chaque pierre, gérez mémos et commandes, surveillez les paiements et faites entrer en relation clients et fournisseurs grâce à des <dark>processus KYC personnalisables.</dark>",
-        "getStartedFree": "Commencer gratuitement",
+        "seePricing": "Voir les tarifs",
         "dashboardAlt": "Tableau de bord de synthèse CaratLogic affichant la valeur du stock, l’exposition en mémo, les créances et la situation financière",
         "phoneAlt": "Synthèse de l’activité CaratLogic sur mobile, affichant la valeur nette, la situation financière et l’exposition des partenaires",
         "chips": {
@@ -236,11 +236,11 @@
     },
     "trust": {
         "pill": "Confiance",
-        "title": "Noté par la profession. En ligne jour et nuit.",
-        "titleAccent": "jour et nuit.",
+        "title": "Noté par la profession.",
+        "titleAccent": "profession.",
         "lead": "De vrais avis d’entreprises du diamant et des pierres précieuses qui gèrent leur activité avec CaratLogic.",
         "reviews": {
-            "heading": "Avis clients",
+            "heading": "Trustpilot TrustScore",
             "great": "Bien",
             "count": "{count, plural, =1 {# avis} other {# avis}}",
             "on": "sur Trustpilot",
@@ -301,6 +301,7 @@
                     "10 images et 5 vidéos par pierre (jusqu’à 100 Mo chacune)",
                     "1 clé API offerte",
                     "Les 17 fonctionnalités de la plateforme",
+                    "Rôles et autorisations personnalisés",
                     "Pierres et documents illimités"
                 ]
             }
@@ -389,7 +390,7 @@
             ],
             [
                 "Quelles intégrations de places de marché et de facturation électronique CaratLogic propose-t-il ?",
-                "CaratLogic propose des connexions avec Rapaport Trade / RapNet, VDB, Nivoda et IDEX, ainsi que des intégrations de facturation électronique Peppol et GST (Inde). Lors de votre démo, nous pouvons discuter des connexions dont vous avez besoin, de ce que chacune prend en charge et de la configuration requise pour votre entreprise."
+                "CaratLogic propose des connexions avec Rapaport Trade / RapNet, VDB, Nivoda et IDEX, ainsi que des intégrations de facturation électronique Peppol, KSeF et GST (Inde). Lors de votre démo, nous pouvons discuter des connexions dont vous avez besoin, de ce que chacune prend en charge et de la configuration requise pour votre entreprise."
             ],
             [
                 "Combien coûte CaratLogic et quelle formule choisir ?",

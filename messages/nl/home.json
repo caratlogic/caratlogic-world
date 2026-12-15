@@ -8,7 +8,7 @@
         "title": "Diamant- en edelsteenvoorraad, verkoop en KYC.",
         "titleMuted": "Alles op één plek.",
         "lead": "Volg elke steen, beheer memo's en orders, houd betalingen in het oog en onboard klanten en leveranciers met <dark>aanpasbare KYC-werkwijzen.</dark>",
-        "getStartedFree": "Gratis aan de slag",
+        "seePricing": "Bekijk prijzen",
         "dashboardAlt": "CaratLogic-dashboard Bedrijfsoverzicht met voorraadwaarde, uitstaande memo's, vorderingen en kapitaalpositie",
         "phoneAlt": "CaratLogic Bedrijfsoverzicht op mobiel, met nettowaarde, kapitaalpositie en blootstelling per partner",
         "chips": {
@@ -236,11 +236,11 @@
     },
     "trust": {
         "pill": "Vertrouwen",
-        "title": "Beoordeeld door de sector. Dag en nacht online.",
-        "titleAccent": "Dag en nacht",
+        "title": "Beoordeeld door de sector.",
+        "titleAccent": "sector.",
         "lead": "Echte reviews van diamant- en edelsteenbedrijven die hun handel op CaratLogic draaien.",
         "reviews": {
-            "heading": "Klantreviews",
+            "heading": "Trustpilot TrustScore",
             "great": "Goed",
             "count": "{count, plural, =1 {# review} other {# reviews}}",
             "on": "op Trustpilot",
@@ -301,6 +301,7 @@
                     "10 afbeeldingen en 5 video's per steen (elk tot 100 MB)",
                     "1 gratis API-sleutel",
                     "Alle 17 platformfuncties",
+                    "Eigen rollen en rechten",
                     "Onbeperkt stenen en documenten"
                 ]
             }
@@ -389,7 +390,7 @@
             ],
             [
                 "Welke integraties met marktplaatsen en e-facturatie biedt CaratLogic?",
-                "CaratLogic biedt koppelingen met Rapaport Trade / RapNet, VDB, Nivoda en IDEX, naast integraties voor Peppol en Indiase GST-e-facturatie. Tijdens uw demo bespreken we welke koppelingen u nodig hebt, wat elke koppeling doet en welke configuratie uw bedrijf nodig heeft."
+                "CaratLogic biedt koppelingen met Rapaport Trade / RapNet, VDB, Nivoda en IDEX, naast integraties voor Peppol, KSeF en Indiase GST-e-facturatie. Tijdens uw demo bespreken we welke koppelingen u nodig hebt, wat elke koppeling doet en welke configuratie uw bedrijf nodig heeft."
             ],
             [
                 "Wat kost CaratLogic en welk pakket moet ik kiezen?",

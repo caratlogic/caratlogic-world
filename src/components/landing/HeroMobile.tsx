@@ -30,13 +30,14 @@ export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     const t = useTranslations("common.cta");
     return (
         <>
-            <Link href="/contact-us" style={{ ...base, background: "#1e4d33", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" } : {}) }}>
-                <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("getStarted")}</span>
-                <span style={knob}>
-                    <Arrow stroke="#1e4d33" />
+            {/* getting started is the quiet white pill; booking a demo, the main action, is wider and filled */}
+            <Link href="/contact-us" style={{ ...base, background: "#ffffff", color: "#245c3e", border: "1px solid #cfe2d6", ...(elevated ? { boxShadow: "0 6px 14px rgba(16,24,20,0.06)" } : {}) }}>
+                <span style={{ color: "#245c3e", whiteSpace: "nowrap" }}>{t("getStarted")}</span>
+                <span style={{ ...knob, background: "#eef6f0" }}>
+                    <Arrow stroke="#245c3e" />
                 </span>
             </Link>
-            <Link href="/contact-us?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
+            <Link href="/contact-us?tab=demo" style={{ ...base, flex: 1.35, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("bookDemo")}</span>
                 <span style={knob}>
                     <Arrow stroke="#245c3e" />

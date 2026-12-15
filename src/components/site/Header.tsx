@@ -959,11 +959,12 @@ export function Header() {
                     </nav>
 
                     <div className="cl-cta" style={{ alignItems: "center", gap: 18 }}>
-                        <Link href={ROUTES.demo} className="cl-demo" data-magnetic="0.5" onMouseEnter={() => setOpen(null)}>
-                            {tc("links.demo")}
+                        {/* the one main action, booking a demo, is the filled pill; getting started is the quiet link */}
+                        <Link href={ROUTES.contact} className="cl-demo" data-magnetic="0.5" onMouseEnter={() => setOpen(null)}>
+                            {tc("cta.getStartedTitle")}
                         </Link>
-                        <Link href={ROUTES.contact} className="cl-start" data-magnetic onMouseEnter={() => setOpen(null)}>
-                            <span>{tc("cta.getStartedTitle")}</span>
+                        <Link href={ROUTES.demo} className="cl-start" data-magnetic onMouseEnter={() => setOpen(null)}>
+                            <span>{tc("cta.bookDemoTitle")}</span>
                             <span className="cl-start-arrow">
                                 <Arrow size={16} stroke="#245c3e" width={2.2} />
                             </span>

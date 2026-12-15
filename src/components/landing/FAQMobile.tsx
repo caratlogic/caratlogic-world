@@ -106,7 +106,7 @@ export function FAQMobile() {
                     ))}
                 </Stagger>
 
-                <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 8, padding: "22px 20px 20px", borderRadius: 20, background: "#111827", color: "#ffffff" }}>
+                <Reveal y={16} style={{ display: "flex", flexDirection: "column", gap: 8, padding: "22px 20px 20px", borderRadius: 20, background: "linear-gradient(135deg, #1f5236 0%, #245c3e 50%, #2f7650 100%)", color: "#ffffff" }}>
                     <span style={{ fontSize: 18, fontWeight: 600, letterSpacing: "-0.01em", color: "#ffffff" }}>{t("helpTitle")}</span>
                     <span style={{ fontSize: 14, lineHeight: 1.55, color: "rgba(255,255,255,0.75)" }}>{t("helpText")}</span>
                 </Reveal>

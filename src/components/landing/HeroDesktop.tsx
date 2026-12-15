@@ -167,16 +167,17 @@ export function HeroDesktop() {
                         {t.rich("lead", { dark: (c) => <span style={{ color: "#111114" }}>{c}</span> })}
                     </motion.p>
                     <motion.div {...rise(4)} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 20, marginTop: 16 }}>
-                        <Link href="/contact-us" className="hx-cta" data-magnetic style={{ display: "flex", alignItems: "center", gap: 16, background: "#111827", padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #e0e0e8, 0 12px 28px rgba(0,0,0,0.2)" }}>
-                            <span style={{ color: "#ffffff" }}>{t("getStartedFree")}</span>
-                            <span className="hx-knob" style={{ width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                                <ArrowRight size={18} stroke="#111827" />
-                            </span>
-                        </Link>
+                        {/* the main action first and filled; pricing is the quiet second step (no free tier, so no "free") */}
                         <Link href="/contact-us?tab=demo" className="hx-cta" data-magnetic style={{ display: "flex", alignItems: "center", gap: 16, background: `linear-gradient(90deg, #245c3e 0%, ${ACCENT} 55%, #3f9463 100%)`, padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#ffffff", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe8d0, 0 12px 28px rgba(44,111,75,0.3)" }}>
                             <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
                             <span className="hx-knob" style={{ width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 <ArrowRight size={18} stroke="#245c3e" />
+                            </span>
+                        </Link>
+                        <Link href="/pricing" className="hx-cta" data-magnetic style={{ display: "flex", alignItems: "center", gap: 16, background: "#ffffff", padding: "10px 10px 10px 32px", borderRadius: 999, fontSize: 20, fontWeight: 600, color: "#245c3e", boxShadow: "0 0 0 5px #ffffff, 0 0 0 6px #cfe2d6, 0 12px 28px rgba(16,24,20,0.08)", border: "1px solid #cfe2d6" }}>
+                            <span style={{ color: "#245c3e" }}>{t("seePricing")}</span>
+                            <span className="hx-knob" style={{ width: 44, height: 44, borderRadius: 999, background: "#245c3e", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                                <ArrowRight size={18} stroke="#ffffff" />
                             </span>
                         </Link>
                     </motion.div>
