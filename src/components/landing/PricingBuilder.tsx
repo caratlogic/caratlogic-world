@@ -152,8 +152,8 @@ const EASE_OUT = [0.22, 1, 0.36, 1] as const;
 type ShortKey = "kyc" | "module" | "user" | "apiKey";
 const SHORT: ShortKey[] = ["module", "apiKey", "user", "kyc"]; // by add-on index
 
-/** Each add-on's own colour (by add-on index: module, API key, user, KYC), like the menu icons. */
-const HUE = ["#0284c7", "#d97706", "#7c3aed", "#16a34a"];
+/** The add-ons' colour (by add-on index: module, API key, user, KYC): the logo's deep green for all of them. */
+const HUE = ["#245c3e", "#245c3e", "#245c3e", "#245c3e"];
 
 /**
  * Build your plan, as one slim bar: the label, a chip per add-on (its coloured icon, name and price; a click adds it

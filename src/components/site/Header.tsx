@@ -110,24 +110,25 @@ const FEATURE_ICONS: Partial<Record<LinkKey, IconName>> = {
     kycReview: "review",
 };
 
-/** Each menu icon has its own colour: a soft tint of it behind the icon, filling with it on hover. */
+/** Menu icons in the logo's deep green: a soft tint of it behind the icon, filling with it on hover. */
+const BRAND = "#245c3e";
 const ICON_HUES: Partial<Record<IconName, string>> = {
-    diamond: "#0284c7",
-    gem: "#7c3aed",
-    memo: "#d97706",
-    layouts: "#0d9488",
-    finance: "#059669",
-    factory: "#ea580c",
-    contacts: "#e11d48",
-    sliders: "#4f46e5",
-    form: "#2563eb",
-    onboard: "#16a34a",
-    docs: "#ca8a04",
-    review: "#9333ea",
-    play: "#e11d48",
-    help: "#2563eb",
-    plug: "#0d9488",
-    shield: "#16a34a",
+    diamond: BRAND,
+    gem: BRAND,
+    memo: BRAND,
+    layouts: BRAND,
+    finance: BRAND,
+    factory: BRAND,
+    contacts: BRAND,
+    sliders: BRAND,
+    form: BRAND,
+    onboard: BRAND,
+    docs: BRAND,
+    review: BRAND,
+    play: BRAND,
+    help: BRAND,
+    plug: BRAND,
+    shield: BRAND,
 };
 
 /** Items rise in one after another each time a menu opens or changes. */
