@@ -185,7 +185,7 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
                     const name = addons[i].name;
                     const short = t(`config.short.${SHORT[i]}`);
                     return (
-                        <div key={i} className={on ? "pb-chip pb-chip-on" : "pb-chip"} style={{ "--c": HUE[i] } as CSSProperties}>
+                        <div key={i} className={`pb-chip${i === KYC ? "" : " pb-chip-count"}${on ? " pb-chip-on" : ""}`} style={{ "--c": HUE[i] } as CSSProperties}>
                             <button
                                 type="button"
                                 className="pb-chip-main"
@@ -199,8 +199,9 @@ export function PlanBuilder({ builder, compact = false }: { builder: ReturnType<
                                     </svg>
                                 </span>
                                 <span className="pb-chip-name">{short}</span>
-                                {/* once a countable add-on is in, its price gives way to the counter (so the row never grows) */}
-                                {on && i !== KYC ? null : <span className="pb-chip-price">+{euro(ADDON_UNIT[i])}</span>}
+                                {/* a fixed end slot: the price, or (once a countable add-on is in) the counter laid over the
+                                    same spot, so a chip never changes size and nothing around it moves */}
+                                <span className="pb-chip-end">{on && i !== KYC ? null : <span className="pb-chip-price">+{euro(ADDON_UNIT[i])}</span>}</span>
                             </button>
                             {on && i !== KYC ? (
                                 <span className="pb-chip-step">

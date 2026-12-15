@@ -9,7 +9,7 @@
     isolation: isolate;
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
     width: 100%;
     min-height: 76px;
     padding: 12px 12px 12px 28px;
@@ -92,7 +92,7 @@
     flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
     min-width: 0;
 }
 .pb-chip {
@@ -165,19 +165,27 @@
 .pb-chip-on .pb-chip-price {
     color: color-mix(in srgb, var(--c) 80%, #000000);
 }
-.pb-chip-on .pb-chip-main {
-    padding-right: 8px;
+/* the end slot keeps its width in both states: countable chips reserve room for the counter from the start */
+.pb-chip-end {
+    display: inline-flex;
+    justify-content: flex-end;
+}
+.pb-chip-count .pb-chip-end {
+    width: 62px;
 }
 .pb-chip-step {
+    position: absolute;
+    top: 50%;
+    right: 9px;
+    translate: 0 -50%;
     display: inline-flex;
-    padding-right: 4px;
 }
 .pb-chip-step .pb-step {
     padding: 1px;
 }
 .pb-chip-step .pb-step-btn {
-    width: 26px;
-    height: 26px;
+    width: 24px;
+    height: 24px;
 }
 .pb-chip-step .pb-step-n {
     width: 16px;
@@ -241,7 +249,10 @@
     flex: none;
     display: inline-flex;
     align-items: center;
+    justify-content: space-between;
     gap: 6px;
+    width: 176px;
+    box-sizing: border-box;
     height: 48px;
     padding: 0 10px 0 18px;
     border-radius: 999px;
@@ -469,8 +480,10 @@
     overflow: hidden;
     text-overflow: ellipsis;
 }
-.pb-compact .pb-chip-price {
+.pb-compact .pb-chip-end {
     margin-left: auto;
+}
+.pb-compact .pb-chip-price {
     font-size: 12.5px;
 }
 .pb-compact .pb-step-btn {
@@ -478,6 +491,8 @@
     height: 24px;
 }
 .pb-compact .pb-total {
+    width: auto;
+    min-width: 150px;
     height: 42px;
 }
 .pb-compact .pb-tip {
