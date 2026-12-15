@@ -4,11 +4,13 @@ import { NextResponse } from "next/server";
  * GET /api/system-status
  *   The live status of CaratLogic's services for the home page's Trust section, read from the public status
  *   page's API (status.caratlogic.com, run on Uptimepage): the overall state, and per service its current state,
- *   uptime and last 90 days (one entry per day, oldest first). Cached for a minute.
+ *   uptime and last 90 days (one entry per day, oldest first). Asked fresh on every request (the status page's own
+ *   timestamp is passed through as checkedAt), with only a 15-second shared cache so a busy page doesn't hammer it.
+ *   It must stay dynamic: a static or revalidated copy gets frozen at build time on the host and shows stale times.
  */
 
 const SOURCE = "https://status.caratlogic.com/api/public/v1/status";
-export const revalidate = 60;
+export const dynamic = "force-dynamic";
 
 type UpstreamComponent = { name?: string; current_status?: string; uptime_pct?: number; history?: unknown[] };
 type Upstream = {
@@ -40,7 +42,7 @@ function dayState(v: unknown): DayState {
 
 export async function GET() {
     try {
-        const res = await fetch(SOURCE, { next: { revalidate: 60 }, signal: AbortSignal.timeout(6000), headers: { accept: "application/json" } });
+        const res = await fetch(SOURCE, { cache: "no-store", signal: AbortSignal.timeout(6000), headers: { accept: "application/json" } });
         if (!res.ok) throw new Error(`status page answered ${res.status}`);
         const data = (await res.json()) as Upstream;
         const body: SystemStatus = {
@@ -55,7 +57,7 @@ export async function GET() {
                     history: (Array.isArray(c.history) ? c.history : []).slice(-90).map(dayState),
                 })),
         };
-        return NextResponse.json(body, { headers: { "cache-control": "public, s-maxage=60, stale-while-revalidate=300" } });
+        return NextResponse.json(body, { headers: { "cache-control": "public, max-age=0, s-maxage=15, stale-while-revalidate=15" } });
     } catch {
         return NextResponse.json({ error: "unavailable" }, { status: 502, headers: { "cache-control": "no-store" } });
     }
