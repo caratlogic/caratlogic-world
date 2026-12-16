@@ -30,14 +30,8 @@ export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     const t = useTranslations("common.cta");
     return (
         <>
-            {/* getting started is the quiet white pill; booking a demo, the main action, is wider and filled */}
-            <Link href="/contact-us" style={{ ...base, background: "#ffffff", color: "#245c3e", border: "1px solid #cfe2d6", ...(elevated ? { boxShadow: "0 6px 14px rgba(16,24,20,0.06)" } : {}) }}>
-                <span style={{ color: "#245c3e", whiteSpace: "nowrap" }}>{t("getStarted")}</span>
-                <span style={{ ...knob, background: "#eef6f0" }}>
-                    <Arrow stroke="#245c3e" />
-                </span>
-            </Link>
-            <Link href="/contact-us?tab=demo" style={{ ...base, flex: 1.35, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
+            {/* one action: booking a demo */}
+            <Link href="/contact-us?tab=demo" style={{ ...base, background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", ...(elevated ? { boxShadow: "inset 0 1px 0 rgba(255,255,255,0.18), 0 8px 18px rgba(44,111,75,0.3)" } : {}) }}>
                 <span style={{ color: "#ffffff", whiteSpace: "nowrap" }}>{t("bookDemo")}</span>
                 <span style={knob}>
                     <Arrow stroke="#245c3e" />
@@ -47,7 +41,10 @@ export function MobileCtas({ elevated = true }: { elevated?: boolean }) {
     );
 }
 
-/** Sticky bottom action bar from the mobile hero design; stays pinned while scrolling on phones. */
+/**
+ * Sticky bottom action bar from the mobile hero design; stays pinned while scrolling on phones. It leaves room on
+ * the right for the Emmy chat button, which sits in the same row (chat.css, .clc-launcher.clc-raise).
+ */
 export function MobileActionBar() {
     const reduce = useReducedMotion();
     return (
@@ -56,7 +53,7 @@ export function MobileActionBar() {
             initial={reduce ? false : { y: 90, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, ease: EASE, delay: 0.5 }}
-            style={{ position: "fixed", left: 12, right: 12, bottom: 18, zIndex: 40, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
+            style={{ position: "fixed", left: 12, right: 80, bottom: 18, zIndex: 40, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
         >
             <MobileCtas />
         </motion.div>

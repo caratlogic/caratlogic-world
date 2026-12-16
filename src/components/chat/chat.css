@@ -1004,6 +1004,10 @@
 }
 .clc-box textarea::placeholder {
     color: var(--clc-faint);
+    /* one line, cut with "…" on narrow phones, instead of a second, half-hidden line */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .clc .clc-send {
     flex: none;
@@ -1339,9 +1343,14 @@
         right: 16px;
         bottom: 16px;
     }
-    /* Above the home page's fixed action bar. */
+    /* The home page's phone action bar ends 80px from the right: the chat button sits beside it, in the same
+       row, as a round icon (its question bubble still appears above it). */
     .clc-launcher.clc-raise {
-        bottom: 100px;
+        right: 12px;
+        bottom: 25px;
+    }
+    .clc-raise .clc-launcher-label {
+        display: none;
     }
 }
 @media (max-width: 640px) {

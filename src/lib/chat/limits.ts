@@ -74,6 +74,14 @@ export function reserveAnswer(visitor: string): "ok" | "limit" | "tooFast" {
     return "ok";
 }
 
+/** Today's answers and visitors on this server instance (each instance counts on its own), for the status report. */
+export function usageToday(): { day: string; answers: number; visitors: number } {
+    const day = today();
+    let count = 0;
+    for (const v of visitors.values()) if (v.day === day && v.count > 0) count++;
+    return { day, answers: site.day === day ? site.count : 0, visitors: count };
+}
+
 /**
  * Gives the visitor their answer back when the AI or the database didn't answer. The per-minute and whole-site
  * counts stay, so failures caused on purpose can't be used to get past them.
