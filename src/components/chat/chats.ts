@@ -8,7 +8,6 @@ export type Chat = { id: string; updated: number; messages: Msg[] };
 
 /** Change the number when ChatReply changes shape, so old saved replies are never shown. */
 export const CHATS_KEY = "cl-chats-v2";
-const GREETED_KEY = "cl-chat-greeted";
 const MAX_CHATS = 20;
 const MAX_MESSAGES = 60;
 const HISTORY_TURNS = 6;
@@ -32,23 +31,6 @@ export function saveChats(chats: Chat[]): void {
         localStorage.setItem(CHATS_KEY, JSON.stringify(chats.slice(0, MAX_CHATS).map((c) => ({ ...c, messages: c.messages.slice(-MAX_MESSAGES) }))));
     } catch {
         /* not kept, but still usable */
-    }
-}
-
-/** The greeting bubble shows until the visitor closes it or opens the chat, then never again. */
-export function wasGreeted(): boolean {
-    try {
-        return localStorage.getItem(GREETED_KEY) === "1";
-    } catch {
-        return true;
-    }
-}
-
-export function markGreeted(): void {
-    try {
-        localStorage.setItem(GREETED_KEY, "1");
-    } catch {
-        /* shown again next time */
     }
 }
 

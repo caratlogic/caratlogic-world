@@ -85,18 +85,12 @@
     color: #0c0c10;
     text-wrap: balance;
 }
-/* notes inside a section: a soft green panel with a green rule */
+/* notes inside a section: a soft green panel, no side stripe */
 .pg-fdoc .fd-note {
     display: flex;
     gap: 14px;
     background: #f3f9f5;
-    border: 1px solid #dfece3;
-}
-.pg-fdoc .fd-note-bar {
-    flex: none;
-    width: 4px;
-    border-radius: 999px;
-    background: #317a51;
+    border: 1px solid #dcebe1;
 }
 @media (max-width: 1040px) {
     .pg-fdoc .cl-dbody {

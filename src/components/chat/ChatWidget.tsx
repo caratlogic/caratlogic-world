@@ -1,14 +1,14 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { usePathname } from "@/i18n/navigation";
 import type { ChatLocale, ChatResponseBody, ChatStatusBody, ChatTurn } from "@/lib/chat/contract";
-import { CHATS_KEY, historyOf, markGreeted, newId, readChats, saveChats, spokenText, updateChat, wasGreeted, type Chat, type Msg } from "./chats";
+import { CHATS_KEY, historyOf, newId, readChats, saveChats, spokenText, updateChat, type Chat, type Msg } from "./chats";
 import { Icon, Mark } from "./icons";
 import { NoticeCard } from "./reply";
-import { Conversation, Hello, HistoryView } from "./views";
+import { Conversation, Hello, HistoryView, TOPICS, topicOf } from "./views";
 import "./chat.css";
 
 /**
@@ -19,10 +19,14 @@ import "./chat.css";
  */
 
 type View = "chat" | "history";
-const GREETING_DELAY = 6000;
-/** The launcher's "Ask Emmy" cycle: first shown after FIRST_PEEK, held PEEK_HOLD, then again after 5 to 7 seconds. */
+/**
+ * The launcher's "Ask Emmy" cycle: first shown after FIRST_PEEK, held PEEK_HOLD (long enough to read the question
+ * above it), then again after 5 to 7 seconds. Each time, a different standard question appears over the launcher.
+ */
 const FIRST_PEEK = 2500;
-const PEEK_HOLD = 2600;
+const PEEK_HOLD = 4200;
+/** The visitor closed the questions: none for the rest of the visit (the launcher still opens to "Ask Emmy"). */
+const TEASERS_OFF_KEY = "cl-chat-teasers-off";
 const peekGap = () => 5000 + Math.random() * 2000;
 const isPhone = () => window.matchMedia("(max-width: 640px)").matches;
 
@@ -34,8 +38,17 @@ export function ChatWidget() {
 
     const [status, setStatus] = useState<ChatStatusBody | null>(null);
     const [open, setOpen] = useState(false);
-    const [greeting, setGreeting] = useState(false);
     const [peek, setPeek] = useState(false);
+    /** Which standard question shows over the launcher this time. */
+    const [tip, setTip] = useState(-1);
+    // Nothing shows before the first "Ask Emmy" peek, so reading this on the client can't change the first render.
+    const [teasersOff, setTeasersOff] = useState(() => {
+        try {
+            return typeof window !== "undefined" && sessionStorage.getItem(TEASERS_OFF_KEY) === "1";
+        } catch {
+            return false;
+        }
+    });
     const [view, setView] = useState<View>("chat");
     const [chats, setChats] = useState<Chat[]>([]);
     /** The open conversation; null is a new one that has no question yet. */
@@ -62,17 +75,20 @@ export function ChatWidget() {
         };
     }, []);
 
-    useEffect(() => {
-        if (!status?.enabled || !status.available || wasGreeted()) return;
-        const timer = setTimeout(() => !loaded.current && setGreeting(true), GREETING_DELAY);
-        return () => clearTimeout(timer);
-    }, [status]);
+    // The standard questions (the topics' and the popular ones, each once), those about this page's topic first.
+    const teasers = useMemo(() => {
+        const first = topicOf(pathname);
+        const topics = first ? [first, ...TOPICS.filter((x) => x !== first)] : TOPICS;
+        const all = [...(first ? [] : (t.raw("home.popular") as string[])), ...topics.flatMap((x) => t.raw(`explore.topics.${x}.questions`) as string[])];
+        return [...new Set(all)];
+    }, [pathname, t]);
 
     // "Ask Emmy": the launcher opens for a moment, closes, and opens again a few seconds later, while the chat is closed.
     useEffect(() => {
         if (!status?.enabled || open || reduce) return;
         let timer: ReturnType<typeof setTimeout>;
         const show = () => {
+            setTip((i) => i + 1);
             setPeek(true);
             timer = setTimeout(hide, PEEK_HOLD);
         };
@@ -100,9 +116,13 @@ export function ChatWidget() {
         return () => window.removeEventListener("storage", onStorage);
     }, []);
 
-    const dismissGreeting = () => {
-        setGreeting(false);
-        markGreeted();
+    const stopTeasers = () => {
+        setTeasersOff(true);
+        try {
+            sessionStorage.setItem(TEASERS_OFF_KEY, "1");
+        } catch {
+            /* shown again on the next page */
+        }
     };
 
     const openPanel = () => {
@@ -110,7 +130,6 @@ export function ChatWidget() {
             loaded.current = true;
             setChats(readChats());
         }
-        dismissGreeting();
         setOpen(true);
     };
 
@@ -201,6 +220,13 @@ export function ChatWidget() {
     const onWritten = useCallback(() => setWriting(null), []);
 
     if (!status?.enabled) return null;
+
+    const teaser = peek && !teasersOff && status.available && teasers.length ? teasers[Math.max(0, tip) % teasers.length] : null;
+    /** A standard question tapped over the launcher: the chat opens and asks it. */
+    const askTeaser = (question: string) => {
+        openPanel();
+        send(question);
+    };
 
     const fade = { initial: { opacity: 0, y: reduce ? 0 : 4 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.2, ease: [0.2, 0, 0, 1] as const } };
     const history = view === "history";
@@ -308,14 +334,22 @@ export function ChatWidget() {
 
             {!open && (
                 <div className={`clc-launcher${pathname === "/" ? " clc-raise" : ""}`}>
-                    <AnimatePresence>
-                        {greeting && (
-                            <motion.div className="clc-greeting" initial={{ opacity: 0, y: reduce ? 0 : 6 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
-                                <button type="button" className="clc-greeting-text" onClick={openPanel}>
+                    <AnimatePresence mode="wait">
+                        {teaser && (
+                            // A standard question, a different one each time "Ask Emmy" opens; tapping it asks it.
+                            <motion.div
+                                key={tip}
+                                className="clc-greeting"
+                                initial={{ opacity: 0, y: reduce ? 0 : 8, scale: reduce ? 1 : 0.97 }}
+                                animate={{ opacity: 1, y: 0, scale: 1 }}
+                                exit={{ opacity: 0, y: reduce ? 0 : 4 }}
+                                transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+                            >
+                                <button type="button" className="clc-greeting-text" onClick={() => askTeaser(teaser)}>
                                     <Mark size={26} tint />
-                                    {t("greeting")}
+                                    {teaser}
                                 </button>
-                                <button type="button" className="clc-round" onClick={dismissGreeting} aria-label={t("greetingClose")}>
+                                <button type="button" className="clc-round" onClick={stopTeasers} aria-label={t("greetingClose")}>
                                     <Icon name="close" size={13} />
                                 </button>
                             </motion.div>

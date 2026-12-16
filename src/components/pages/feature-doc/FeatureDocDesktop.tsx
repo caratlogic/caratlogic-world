@@ -6,6 +6,7 @@ import { Reveal, Stagger } from "@/components/landing/motion";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { useTranslations } from "next-intl";
 import { MotionLink } from "@/i18n/MotionLink";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { DocBlocks } from "./DocBlocks";
 import { Arrow, DocFaqItem, DocNote, GREEN_CARD, GroupPill, useTocItems } from "./DocParts";
@@ -101,8 +102,10 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                     </div>
                 </div>
                 {video && (
-                    <Reveal delay={0.2} style={{ margin: "72px -24px 0" }}>
-                        <VideoSlot video={video} />
+                    <Reveal delay={0.2} style={{ marginTop: 72 }}>
+                        <Showcase>
+                            <VideoSlot video={video} />
+                        </Showcase>
                     </Reveal>
                 )}
             </section>
@@ -137,7 +140,11 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                                     {s.blocks && <DocBlocks blocks={s.blocks} />}
                                     {s.callout && <DocNote text={s.callout} />}
                                     {s.example && <DocNote label={s.example.label} text={s.example.text} />}
-                                    {s.video && <VideoSlot video={s.video} style={{ borderRadius: 16 }} />}
+                                    {s.video && (
+                                        <Showcase>
+                                            <VideoSlot video={s.video} />
+                                        </Showcase>
+                                    )}
                                 </Reveal>
                             </section>
                         ))}

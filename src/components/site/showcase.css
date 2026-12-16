@@ -1,0 +1,102 @@
+/*
+ * Showcase (Showcase.tsx): product videos and screenshots in the home page's dashboard frame.
+ * The frame's look is the home hero's .hx-frame (hero.css), kept in step with it by hand.
+ */
+.cl-show {
+    width: min(1040px, 100%);
+    margin-inline: auto;
+    perspective: 2200px;
+    perspective-origin: 50% 0%;
+}
+.cl-show-tilt {
+    transform-origin: 50% 0%;
+    will-change: transform;
+}
+.cl-show-frame {
+    position: relative;
+    padding: 12px;
+    border-radius: 22px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(240, 244, 242, 0.85));
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    box-shadow:
+        0 1px 0 rgba(255, 255, 255, 1) inset,
+        0 0 0 1px rgba(16, 40, 28, 0.07),
+        0 40px 80px -20px rgba(16, 40, 28, 0.25),
+        0 20px 40px -24px rgba(16, 40, 28, 0.2);
+    /* Lightning CSS keeps only the last of the two: the unprefixed one goes last */
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+/* the fine green light along the top edge */
+.cl-show-frame::before {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    top: -1px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(63, 148, 99, 0.9), rgba(159, 216, 176, 1), rgba(63, 148, 99, 0.9), transparent);
+}
+.cl-show-window {
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px rgba(16, 24, 20, 0.06);
+}
+.cl-show-bar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 14px;
+    border-bottom: 1px solid #eef0f4;
+    background: linear-gradient(#fbfcfb, #f6f8f7);
+}
+.cl-show-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: #ff5f57;
+}
+.cl-show-dot:nth-child(2) {
+    background: #febc2e;
+}
+.cl-show-dot:nth-child(3) {
+    background: #28c840;
+}
+.cl-show-url {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 12px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #e8ebea;
+    font-size: 11.5px;
+    color: #5f6663;
+}
+
+/* phones: a slimmer frame and window bar */
+.cl-show-m .cl-show-frame {
+    padding: 6px;
+    border-radius: 16px;
+}
+.cl-show-m .cl-show-window {
+    border-radius: 10px;
+}
+.cl-show-m .cl-show-bar {
+    gap: 5px;
+    padding: 7px 10px;
+}
+.cl-show-m .cl-show-dot {
+    width: 7px;
+    height: 7px;
+}
+.cl-show-m .cl-show-url {
+    gap: 4px;
+    padding: 2px 9px;
+    font-size: 10px;
+}

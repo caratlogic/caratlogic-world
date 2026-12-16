@@ -5,6 +5,7 @@ import { useId, useState, type CSSProperties, type ReactNode } from "react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants, REVEAL_VIEWPORT } from "@/components/landing/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
@@ -177,14 +178,16 @@ function Hero() {
                 </motion.ul>
             </div>
 
-            {/* product video (full width) */}
+            {/* product video, framed like the home page's dashboard */}
             <motion.div
-                style={{ margin: "72px -24px 0" }}
+                style={{ marginTop: 72 }}
                 initial={reduce ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <VideoSlot video="kyc" />
+                <Showcase>
+                    <VideoSlot video="kyc" />
+                </Showcase>
             </motion.div>
         </section>
     );
@@ -201,13 +204,12 @@ const CARDS: { cls: string; icon: ReactNode }[] = [
     { cls: "cl-wide", icon: P.refresh },
 ];
 
-const dot = (bg: string): CSSProperties => ({ width: 4, height: 4, borderRadius: 999, background: bg });
 
 function Overview() {
     const t = useTranslations("kyc.overview");
     const copy = t.raw("cards") as TextCard[];
     return (
-        <section id="features" style={{ padding: "112px 24px 120px", background: "#ffffff" }}>
+        <section id="features" style={{ padding: "112px 24px 72px", background: "#ffffff" }}>
             <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexDirection: "column", gap: 48 }}>
                 <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
                     <Reveal as="span" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "6px 14px", borderRadius: 999, fontSize: 13, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
@@ -223,8 +225,8 @@ function Overview() {
                 <Stagger className="cl-feat">
                     {CARDS.map((c, i) => (
                         <StaggerItem key={i} className={c.cls} style={{ display: "flex" }}>
-                            <article className="cl-card" style={{ flex: 1, position: "relative", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 40, minHeight: 240, padding: 28, borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 14px 32px rgba(16,24,20,0.06)", boxSizing: "border-box" }}>
-                                <span style={{ width: 54, height: 54, borderRadius: 14, background: "#f5f6f6", border: "1px solid #e6e9e8", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                            <article className="cl-card" style={{ flex: 1, position: "relative", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-start", gap: 22, padding: 28, borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 14px 32px rgba(16,24,20,0.06)", boxSizing: "border-box" }}>
+                                <span style={{ width: 52, height: 52, borderRadius: 14, background: "#eef6f0", border: "1px solid #dcebe0", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Svg size={24} stroke="#317a51" width={2}>
                                         {c.icon}
                                     </Svg>
@@ -233,11 +235,6 @@ function Overview() {
                                     <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{copy[i].title}</h3>
                                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{copy[i].desc}</p>
                                 </div>
-                                <span aria-hidden="true" style={{ position: "absolute", right: 22, bottom: 22, display: "flex", gap: 6 }}>
-                                    <span style={dot("#d3d8d6")} />
-                                    <span style={dot("#d3d8d6")} />
-                                    <span style={dot("#317a51")} />
-                                </span>
                             </article>
                         </StaggerItem>
                     ))}
@@ -373,8 +370,8 @@ function RecordsVisual() {
 
 function FeatureRows() {
     return (
-        <section style={{ padding: "40px 24px 120px", background: "#ffffff" }}>
-            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 140 }}>
+        <section style={{ padding: "96px 24px", background: "#ffffff" }}>
+            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 128 }}>
                 <div className="cl-prod">
                     <TextColumn k="forms" icons={FORMS_ICONS} href="/features/kyc-forms" />
                     <FormsVisual />
@@ -438,8 +435,8 @@ function Faq() {
     const t = useTranslations("kyc.faq");
     const tc = useTranslations("common.cta");
     return (
-        <div style={{ padding: "80px 12px 56px" }}>
-            <section style={{ maxWidth: 1180, margin: "0 auto", borderRadius: 32, background: "#f6f7f7", border: "1px solid #eceeed", padding: "88px 40px", boxSizing: "border-box" }}>
+        <div style={{ padding: "24px 12px 96px" }}>
+            <section style={{ maxWidth: 1180, margin: "0 auto", borderRadius: 32, background: "#f3f8f5", border: "1px solid #e1ece4", padding: "88px 40px", boxSizing: "border-box" }}>
                 <div className="cl-faq">
                     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                         <Reveal as="span" style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>

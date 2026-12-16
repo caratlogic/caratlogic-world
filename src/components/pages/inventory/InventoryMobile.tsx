@@ -5,6 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
@@ -320,8 +321,10 @@ function MemoBlockM() {
             <Reveal delay={0.1}>
                 <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
             </Reveal>
-            <Reveal style={{ margin: "6px -20px" }}>
-                <VideoSlot video="memo" />
+            <Reveal style={{ margin: "6px 0" }}>
+                <Showcase compact>
+                    <VideoSlot video="memo" />
+                </Showcase>
             </Reveal>
             <Stagger style={{ display: "flex", flexDirection: "column", gap: 12 }} stagger={0.08}>
                 {cards.map((c, i) => (
@@ -435,9 +438,11 @@ export function InventoryMobile() {
         <div className="pg-inv-m">
             <Hero />
             <ActionBar />
-            {/* product video (full width) */}
-            <Reveal style={{ marginTop: 22 }}>
-                <VideoSlot video="inventory" />
+            {/* product video, framed like the home page's dashboard */}
+            <Reveal style={{ margin: "22px 16px 0" }}>
+                <Showcase compact>
+                    <VideoSlot video="inventory" />
+                </Showcase>
             </Reveal>
             <Control />
             <section style={{ padding: "16px 20px 72px", display: "flex", flexDirection: "column", gap: 72, overflowX: "clip" }}>

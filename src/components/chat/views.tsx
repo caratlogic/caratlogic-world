@@ -15,12 +15,12 @@ import { AssistantReply, NoticeCard, QUERY_HREF } from "./reply";
 
 const MAX_CHARS = 500;
 
-const TOPICS = ["inventory", "kyc", "pricing", "integrations", "start"] as const;
-type Topic = (typeof TOPICS)[number];
+export const TOPICS = ["inventory", "kyc", "pricing", "integrations", "start"] as const;
+export type Topic = (typeof TOPICS)[number];
 const TOPIC_ICONS: Record<Topic, IconName> = { inventory: "gem", kyc: "shield", pricing: "pricing", integrations: "integrations", start: "start" };
 
 /** The topic of the page the visitor is on, so the first questions they see are about it. */
-function topicOf(pathname: string): Topic | undefined {
+export function topicOf(pathname: string): Topic | undefined {
     if (pathname.startsWith("/pricing")) return "pricing";
     if (pathname.startsWith("/integrations")) return "integrations";
     if (pathname.startsWith("/kyc") || pathname.startsWith("/features/kyc")) return "kyc";

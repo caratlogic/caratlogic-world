@@ -6,6 +6,7 @@ import { EASE, Reveal, Stagger } from "@/components/landing/motion";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { DocBlocks } from "./DocBlocks";
 import { Arrow, DocFaqItem, DocNote, GREEN_CARD, GroupPill } from "./DocParts";
@@ -66,8 +67,10 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
             </motion.div>
 
             {video && (
-                <Reveal style={{ marginTop: 22 }}>
-                    <VideoSlot video={video} />
+                <Reveal style={{ margin: "22px 16px 0" }}>
+                    <Showcase compact>
+                        <VideoSlot video={video} />
+                    </Showcase>
                 </Reveal>
             )}
 
@@ -83,7 +86,11 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
                             {s.blocks && <DocBlocks blocks={s.blocks} />}
                             {s.callout && <DocNote text={s.callout} compact />}
                             {s.example && <DocNote label={s.example.label} text={s.example.text} compact />}
-                            {s.video && <VideoSlot video={s.video} style={{ borderRadius: 14 }} />}
+                            {s.video && (
+                                <Showcase compact>
+                                    <VideoSlot video={s.video} />
+                                </Showcase>
+                            )}
                         </Reveal>
                     </section>
                 ))}
