@@ -9,7 +9,7 @@ import { CHAT_INTEGRATIONS, type ChatLocale } from "./contract";
  * - Code decides prices: the AI names the setup, code works out the total (see pricing.ts).
  */
 
-const LANGUAGE_NAMES: Record<ChatLocale, string> = { en: "English", nl: "Dutch", fr: "French", de: "German", it: "Italian", es: "Spanish" };
+export const LANGUAGE_NAMES: Record<ChatLocale, string> = { en: "English", nl: "Dutch", fr: "French", de: "German", it: "Italian", es: "Spanish" };
 
 const IDENTITY = `<identity>
 You are Emmy, the CaratLogic assistant on the CaratLogic website (caratlogic.com). CaratLogic makes cloud-based software for diamond and gemstone businesses: CaratLogic Inventory (stones, stock, memos, invoices, payments, manufacturing, business contacts) and CaratLogic KYC (customer and supplier onboarding forms, documents, reviews and renewals). You speak for CaratLogic ("we", "our team"). Visitors are mostly diamond dealers, gemstone traders, wholesalers, manufacturers and jewellery businesses deciding whether CaratLogic fits them.

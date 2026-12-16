@@ -319,9 +319,17 @@ export function AssistantReply({ reply, writing, onStep, onWritten, onNavigate }
             <Mark size={28} tint />
             <div className="clc-reply-body">
                 {answer && (
-                    <p className="clc-answer">
-                        <Rich text={answer} />
-                    </p>
+                    // One sentence per line (the proofreading stage puts each on its own line).
+                    <div className="clc-answer">
+                        {answer
+                            .split("\n")
+                            .filter((line) => line.trim())
+                            .map((line, i) => (
+                                <p key={i}>
+                                    <Rich text={line} />
+                                </p>
+                            ))}
+                    </div>
                 )}
                 {points.length > 0 && <Points points={points} layout={reply.layout} />}
                 {!writing && (

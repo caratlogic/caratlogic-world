@@ -3,6 +3,7 @@ import { CHAT_CAPS } from "./config";
 import { CHAT_INTEGRATIONS, CHAT_LAYOUTS, type ChatAction, type ChatLayout, type ChatLocale, type ChatReply, type ChatTurn } from "./contract";
 import { loadKnowledge } from "./knowledge";
 import { pricingFacts, quotesFor, describeQuote, type QuoteRequest } from "./pricing";
+import { polish } from "./polish";
 import { ANSWER_SCHEMA, systemPrompt } from "./prompts";
 import { findFacts, type Fact } from "./search";
 
@@ -144,5 +145,6 @@ export async function answerQuestion(input: AnswerInput): Promise<AnswerResult> 
     if (quotes.length && !reply.actions.includes("pricing")) reply.actions = (["pricing", ...reply.actions] as ChatAction[]).slice(0, 2);
     if (quotes.length) console.info(`[chat] quote: ${quotes.map(describeQuote).join(" | ")}`);
 
-    return { reply, model: result.model, facts, usage: { input: result.inputTokens, output: result.outputTokens, cached: result.cachedTokens } };
+    // The last stage: proofread and tidied, so every answer reads cleanly (see polish.ts).
+    return { reply: await polish(reply, input.locale), model: result.model, facts, usage: { input: result.inputTokens, output: result.outputTokens, cached: result.cachedTokens } };
 }

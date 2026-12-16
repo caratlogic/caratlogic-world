@@ -8,7 +8,7 @@ import type { ChatLocale, ChatResponseBody, ChatStatusBody, ChatTurn } from "@/l
 import { CHATS_KEY, historyOf, markGreeted, newId, readChats, saveChats, spokenText, updateChat, wasGreeted, type Chat, type Msg } from "./chats";
 import { Icon, Mark } from "./icons";
 import { NoticeCard } from "./reply";
-import { Conversation, HistoryView } from "./views";
+import { Conversation, Hello, HistoryView } from "./views";
 import "./chat.css";
 
 /**
@@ -37,8 +37,6 @@ export function ChatWidget() {
     const [greeting, setGreeting] = useState(false);
     const [peek, setPeek] = useState(false);
     const [view, setView] = useState<View>("chat");
-    /** The hello has scrolled away: the header shows Emmy's name. */
-    const [named, setNamed] = useState(false);
     const [chats, setChats] = useState<Chat[]>([]);
     /** The open conversation; null is a new one that has no question yet. */
     const [activeId, setActiveId] = useState<string | null>(null);
@@ -206,9 +204,12 @@ export function ChatWidget() {
 
     const fade = { initial: { opacity: 0, y: reduce ? 0 : 4 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.2, ease: [0.2, 0, 0, 1] as const } };
     const history = view === "history";
+    /** A new chat: the top shows the big hello, fixed above the welcome; otherwise the compact bar with Emmy's name. */
+    const fresh = status.available && !history && !active;
 
     const header = (
-        <header className={`clc-head${history || named || !status.available ? " clc-named" : ""}`}>
+        <header className={`clc-head${fresh ? " clc-tall" : " clc-named"}`}>
+            <div className="clc-head-row">
             {history ? (
                 <button type="button" className="clc-round" onClick={() => openChat(activeId)} aria-label={t("back")} title={t("back")}>
                     <Icon name="back" size={17} />
@@ -243,6 +244,8 @@ export function ChatWidget() {
             <button type="button" className="clc-round" onClick={closePanel} aria-label={t("close")} title={t("close")}>
                 <Icon name="close" size={16} />
             </button>
+            </div>
+            {fresh && <Hello />}
         </header>
     );
 
@@ -273,7 +276,6 @@ export function ChatWidget() {
                     onOpenChat={openChat}
                     onRetry={retry}
                     onNavigate={onNavigate}
-                    onHelloHidden={setNamed}
                 />
             </motion.div>
         );

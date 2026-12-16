@@ -122,8 +122,8 @@ function QuestionList({ label, questions, onAsk }: { label: string; questions: s
     );
 }
 
-/** "Hi, I'm Emmy 💎" in the serif, with the name in green. */
-function Hello({ withIntro }: { withIntro: boolean }) {
+/** "Hi, I'm Emmy 💎" in the serif, with the name in mint, and one line on what to ask: the top of a new chat. */
+export function Hello() {
     const t = useTranslations("chat");
     return (
         <div className="clc-hello">
@@ -133,7 +133,7 @@ function Hello({ withIntro }: { withIntro: boolean }) {
                     💎
                 </span>
             </h2>
-            {withIntro && <p>{t("home.intro")}</p>}
+            <p>{t("home.intro")}</p>
         </div>
     );
 }
@@ -297,15 +297,12 @@ type ConversationProps = {
     onOpenChat: (id: string) => void;
     onRetry: (noticeId: string, question: string) => void;
     onNavigate: () => void;
-    /** Whether the hello has scrolled out of sight, so the header can show Emmy's name instead. */
-    onHelloHidden: (hidden: boolean) => void;
 };
 
-export function Conversation({ pathname, messages, recent, busy, writing, onWritten, onAsk, onOpenChat, onRetry, onNavigate, onHelloHidden }: ConversationProps) {
+export function Conversation({ pathname, messages, recent, busy, writing, onWritten, onAsk, onOpenChat, onRetry, onNavigate }: ConversationProps) {
     const t = useTranslations("chat");
     const inputId = useId();
     const thread = useRef<HTMLDivElement>(null);
-    const hello = useRef<HTMLDivElement>(null);
     const question = useRef<HTMLDivElement>(null);
     const follow = useRef(true);
 
@@ -327,18 +324,6 @@ export function Conversation({ pathname, messages, recent, busy, writing, onWrit
         place();
     }, [messages.length, busy, place]);
 
-    // The header shows Emmy's name once the hello has scrolled away.
-    useEffect(() => {
-        const el = hello.current;
-        if (!el || !thread.current) return;
-        const io = new IntersectionObserver(([e]) => onHelloHidden(!e.isIntersecting), { root: thread.current, threshold: 0.1 });
-        io.observe(el);
-        return () => {
-            io.disconnect();
-            onHelloHidden(false);
-        };
-    }, [onHelloHidden]);
-
     const release = () => {
         follow.current = false;
     };
@@ -348,10 +333,11 @@ export function Conversation({ pathname, messages, recent, busy, writing, onWrit
     return (
         <>
             <div ref={thread} className="clc-scroll clc-thread" role="log" aria-live="off" aria-label={t("conversation")} tabIndex={0} onWheel={release} onTouchMove={release} onKeyDown={release}>
-                <div ref={hello} className={fresh ? "clc-start" : undefined}>
-                    <Hello withIntro={fresh} />
-                    {fresh && <Welcome pathname={pathname} recent={recent} inputId={inputId} onAsk={onAsk} onOpenChat={onOpenChat} onNavigate={onNavigate} />}
-                </div>
+                {fresh && (
+                    <div className="clc-start">
+                        <Welcome pathname={pathname} recent={recent} inputId={inputId} onAsk={onAsk} onOpenChat={onOpenChat} onNavigate={onNavigate} />
+                    </div>
+                )}
                 {messages.map((m, i) =>
                     m.role === "user" ? (
                         <div key={m.id} ref={i === lastQuestion ? question : undefined} className="clc-me">

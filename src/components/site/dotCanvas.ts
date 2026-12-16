@@ -1,5 +1,5 @@
 /*
- * Shared by the footer's dotted pieces (FooterGem, the diamond; FooterDots, the field behind the contact band):
+ * Used by the footer's dotted field (FooterDots, behind the contact band):
  * the 1-bit look (dot size, colour, the 8×8 ordered dither) and the frame loop that runs only while the canvas is on
  * screen and the tab is visible, about 30 times a second, or draws once and stops for reduced motion.
  */

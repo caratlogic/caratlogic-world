@@ -115,7 +115,7 @@
     gap: 6px;
     min-height: 36px;
     padding: 0 15px;
-    border-radius: 999px;
+    border-radius: 8px;
     font-size: 13px;
     font-weight: 600;
     line-height: 1.2;
@@ -153,7 +153,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 999px;
+    border-radius: 8px;
     color: var(--clc-muted);
     transition: background-color 0.14s ease, color 0.14s ease;
 }
@@ -214,7 +214,7 @@
     align-items: center;
     min-height: 32px;
     padding: 6px 13px;
-    border-radius: 999px;
+    border-radius: 8px;
     background: #fff;
     box-shadow: inset 0 0 0 1px var(--clc-edge);
     font-size: 12.5px;
@@ -359,7 +359,7 @@
     width: 272px;
     max-width: calc(100vw - 32px);
     padding: 6px 6px 6px 12px;
-    border-radius: 18px;
+    border-radius: 10px;
     background: #fff;
     box-shadow: 0 0 0 1px var(--clc-line), 0 14px 32px -10px rgba(26, 74, 49, 0.25);
 }
@@ -374,7 +374,7 @@
     color: var(--clc-ink);
 }
 
-/* ---------- panel: white, washed with a faint green at the top ---------- */
+/* ---------- panel: a deep-green top, white below ---------- */
 .clc-panel {
     position: fixed;
     right: 24px;
@@ -384,8 +384,8 @@
     height: min(720px, calc(100dvh - 104px));
     display: flex;
     flex-direction: column;
-    background: linear-gradient(180deg, #f1f8f3 0, #ffffff 200px);
-    border-radius: 28px;
+    background: #ffffff;
+    border-radius: 14px;
     box-shadow: 0 0 0 1px rgba(26, 74, 49, 0.07), 0 30px 70px -12px rgba(26, 74, 49, 0.26);
     overflow: hidden;
     transform-origin: bottom right;
@@ -408,16 +408,42 @@
     overscroll-behavior: contain;
 }
 .clc-pad {
-    padding: 8px 18px 20px;
+    padding: 16px 18px 20px;
+    background: #fff;
 }
 
 /* ---------- top row: mark, then the name once the hello has scrolled away ---------- */
+/* The green top: the bar (logo, name, buttons) and, on a new chat, the hello under it. It never scrolls. */
 .clc-head {
     flex: none;
     display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    padding: 16px 14px 8px 18px;
+    background: #245c3e;
+    transition: box-shadow 0.2s ease;
+}
+.clc-head-row {
+    display: flex;
     align-items: center;
     gap: 2px;
-    padding: 16px 14px 6px 18px;
+}
+/* In a conversation the bar is compact, with a soft shadow over the messages scrolling under it. */
+.clc-head.clc-named {
+    box-shadow: 0 8px 16px -12px rgba(15, 26, 20, 0.45);
+}
+/* On a new chat it also holds the hello, with a rounded foot. */
+.clc-head.clc-tall {
+    padding-bottom: 20px;
+    border-radius: 0 0 16px 16px;
+}
+.clc-head .clc-round {
+    color: rgba(255, 255, 255, 0.86);
+}
+.clc .clc-head .clc-round:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
 }
 .clc .clc-home {
     margin: 0 4px 0 -8px;
@@ -457,19 +483,20 @@
     font-size: 15px;
     font-weight: 600;
     line-height: 1.25;
-    color: var(--clc-ink);
+    color: #fff;
 }
 .clc-name span {
     overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
     font-size: 12px;
-    color: var(--clc-muted);
+    color: rgba(255, 255, 255, 0.76);
 }
 
 /* ---------- the hello ---------- */
+/* The hello: white serif on the deep green of the top. */
 .clc-hello {
-    padding: 4px 4px 0;
+    padding: 14px 6px 0 4px;
 }
 .clc-hello h2 {
     font-family: var(--font-accent), "Instrument Serif", Georgia, serif;
@@ -477,12 +504,12 @@
     font-weight: 400;
     line-height: 1.02;
     letter-spacing: -0.01em;
-    color: var(--clc-ink);
+    color: #fff;
     text-wrap: balance;
 }
 .clc-hello em {
     font-style: italic;
-    color: var(--clc-green);
+    color: #a9e2bd;
 }
 .clc-gem {
     display: inline-block;
@@ -492,7 +519,7 @@
 .clc-hello p {
     margin-top: 8px;
     font-size: 14px;
-    color: var(--clc-muted);
+    color: rgba(255, 255, 255, 0.82);
 }
 
 /* ---------- conversation ---------- */
@@ -501,9 +528,6 @@
     flex-direction: column;
     gap: 16px;
     padding: 16px 18px 16px;
-    /* Text fades out under the top row instead of being cut off there. */
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18px);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 18px);
 }
 .clc-thread > * {
     flex: none;
@@ -515,11 +539,12 @@
 .clc-me p {
     max-width: 82%;
     padding: 10px 15px;
-    border-radius: 20px 20px 6px 20px;
-    background: var(--clc-tint-2);
+    border-radius: 12px 12px 3px 12px;
+    background: var(--clc-green);
+    box-shadow: 0 6px 16px -10px rgba(26, 74, 49, 0.6);
     font-size: 14px;
     line-height: 1.45;
-    color: var(--clc-deep);
+    color: #fff;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
@@ -528,22 +553,30 @@
     align-items: flex-start;
     gap: 10px;
 }
+/* Emmy's answer: a white bubble with a thin green border, sized to its content (questions are the green bubbles). */
 .clc-reply-body {
-    flex: 1;
+    flex: 0 1 auto;
     min-width: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    padding-top: 3px;
+    padding: 11px 14px 13px;
+    border-radius: 3px 12px 12px 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 6px 18px -14px rgba(26, 74, 49, 0.35);
 }
-/* Emmy talks in plain text on white: no bubble. */
+.clc-reply > .clc-mark {
+    margin-top: 2px;
+}
 .clc-answer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
     font-size: 14.5px;
     line-height: 1.55;
     color: var(--clc-ink);
     overflow-wrap: anywhere;
-    white-space: pre-line;
 }
 .clc-answer strong,
 .clc-closing strong {
@@ -620,12 +653,12 @@
     background: var(--clc-edge);
 }
 /* Options: one white card, each choice's name over its few words. */
+/* Inside the answer bubble, options and cards are light-green sections, never boxes in a box. */
 .clc-options {
     width: 100%;
     margin: 0;
-    border-radius: 16px;
-    background: #fff;
-    box-shadow: inset 0 0 0 1px var(--clc-line);
+    border-radius: 8px;
+    background: var(--clc-mist);
 }
 .clc-options > div {
     padding: 10px 14px;
@@ -656,7 +689,11 @@
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    height: 28px;
+    height: 40px;
+    padding: 0 15px;
+    border-radius: 3px 12px 12px 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 6px 18px -14px rgba(26, 74, 49, 0.35);
 }
 .clc-typing span {
     width: 6px;
@@ -710,7 +747,7 @@
     gap: 6px;
     height: 32px;
     padding: 0 12px;
-    border-radius: 999px;
+    border-radius: 8px;
     background: #fff;
     box-shadow: inset 0 0 0 1px var(--clc-line);
     font-size: 12.5px;
@@ -733,7 +770,7 @@
     color: #fff;
 }
 .clc-qcard {
-    border-radius: 20px;
+    border-radius: 12px;
     background: #fff;
     box-shadow: 0 0 0 1px var(--clc-line), 0 10px 26px -18px rgba(26, 74, 49, 0.35);
     overflow: hidden;
@@ -833,7 +870,7 @@
     display: flex;
     align-items: stretch;
     padding: 4px;
-    border-radius: 999px;
+    border-radius: 10px;
     background: #fff;
     box-shadow: 0 0 0 1px var(--clc-line), 0 8px 22px -16px rgba(26, 74, 49, 0.35);
 }
@@ -847,7 +884,7 @@
     justify-content: center;
     gap: 3px;
     padding: 4px 7px;
-    border-radius: 999px;
+    border-radius: 7px;
     font-size: 12px;
     font-weight: 600;
     line-height: 1.2;
@@ -887,7 +924,7 @@
     align-items: center;
     gap: 12px;
     padding: 12px 14px;
-    border-radius: 18px;
+    border-radius: 12px;
     background: var(--clc-mist);
     border: 1px dashed var(--clc-edge);
     cursor: text;
@@ -933,7 +970,7 @@
     gap: 12px;
     width: 100%;
     padding: 12px 14px;
-    border-radius: 18px;
+    border-radius: 12px;
     background: #fff;
     box-shadow: inset 0 0 0 1px var(--clc-line);
     color: var(--clc-green);
@@ -984,7 +1021,7 @@
     align-items: flex-end;
     gap: 6px;
     padding: 7px 7px 7px 20px;
-    border-radius: 28px;
+    border-radius: 12px;
     background: #fff;
     box-shadow: 0 0 0 1px var(--clc-line), 0 12px 28px -14px rgba(26, 74, 49, 0.35);
     transition: box-shadow 0.18s ease;
@@ -1017,7 +1054,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 999px;
+    border-radius: 8px;
     background: var(--clc-green);
     color: #fff;
     transition: background-color 0.16s ease, transform 0.18s var(--clc-move);
@@ -1046,6 +1083,7 @@
 /* ---------- past chats ---------- */
 .clc-history {
     padding: 8px 16px 16px;
+    background: #fff;
 }
 .clc-chats {
     display: flex;
@@ -1161,10 +1199,9 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
-    padding: 14px 16px;
-    border-radius: 18px;
-    background: #fff;
-    box-shadow: inset 0 0 0 1px var(--clc-line);
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--clc-mist);
 }
 .clc-card h3 {
     font-size: 11px;
@@ -1232,7 +1269,7 @@
     align-self: flex-start;
     margin-top: 5px;
     padding: 2px 9px;
-    border-radius: 999px;
+    border-radius: 6px;
     background: var(--clc-tint);
     font-style: normal;
     font-size: 11px;
@@ -1260,11 +1297,11 @@
     gap: 12px;
     padding: 7px 6px;
     margin: 0 -6px;
-    border-radius: 12px;
+    border-radius: 8px;
     transition: background-color 0.14s ease;
 }
 .clc-partners a:hover {
-    background: var(--clc-mist);
+    background: #fff;
 }
 .clc-partners svg {
     flex: none;
@@ -1301,7 +1338,7 @@
     display: flex;
     gap: 12px;
     padding: 14px;
-    border-radius: 18px;
+    border-radius: 12px;
     background: #fff;
     box-shadow: inset 0 0 0 1px var(--clc-line);
     font-size: 13px;

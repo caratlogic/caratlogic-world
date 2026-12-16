@@ -1,7 +1,6 @@
 /*
- * The footer's two dotted background layers (FooterDots.tsx, the field behind the contact band; FooterGem.tsx, the
- * diamond). Both are purely background: absolutely positioned under the footer's content (z-index -1 inside the
- * footer, which isolates it), so they take no space and move nothing.
+ * The footer's dotted background (FooterDots.tsx, the field behind the contact band). Purely background: absolutely
+ * positioned under the footer's content (z-index -1 inside the footer, which isolates it), so it takes no space.
  */
 .site-footer,
 .site-footer-m {
@@ -10,8 +9,7 @@
 .site-footer-m {
     position: relative;
 }
-.fd-dots,
-.fg-gem {
+.fd-dots {
     position: absolute;
     z-index: -1;
     display: block;
@@ -29,29 +27,6 @@
     opacity: 0.26;
 }
 
-/* ---- the diamond on its own. To move it, change only these two blocks. */
-.fg-gem {
-    aspect-ratio: 1;
-    opacity: 0.2;
-    rotate: -12deg; /* tilted slightly, the crown leaning to the upper left */
-    /* only the glint's long ray reaches the edge of its square: let it fade out there */
-    -webkit-mask-image: radial-gradient(closest-side, #000 80%, transparent 100%);
-    mask-image: radial-gradient(closest-side, #000 80%, transparent 100%);
-}
-/* desktop: in the top right corner of the footer, partly running off its edge */
-.site-footer .fg-gem {
-    width: clamp(320px, 31vw, 450px);
-    left: calc(100% - max(24px, 50% - 620px) + 20px);
-    top: 150px;
-    translate: -50% -52%;
-}
-/* phones: top right, beside the logo */
-.fg-gem-m {
-    width: 290px;
-    top: -60px;
-    right: -70px;
-}
-
 /* on narrower screens the field steps back a little further */
 @media (max-width: 1180px) {
     .site-footer .fd-dots {
@@ -61,7 +36,7 @@
 
 /*
  * The contact cards keep exactly their look, but solid: their see-through tints, laid on the footer's black, made
- * opaque (rgba(255,255,255,.04) -> #0a0a0a; hover rgba(143,224,165,.07) -> #0a100c), so the diamond never shows
+ * opaque (rgba(255,255,255,.04) -> #0a0a0a; hover rgba(143,224,165,.07) -> #0a100c), so the dots never show
  * through behind their text or arrows.
  */
 .site-footer .ft-contacts a.ft-contact {

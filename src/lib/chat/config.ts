@@ -9,6 +9,7 @@
  *   CHAT_AI_MODELS             answer models, tried in order (comma-separated)
  *   CHAT_STATUS_KEY            secret for the detailed /api/chat/status check
  *   CHAT_TRUSTED_PROXY_HOPS    addresses the hosting adds to x-forwarded-for (that check shows the number)
+ *   CHAT_POLISH                false skips the proofreading pass on answers (on by default)
  */
 
 const num = (name: string, fallback: number) => {
@@ -37,6 +38,8 @@ export const chatConfig = {
     statusKey: () => text("CHAT_STATUS_KEY"),
     /** How many addresses the hosting adds to x-forwarded-for; 0 when not set (see visitorIp in limits.ts). */
     trustedProxyHops: () => Math.floor(num("CHAT_TRUSTED_PROXY_HOPS", 0)),
+    /** The proofreading pass on every answer (src/lib/chat/polish.ts); set CHAT_POLISH=false to skip it. */
+    polish: () => text("CHAT_POLISH", "true").toLowerCase() !== "false",
 };
 
 /**
