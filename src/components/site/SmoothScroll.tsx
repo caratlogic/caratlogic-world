@@ -10,7 +10,7 @@ import "lenis/dist/lenis.css";
  * makes the page stall as they hand over.
  *
  * - In-page anchor links glide to their target (honouring scroll-margin, e.g. scroll-mt-32).
- * - Scrollable panels inside the page (menus) scroll on their own first; add
+ * - Scrollable panels inside the page (the chat, menus) scroll on their own first; add
  *   data-lenis-prevent to any element that must never hand its wheel to the page.
  * - Native scroll events still fire, so motion's useScroll and the scroll-driven reveals keep working.
  */

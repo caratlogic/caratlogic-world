@@ -5,6 +5,7 @@ import { useId, useState, type CSSProperties, type ReactNode } from "react";
 import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/landing/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
@@ -465,9 +466,11 @@ export function KycMobile() {
         <div className="pg-kyc-m">
             <Hero />
             <ActionBar />
-            {/* product video (full width) */}
-            <Reveal style={{ marginTop: 22 }}>
-                <VideoSlot video="kyc" />
+            {/* product video, framed like the home page's dashboard */}
+            <Reveal style={{ margin: "22px 16px 0" }}>
+                <Showcase compact>
+                    <VideoSlot video="kyc" />
+                </Showcase>
             </Reveal>
             <Overview />
             <Blocks />

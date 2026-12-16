@@ -983,10 +983,7 @@ export function Header() {
                     </nav>
 
                     <div className="cl-cta" style={{ alignItems: "center", gap: 18 }}>
-                        {/* the one main action, booking a demo, is the filled pill; getting started is the quiet link */}
-                        <Link href={ROUTES.contact} className="cl-demo" data-magnetic="0.5" onMouseEnter={() => setOpen(null)}>
-                            {tc("cta.getStartedTitle")}
-                        </Link>
+                        {/* one action in the bar: booking a demo */}
                         <Link href={ROUTES.demo} className="cl-start" data-magnetic onMouseEnter={() => setOpen(null)}>
                             <span>{tc("cta.bookDemoTitle")}</span>
                             <span className="cl-start-arrow">

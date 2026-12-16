@@ -1,0 +1,1424 @@
+/* Emmy, the CaratLogic website assistant: a quiet white messenger in the logo's greens. Only white and greens:
+   even the muted text, the lines and the soft fills are tinted green, never grey. */
+.clc {
+    --clc-green: #245c3e;
+    --clc-green-2: #317a51;
+    --clc-deep: #1a4a31;
+    --clc-green-line: linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%);
+    --clc-tint: #eef6f0;
+    --clc-tint-2: #e3f0e7;
+    --clc-mist: #f6faf7;
+    --clc-ink: #0f1a14;
+    --clc-text: #2c3a32;
+    --clc-muted: #5b6e63;
+    --clc-faint: #7d9184;
+    --clc-line: #e2ede5;
+    --clc-edge: #cfe3d6;
+    --clc-move: cubic-bezier(0.2, 0, 0, 1);
+    --clc-out: cubic-bezier(0.16, 1, 0.3, 1);
+    font-family: var(--font-geist-sans), "Geist", ui-sans-serif, system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--clc-text);
+}
+.clc *,
+.clc *::before,
+.clc *::after {
+    box-sizing: border-box;
+}
+/* No scrollbars anywhere in the chat: everything still scrolls by wheel, trackpad, touch and keys. */
+.clc,
+.clc * {
+    scrollbar-width: none;
+}
+.clc ::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+}
+.clc ::selection {
+    background: var(--clc-tint-2);
+    color: var(--clc-deep);
+}
+.clc :where(h2, h3, p, ul, dl, dd) {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.clc :where(a) {
+    color: inherit;
+    text-decoration: none;
+}
+.clc :where(button) {
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+.clc :where(button:disabled) {
+    cursor: default;
+}
+.clc strong {
+    font-weight: 600;
+    color: var(--clc-ink);
+}
+.clc :focus-visible {
+    outline: 2px solid var(--clc-green-2);
+    outline-offset: 2px;
+}
+.clc .clc-panel:focus-visible,
+.clc .clc-thread:focus-visible,
+.clc textarea:focus-visible {
+    outline: none;
+}
+.clc-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* ---------- shared parts ---------- */
+.clc-mark {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #fff;
+}
+.clc-mark.clc-tint {
+    box-shadow: 0 0 0 1px var(--clc-line);
+}
+.clc-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--clc-faint);
+}
+.clc-muted {
+    font-size: 12px;
+    color: var(--clc-muted);
+}
+.clc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 36px;
+    padding: 0 15px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: transform 0.18s var(--clc-move), background-color 0.16s ease, box-shadow 0.16s ease;
+}
+.clc .clc-green {
+    background: var(--clc-green);
+    color: #fff;
+}
+.clc .clc-dark {
+    background: #fff;
+    color: var(--clc-green);
+    box-shadow: inset 0 0 0 1px var(--clc-edge);
+}
+.clc .clc-light {
+    background: #fff;
+    color: var(--clc-ink);
+    box-shadow: inset 0 0 0 1px var(--clc-line);
+}
+.clc-btn:hover {
+    transform: translateY(-1px);
+}
+.clc .clc-green:hover {
+    background: var(--clc-deep);
+}
+.clc .clc-dark:hover,
+.clc .clc-light:hover {
+    background: var(--clc-mist);
+}
+.clc-round {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    color: var(--clc-muted);
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+.clc .clc-round:hover {
+    background: var(--clc-tint);
+    color: var(--clc-green);
+}
+.clc-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.clc-even > * {
+    flex: 1;
+}
+/* Green text links with an arrow: the next steps under an answer and on the welcome. */
+.clc-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+}
+.clc .clc-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--clc-green);
+    transition: color 0.14s ease, gap 0.2s var(--clc-out);
+}
+.clc .clc-link:hover {
+    color: var(--clc-deep);
+    gap: 7px;
+}
+.clc .clc-link-quiet {
+    font-weight: 500;
+    color: var(--clc-muted);
+}
+.clc .clc-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--clc-green);
+}
+.clc-more:hover {
+    color: var(--clc-deep);
+}
+/* Outline chips in light green: suggested questions and shortcuts. */
+.clc-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.clc .clc-chip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 6px 13px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px var(--clc-edge);
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--clc-green);
+    transition: background-color 0.14s ease, box-shadow 0.14s ease, transform 0.18s var(--clc-move);
+}
+.clc .clc-chip:hover:not(:disabled) {
+    background: var(--clc-tint);
+    box-shadow: inset 0 0 0 1px #b9d8c4;
+    transform: translateY(-1px);
+}
+.clc .clc-chip:disabled {
+    opacity: 0.5;
+}
+/* Chips and quick actions that open a page carry an up-right arrow. */
+.clc .clc-chip-go {
+    gap: 5px;
+}
+.clc-chip-go svg,
+.clc-quick-item svg {
+    flex: none;
+    transition: transform 0.2s var(--clc-out);
+}
+.clc-chip-go:hover svg,
+.clc-quick-item:hover svg {
+    transform: translate(2px, -2px);
+}
+
+/* ---------- launcher ---------- */
+.clc-launcher {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 45;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+.clc .clc-launcher-btn {
+    display: flex;
+    align-items: center;
+    height: 56px;
+    padding: 10px;
+    border-radius: 999px;
+    background: var(--clc-green-line);
+    color: #fff;
+    font-size: 14.5px;
+    font-weight: 600;
+    box-shadow: 0 10px 24px rgba(36, 92, 62, 0.3);
+    transition: transform 0.2s var(--clc-move);
+}
+.clc-launcher-label {
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    transition: max-width 0.45s var(--clc-out), opacity 0.2s ease, padding 0.45s var(--clc-out);
+}
+/* "Ask Emmy" opens on its own now and then (see ChatWidget), the same way it opens on hover. */
+.clc-peek .clc-launcher-label {
+    max-width: 220px;
+    padding: 0 10px 0 12px;
+    opacity: 1;
+    transition: max-width 0.45s var(--clc-out), opacity 0.3s ease 0.08s, padding 0.45s var(--clc-out);
+}
+@media (hover: hover) {
+    .clc-launcher-btn:hover {
+        transform: scale(1.04);
+    }
+    .clc-launcher-btn:hover .clc-launcher-label {
+        max-width: 220px;
+        padding: 0 10px 0 12px;
+        opacity: 1;
+    }
+}
+.clc-launcher-btn:focus-visible .clc-launcher-label {
+    max-width: 220px;
+    padding: 0 10px 0 12px;
+    opacity: 1;
+}
+/* The question over the launcher: a white speech bubble from Emmy, a different standard question each time. */
+.clc-greeting {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    max-width: min(300px, calc(100vw - 32px));
+    padding: 6px 6px 6px 10px;
+    border-radius: 14px 14px 4px 14px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 14px 32px -10px rgba(26, 74, 49, 0.3);
+    transform-origin: bottom right;
+}
+.clc .clc-greeting-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 2px;
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--clc-ink);
+    transition: color 0.14s ease;
+}
+.clc .clc-greeting-text:hover {
+    color: var(--clc-green);
+}
+.clc-greeting .clc-round {
+    width: 28px;
+    height: 28px;
+}
+
+/* ---------- panel: a deep-green top, white below ---------- */
+.clc-panel {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 55;
+    width: 400px;
+    height: min(720px, calc(100dvh - 104px));
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 0 0 1px rgba(26, 74, 49, 0.07), 0 30px 70px -12px rgba(26, 74, 49, 0.26);
+    overflow: hidden;
+    transform-origin: bottom right;
+}
+.clc-panel.clc-compact {
+    height: auto;
+}
+
+
+.clc-view {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+.clc-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+.clc-pad {
+    padding: 16px 18px 20px;
+    background: #fff;
+}
+
+/* ---------- top row: mark, then the name once the hello has scrolled away ---------- */
+/* The green top: the bar (logo, name, buttons) and, on a new chat, the hello under it. It never scrolls. */
+.clc-head {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 1;
+    padding: 16px 14px 8px 18px;
+    background: #245c3e;
+    transition: box-shadow 0.2s ease;
+}
+.clc-head-row {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+/* In a conversation the bar is compact, with a soft shadow over the messages scrolling under it. */
+.clc-head.clc-named {
+    box-shadow: 0 8px 16px -12px rgba(15, 26, 20, 0.45);
+}
+/* On a new chat it also holds the hello, with a rounded foot. */
+.clc-head.clc-tall {
+    padding-bottom: 20px;
+    border-radius: 0 0 16px 16px;
+}
+.clc-head .clc-round {
+    color: rgba(255, 255, 255, 0.86);
+}
+.clc .clc-head .clc-round:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+}
+.clc .clc-home {
+    margin: 0 4px 0 -8px;
+}
+.clc-avatar {
+    position: relative;
+    flex: none;
+    display: flex;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px -8px rgba(26, 74, 49, 0.5), 0 0 0 1px rgba(26, 74, 49, 0.05);
+}
+.clc-online {
+    position: absolute;
+    right: 0;
+    bottom: 1px;
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: #2fb463;
+    box-shadow: 0 0 0 2px #fff;
+}
+.clc-name {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding-left: 10px;
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.24s ease, transform 0.3s var(--clc-out);
+}
+.clc-named .clc-name {
+    opacity: 1;
+    transform: none;
+}
+.clc-name h2 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #fff;
+}
+.clc-name span {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.76);
+}
+
+/* ---------- the hello ---------- */
+/* The hello: white serif on the deep green of the top. */
+.clc-hello {
+    padding: 14px 6px 0 4px;
+}
+.clc-hello h2 {
+    font-family: var(--font-accent), "Instrument Serif", Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    color: #fff;
+    text-wrap: balance;
+}
+.clc-hello em {
+    font-style: italic;
+    color: #a9e2bd;
+}
+.clc-gem {
+    display: inline-block;
+    font-size: 0.72em;
+    transform: translateY(-0.08em);
+}
+.clc-hello p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+/* ---------- conversation ---------- */
+.clc-thread {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 18px 16px;
+}
+.clc-thread > * {
+    flex: none;
+}
+.clc-me {
+    display: flex;
+    justify-content: flex-end;
+}
+.clc-me p {
+    max-width: 82%;
+    padding: 10px 15px;
+    border-radius: 12px 12px 3px 12px;
+    background: var(--clc-green);
+    box-shadow: 0 6px 16px -10px rgba(26, 74, 49, 0.6);
+    font-size: 14px;
+    line-height: 1.45;
+    color: #fff;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.clc-reply {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+/* Emmy's answer: a white bubble with a thin green border, sized to its content (questions are the green bubbles). */
+.clc-reply-body {
+    flex: 0 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 11px 14px 13px;
+    border-radius: 3px 12px 12px 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 6px 18px -14px rgba(26, 74, 49, 0.35);
+}
+.clc-reply > .clc-mark {
+    margin-top: 2px;
+}
+.clc-answer {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14.5px;
+    line-height: 1.55;
+    color: var(--clc-ink);
+    overflow-wrap: anywhere;
+}
+.clc-answer strong,
+.clc-closing strong {
+    color: var(--clc-green);
+}
+/* An answer's points, in the layout the AI picked. */
+.clc-highlights,
+.clc-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+.clc-highlights li,
+.clc-steps li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+.clc-highlights p,
+.clc-steps p {
+    flex: 1;
+    min-width: 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--clc-text);
+}
+.clc-highlights strong,
+.clc-steps strong {
+    color: var(--clc-green);
+}
+.clc-sep {
+    color: var(--clc-muted);
+}
+/* Highlights: a small green tick, centred on the first line. */
+.clc-tick {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--clc-tint);
+    color: var(--clc-green);
+}
+/* Steps: numbered circles joined by a hairline. */
+.clc-steps {
+    gap: 10px;
+}
+.clc-step-no {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--clc-green);
+    font-size: 11px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: #fff;
+}
+.clc-steps li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 9.5px;
+    top: 23px;
+    bottom: -8px;
+    width: 1px;
+    background: var(--clc-edge);
+}
+/* Options: one white card, each choice's name over its few words. */
+/* Inside the answer bubble, options and cards are light-green sections, never boxes in a box. */
+.clc-options {
+    width: 100%;
+    margin: 0;
+    border-radius: 8px;
+    background: var(--clc-mist);
+}
+.clc-options > div {
+    padding: 10px 14px;
+}
+.clc-options > div + div {
+    border-top: 1px solid var(--clc-line);
+}
+.clc-options dt {
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: var(--clc-ink);
+}
+.clc-options dd {
+    margin: 2px 0 0;
+    font-size: 12.5px;
+    line-height: 1.4;
+    color: var(--clc-muted);
+}
+.clc-closing {
+    font-size: 13.5px;
+    color: var(--clc-muted);
+}
+.clc-reply-body > .clc-links {
+    padding-top: 2px;
+}
+.clc-typing {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    height: 40px;
+    padding: 0 15px;
+    border-radius: 3px 12px 12px 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 6px 18px -14px rgba(26, 74, 49, 0.35);
+}
+.clc-typing span {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background: var(--clc-green-2);
+    animation: clc-dot 1.1s ease-in-out infinite;
+}
+.clc-typing span:nth-child(2) {
+    animation-delay: 0.15s;
+}
+.clc-typing span:nth-child(3) {
+    animation-delay: 0.3s;
+}
+@keyframes clc-dot {
+    0%,
+    60%,
+    100% {
+        opacity: 0.3;
+        transform: translateY(0);
+    }
+    30% {
+        opacity: 1;
+        transform: translateY(-3px);
+    }
+}
+
+/* ---------- a new chat: the hello, topic bubbles, a card of questions, quick links ---------- */
+.clc-start {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.clc-start .clc-hello p {
+    margin-top: 6px;
+}
+.clc-welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.clc-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.clc .clc-topic {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px var(--clc-line);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--clc-text);
+    transition: background-color 0.16s ease, box-shadow 0.16s ease, color 0.16s ease;
+}
+.clc .clc-topic svg {
+    color: var(--clc-green);
+}
+.clc .clc-topic:hover {
+    box-shadow: inset 0 0 0 1px var(--clc-edge);
+}
+.clc .clc-topic[aria-pressed="true"] {
+    background: var(--clc-green);
+    box-shadow: none;
+    color: #fff;
+}
+.clc .clc-topic[aria-pressed="true"] svg {
+    color: #fff;
+}
+.clc-qcard {
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 10px 26px -18px rgba(26, 74, 49, 0.35);
+    overflow: hidden;
+}
+.clc-qcard h3 {
+    padding: 13px 16px 6px;
+}
+.clc-qcard li + li {
+    border-top: 1px solid var(--clc-line);
+}
+.clc .clc-qcard button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 14px 11px 16px;
+    font-size: 13.5px;
+    line-height: 1.35;
+    color: var(--clc-ink);
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+.clc-qcard button > span {
+    flex: 1;
+}
+/* Recent chats: title over time and preview, cut to one line each. */
+.clc-recent-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.clc-recent-text strong,
+.clc-recent-text .clc-muted {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.clc-recent-text strong {
+    font-size: 13.5px;
+}
+.clc .clc-recent button {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+/* Desktop shows the latest chat only; phones show the recent list. */
+.clc-phone-only {
+    display: none;
+}
+@media (max-width: 640px) {
+    .clc .clc-welcome .clc-desk-only {
+        display: none;
+    }
+    .clc .clc-welcome .clc-phone-only {
+        display: block;
+    }
+    /* No chats yet, full screen: a larger centred invitation. */
+    .clc-invite {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        min-height: 250px;
+        padding: 28px 20px;
+        text-align: center;
+    }
+    .clc-invite .clc-continue-text {
+        flex: none;
+        align-items: center;
+        gap: 4px;
+    }
+    .clc-invite strong {
+        font-size: 16px;
+    }
+    .clc-invite .clc-muted {
+        max-width: 260px;
+        font-size: 13.5px;
+        white-space: normal;
+    }
+    .clc-invite-ic {
+        width: 46px;
+        height: 46px;
+    }
+}
+.clc-qcard button svg {
+    flex: none;
+    color: var(--clc-green);
+    transition: transform 0.2s var(--clc-out);
+}
+.clc .clc-qcard button:hover {
+    background: var(--clc-mist);
+    color: var(--clc-green);
+}
+.clc-qcard button:hover svg {
+    transform: translateX(3px);
+}
+/* Three quick actions in one slim bar: equal parts, hairline dividers, the demo filled green. */
+.clc-quick {
+    display: flex;
+    align-items: stretch;
+    padding: 4px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 8px 22px -16px rgba(26, 74, 49, 0.35);
+}
+.clc .clc-quick-item {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    padding: 4px 7px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    color: var(--clc-green);
+    transition: background-color 0.16s ease, color 0.16s ease;
+}
+/* A thin line in the gap between every two actions, outside the green pill. */
+.clc .clc-quick-item + .clc-quick-item {
+    margin-left: 5px;
+}
+.clc-quick-item + .clc-quick-item::before {
+    content: "";
+    position: absolute;
+    left: -3px;
+    top: 50%;
+    width: 1px;
+    height: 16px;
+    margin-top: -8px;
+    background: var(--clc-line);
+}
+.clc .clc-quick-item:hover {
+    background: var(--clc-tint);
+    color: var(--clc-deep);
+}
+.clc .clc-quick-main,
+.clc .clc-quick-main:hover {
+    background: var(--clc-green);
+    color: #fff;
+    box-shadow: 0 6px 14px -8px rgba(26, 74, 49, 0.6);
+}
+.clc .clc-quick-main:hover {
+    background: var(--clc-deep);
+}
+.clc-invite {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--clc-mist);
+    border: 1px dashed var(--clc-edge);
+    cursor: text;
+    transition: background-color 0.16s ease, border-color 0.16s ease;
+}
+.clc-invite:hover {
+    background: var(--clc-tint);
+    border-color: #b9d8c4;
+}
+.clc-invite strong {
+    font-size: 13.5px;
+}
+.clc-invite-ic {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--clc-green);
+    box-shadow: 0 0 0 1px var(--clc-line);
+}
+.clc-invite-arrow {
+    flex: none;
+    display: flex;
+    color: var(--clc-green);
+    animation: clc-nudge 1.8s ease-in-out infinite;
+}
+@keyframes clc-nudge {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(3px);
+    }
+}
+.clc .clc-continue {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px var(--clc-line);
+    color: var(--clc-green);
+    transition: box-shadow 0.14s ease, background-color 0.14s ease;
+}
+.clc .clc-continue:hover {
+    background: var(--clc-mist);
+    box-shadow: inset 0 0 0 1px var(--clc-edge);
+}
+.clc-continue-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.clc-continue strong,
+.clc-continue .clc-muted {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.clc-continue strong {
+    font-size: 13.5px;
+}
+
+/* ---------- footer: shortcuts and the floating ask pill ---------- */
+.clc-foot {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 8px 16px 12px;
+    background: #fff;
+}
+.clc-next {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0 -16px;
+    padding: 2px 16px;
+}
+.clc-next .clc-chip {
+    flex: none;
+    white-space: nowrap;
+}
+.clc-box-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    padding: 7px 7px 7px 20px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--clc-line), 0 12px 28px -14px rgba(26, 74, 49, 0.35);
+    transition: box-shadow 0.18s ease;
+}
+.clc-box-row:focus-within {
+    box-shadow: 0 0 0 1.5px var(--clc-green-2), 0 0 0 5px rgba(49, 122, 81, 0.1), 0 12px 28px -14px rgba(26, 74, 49, 0.35);
+}
+.clc-box textarea {
+    flex: 1;
+    min-width: 0;
+    align-self: center;
+    max-height: 120px;
+    padding: 7px 0;
+    border: none;
+    background: none;
+    resize: none;
+    font: inherit;
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: var(--clc-ink);
+    caret-color: var(--clc-green);
+}
+.clc-box textarea::placeholder {
+    color: var(--clc-faint);
+    /* one line, cut with "…" on narrow phones, instead of a second, half-hidden line */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.clc .clc-send {
+    flex: none;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: var(--clc-green);
+    color: #fff;
+    transition: background-color 0.16s ease, transform 0.18s var(--clc-move);
+}
+.clc .clc-send:hover:not(:disabled) {
+    background: var(--clc-deep);
+    transform: scale(1.05);
+}
+.clc .clc-send:disabled {
+    background: var(--clc-tint-2);
+    color: #fff;
+}
+.clc-too-long {
+    display: block;
+    margin: 6px 6px 0;
+    font-size: 12px;
+    color: #b91c1c;
+}
+.clc-disclaimer {
+    font-size: 10.5px;
+    line-height: 1.35;
+    text-align: center;
+    color: var(--clc-faint);
+}
+
+/* ---------- past chats ---------- */
+.clc-history {
+    padding: 8px 16px 16px;
+    background: #fff;
+}
+.clc-chats {
+    display: flex;
+    flex-direction: column;
+}
+.clc-chats li {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border-bottom: 1px solid var(--clc-line);
+}
+.clc .clc-chat {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 13px 4px;
+}
+.clc-chat-top {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+.clc-chat-top strong,
+.clc-chat .clc-muted {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.clc-chat-top strong {
+    flex: 1;
+    font-size: 14px;
+}
+.clc-chat:hover strong {
+    color: var(--clc-green);
+}
+.clc-chat-top time {
+    flex: none;
+    font-size: 12px;
+    color: var(--clc-faint);
+}
+.clc .clc-bin:hover {
+    background: #fdf2f2;
+    color: #b91c1c;
+}
+/* Deleting stays inside the row, at the same height: the question, then two quiet text actions. */
+.clc-chats .clc-confirm {
+    gap: 14px;
+    padding: 13px 4px;
+}
+.clc-confirm-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.clc-confirm-text strong,
+.clc-confirm-text .clc-muted {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.clc-confirm-text strong {
+    font-size: 14px;
+}
+.clc-confirm-acts {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-right: 6px;
+}
+.clc .clc-danger {
+    color: #b42318;
+}
+.clc .clc-danger:hover {
+    color: #8f1c13;
+    gap: 4px;
+}
+.clc-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 56px 20px;
+    text-align: center;
+}
+.clc-empty-ic {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 8px;
+    border-radius: 999px;
+    background: var(--clc-tint);
+    color: var(--clc-green);
+}
+.clc-empty p {
+    max-width: 260px;
+    font-size: 13px;
+    color: var(--clc-muted);
+}
+.clc-empty .clc-btn {
+    margin-top: 12px;
+}
+
+/* ---------- cards under an answer: white, a green hairline ---------- */
+.clc-card {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background: var(--clc-mist);
+}
+.clc-card h3 {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--clc-faint);
+}
+.clc-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 13px;
+}
+.clc-lines > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+.clc-lines dd {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--clc-ink);
+}
+.clc-lines .clc-total {
+    margin-top: 2px;
+    padding-top: 9px;
+    border-top: 1px solid var(--clc-line);
+    font-weight: 600;
+    color: var(--clc-ink);
+}
+.clc-total dd {
+    font-size: 16px;
+    color: var(--clc-green);
+}
+.clc-note {
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--clc-muted);
+}
+.clc-compare li {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 0;
+}
+.clc-compare li:first-child {
+    padding-top: 0;
+}
+.clc-compare li + li {
+    border-top: 1px solid var(--clc-line);
+}
+.clc-plan {
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--clc-muted);
+}
+.clc-plan strong {
+    font-size: 14px;
+}
+.clc-plan em {
+    align-self: flex-start;
+    margin-top: 5px;
+    padding: 2px 9px;
+    border-radius: 6px;
+    background: var(--clc-tint);
+    font-style: normal;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--clc-green);
+}
+.clc-price {
+    flex: none;
+    font-size: 15px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--clc-ink);
+}
+.clc .clc-best strong,
+.clc-best .clc-price {
+    color: var(--clc-green);
+}
+.clc-partners {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.clc-partners a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 6px;
+    margin: 0 -6px;
+    border-radius: 8px;
+    transition: background-color 0.14s ease;
+}
+.clc-partners a:hover {
+    background: #fff;
+}
+.clc-partners svg {
+    flex: none;
+    color: var(--clc-green);
+}
+.clc-mono {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--clc-tint);
+    font-size: 10.5px;
+    font-weight: 700;
+    color: var(--clc-green);
+}
+.clc-partner {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--clc-muted);
+}
+.clc-partner strong {
+    font-size: 13px;
+}
+
+/* ---------- offline, limit and connection notices ---------- */
+.clc-notice {
+    display: flex;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: inset 0 0 0 1px var(--clc-line);
+    font-size: 13px;
+}
+.clc-notice > div {
+    flex: 1;
+}
+.clc-notice p {
+    margin: 2px 0 12px;
+}
+.clc-notice-icon {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: var(--clc-tint);
+    color: var(--clc-green);
+}
+.clc-limit {
+    box-shadow: inset 0 0 0 1px #efe0b4;
+}
+.clc-limit .clc-notice-icon {
+    background: #fff8e6;
+    color: #b45309;
+}
+.clc-error {
+    box-shadow: inset 0 0 0 1px #f3c9c9;
+}
+.clc-error .clc-notice-icon {
+    background: #fdf2f2;
+    color: #b91c1c;
+}
+
+/* ---------- smaller screens ---------- */
+@media (max-width: 767px) {
+    .clc-launcher {
+        right: 16px;
+        bottom: 16px;
+    }
+    /* The home page's phone action bar ends 80px from the right: the chat button sits beside it, in the same
+       row, as a round icon (its question bubble still appears above it). */
+    .clc-launcher.clc-raise {
+        right: 12px;
+        bottom: 25px;
+    }
+    .clc-raise .clc-launcher-label {
+        display: none;
+    }
+}
+@media (max-width: 640px) {
+    .clc-panel,
+    .clc-panel.clc-compact {
+        inset: 0;
+        width: auto;
+        height: 100dvh;
+        max-height: none;
+        border-radius: 0;
+        z-index: 70;
+    }
+    .clc-head {
+        padding-top: max(14px, env(safe-area-inset-top));
+    }
+    .clc-foot {
+        padding-bottom: max(12px, env(safe-area-inset-bottom));
+    }
+    .clc-round {
+        width: 42px;
+        height: 42px;
+    }
+    /* Full screen: a little larger and roomier, so the welcome fills the phone. */
+    .clc-hello h2 {
+        font-size: 44px;
+    }
+    .clc-hello p {
+        font-size: 15px;
+    }
+    .clc .clc-topic {
+        height: 36px;
+        padding: 0 14px;
+        font-size: 13.5px;
+    }
+    .clc .clc-qcard button {
+        padding-top: 13px;
+        padding-bottom: 13px;
+        font-size: 14.5px;
+    }
+    .clc-recent-text strong {
+        font-size: 14.5px;
+    }
+    .clc-start {
+        gap: 22px;
+    }
+    .clc-welcome {
+        gap: 16px;
+    }
+    /* Narrow phones: the three quick actions keep to one line, and the shortcut chips fit the width. */
+    .clc .clc-quick-item {
+        font-size: 11.5px;
+    }
+    .clc .clc-next .clc-chip {
+        min-height: 30px;
+        padding: 5px 11px;
+        font-size: 12px;
+    }
+    .clc-next {
+        gap: 5px;
+    }
+    /* 16px stops iPhones zooming in on the field. */
+    .clc-box textarea {
+        font-size: 16px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .clc * {
+        transition-duration: 0.01ms !important;
+        animation: none !important;
+    }
+}

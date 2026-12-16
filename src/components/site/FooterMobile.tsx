@@ -9,7 +9,6 @@ import { EASE, Reveal, Stagger, itemVariants } from "@/components/landing/motion
 import { FOOTER_COLUMNS } from "./footerLinks";
 import { useLinkText } from "./Header";
 import { FooterWordmark } from "./FooterWordmark";
-import { FooterGem } from "./FooterGem";
 import { FooterDots } from "./FooterDots";
 import "./footer-mobile.css";
 
@@ -31,9 +30,8 @@ export function FooterMobile() {
 
     return (
         <footer className="site-footer-m" style={{ background: "#000000", color: "#ffffff", padding: "52px 20px 116px", boxSizing: "border-box", overflowX: "clip" }}>
-            {/* background layers: the dotted field behind the contact area, and the diamond; they take no space */}
+            {/* background layer: the dotted field behind the contact area; it takes no space */}
             <FooterDots compact />
-            <FooterGem compact />
             <div style={{ display: "flex", flexDirection: "column", gap: 32 }}>
                 {/* brand */}
                 <Reveal style={{ display: "flex", flexDirection: "column", gap: 14 }}>

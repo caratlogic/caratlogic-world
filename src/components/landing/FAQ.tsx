@@ -49,7 +49,7 @@ function FaqItem({ q, a, open, onToggle, id, n }: { q: string; a: string; open: 
                 </span>
                 <motion.span
                     initial={false}
-                    animate={{ backgroundColor: open ? "#111827" : "#f1f3f2" }}
+                    animate={{ backgroundColor: open ? "#245c3e" : "#eef6f0" }}
                     transition={reduce ? { duration: 0 } : { duration: 0.2 }}
                     style={{ flex: "none", width: 30, height: 30, borderRadius: 999, display: "flex", alignItems: "center", justifyContent: "center" }}
                 >
@@ -62,7 +62,7 @@ function FaqItem({ q, a, open, onToggle, id, n }: { q: string; a: string; open: 
                         strokeLinecap="round"
                         aria-hidden="true"
                         initial={false}
-                        animate={{ rotate: open ? 180 : 0, stroke: open ? "#ffffff" : "#111827" }}
+                        animate={{ rotate: open ? 180 : 0, stroke: open ? "#ffffff" : "#245c3e" }}
                         transition={t}
                     >
                         <path d="M5 12h14" />

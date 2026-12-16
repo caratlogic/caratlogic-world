@@ -1,0 +1,124 @@
+{
+    "launcher": "Fragen Sie Emmy",
+    "open": "Emmy, die CaratLogic-Assistentin, öffnen",
+    "close": "Emmy schließen",
+    "title": "Emmy",
+    "subtitle": "KI-Assistentin von CaratLogic",
+    "greeting": "Fragen zu Inventory, KYC oder Preisen?",
+    "greetingClose": "Schließen",
+    "back": "Zurück",
+    "menu": "Chat-Optionen",
+    "newChat": "Neuer Chat",
+    "deleteChat": "Diesen Chat löschen",
+    "tabs": {
+        "home": "Start",
+        "chats": "Chats",
+        "explore": "Entdecken"
+    },
+    "home": {
+        "hello": "Hallo, ich bin Emmy 💎 Wie kann ich Ihnen heute helfen?",
+        "hi": "Hallo, ich bin <name>Emmy</name>",
+        "intro": "Fragen Sie mich zu Inventory, KYC, Preisen oder Integrationen.",
+        "invite": "Schreiben Sie unten Ihre erste Frage. Ich helfe Ihnen gern!",
+        "placeholder": "Inventory, KYC oder Preise",
+        "quick": {
+            "findPackage": "Paket finden",
+            "demo": "Demo buchen",
+            "inventory": "Inventory entdecken",
+            "kyc": "KYC entdecken",
+            "integrations": "Integrationen",
+            "team": "Mit dem Team sprechen"
+        },
+        "findPackageQuestion": "Welches Paket passt zu meinem Unternehmen?",
+        "continueLabel": "Letzten Chat fortsetzen",
+        "recentLabel": "Letzte Chats",
+        "popularLabel": "Häufige Fragen",
+        "popular": ["Welche Marktplätze kann ich anbinden?", "Was ist in jedem Paket enthalten?", "Können wir KYC ohne Inventory nutzen?"]
+    },
+    "chats": {
+        "title": "Chats",
+        "new": "Neu",
+        "emptyTitle": "Noch keine Chats",
+        "emptyText": "Ihre Unterhaltungen erscheinen hier und werden nur in diesem Browser gespeichert.",
+        "emptyButton": "Frage stellen",
+        "deleteConfirm": "Diese Unterhaltung endgültig löschen?",
+        "delete": "Löschen",
+        "cancel": "Abbrechen"
+    },
+    "explore": {
+        "title": "Entdecken",
+        "search": "Fragen durchsuchen",
+        "noResults": "Keine passenden Fragen",
+        "askInstead": "Emmy fragen",
+        "topics": {
+            "inventory": {
+                "label": "Inventory",
+                "questions": ["Wie funktioniert die Memo-Verfolgung?", "Kann ich eine Partie in einzelne Steine aufteilen?", "Kann ich ein Layout mit einem Käufer teilen?", "Welche Verkaufsdokumente kann ich erstellen?"]
+            },
+            "kyc": {
+                "label": "KYC",
+                "questions": ["Wie funktioniert das KYC-Onboarding?", "Kann ich eigene KYC-Formulare erstellen?", "Wie werden Dokumente erneuert?", "Brauchen eingeladene Kontakte einen bezahlten Benutzer?"]
+            },
+            "pricing": {
+                "label": "Preise",
+                "questions": ["Was ist in jedem Paket enthalten?", "Was kostet ein zusätzliches Inventarmodul?", "Kann ich KYC zu jedem Paket hinzufügen?", "Gibt es eine kostenlose Testphase?"]
+            },
+            "integrations": {
+                "label": "Integrationen",
+                "questions": ["Welche Marktplätze kann ich anbinden?", "Wie funktioniert die RapNet-Anbindung?", "Wie funktioniert die E-Rechnung über Peppol?", "Kann ich eine neue Integration anfragen?"]
+            },
+            "start": {
+                "label": "Erste Schritte",
+                "questions": ["Was macht CaratLogic?", "Eignet es sich für ein kleines Unternehmen?", "Wie läuft eine Demo ab?", "Kann ich mein Paket später upgraden?"]
+            }
+        }
+    },
+    "placeholder": "Stellen Sie eine weitere Frage…",
+    "inputLabel": "Ihre Frage",
+    "send": "Senden",
+    "typing": "Emmy schreibt…",
+    "disclaimer": "KI-Antworten können Fehler enthalten.",
+    "readMore": "Mehr erfahren",
+    "readArticle": "Artikel lesen",
+    "readMoreOn": "Mehr erfahren: {page}",
+    "conversation": "Unterhaltung",
+    "actions": {
+        "demo": "Demo buchen",
+        "query": "Mit dem Team sprechen",
+        "pricing": "Preise ansehen",
+        "email": "E-Mail schreiben",
+        "phone": "Anrufen"
+    },
+    "quote": {
+        "label": "Preisaufstellung",
+        "plan": "{plan}-Paket",
+        "modules": "{count, plural, one {# zusätzliches Inventarmodul} other {# zusätzliche Inventarmodule}}",
+        "apiKeys": "{count, plural, one {# zusätzlicher API-Schlüssel} other {# zusätzliche API-Schlüssel}}",
+        "users": "{count, plural, one {# zusätzlicher Benutzer} other {# zusätzliche Benutzer}}",
+        "kyc": "KYC-Anwendung",
+        "total": "Gesamt pro Monat",
+        "note": "Monatliche Listenpreise von unserer Preisseite. Ihr endgültiges Angebot bestätigt unser Team."
+    },
+    "compare": {
+        "label": "Paketvergleich",
+        "best": "Niedrigster Preis für diese Auswahl",
+        "users": "{count, plural, one {# Benutzer} other {Bis zu # Benutzer}}",
+        "price": "{price}/Monat"
+    },
+    "integrations": {
+        "label": "Integrationen",
+        "all": "Alle Integrationen ansehen"
+    },
+    "notice": {
+        "unavailableTitle": "Emmy nicht verfügbar",
+        "unavailableText": "Emmy ist vorübergehend offline. Sie erreichen unser Team weiterhin direkt.",
+        "limitTitle": "Tageslimit erreicht",
+        "limitText": "Sie haben das heutige Fragenlimit erreicht. Buchen Sie eine Demo oder schreiben Sie unserem Team, um fortzufahren.",
+        "tooFastTitle": "Bitte einen Moment Geduld",
+        "tooFastText": "Sie senden Nachrichten zu schnell. Warten Sie eine Minute und versuchen Sie es erneut.",
+        "errorTitle": "Verbindungsfehler",
+        "errorText": "Ihre Nachricht konnte nicht gesendet werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+        "retry": "Erneut versuchen"
+    },
+    "tooLong": "Bitte halten Sie Ihre Frage unter {max} Zeichen."
+}

@@ -38,7 +38,6 @@ export function useTocItems(content: FeatureDocContent): [string, string][] {
 export function DocNote({ text, label, compact = false }: { text: string; label?: string; compact?: boolean }) {
     return (
         <div className="fd-note" style={{ padding: compact ? "14px 16px" : "18px 20px", borderRadius: compact ? 14 : 16 }}>
-            <span className="fd-note-bar" />
             <p style={{ fontSize: compact ? 15 : 16, color: "#2b302e" }}>
                 {label && <strong style={{ color: "#0c0c10", fontWeight: 600 }}>{label} </strong>}
                 {text}

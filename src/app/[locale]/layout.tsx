@@ -12,6 +12,7 @@ import { Header, HeaderSpacer } from "@/components/site/Header";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { GoogleTagManager } from "@/components/site/GoogleTagManager";
 import { SITE_URL } from "@/lib/site";
+import { ChatWidget } from "@/components/chat/ChatWidget";
 import { DiamondCursor } from "@/components/landing/DiamondCursor";
 
 const geistSans = Geist({
@@ -57,18 +58,19 @@ export default async function LocaleLayout({ children, params }: { children: Rea
     const { locale } = await params;
     if (!hasLocale(routing.locales, locale)) notFound();
     setRequestLocale(locale);
-    const { common } = await getMessages();
+    const { common, chat } = await getMessages();
 
     return (
         <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
             <body className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} ${plusJakartaSans.variable} antialiased`}>
                 <GoogleTagManager />
-                {/* The header and footer only need the shared strings; each page adds its own namespace (see PageMessages). */}
-                <NextIntlClientProvider messages={{ common }}>
+                {/* The header, footer and chat only need the shared and chat strings; each page adds its own namespace (see PageMessages). */}
+                <NextIntlClientProvider messages={{ common, chat }}>
                     <Header />
                     <HeaderSpacer />
                     {children}
                     <SiteFooter />
+                    <ChatWidget />
                     <SmoothScroll />
                     <AutoReveal />
                     {/* the diamond cursor on every page (mouse and trackpad only) */}

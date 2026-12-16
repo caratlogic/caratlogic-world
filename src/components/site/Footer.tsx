@@ -9,7 +9,6 @@ import { FOOTER_COLUMNS } from "./footerLinks";
 import { useLinkText } from "./Header";
 import { ROUTES } from "./routes";
 import { FooterWordmark } from "./FooterWordmark";
-import { FooterGem } from "./FooterGem";
 import { FooterDots } from "./FooterDots";
 import "./footer.css";
 
@@ -34,9 +33,8 @@ export function Footer() {
     return (
         <footer className="site-footer" style={{ position: "relative", overflow: "hidden", background: "#000000", color: "#ffffff", paddingTop: 76, boxSizing: "border-box" }}>
             <div aria-hidden="true" className="ft-glow" />
-            {/* background layers: the dotted field behind the contact band, and the diamond; they take no space */}
+            {/* background layer: the dotted field behind the contact band; it takes no space */}
             <FooterDots />
-            <FooterGem />
             <div className="ft-inner">
                 {/* contact band */}
                 <Stagger className="ft-top" stagger={0.08}>

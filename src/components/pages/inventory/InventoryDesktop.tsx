@@ -6,6 +6,7 @@ import { EASE, Reveal, Stagger, StaggerItem, itemVariants } from "@/components/l
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
+import { Showcase } from "@/components/site/Showcase";
 import { VideoSlot } from "@/components/site/VideoSlot";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
@@ -109,14 +110,16 @@ function Hero() {
                 </motion.ul>
             </div>
 
-            {/* product video (full width) */}
+            {/* product video, framed like the home page's dashboard */}
             <motion.div
-                style={{ margin: "72px -24px 0" }}
+                style={{ marginTop: 72 }}
                 initial={reduce ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
             >
-                <VideoSlot video="inventory" />
+                <Showcase>
+                    <VideoSlot video="inventory" />
+                </Showcase>
             </motion.div>
         </section>
     );
@@ -133,13 +136,11 @@ const CARDS: { span: "cl-top" | "cl-wide"; icon: ReactNode }[] = [
     { span: "cl-wide", icon: (<><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><rect x="9" y="10" width="6" height="5" rx="1" /><path d="M10.5 10V8.5a1.5 1.5 0 0 1 3 0V10" /></>) },
 ];
 
-const dotSm: CSSProperties = { width: 4, height: 4, borderRadius: 999, background: "#d3d8d6" };
-
 function OneInventory() {
     const t = useTranslations("inventory.overview");
     const copy = t.raw("cards") as TextCard[];
     return (
-        <section id="features" style={{ padding: "112px 24px 120px", background: "#ffffff" }}>
+        <section id="features" style={{ padding: "112px 24px 72px", background: "#ffffff" }}>
             <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexDirection: "column", gap: 48 }}>
                 <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
                     <Reveal as="span" style={{ display: "inline-flex", alignItems: "center", gap: 6, padding: "6px 14px", borderRadius: 999, fontSize: 13, fontWeight: 600, letterSpacing: "0.08em", textTransform: "uppercase", color: "#111114", border: "2px solid transparent", background: "linear-gradient(#ffffff, #ffffff) padding-box, linear-gradient(90deg, #2c6f4b, #7fc88f, #36823a, #317a51) border-box" }}>
@@ -157,8 +158,8 @@ function OneInventory() {
                 <Stagger className="cl-feat" stagger={0.08}>
                     {CARDS.map((c, i) => (
                         <StaggerItem key={i} className={c.span} style={{ display: "flex" }}>
-                            <article className="cl-card" style={{ flex: 1, position: "relative", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 40, minHeight: 240, padding: 28, borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 14px 32px rgba(16,24,20,0.06)", boxSizing: "border-box" }}>
-                                <span style={{ width: 54, height: 54, borderRadius: 14, background: "#f5f6f6", border: "1px solid #e6e9e8", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                            <article className="cl-card" style={{ flex: 1, position: "relative", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-start", gap: 22, padding: 28, borderRadius: 22, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04), 0 14px 32px rgba(16,24,20,0.06)", boxSizing: "border-box" }}>
+                                <span style={{ width: 52, height: 52, borderRadius: 14, background: "#eef6f0", border: "1px solid #dcebe0", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                     <Icon size={24} stroke="#317a51" width={2}>
                                         {c.icon}
                                     </Icon>
@@ -167,11 +168,6 @@ function OneInventory() {
                                     <h3 style={{ margin: 0, fontSize: 22, lineHeight: 1.25, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{copy[i].title}</h3>
                                     <p style={{ margin: 0, fontSize: 15, lineHeight: 1.6, color: "#5f6663" }}>{copy[i].desc}</p>
                                 </div>
-                                <span aria-hidden="true" style={{ position: "absolute", right: 22, bottom: 22, display: "flex", gap: 6 }}>
-                                    <span style={dotSm} />
-                                    <span style={dotSm} />
-                                    <span style={{ ...dotSm, background: "#317a51" }} />
-                                </span>
                             </article>
                         </StaggerItem>
                     ))}
@@ -293,8 +289,10 @@ function MemoBlock() {
                     <p style={{ margin: 0, fontSize: 17, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
                 </Reveal>
             </div>
-            <Reveal delay={0.1} style={{ width: "100vw", marginLeft: "calc(50% - 50vw)" }}>
-                <VideoSlot video="memo" />
+            <Reveal delay={0.1}>
+                <Showcase>
+                    <VideoSlot video="memo" />
+                </Showcase>
             </Reveal>
             <Stagger stagger={0.08} style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
                 {cards.map((c, i) => (
@@ -361,8 +359,8 @@ function InvoicingBlock() {
 
 function FeatureRows() {
     return (
-        <section style={{ padding: "120px 24px", background: "#ffffff", overflowX: "clip" }}>
-            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 140 }}>
+        <section style={{ padding: "96px 24px", background: "#ffffff", overflowX: "clip" }}>
+            <div style={{ maxWidth: 1240, margin: "0 auto", display: "flex", flexDirection: "column", gap: 128 }}>
                 {BLOCKS.map((b, i) => (
                     <div key={b.key} className={i % 2 === 1 ? "cl-prod rev" : "cl-prod"}>
                         <TextColumn block={b} />
@@ -424,8 +422,8 @@ function Faq() {
     const t = useTranslations("inventory.faq");
     const tc = useTranslations("common.cta");
     return (
-        <div style={{ padding: "80px 12px 56px" }}>
-            <section style={{ maxWidth: 1180, margin: "0 auto", borderRadius: 32, background: "#f6f7f7", border: "1px solid #eceeed", padding: "88px 40px", boxSizing: "border-box" }}>
+        <div style={{ padding: "24px 12px 96px" }}>
+            <section style={{ maxWidth: 1180, margin: "0 auto", borderRadius: 32, background: "#f3f8f5", border: "1px solid #e1ece4", padding: "88px 40px", boxSizing: "border-box" }}>
                 <div className="cl-faq">
                     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                         <Reveal as="span" style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.14em", textTransform: "uppercase", color: "#2c6f4b" }}>

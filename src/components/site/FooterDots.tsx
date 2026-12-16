@@ -7,7 +7,7 @@ import "./footer-gem.css";
 /*
  * The dotted background of the footer's contact band ("Have questions? Let's talk."): sparse, faint dots on a loose
  * grid, like a halftone screen, each twinkling slowly; thinner toward the band's edges. It never competes with what you
- * read or click: there are no dots behind the buttons and contact cards, or over the diamond. Around the cursor the dots gather: finer dots
+ * read or click: there are no dots behind the buttons and contact cards. Around the cursor the dots gather: finer dots
  * fill in, the grid's own dots show more often, and those closest take on a soft brand-green glow. It covers the footer
  * from its top to just below the contact band (desktop: .ft-top; phones: .ftm-contact).
  * Decorative (aria-hidden), a background layer that takes no space.
@@ -31,8 +31,6 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
         let seeds = dotSeeds(0);
         // the buttons and contact cards, in dots: kept clear of dots (only their own area, not the gaps between them)
         let keepClear: [number, number, number, number][] = [];
-        // the diamond, as a circle (centre x, y, radius in dots): no dots drawn over it
-        let gem: [number, number, number] | null = null;
         let measuredAt = -1e9;
         const measureClear = () => {
             const band = bandOf();
@@ -44,8 +42,6 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                 const r = el.getBoundingClientRect();
                 return [(r.left - fb.left - pad) / cell, (r.top - fb.top - pad) / cell, (r.right - fb.left + pad) / cell, (r.bottom - fb.top + pad) / cell];
             });
-            const g = footer.querySelector<HTMLElement>(".fg-gem")?.getBoundingClientRect();
-            gem = g && g.width > 0 ? [(g.left + g.width / 2 - fb.left) / cell, (g.top + g.height / 2 - fb.top) / cell, (g.width * 0.4) / cell] : null;
         };
         const size = () => {
             const band = bandOf();
@@ -93,20 +89,16 @@ export function FooterDots({ compact = false }: { compact?: boolean }) {
                 for (let x = 0; x < cols; x++) {
                     const i = y * cols + x;
                     const dx = x - lens.x;
-                    // the gathering fades out near the diamond, so dots never pile up into a halo round its edge
-                    const gd = gem ? Math.sqrt((x - gem[0]) ** 2 + (y - gem[1]) ** 2) / gem[2] : 9;
-                    const awayFromGem = Math.max(0, Math.min(1, (gd - 1.05) / 0.6));
-                    const near = lens.k > 0.01 ? lens.k * awayFromGem * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
+                    const near = lens.k > 0.01 ? lens.k * Math.exp(-(dx * dx + dy * dy) / (2 * lensR * lensR)) : 0;
                     const onGrid = x % 3 === 0 && y % 3 === 0;
                     // the loose grid everywhere (like a halftone screen); near the cursor, finer dots fill in between
                     const finer = !onGrid && near > 0.12 && (x + y) % 2 === 0;
                     let on = false;
-                    const overGem = gem !== null && (x - gem[0]) ** 2 + (y - gem[1]) ** 2 < gem[2] * gem[2];
-                    if ((onGrid || finer) && !overGem && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
+                    if ((onGrid || finer) && !keepClear.some(([l, t, r, b]) => x >= l && x <= r && y >= t && y <= b)) {
                         const fx = Math.min(1, x / edgeX, (cols - 1 - x) / edgeX);
                         const edge = Math.max(0, Math.min(fx, fy));
                         // around the cursor the dots gather: the grid shows more of its dots, and finer ones appear
-                        const density = (onGrid ? 0.12 * edge * (1 + 4.5 * near) : 0.5 * near * edge) * (0.35 + 0.65 * awayFromGem);
+                        const density = onGrid ? 0.12 * edge * (1 + 4.5 * near) : 0.5 * near * edge;
                         on = seed[i] < density * (0.6 + 0.4 * Math.sin(tw + phase[i]));
                     }
                     // closest to the cursor, a soft brand-green glow

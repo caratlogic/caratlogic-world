@@ -178,7 +178,7 @@ export function ContactPage() {
         transition: "background .2s ease, box-shadow .2s ease",
         ...(isDemo
             ? { background: "linear-gradient(90deg, #245c3e 0%, #317a51 55%, #3f9463 100%)", boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #cfe8d0, 0 12px 26px rgba(44,111,75,0.3)" }
-            : { background: "#111827", boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #dfe3e1, 0 12px 24px rgba(17,24,39,0.18)" }),
+            : { background: "#1a4a31", boxShadow: "0 0 0 4px #ffffff, 0 0 0 5px #dcebe1, 0 12px 24px rgba(26,74,49,0.24)" }),
     };
 
     const swap = {
@@ -235,7 +235,7 @@ export function ContactPage() {
                                 <ArrowUpRight />
                             </a>
                             <a href="tel:+32499712725" className="pgc-link" style={linkCard}>
-                                <span style={{ ...linkIcon, background: "#111827" }}>
+                                <span style={{ ...linkIcon, background: "#1a4a31" }}>
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path>
                                     </svg>
@@ -284,7 +284,7 @@ export function ContactPage() {
                                                                 layoutId="pgc-tab-pill"
                                                                 aria-hidden="true"
                                                                 transition={reduce ? { duration: 0 } : { type: "spring", stiffness: 420, damping: 36 }}
-                                                                style={{ position: "absolute", inset: 0, borderRadius: 999, background: "#111827", boxShadow: "0 6px 14px rgba(17,24,39,0.18)" }}
+                                                                style={{ position: "absolute", inset: 0, borderRadius: 999, background: "#245c3e", boxShadow: "0 6px 14px rgba(36,92,62,0.24)" }}
                                                             />
                                                         )}
                                                         <span style={{ position: "relative" }}>{tr(`tabs.${key}`)}</span>
@@ -470,7 +470,7 @@ export function ContactPage() {
                                                             height="16"
                                                             viewBox="0 0 24 24"
                                                             fill="none"
-                                                            stroke={isDemo ? "#245c3e" : "#111827"}
+                                                            stroke={isDemo ? "#245c3e" : "#1a4a31"}
                                                             strokeWidth="2.2"
                                                             strokeLinecap="round"
                                                             strokeLinejoin="round"
