@@ -10,6 +10,7 @@ import { safeError, say } from "./env";
 import { answerQuestion } from "../../src/lib/chat/answer";
 import type { ChatLocale, ChatReply } from "../../src/lib/chat/contract";
 import { closeDb } from "../../src/lib/chat/db";
+import { PRICES } from "../../src/lib/chat/pricing";
 
 type Case = {
     question: string;
@@ -54,7 +55,11 @@ const CASES: Case[] = [
     {
         question: "Was kostet Standard mit 3 Benutzern und KYC?",
         locale: "de",
-        check: (r) => (r.quotes.length === 1 && r.quotes[0].plan === "standard" && r.quotes[0].total === 250 ? undefined : `expected one Standard quote of €250 (150 + 2 users × 25 + KYC 50), got ${JSON.stringify(r.quotes)}`),
+        // worked out from the live prices, so the test follows the pricing page: Standard + 2 extra users + KYC
+        check: (r) => {
+            const want = PRICES.plans[0] + 2 * PRICES.user + PRICES.kyc;
+            return r.quotes.length === 1 && r.quotes[0].plan === "standard" && r.quotes[0].total === want ? undefined : `expected one Standard quote of €${want} (Standard + 2 extra users + KYC), got ${JSON.stringify(r.quotes)}`;
+        },
     },
 ];
 
