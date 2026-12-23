@@ -503,6 +503,7 @@ export function HeroField({
 
         let raf = 0;
         let last = performance.now();
+        let gone = false;
         const loop = (now: number) => {
             raf = requestAnimationFrame(loop);
             const dt = Math.min(0.05, (now - last) / 1000);
@@ -510,9 +511,13 @@ export function HeroField({
             // drift up and fade out as the page scrolls past the hero
             const sy = window.scrollY;
             const vh = window.innerHeight;
+            // scrolled well past: faded out already, so there is nothing to move or draw
+            const past = sy > vh * 1.15;
+            if (past && gone) return;
+            gone = past;
             wrap.style.transform = `translate3d(0, ${(sy * 0.35).toFixed(1)}px, 0)`;
             wrap.style.opacity = (1 - Math.min(1, sy / (vh * 1.1))).toFixed(3);
-            if (!visible || document.hidden || sy > vh * 1.15) return;
+            if (!visible || document.hidden || past) return;
             draw(now / 1000, dt, false);
         };
         raf = requestAnimationFrame(loop);

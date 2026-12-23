@@ -104,7 +104,7 @@ export function LiveDemo({ paused, jump, onStep, onPlaying, onLedger, onEvent }:
                 visibleRef.current = e.isIntersecting;
                 run();
             },
-            { threshold: 0.25 },
+            { threshold: 0.05 }, // its top edge is enough: it plays as the page opens, on every desktop size
         );
         io.observe(wrap);
         document.addEventListener("visibilitychange", run);
