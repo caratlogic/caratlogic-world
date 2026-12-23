@@ -5,6 +5,7 @@
     },
     "hero": {
         "pill": "Cloudbasierte Bestandssoftware für Diamanten & Edelsteine",
+        "pillAccent": "Bestandssoftware",
         "title": "Diamant- und Edelsteinbestand, Verkauf & KYC.",
         "titleMuted": "Alles an einem Ort.",
         "lead": "Verfolgen Sie jeden Stein, verwalten Sie Memos und Aufträge, behalten Sie Zahlungen im Blick und binden Sie Kunden und Lieferanten mit <dark>anpassbaren KYC-Abläufen</dark> ein.",
@@ -42,6 +43,40 @@
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
         ],
+        "demo": {
+            "label": "Eine Live-Tour durch CaratLogic: Ein Stein wird in Gem Inventory angelegt und mit einem Barcode-Etikett versehen, ein Preis wird bearbeitet, ein Memo und eine Rechnung werden erstellt, eine Bestandsliste wird importiert, und die Übersicht zieht mit.",
+            "dock": "Zu einem Teil der Demo springen",
+            "pause": "Demo pausieren",
+            "play": "Demo abspielen",
+            "chapters": {
+                "add": "Stein anlegen",
+                "barcode": "Barcode",
+                "edit": "Bearbeiten",
+                "memo": "Memo",
+                "invoice": "Rechnung",
+                "import": "Import",
+                "overview": "Übersicht"
+            },
+            "steps": {
+                "open": "Gem Inventory öffnen",
+                "add": "Neuen Stein anlegen",
+                "barcode": "Barcode-Etikett drucken",
+                "edit": "Stein bearbeiten",
+                "memo": "Stein in Memo geben",
+                "invoice": "Rechnung erstellen",
+                "import": "Bestandsliste importieren",
+                "overview": "Jede Änderung in der Übersicht"
+            },
+            "events": {
+                "added": "Stein hinzugefügt",
+                "label": "Barcode-Etikett gedruckt",
+                "saved": "Stein aktualisiert",
+                "memo": "Memo erstellt",
+                "invoice": "Rechnung erstellt",
+                "imported": "Bestandsliste importiert",
+                "importedText": "{count} Steine · {carats} ct"
+            }
+        },
         "field": [
             "DM-2041 · Verfügbar",
             "#M-1042 · In Memo",
@@ -151,6 +186,15 @@
             "paid": "Bezahlt",
             "outstanding": "Offen",
             "overdue": "Überfällig"
+        },
+        "viz": {
+            "ask": [
+                "Haben Sie einen ovalen Rubin, etwa 2,5 ct?",
+                "Haben Sie Cushion-Saphire über 3 ct?",
+                "Ich suche einen Smaragd im Asscher-Schliff, 1 ct."
+            ],
+            "today": "Heute",
+            "returned": "Zurück"
         },
         "benefits": [
             {

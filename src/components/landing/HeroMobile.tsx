@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MotionLink } from "@/i18n/MotionLink";
+import { AccentText } from "./accent";
 import { EASE } from "./motion";
 import { AccentLast, CountUp, RevealWords } from "./hero-fx";
 import { HeroField } from "./HeroField";
@@ -83,7 +84,9 @@ export function HeroMobile() {
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src="/design/logo-mark-96.png" alt="" style={{ width: 12 }} />
                         </span>
-                        {t("pill")}
+                        <span className="hx-badge-line">
+                            <AccentText text={t("pill")} accent={t("pillAccent")} />
+                        </span>
                         <svg className="hx-badge-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>

@@ -1,0 +1,358 @@
+/* The three live compartments of the benefits tray (BenefitViz.tsx), shared by desktop and mobile. */
+.bv {
+    position: relative;
+    height: 262px;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #f6f7f7;
+    box-shadow:
+        inset 0 0 0 1px rgba(36, 92, 62, 0.09),
+        inset 0 6px 14px -8px rgba(18, 62, 38, 0.24);
+    font-size: 12.5px;
+    color: #2b302e;
+    font-variant-numeric: tabular-nums;
+}
+.bv b {
+    font-weight: 600;
+    color: #0c0c10;
+}
+.bv small {
+    font-size: 11.5px;
+    color: #66706b;
+}
+.bv-two {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    white-space: nowrap;
+}
+.bv-end {
+    align-items: flex-end;
+    margin-left: auto;
+}
+.bv-pill {
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #e0f1e6;
+    color: #245c3e;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* 1 the enquiry and the tray of stones */
+.bv-bubble {
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    z-index: 2;
+    max-width: calc(100% - 28px);
+    padding: 9px 13px;
+    border-radius: 15px 15px 15px 5px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 1px rgba(36, 92, 62, 0.09),
+        0 8px 18px -8px rgba(18, 62, 38, 0.3);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #1f2522;
+    transform-origin: 0 100%;
+}
+.bv-tray {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    top: 73px;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 8px;
+}
+.bv-well {
+    display: grid;
+    place-items: center;
+    height: 52px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow:
+        inset 0 0 0 1px rgba(36, 92, 62, 0.08),
+        inset 0 3px 7px -3px rgba(18, 62, 38, 0.2);
+    transition: box-shadow 0.4s ease;
+}
+.bv-well svg {
+    transition:
+        opacity 0.45s ease,
+        transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    filter: drop-shadow(0 2px 2px rgba(18, 40, 28, 0.2));
+}
+.bv-tray[data-lit] .bv-well svg {
+    opacity: 0.2;
+    transform: scale(0.86);
+}
+.bv-tray[data-lit] .bv-well[data-match] svg {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.24);
+}
+.bv-well[data-match] {
+    box-shadow:
+        inset 0 0 0 1.5px #317a51,
+        0 0 0 4px rgba(49, 122, 81, 0.14);
+}
+.bv-found {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 13px 9px 9px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 1px rgba(36, 92, 62, 0.14),
+        0 0 0 5px rgba(255, 255, 255, 0.7),
+        0 18px 30px -14px rgba(18, 62, 38, 0.5);
+}
+.bv-found b {
+    font-size: 13.5px;
+}
+.bv-found-gem {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: #f6f7f7;
+}
+
+/* 2 memos along the days */
+.bv-days {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    top: 16px;
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+}
+.bv-days span {
+    justify-self: center;
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 500;
+    color: #5c6862;
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
+}
+.bv-days [data-past] {
+    color: #a7b1ac;
+}
+.bv-days [data-now] {
+    background: #245c3e;
+    color: #ffffff;
+    font-weight: 600;
+}
+.bv-lanes {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    top: 52px;
+    bottom: 0;
+    padding-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    /* a hairline between the days */
+    background: repeating-linear-gradient(90deg, rgba(36, 92, 62, 0.09) 0 1px, transparent 1px 10%);
+}
+.bv-today {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    transition: transform 0.75s cubic-bezier(0.5, 0, 0.15, 1);
+}
+.bv-today::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 10px;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, #317a51 55%, rgba(49, 122, 81, 0));
+}
+.bv-today i {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #317a51;
+    color: #ffffff;
+    font-size: 10.5px;
+    font-style: normal;
+    font-weight: 600;
+    white-space: nowrap;
+    transform: translateX(-50%);
+}
+.bv-lane {
+    position: relative;
+    z-index: 1;
+    height: 46px;
+}
+.bv-bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0 9px 0 6px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow:
+        inset 0 0 0 1px rgba(36, 92, 62, 0.16),
+        0 8px 16px -10px rgba(18, 62, 38, 0.4);
+    white-space: nowrap;
+}
+.bv-bar > * {
+    position: relative;
+}
+.bv-bar-fill {
+    position: absolute !important;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(127, 200, 143, 0.2), rgba(127, 200, 143, 0.42));
+    transform-origin: 0 50%;
+    transition:
+        transform 0.75s cubic-bezier(0.5, 0, 0.15, 1),
+        background-color 0.4s ease;
+}
+.bv-bar[data-state="due"] .bv-bar-fill {
+    background: linear-gradient(90deg, rgba(240, 190, 90, 0.16), rgba(240, 190, 90, 0.42));
+}
+.bv-bar-gem {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: #ffffff;
+    box-shadow: inset 0 0 0 1px rgba(36, 92, 62, 0.1);
+}
+.bv-bar em {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+    font-style: normal;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #317a51;
+    transition: color 0.4s ease;
+}
+.bv-bar[data-state="due"] em {
+    color: #8a5300;
+}
+
+/* 3 invoices leaving the pile */
+.bv-owed {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+.bv-owed b {
+    font-size: 30px;
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+}
+.bv-owed small {
+    font-size: 12.5px;
+}
+.bv-meter {
+    position: relative;
+    display: block;
+    height: 9px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: #f0c777;
+}
+.bv-meter span {
+    position: absolute;
+    inset: 0;
+    border-right: 2px solid #ffffff;
+    background: linear-gradient(90deg, #245c3e, #3d9362);
+    transform-origin: 0 50%;
+    transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bv-key {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #245c3e;
+}
+.bv-key span:last-child {
+    color: #8a5300;
+}
+.bv-pile {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    height: 66px;
+}
+.bv-slip {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow:
+        0 0 0 1px rgba(36, 92, 62, 0.13),
+        0 14px 24px -14px rgba(18, 62, 38, 0.45);
+    transform-origin: 50% 0;
+}
+.bv-slip b {
+    font-size: 14px;
+}
+.bv-stamp {
+    position: absolute;
+    right: 78px;
+    top: 50%;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: -15px;
+    padding: 5px 12px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow:
+        inset 0 0 0 2px #317a51,
+        0 0 0 3px rgba(255, 255, 255, 0.9);
+    color: #245c3e;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bv *,
+    .bv {
+        transition: none !important;
+    }
+}

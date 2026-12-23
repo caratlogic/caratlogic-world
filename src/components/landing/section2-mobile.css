@@ -28,12 +28,52 @@
 .lp-section2-m .cl-pulse2 {
     animation: lpS2MFlow 5s linear -2.5s infinite;
 }
-.lp-section2-m .s2-icon {
-    background: #eef6f0;
-    color: #245c3e;
+/* the benefits: three cards */
+.lp-section2-m .s2m-bays {
+    display: grid;
+    gap: 14px;
+    margin-top: 24px;
 }
-.lp-section2-m .s2-dash {
-    background: repeating-linear-gradient(90deg, rgba(36, 92, 62, 0.22) 0 6px, rgba(36, 92, 62, 0) 6px 12px);
+.lp-section2-m .s2m-bay {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 22px 11px 11px;
+    border: 1px solid #dde5e0;
+    border-radius: 22px;
+    background: #ffffff;
+    box-shadow: 0 1px 2px rgba(16, 24, 20, 0.04), 0 16px 34px -10px rgba(16, 24, 20, 0.09);
+}
+.lp-section2-m .s2m-bay h3 {
+    margin: 0 0 8px;
+    padding: 0 9px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.022em;
+    color: #0c0c10;
+}
+.lp-section2-m .s2m-bay p {
+    margin: 0 0 18px;
+    padding: 0 9px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #5f6663;
+}
+
+/* the memo bars are short on a phone: a smaller stone leaves room for the label */
+.lp-section2-m .bv-bar {
+    gap: 5px;
+    padding: 0 7px 0 5px;
+}
+.lp-section2-m .bv-bar-gem {
+    width: 25px;
+    height: 25px;
+    border-radius: 7px;
+}
+.lp-section2-m .bv-bar em {
+    gap: 3px;
+    font-size: 11px;
 }
 
 /* glowing head riding the front of the filling tube */

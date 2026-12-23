@@ -1,10 +1,12 @@
 "use client";
 
 import { useRef, type CSSProperties, type ReactNode } from "react";
-import { motion, useInView, useMotionTemplate, useReducedMotion, useScroll, useSpring, useTransform, type Variants } from "motion/react";
+import { motion, useInView, useMotionTemplate, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { useTranslations } from "next-intl";
 import { EASE, Reveal } from "./motion";
 import { ScrubHeading } from "./section2-fx";
+import { useOnScreen } from "./PlatformViz";
+import { BENEFIT_VIZ } from "./BenefitViz";
 import "./section2-mobile.css";
 
 const card: CSSProperties = {
@@ -182,45 +184,20 @@ function ReceivablesCard() {
     );
 }
 
-const benefitCard: CSSProperties = {
-    position: "relative",
-    overflow: "hidden",
-    borderRadius: 22,
-    padding: "26px 22px 34px",
-    boxSizing: "border-box",
-    background: "#ffffff",
-    border: "1px solid #e3ebe6",
-    boxShadow: "0 18px 40px rgba(16,40,28,0.07)",
-    color: "#111114",
-    display: "flex",
-    flexDirection: "column",
-    gap: 14,
-};
-
-/** Benefit card icons; titles and texts are home.section2.benefits (same order). */
-const BENEFIT_ICONS: ReactNode[] = [
-    <>
-        <circle cx="11" cy="11" r="7" />
-        <path d="m21 21-4.3-4.3" />
-    </>,
-    <>
-        <path d="m22 2-7 20-4-9-9-4z" />
-        <path d="M22 2 11 13" />
-    </>,
-    <>
-        <rect x="3" y="5" width="18" height="14" rx="2" />
-        <path d="M3 10h18" />
-        <path d="M7 15h4" />
-    </>,
-];
-
 type Copy = { title: string; text: string };
 
-const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
-const benefitIn: Variants = {
-    hidden: { opacity: 0, y: 32, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
-    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.7, ease: EASE } },
-};
+/** A benefit card: the copy, and a small live scene of it. */
+function Bay({ title, text, i }: Copy & { i: number }) {
+    const [ref, on] = useOnScreen<HTMLDivElement>();
+    const Viz = BENEFIT_VIZ[i];
+    return (
+        <div ref={ref} className="s2m-bay">
+            <h3>{title}</h3>
+            <p>{text}</p>
+            <Viz active={on} />
+        </div>
+    );
+}
 
 export function Section2Mobile() {
     const reduce = useReducedMotion();
@@ -358,26 +335,11 @@ export function Section2Mobile() {
             </div>
 
             {/* benefit cards */}
-            <motion.div
-                style={{ display: "flex", flexDirection: "column", gap: 14, marginTop: 56 }}
-                variants={benefitGroup}
-                initial={reduce ? false : "hidden"}
-                whileInView="show"
-                viewport={{ once: true, amount: 0.15 }}
-            >
+            <Reveal className="s2m-bays">
                 {benefits.map((b, i) => (
-                    <motion.div key={i} style={benefitCard} variants={benefitIn}>
-                        <span className="s2-icon" style={{ width: 44, height: 44, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                                {BENEFIT_ICONS[i]}
-                            </svg>
-                        </span>
-                        <h3 style={{ margin: "8px 0 0", fontSize: 21, lineHeight: 1.2, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{b.title}</h3>
-                        <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: "#5f6663" }}>{b.text}</p>
-                        <span aria-hidden="true" className="s2-dash" style={{ position: "absolute", left: 22, right: 22, bottom: 16, height: 2 }} />
-                    </motion.div>
+                    <Bay key={i} i={i} {...b} />
                 ))}
-            </motion.div>
+            </Reveal>
         </section>
     );
 }

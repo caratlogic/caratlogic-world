@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, type CSSProperties } from "react";
+import { useEffect, useId, useRef, type CSSProperties } from "react";
 import { animate, motion, useMotionValue, useReducedMotion, useTransform, type Variants } from "motion/react";
 import { EASE } from "./motion";
 
@@ -16,6 +16,20 @@ export function CountUp({ to, prefix = "", suffix = "", decimals = 0, delay = 0.
         const controls = animate(value, to, { duration, delay, ease: [0.16, 1, 0.3, 1] });
         return () => controls.stop();
     }, [reduce, to, delay, duration, value]);
+    return <motion.span>{text}</motion.span>;
+}
+
+/** A figure that rolls to each new value it is given (the first time after `delay`). */
+export function LiveNumber({ v, format, delay = 1.1 }: { v: number; format: (n: number) => string; delay?: number }) {
+    const reduce = useReducedMotion();
+    const value = useMotionValue(reduce ? v : 0);
+    const text = useTransform(value, format);
+    const first = useRef(true);
+    useEffect(() => {
+        const c = animate(value, v, { duration: reduce ? 0 : first.current ? 1.6 : 0.9, delay: reduce || !first.current ? 0 : delay, ease: [0.16, 1, 0.3, 1] });
+        first.current = false;
+        return () => c.stop();
+    }, [v, value, reduce, delay]);
     return <motion.span>{text}</motion.span>;
 }
 

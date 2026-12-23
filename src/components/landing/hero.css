@@ -172,6 +172,117 @@
     }
 }
 
+/* The browser bar on top of the app */
+.hx-chrome {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 16px;
+    box-sizing: border-box;
+    border-bottom: 1px solid #eef0f4;
+    background: linear-gradient(#fbfcfb, #f6f8f7);
+}
+.hx-chrome > i {
+    width: 11px;
+    height: 11px;
+    border-radius: 999px;
+}
+.hx-url {
+    position: absolute;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: #5f6663;
+    transform: translateX(-50%);
+}
+.hx-url > span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+.hx-url > span:first-child {
+    padding: 4px 14px;
+    border: 1px solid #e8ebea;
+    border-radius: 8px;
+    background: #ffffff;
+}
+.hx-url > span:last-child {
+    gap: 10px;
+    font-weight: 600;
+    color: #245c3e;
+}
+
+/* The demo's chapter bar straddles the frame's lower edge */
+.hx-dock {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -30px;
+    z-index: 6;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+}
+.hx-dock > * {
+    pointer-events: auto;
+}
+
+/* The cards and notifications around the frame are solid, not glass: the app moves behind them */
+.cl-root .hx-solid {
+    background: linear-gradient(160deg, #ffffff 40%, #f6faf7);
+    border-color: #ffffff;
+    box-shadow:
+        0 0 0 1px rgba(36, 92, 62, 0.08),
+        0 24px 48px -12px rgba(28, 72, 48, 0.24),
+        0 4px 12px rgba(28, 72, 48, 0.08);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+.cl-root .hx-solid::before,
+.cl-root .hx-solid::after {
+    display: none;
+}
+
+/* The two total cards stand above the frame, either side of the headline copy, and never over the demo. They shrink
+   towards the outer edge on narrower desktops, and leave when there is none. */
+.hx-side {
+    bottom: calc(100% + 14px);
+    z-index: 5;
+    pointer-events: none;
+}
+.hx-side-l {
+    left: calc(50% - min(700px, 50vw - 28px));
+}
+.hx-side-r {
+    right: calc(50% - min(700px, 50vw - 28px));
+}
+.hx-side .hx-card {
+    transform-origin: 0 100%;
+}
+.hx-side-r .hx-card {
+    transform-origin: 100% 100%;
+}
+@media (max-width: 1399px) {
+    .hx-side .hx-card {
+        scale: 0.84;
+    }
+}
+@media (max-width: 1339px) {
+    .hx-side .hx-card {
+        scale: 0.7;
+    }
+}
+@media (max-width: 1259px) {
+    .hx-side {
+        display: none;
+    }
+}
+
 /* Sparkles */
 .hx-glint {
     position: absolute;
@@ -303,6 +414,17 @@
     width: 14px;
     height: auto;
     display: block;
+}
+/* The serif runs small and thin, and has no bold cut: the pill's accent word is set larger, in solid green, and
+   thickened with a stroke of its own colour. The line's height stays the same. */
+.hx-badge-line .cl-accent {
+    font-size: 1.5em;
+    line-height: 1;
+    vertical-align: -0.03em;
+    letter-spacing: 0.005em;
+    background: none;
+    color: #245c3e;
+    -webkit-text-stroke: 0.045em #245c3e;
 }
 .hx-badge-chev {
     transition: transform 0.3s ease;

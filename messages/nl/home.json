@@ -5,6 +5,7 @@
     },
     "hero": {
         "pill": "Cloudsoftware voor diamant- en edelsteenvoorraad",
+        "pillAccent": "Cloudsoftware",
         "title": "Diamant- en edelsteenvoorraad, verkoop en KYC.",
         "titleMuted": "Alles op één plek.",
         "lead": "Volg elke steen, beheer memo's en orders, houd betalingen in het oog en onboard klanten en leveranciers met <dark>aanpasbare KYC-werkwijzen.</dark>",
@@ -42,6 +43,40 @@
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
         ],
+        "demo": {
+            "label": "Een live rondleiding door CaratLogic: een steen wordt toegevoegd aan Gem Inventory en krijgt een barcodelabel, een prijs wordt bewerkt, er worden een memo en een factuur gemaakt, een voorraadlijst wordt geïmporteerd, en het overzicht werkt mee.",
+            "dock": "Spring naar een deel van de demo",
+            "pause": "Demo pauzeren",
+            "play": "Demo afspelen",
+            "chapters": {
+                "add": "Steen toevoegen",
+                "barcode": "Barcode",
+                "edit": "Bewerken",
+                "memo": "Memo",
+                "invoice": "Factuur",
+                "import": "Import",
+                "overview": "Overzicht"
+            },
+            "steps": {
+                "open": "Gem Inventory openen",
+                "add": "Een nieuwe steen toevoegen",
+                "barcode": "Het barcodelabel afdrukken",
+                "edit": "Een steen bewerken",
+                "memo": "Een steen in memo geven",
+                "invoice": "Een factuur maken",
+                "import": "Een voorraadlijst importeren",
+                "overview": "Elke wijziging in het overzicht"
+            },
+            "events": {
+                "added": "Steen toegevoegd",
+                "label": "Barcodelabel afgedrukt",
+                "saved": "Steen bijgewerkt",
+                "memo": "Memo aangemaakt",
+                "invoice": "Factuur aangemaakt",
+                "imported": "Voorraadlijst geïmporteerd",
+                "importedText": "{count} stenen · {carats} ct"
+            }
+        },
         "field": [
             "DM-2041 · Beschikbaar",
             "#M-1042 · In memo",
@@ -151,6 +186,15 @@
             "paid": "Betaald",
             "outstanding": "Openstaand",
             "overdue": "Achterstallig"
+        },
+        "viz": {
+            "ask": [
+                "Heb je een ovale robijn van zo’n 2,5 ct?",
+                "Heb je cushion saffieren boven de 3 ct?",
+                "Ik zoek een smaragd in Asscher-slijpsel, 1 ct."
+            ],
+            "today": "Vandaag",
+            "returned": "Retour"
         },
         "benefits": [
             {

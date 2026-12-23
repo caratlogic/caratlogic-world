@@ -5,6 +5,7 @@
     },
     "hero": {
         "pill": "Software de inventario de diamantes y gemas en la nube",
+        "pillAccent": "Software",
         "title": "Inventario de diamantes y gemas, ventas y KYC.",
         "titleMuted": "Todo en un solo lugar.",
         "lead": "Controle cada piedra, gestione memos y pedidos, supervise los pagos y dé de alta a clientes y proveedores con <dark>flujos KYC personalizables.</dark>",
@@ -42,6 +43,40 @@
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
         ],
+        "demo": {
+            "label": "Un recorrido en vivo por CaratLogic: se añade una piedra a Gem Inventory y se etiqueta con un código de barras, se edita un precio, se crean un memo y una factura, se importa una lista de stock, y el resumen se actualiza.",
+            "dock": "Ir a una parte de la demo",
+            "pause": "Pausar la demo",
+            "play": "Reproducir la demo",
+            "chapters": {
+                "add": "Añadir piedra",
+                "barcode": "Código de barras",
+                "edit": "Editar",
+                "memo": "Memo",
+                "invoice": "Factura",
+                "import": "Importar",
+                "overview": "Resumen"
+            },
+            "steps": {
+                "open": "Abriendo Gem Inventory",
+                "add": "Añadiendo una piedra nueva",
+                "barcode": "Imprimiendo su etiqueta con código de barras",
+                "edit": "Editando una piedra",
+                "memo": "Enviando una piedra en memo",
+                "invoice": "Creando una factura",
+                "import": "Importando una lista de stock",
+                "overview": "Cada cambio en el resumen"
+            },
+            "events": {
+                "added": "Piedra añadida",
+                "label": "Etiqueta con código de barras impresa",
+                "saved": "Piedra actualizada",
+                "memo": "Memo creado",
+                "invoice": "Factura creada",
+                "imported": "Lista de stock importada",
+                "importedText": "{count} piedras · {carats} ct"
+            }
+        },
         "field": [
             "DM-2041 · Disponible",
             "#M-1042 · En memo",
@@ -151,6 +186,15 @@
             "paid": "Pagado",
             "outstanding": "Pendiente",
             "overdue": "Vencido"
+        },
+        "viz": {
+            "ask": [
+                "¿Tienen un rubí ovalado de unos 2,5 ct?",
+                "¿Tienen zafiros cojín de más de 3 ct?",
+                "Busco una esmeralda talla Asscher, 1 ct."
+            ],
+            "today": "Hoy",
+            "returned": "Devuelto"
         },
         "benefits": [
             {
