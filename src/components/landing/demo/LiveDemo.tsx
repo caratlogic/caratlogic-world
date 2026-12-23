@@ -72,8 +72,8 @@ export function LiveDemo({ paused, jump, onStep, onPlaying, onLedger, onEvent }:
         const wrap = wrapRef.current;
         const app = rootRef.current;
         const cursor = cursorRef.current;
-        const arrow = cursor?.querySelector<HTMLElement>(".ad-arrow");
-        const tail = cursor?.querySelector<HTMLElement>(".ad-tagline");
+        const arrow = cursor?.querySelector<HTMLElement>(".pd-arrow");
+        const tail = cursor?.querySelector<HTMLElement>(".pd-tagline");
         const trail = trailRef.current;
         if (!wrap || !app || !cursor || !arrow || !tail || !trail) return;
         const rig = (rigRef.current = createRig({ app, cursor, arrow, tail, trail: [...trail.children] as HTMLElement[] }, { x: W * 0.62, y: H * 0.6 }));
@@ -118,7 +118,7 @@ export function LiveDemo({ paused, jump, onStep, onPlaying, onLedger, onEvent }:
     useEffect(() => {
         const root = rootRef.current;
         const cursor = cursorRef.current;
-        const tag = cursor?.querySelector<HTMLElement>(".ad-tag");
+        const tag = cursor?.querySelector<HTMLElement>(".pd-tag");
         const rig = rigRef.current;
         if (!root || !cursor || !tag || !rig) return;
         let dead = false;
@@ -514,46 +514,46 @@ export function LiveDemo({ paused, jump, onStep, onPlaying, onLedger, onEvent }:
 
     const flag = (on: boolean) => (on ? "" : undefined);
     return (
-        <div ref={wrapRef} className={`ad-wrap ${demoFont.variable}`} data-ready={flag(ready)} role="img" aria-label={t("demo.label")}>
-            <div ref={rootRef} className="ad" aria-hidden="true">
+        <div ref={wrapRef} className={`pd-wrap ${demoFont.variable}`} data-ready={flag(ready)} role="img" aria-label={t("demo.label")}>
+            <div ref={rootRef} className="pd" aria-hidden="true">
                 <Sidebar screen={st.screen} dash={st.dash} inv={st.inv} />
-                <div className="ad-main">
+                <div className="pd-main">
                     <TopBar at={st.screen === "form" ? (st.form?.mode ?? "add") : st.screen} />
-                    <div className="ad-body" data-fade={flag(st.fading)}>
+                    <div className="pd-body" data-fade={flag(st.fading)}>
                         <Overview on={st.screen === "overview"} after={st.after} />
                         <Inventory on={st.screen === "gems"} rows={st.rows} total={st.total} fresh={st.fresh} checked={st.checked} menu={st.menu} />
                         <GemForm on={st.screen === "form"} form={st.form} />
                         <ImportPage on={st.screen === "import"} stage={st.imp} />
                     </div>
                 </div>
-                <div className="ad-scrim" data-on={flag(st.modalOn)} />
+                <div className="pd-scrim" data-on={flag(st.modalOn)} />
                 <Dialogs m={st.modal} on={st.modalOn} />
-                {ripple && <span key={ripple.n} className="ad-ripple" style={{ left: ripple.x, top: ripple.y }} />}
+                {ripple && <span key={ripple.n} className="pd-ripple" style={{ left: ripple.x, top: ripple.y }} />}
             </div>
             {/* the trail it leaves at speed */}
             <div ref={trailRef} aria-hidden="true">
                 {[0, 1, 2].map((i) => (
-                    <svg key={i} className="ad-ghost" width="66" height="66" viewBox="0 0 32 32">
+                    <svg key={i} className="pd-ghost" width="66" height="66" viewBox="0 0 32 32">
                         <path d="M5 4 9.6 27.2 14.6 18.2 25.4 15.6Z" fill="#4fa676" stroke="#4fa676" strokeWidth="1.6" strokeLinejoin="round" />
                     </svg>
                 ))}
             </div>
-            <div ref={cursorRef} className="ad-cursor" aria-hidden="true" data-drag={flag(drag)}>
-                <span className="ad-arrow">
+            <div ref={cursorRef} className="pd-cursor" aria-hidden="true" data-drag={flag(drag)}>
+                <span className="pd-arrow">
                     <PointerArt />
                 </span>
-                <svg className="ad-beam" width="24" height="44" viewBox="0 0 24 44">
+                <svg className="pd-beam" width="24" height="44" viewBox="0 0 24 44">
                     <path d="M7 5.5h10M12 5.5v33M7 38.5h10" stroke="#fff" strokeWidth="6.5" strokeLinecap="round" />
                     <path d="M7 5.5h10M12 5.5v33M7 38.5h10" stroke="#245c3e" strokeWidth="2.8" strokeLinecap="round" />
                 </svg>
-                <span className="ad-tagline">
-                    <span className="ad-file" data-on={flag(drag)}>
+                <span className="pd-tagline">
+                    <span className="pd-file" data-on={flag(drag)}>
                         <span>
                             <Ic n="sheet" size={18} />
                         </span>
                         {IMPORT.file}
                     </span>
-                    <span className="ad-tag" data-on={flag(caption.on)}>
+                    <span className="pd-tag" data-on={flag(caption.on)}>
                         <Ic n={caption.key === "open" ? "gem" : STEP_ICON[caption.key]} size={18} stroke={2.2} />
                         {t(`demo.steps.${caption.key}`)}
                     </span>

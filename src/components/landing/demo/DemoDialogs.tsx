@@ -10,15 +10,15 @@ const flag = (on: boolean) => (on ? "" : undefined);
 
 function Head({ icon, title, sub }: { icon: string; title: string; sub: string }) {
     return (
-        <div className="ad-modal-h">
-            <span className="ad-modal-ic">
+        <div className="pd-modal-h">
+            <span className="pd-modal-ic">
                 <Ic n={icon} size={20} />
             </span>
             <div>
-                <div className="ad-modal-t">{title}</div>
-                <div className="ad-sub">{sub}</div>
+                <div className="pd-modal-t">{title}</div>
+                <div className="pd-sub">{sub}</div>
             </div>
-            <span className="ad-x" data-d="modal-close">
+            <span className="pd-x" data-d="modal-close">
                 <Ic n="x" />
             </span>
         </div>
@@ -28,7 +28,7 @@ function Head({ icon, title, sub }: { icon: string; title: string; sub: string }
 function Barcode({ text }: { text: string }) {
     const { bars, width } = code39(text);
     return (
-        <svg className="ad-bars" viewBox={`0 0 ${width} 40`} preserveAspectRatio="none" aria-hidden="true">
+        <svg className="pd-bars" viewBox={`0 0 ${width} 40`} preserveAspectRatio="none" aria-hidden="true">
             {bars.map(([x, w], i) => (
                 <rect key={i} x={x} y="0" width={w} height="40" />
             ))}
@@ -39,15 +39,15 @@ function Barcode({ text }: { text: string }) {
 function LabelFace() {
     return (
         <>
-            <div className="ad-label-1">
+            <div className="pd-label-1">
                 <b>{NEW_GEM.id}</b>
                 <b>{NEW_GEM.carat} ct</b>
             </div>
-            <div className="ad-label-2l">
+            <div className="pd-label-2l">
                 {NEW_GEM.type} · {NEW_GEM.shape} · {NEW_GEM.kind}
             </div>
             <Barcode text={NEW_GEM.id} />
-            <div className="ad-label-3">{NEW_GEM.id}</div>
+            <div className="pd-label-3">{NEW_GEM.id}</div>
         </>
     );
 }
@@ -57,24 +57,24 @@ function PrintBarcode({ stage }: { stage: "ready" | "printing" | "done" }) {
         <>
             <Head icon="barcode" title="Print Barcode" sub={`1 label for ${NEW_GEM.id}`} />
             {/* the label comes out of the printer's slot, a row at a time */}
-            <div className="ad-print" data-stage={stage}>
-                <span className="ad-slot" />
-                <div className="ad-label-ghost">
+            <div className="pd-print" data-stage={stage}>
+                <span className="pd-slot" />
+                <div className="pd-label-ghost">
                     <LabelFace />
                 </div>
-                <div className="ad-label-out">
-                    <div className="ad-label-card">
+                <div className="pd-label-out">
+                    <div className="pd-label-card">
                         <LabelFace />
                     </div>
                 </div>
-                <span className="ad-print-ok">
+                <span className="pd-print-ok">
                     <Ic n="check" size={18} stroke={3} />
                 </span>
             </div>
-            <div className="ad-modal-f">
-                <span className="ad-btn">Cancel</span>
-                <span className="ad-btn ad-btn-go ad-btn-w2" data-d="label-print">
-                    {stage === "printing" ? <i className="ad-spin" /> : <Ic n={stage === "done" ? "check" : "printer"} />}
+            <div className="pd-modal-f">
+                <span className="pd-btn">Cancel</span>
+                <span className="pd-btn pd-btn-go pd-btn-w2" data-d="label-print">
+                    {stage === "printing" ? <i className="pd-spin" /> : <Ic n={stage === "done" ? "check" : "printer"} />}
                     {stage === "printing" ? "Printing…" : stage === "done" ? "Printed" : "Print label"}
                 </span>
             </div>
@@ -87,28 +87,28 @@ function PickCustomer({ m }: { m: Extract<Modal, { kind: "doc" }> }) {
     return (
         <>
             <Head icon="filePlus" title={m.doc === "memo" ? "Create Memo Out" : "Create Invoice"} sub="Choose a customer for 1 stone." />
-            <div className="ad-modal-b">
-                <div className="ad-field">
-                    <div className="ad-label">
+            <div className="pd-modal-b">
+                <div className="pd-field">
+                    <div className="pd-label">
                         <span>
                             Customer<em>*</em>
                         </span>
                     </div>
-                    <div className="ad-input ad-pick" data-d="customer" data-focus={flag(m.open)}>
+                    <div className="pd-input pd-pick" data-d="customer" data-focus={flag(m.open)}>
                         <Ic n="search" />
-                        {m.customer ? <span>{m.customer}</span> : <span className="ad-ph">Search Customer</span>}
+                        {m.customer ? <span>{m.customer}</span> : <span className="pd-ph">Search Customer</span>}
                         <Ic n="down" />
                     </div>
                     {m.open && (
-                        <div className="ad-menu ad-people">
-                            <div className="ad-people-q">
+                        <div className="pd-menu pd-people">
+                            <div className="pd-people-q">
                                 <Ic n="search" />
                                 {m.q ? <span>{m.q}</span> : null}
-                                <i className="ad-caret" />
-                                {!m.q && <span className="ad-ph">Search Customer</span>}
+                                <i className="pd-caret" />
+                                {!m.q && <span className="pd-ph">Search Customer</span>}
                             </div>
                             {doc.customers.map((c, i) => (
-                                <div key={c.code} className="ad-person" data-d={`person-${i}`} data-first={flag(i === 0 && !!m.q)}>
+                                <div key={c.code} className="pd-person" data-d={`person-${i}`} data-first={flag(i === 0 && !!m.q)}>
                                     <span>
                                         <b>
                                             {c.name} ({c.code})
@@ -122,9 +122,9 @@ function PickCustomer({ m }: { m: Extract<Modal, { kind: "doc" }> }) {
                     )}
                 </div>
             </div>
-            <div className="ad-modal-f">
-                <span className="ad-btn">Cancel</span>
-                <span className="ad-btn ad-btn-go" data-d="continue" data-off={flag(!m.customer)}>
+            <div className="pd-modal-f">
+                <span className="pd-btn">Cancel</span>
+                <span className="pd-btn pd-btn-go" data-d="continue" data-off={flag(!m.customer)}>
                     Continue
                 </span>
             </div>
@@ -143,8 +143,8 @@ function Sheet({ kind, customer }: { kind: Doc; customer: string | null }) {
     });
     const who = doc.customers[0];
     return (
-        <div className="ad-doc">
-            <div className="ad-doc-h">
+        <div className="pd-doc">
+            <div className="pd-doc-h">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/design/a0624d387c799bef34880b03ced88e69.webp" alt="" width={85} height={28} />
                 <span>
@@ -152,7 +152,7 @@ function Sheet({ kind, customer }: { kind: Doc; customer: string | null }) {
                     <span>{doc.no}</span>
                 </span>
             </div>
-            <div className="ad-doc-m">
+            <div className="pd-doc-m">
                 <span>
                     {memo ? "On memo to" : "Billed to"}
                     <b>{customer ?? who.name}</b>
@@ -167,13 +167,13 @@ function Sheet({ kind, customer }: { kind: Doc; customer: string | null }) {
                     <b>{due}</b>
                 </span>
             </div>
-            <div className="ad-doc-l ad-doc-lh">
+            <div className="pd-doc-l pd-doc-lh">
                 <span>Stone</span>
                 <span>Carat</span>
                 <span>Price/ct</span>
                 <span>Amount</span>
             </div>
-            <div className="ad-doc-l">
+            <div className="pd-doc-l">
                 <span>
                     <GemTile g={doc.gem} size={34} />
                     <span>
@@ -185,8 +185,8 @@ function Sheet({ kind, customer }: { kind: Doc; customer: string | null }) {
                 <span>$ {doc.price}</span>
                 <span>$ {doc.total}</span>
             </div>
-            <div className="ad-doc-t">
-                <span className="ad-doc-ok">
+            <div className="pd-doc-t">
+                <span className="pd-doc-ok">
                     <Ic n="check" size={13} stroke={3} />
                     {memo ? "Tracked until it returns" : "Sent to receivables"}
                 </span>
@@ -202,14 +202,14 @@ function Sheet({ kind, customer }: { kind: Doc; customer: string | null }) {
 export const Dialogs = memo(function Dialogs({ m, on }: { m: Modal | null; on: boolean }) {
     const sheet = m?.kind === "doc" && m.stage === "sheet";
     return (
-        <div className="ad-stage">
+        <div className="pd-stage">
             {m && !sheet && (
-                <div className="ad-modal" data-kind={m.kind} data-on={flag(on)}>
+                <div className="pd-modal" data-kind={m.kind} data-on={flag(on)}>
                     {m.kind === "barcode" ? <PrintBarcode stage={m.stage} /> : <PickCustomer m={m} />}
                 </div>
             )}
             {m?.kind === "doc" && sheet && (
-                <div className="ad-page" data-on={flag(on)}>
+                <div className="pd-page" data-on={flag(on)}>
                     <Sheet key={m.doc} kind={m.doc} customer={m.customer} />
                 </div>
             )}
