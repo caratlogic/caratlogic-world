@@ -5,7 +5,6 @@
     },
     "hero": {
         "pill": "Cloud-based diamond & gem inventory software",
-        "pillAccent": "software",
         "title": "Diamond and Gem Inventory, Sales & KYC.",
         "titleMuted": "All in One Place.",
         "lead": "Track every stone, manage memos and orders, monitor payments, and onboard customers and suppliers with <dark>customizable KYC workflows.</dark>",
@@ -186,15 +185,6 @@
             "paid": "Paid",
             "outstanding": "Outstanding",
             "overdue": "Overdue"
-        },
-        "viz": {
-            "ask": [
-                "Do you have an oval ruby, around 2.5 ct?",
-                "Any cushion sapphires over 3 ct?",
-                "I need an Asscher-cut emerald, 1 ct."
-            ],
-            "today": "Today",
-            "returned": "Returned"
         },
         "benefits": [
             {

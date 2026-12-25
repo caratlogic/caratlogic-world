@@ -5,7 +5,6 @@
     },
     "hero": {
         "pill": "Cloudbasierte Bestandssoftware für Diamanten & Edelsteine",
-        "pillAccent": "Bestandssoftware",
         "title": "Diamant- und Edelsteinbestand, Verkauf & KYC.",
         "titleMuted": "Alles an einem Ort.",
         "lead": "Verfolgen Sie jeden Stein, verwalten Sie Memos und Aufträge, behalten Sie Zahlungen im Blick und binden Sie Kunden und Lieferanten mit <dark>anpassbaren KYC-Abläufen</dark> ein.",
@@ -186,15 +185,6 @@
             "paid": "Bezahlt",
             "outstanding": "Offen",
             "overdue": "Überfällig"
-        },
-        "viz": {
-            "ask": [
-                "Haben Sie einen ovalen Rubin, etwa 2,5 ct?",
-                "Haben Sie Cushion-Saphire über 3 ct?",
-                "Ich suche einen Smaragd im Asscher-Schliff, 1 ct."
-            ],
-            "today": "Heute",
-            "returned": "Zurück"
         },
         "benefits": [
             {

@@ -13,12 +13,11 @@ import {
     useScroll,
     useSpring,
     useTransform,
+    type Variants,
 } from "motion/react";
 import { useTranslations } from "next-intl";
 import { EASE, Reveal } from "./motion";
-import { ScrubHeading, TiltCard } from "./section2-fx";
-import { useOnScreen } from "./PlatformViz";
-import { BENEFIT_VIZ } from "./BenefitViz";
+import { ScrubHeading, TiltCard, spotlightMove } from "./section2-fx";
 import "./section2.css";
 
 
@@ -113,6 +112,39 @@ function Step({ n, padTop, title, text, on, current, children }: { n: number; pa
     );
 }
 
+const benefitCard: CSSProperties = {
+    position: "relative",
+    overflow: "hidden",
+    borderRadius: 22,
+    padding: "36px 32px",
+    minHeight: 230,
+    boxSizing: "border-box",
+    background: "#ffffff",
+    border: "1px solid #e3ebe6",
+    boxShadow: "0 18px 40px rgba(16,40,28,0.07)",
+    color: "#111114",
+    display: "flex",
+    flexDirection: "column",
+    gap: 14,
+};
+
+/** Benefit card icons; titles and texts are home.section2.benefits (same order). */
+const BENEFIT_ICONS: ReactNode[] = [
+    <>
+        <circle cx="11" cy="11" r="7" />
+        <path d="m21 21-4.3-4.3" />
+    </>,
+    <>
+        <path d="m22 2-7 20-4-9-9-4z" />
+        <path d="M22 2 11 13" />
+    </>,
+    <>
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 10h18" />
+        <path d="M7 15h4" />
+    </>,
+];
+
 type Copy = { title: string; text: string };
 
 /** White pulses flowing through the pipe: how many ride each strand, and their speed in viewBox units per ms. */
@@ -120,20 +152,12 @@ const PULSES_PER_ROUTE = 2;
 const PULSE_SPEED = 0.22;
 const PULSE_COUNT = PULSE_ROUTES.length * PULSES_PER_ROUTE;
 
-/** A benefit card: the copy, and a small live scene of it. */
-function Bay({ title, text, i }: Copy & { i: number }) {
-    const [ref, on] = useOnScreen<HTMLDivElement>();
-    const Viz = BENEFIT_VIZ[i];
-    return (
-        <div ref={ref} className="s2-bay">
-            <div className="s2-bay-copy">
-                <h3>{title}</h3>
-                <p>{text}</p>
-            </div>
-            <Viz active={on} />
-        </div>
-    );
-}
+/** Benefit cards rise out of a slight backwards lean, one after another. */
+const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
+const benefitIn: Variants = {
+    hidden: { opacity: 0, y: 40, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
+    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.75, ease: EASE } },
+};
 
 export function Section2() {
     const reduce = useReducedMotion();
@@ -479,14 +503,24 @@ export function Section2() {
 
             {/* benefit cards */}
             <motion.div
-                className="s2-bays"
-                initial={reduce ? false : { opacity: 0, y: 36 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.75, ease: EASE }}
+                className="cl-cards"
+                style={{ maxWidth: 1200, margin: "80px auto 0" }}
+                variants={benefitGroup}
+                initial={reduce ? false : "hidden"}
+                whileInView="show"
+                viewport={{ once: true, amount: 0.25 }}
             >
                 {benefits.map((b, i) => (
-                    <Bay key={i} i={i} {...b} />
+                    <motion.div key={i} className="s2-spot" style={benefitCard} variants={benefitIn} whileHover={reduce ? undefined : { y: -6 }} onPointerMove={spotlightMove}>
+                        <span className="s2-icon" style={{ width: 44, height: 44, borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                {BENEFIT_ICONS[i]}
+                            </svg>
+                        </span>
+                        <h3 style={{ margin: "8px 0 0", fontSize: 26, lineHeight: 1.15, fontWeight: 600, letterSpacing: "-0.02em", color: "#0c0c10" }}>{b.title}</h3>
+                        <p style={{ margin: 0, fontSize: 16, lineHeight: 1.55, color: "#5f6663" }}>{b.text}</p>
+                        <span aria-hidden="true" className="s2-dash" style={{ position: "absolute", left: 32, right: 32, bottom: 18, height: 2 }} />
+                    </motion.div>
                 ))}
             </motion.div>
         </section>

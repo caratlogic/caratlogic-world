@@ -5,7 +5,6 @@
     },
     "hero": {
         "pill": "Software de inventario de diamantes y gemas en la nube",
-        "pillAccent": "Software",
         "title": "Inventario de diamantes y gemas, ventas y KYC.",
         "titleMuted": "Todo en un solo lugar.",
         "lead": "Controle cada piedra, gestione memos y pedidos, supervise los pagos y dé de alta a clientes y proveedores con <dark>flujos KYC personalizables.</dark>",
@@ -186,15 +185,6 @@
             "paid": "Pagado",
             "outstanding": "Pendiente",
             "overdue": "Vencido"
-        },
-        "viz": {
-            "ask": [
-                "¿Tienen un rubí ovalado de unos 2,5 ct?",
-                "¿Tienen zafiros cojín de más de 3 ct?",
-                "Busco una esmeralda talla Asscher, 1 ct."
-            ],
-            "today": "Hoy",
-            "returned": "Devuelto"
         },
         "benefits": [
             {

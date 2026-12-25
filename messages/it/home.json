@@ -5,7 +5,6 @@
     },
     "hero": {
         "pill": "Software di inventario in cloud per diamanti e gemme",
-        "pillAccent": "Software",
         "title": "Inventario di diamanti e gemme, vendite e KYC.",
         "titleMuted": "Tutto in un unico posto.",
         "lead": "Tenga traccia di ogni pietra, gestisca memo e ordini, monitori i pagamenti ed esegua l’onboarding di clienti e fornitori con <dark>flussi KYC personalizzabili.</dark>",
@@ -186,15 +185,6 @@
             "paid": "Pagato",
             "outstanding": "Da incassare",
             "overdue": "Scaduto"
-        },
-        "viz": {
-            "ask": [
-                "Avete un rubino ovale di circa 2,5 ct?",
-                "Avete zaffiri cushion oltre i 3 ct?",
-                "Cerco uno smeraldo taglio Asscher, 1 ct."
-            ],
-            "today": "Oggi",
-            "returned": "Rientrato"
         },
         "benefits": [
             {

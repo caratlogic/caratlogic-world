@@ -249,7 +249,7 @@
 }
 
 /* The two total cards stand above the frame, either side of the headline copy, and never over the demo. They shrink
-   towards the outer edge on narrower desktops, and leave when there is none. */
+   towards the outer edge on narrower desktops, and leave when there is no room. */
 .hx-side {
     bottom: calc(100% + 14px);
     z-index: 5;
@@ -414,17 +414,6 @@
     width: 14px;
     height: auto;
     display: block;
-}
-/* The serif runs small and thin, and has no bold cut: the pill's accent word is set larger, in solid green, and
-   thickened with a stroke of its own colour. The line's height stays the same. */
-.hx-badge-line .cl-accent {
-    font-size: 1.5em;
-    line-height: 1;
-    vertical-align: -0.03em;
-    letter-spacing: 0.005em;
-    background: none;
-    color: #245c3e;
-    -webkit-text-stroke: 0.045em #245c3e;
 }
 .hx-badge-chev {
     transition: transform 0.3s ease;

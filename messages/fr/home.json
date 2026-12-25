@@ -5,7 +5,6 @@
     },
     "hero": {
         "pill": "Logiciel d’inventaire de diamants et de pierres dans le cloud",
-        "pillAccent": "Logiciel",
         "title": "Inventaire de diamants et de pierres précieuses, ventes et KYC.",
         "titleMuted": "Tout au même endroit.",
         "lead": "Suivez chaque pierre, gérez mémos et commandes, surveillez les paiements et faites entrer en relation clients et fournisseurs grâce à des <dark>processus KYC personnalisables.</dark>",
@@ -186,15 +185,6 @@
             "paid": "Payé",
             "outstanding": "Impayé",
             "overdue": "En retard"
-        },
-        "viz": {
-            "ask": [
-                "Avez-vous un rubis ovale d’environ 2,5 ct ?",
-                "Des saphirs coussin de plus de 3 ct ?",
-                "Je cherche une émeraude taille Asscher, 1 ct."
-            ],
-            "today": "Aujourd’hui",
-            "returned": "Rendu"
         },
         "benefits": [
             {

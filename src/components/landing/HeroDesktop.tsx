@@ -4,7 +4,6 @@ import { useRef, type CSSProperties, type PointerEvent } from "react";
 import { motion, useMotionValue, useReducedMotion, useScroll, useSpring } from "motion/react";
 import { useTranslations } from "next-intl";
 import { MotionLink } from "@/i18n/MotionLink";
-import { AccentText } from "./accent";
 import { EASE } from "./motion";
 import { AccentLast, Glint, RevealWords } from "./hero-fx";
 import { HeroField } from "./HeroField";
@@ -84,9 +83,7 @@ export function HeroDesktop() {
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src="/design/logo-mark-96.png" alt="" />
                         </span>
-                        <span className="hx-badge-line">
-                            <AccentText text={t("pill")} accent={t("pillAccent")} />
-                        </span>
+                        {t("pill")}
                         <svg className="hx-badge-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#111114" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                             <path d="m9 6 6 6-6 6" />
                         </svg>
