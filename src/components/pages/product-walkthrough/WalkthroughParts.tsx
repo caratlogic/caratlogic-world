@@ -1,12 +1,11 @@
 "use client";
 
-import { motion, useReducedMotion, type Variants } from "motion/react";
 import { useEffect, useRef } from "react";
 import { useTranslations } from "next-intl";
-import { EASE } from "@/components/landing/motion";
 import { VideoSlot, playWithSound } from "@/components/site/VideoSlot";
 import { VIDEOS, type VideoKey } from "@/components/site/videos";
 import { CHAPTERS } from "./chapters";
+import { enter } from "@/components/site/enter";
 
 /*
  * Walkthrough pieces shared by desktop and phones:
@@ -66,18 +65,14 @@ export function AmbientVideo({ video, compact = false }: { video: VideoKey; comp
     );
 }
 
-const gridIn: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.06 } } };
-const cardIn: Variants = { hidden: { opacity: 0, y: 18 }, show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: EASE } } };
-
 /** The chapters as cards: thumbnail with a play button, number and name. A click plays that chapter with sound. */
 export function ChapterCards({ compact = false }: { compact?: boolean }) {
     const t = useTranslations("walkthrough");
-    const reduce = useReducedMotion();
     const prefix = compact ? "m-" : "";
     return (
-        <motion.nav aria-label={t("chaptersNav")} className={compact ? "wk-cards wk-cards-m" : "wk-cards"} variants={gridIn} initial={reduce ? false : "hidden"} animate="show" data-lenis-prevent={compact ? "" : undefined}>
+        <nav aria-label={t("chaptersNav")} className={compact ? "wk-cards wk-cards-m" : "wk-cards"}>
             {CHAPTERS.map((c, i) => (
-                <motion.a key={c.id} href={`#${prefix}${c.id}`} className="wk-card" variants={cardIn} onClick={() => playWithSound(c.video)}>
+                <a key={c.id} href={`#${prefix}${c.id}`} className="wk-card" {...enter(0.15 + i * 0.05)} onClick={() => playWithSound(c.video)}>
                     <span className="wk-card-thumb">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img src={VIDEOS[c.video].poster} alt="" loading="lazy" decoding="async" />
@@ -91,8 +86,8 @@ export function ChapterCards({ compact = false }: { compact?: boolean }) {
                         <span className="wk-card-n">{String(i + 1).padStart(2, "0")}</span>
                         {t(`chapters.${c.id}.nav`)}
                     </span>
-                </motion.a>
+                </a>
             ))}
-        </motion.nav>
+        </nav>
     );
 }

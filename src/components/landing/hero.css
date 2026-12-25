@@ -58,29 +58,40 @@
 
 /* Fine grid that fades out from the top centre */
 
-/* Soft brand-green aura drifting behind the copy */
+/* Soft brand-green aura drifting behind the copy. The glows are small pictures of the finished blur (glow-*.webp), a
+   little larger than their box where the blur spills out: blurring them live cost the graphics card work on every frame. */
 .hx-aura {
     position: absolute;
     pointer-events: none;
-    border-radius: 999px;
-    filter: blur(80px);
     opacity: 0.5;
+}
+.hx-aura::before,
+.hx-fire::before {
+    content: "";
+    position: absolute;
+    background: center / 100% 100% no-repeat;
 }
 .hx-aura-a {
     width: 520px;
     height: 360px;
     left: 8%;
     top: 40px;
-    background: radial-gradient(closest-side, rgba(127, 200, 143, 0.55), transparent);
     animation: hxDrift 18s ease-in-out infinite alternate;
+}
+.hx-aura-a::before {
+    inset: -66.7% -46.2%;
+    background-image: url("/design/glow-aura-a.webp");
 }
 .hx-aura-b {
     width: 560px;
     height: 380px;
     right: 6%;
     top: 160px;
-    background: radial-gradient(closest-side, rgba(159, 216, 176, 0.45), rgba(190, 210, 255, 0.2) 60%, transparent);
     animation: hxDrift 22s ease-in-out -6s infinite alternate-reverse;
+}
+.hx-aura-b::before {
+    inset: -63.2% -42.9%;
+    background-image: url("/design/glow-aura-b.webp");
 }
 @keyframes hxDrift {
     0% {
@@ -101,19 +112,12 @@
     top: -70px;
     height: 300px;
     pointer-events: none;
-    border-radius: 50%;
-    background: conic-gradient(
-        from 200deg at 50% 70%,
-        rgba(127, 200, 143, 0.8),
-        rgba(160, 220, 255, 0.7),
-        rgba(190, 170, 255, 0.65),
-        rgba(255, 200, 220, 0.6),
-        rgba(255, 228, 170, 0.6),
-        rgba(127, 200, 143, 0.8)
-    );
-    filter: blur(70px);
     opacity: 0.55;
     animation: hxFire 14s ease-in-out infinite alternate;
+}
+.hx-fire::before {
+    inset: -70% -20.2%;
+    background-image: url("/design/glow-fire.webp");
 }
 @keyframes hxFire {
     0% {
@@ -126,14 +130,12 @@
     }
 }
 
-/* Product frame: frosted bezel with a lit top rim */
+/* Product frame: a pale bezel with a lit top rim */
 .hx-frame {
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(240, 244, 242, 0.85));
     border: 1px solid rgba(255, 255, 255, 0.9);
     box-shadow: 0 1px 0 rgba(255, 255, 255, 1) inset, 0 0 0 1px rgba(16, 40, 28, 0.07), 0 40px 80px -20px rgba(16, 40, 28, 0.25),
         0 20px 40px -24px rgba(16, 40, 28, 0.2);
-    -webkit-backdrop-filter: blur(10px);
-    backdrop-filter: blur(10px);
 }
 .hx-frame::before {
     content: "";
@@ -254,6 +256,23 @@
     bottom: calc(100% + 14px);
     z-index: 5;
     pointer-events: none;
+    will-change: transform, translate;
+    transition: translate 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* the cards also drift up a little ahead of the page */
+@supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .hx-side {
+            animation: hxSide linear both;
+            animation-timeline: scroll(root);
+            animation-range: 0px 1200px;
+        }
+    }
+}
+@keyframes hxSide {
+    to {
+        transform: translate3d(0, calc(var(--depth) * -120px), 0);
+    }
 }
 .hx-side-l {
     left: calc(50% - min(700px, 50vw - 28px));
@@ -374,7 +393,22 @@
     right: 0;
     height: 1080px;
     pointer-events: none;
-    will-change: transform, opacity;
+}
+/* it drifts up slower than the page and fades out as the hero scrolls past, run by the browser's own scrolling */
+@supports (animation-timeline: scroll()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .hx-field {
+            animation: hxField linear both;
+            animation-timeline: scroll(root);
+            animation-range: 0px 110vh;
+        }
+    }
+}
+@keyframes hxField {
+    to {
+        transform: translate3d(0, 38.5vh, 0);
+        opacity: 0;
+    }
 }
 .hx-field-m {
     height: 760px;

@@ -48,7 +48,7 @@ export function WalkthroughDesktop() {
             <section className="wk-hero">
                 <span aria-hidden="true" className="wk-glow" />
                 <div className="wk-hero-in">
-                    <Reveal>
+                    <Reveal first>
                         <span className="wk-pill">
                             <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M8 5.5v13l10.5-6.5z" />
@@ -56,15 +56,15 @@ export function WalkthroughDesktop() {
                             {t("hero.pill", { count: CHAPTERS.length })}
                         </span>
                     </Reveal>
-                    <Reveal as="div" delay={0.06}>
+                    <Reveal first as="div" delay={0.06}>
                         <h1>
                             <AccentLast text={t("hero.title")} />
                         </h1>
                     </Reveal>
-                    <Reveal delay={0.12}>
+                    <Reveal first delay={0.12}>
                         <p className="wk-lead">{t("hero.lead")}</p>
                     </Reveal>
-                    <Reveal delay={0.18} style={{ marginTop: 8 }}>
+                    <Reveal first delay={0.18} style={{ marginTop: 8 }}>
                         <MotionLink
                             href={DEMO}
                             className="cl-btn"

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { ContactPage } from "@/components/pages/contact/ContactPage";
 import { pageMetadata } from "@/i18n/metadata";
 import { PageMessages } from "@/i18n/PageMessages";
@@ -14,9 +13,7 @@ export default async function Page({ params }: LocaleParams) {
     await pageLocale(params);
     return (
         <PageMessages ns="contact">
-            <Suspense fallback={null}>
-                <ContactPage />
-            </Suspense>
+            <ContactPage />
         </PageMessages>
     );
 }

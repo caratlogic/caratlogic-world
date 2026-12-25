@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring, useTransform, useVelocity } from "motion/react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import "./cursor.css";
 
 /*
@@ -13,7 +13,16 @@ import "./cursor.css";
  *   asks for with data-cursor="view | gem | pause | tilt" (see ICONS).
  * - Over form fields and iframes it steps aside and the system cursor comes back.
  * - Clicking throws off a few small sparkles.
+ *
+ * Moving it must cost next to nothing, or it feels heavier than the computer's own cursor: each move only writes a
+ * position (no React render, no springs), aimed a few milliseconds ahead to make up for the time a frame takes to
+ * reach the screen.
  */
+
+/** How far ahead the cursor is drawn (ms), how far that may be (px), and when a pause counts as a stop (ms). */
+const AHEAD = 10;
+const MAX_AHEAD = 22;
+const STOPPED = 34;
 
 type Mode = "default" | "link" | "view" | "gem" | "pause" | "tilt" | "native";
 /** `offset` moves the bubble off the pointer (down-right), so it never covers what is being pointed at. */
@@ -76,11 +85,8 @@ export function DiamondCursor() {
     const [sparks, setSparks] = useState<Spark[]>([]);
     const sparkId = useRef(0);
 
-    const x = useMotionValue(-100);
-    const y = useMotionValue(-100);
-    // Lean into horizontal speed: only the rotation is smoothed, the position follows the pointer exactly.
-    const rawLean = useTransform(useVelocity(x), [-2400, 0, 2400], [-24, 0, 24], { clamp: true });
-    const lean = useSpring(rawLean, { stiffness: 380, damping: 32 });
+    const shapeRef = useRef<HTMLDivElement>(null);
+    const dotRef = useRef<HTMLDivElement>(null);
 
     // Only for a real mouse or trackpad.
     useEffect(() => {
@@ -97,11 +103,42 @@ export function DiamondCursor() {
         const root = document.documentElement;
         root.classList.add("dc-on");
         let current: Mode = "default";
+        let on = false;
+        const show = (v: boolean) => {
+            if (v !== on) setShown((on = v));
+        };
+        // where the pointer is, and its smoothed speed (px/ms)
+        const at = { x: -100, y: -100, t: 0, vx: 0, vy: 0 };
+        let stop = 0;
+        const place = (x: number, y: number, lean: number) => {
+            const to = `${x.toFixed(1)}px ${y.toFixed(1)}px`;
+            if (dotRef.current) dotRef.current.style.translate = to;
+            if (!shapeRef.current) return;
+            shapeRef.current.style.translate = to;
+            shapeRef.current.style.setProperty("--lean", `${lean.toFixed(1)}deg`);
+        };
+        const settle = () => {
+            at.vx = at.vy = 0;
+            shapeRef.current?.setAttribute("data-still", "");
+            place(at.x, at.y, 0);
+        };
         const onMove = (e: PointerEvent) => {
             if (e.pointerType !== "mouse") return;
-            x.set(e.clientX);
-            y.set(e.clientY);
-            setShown(true);
+            const dt = e.timeStamp - at.t;
+            const moving = dt > 0 && dt < 60;
+            if (dt > 0) {
+                at.vx = moving ? at.vx * 0.4 + ((e.clientX - at.x) / dt) * 0.6 : 0;
+                at.vy = moving ? at.vy * 0.4 + ((e.clientY - at.y) / dt) * 0.6 : 0;
+            }
+            at.x = e.clientX;
+            at.y = e.clientY;
+            at.t = e.timeStamp;
+            const ahead = (v: number) => Math.min(Math.max(v * AHEAD, -MAX_AHEAD), MAX_AHEAD);
+            place(at.x + ahead(at.vx), at.y + ahead(at.vy), Math.min(Math.max(at.vx * 10, -24), 24));
+            if (shapeRef.current?.hasAttribute("data-still")) shapeRef.current.removeAttribute("data-still");
+            window.clearTimeout(stop);
+            stop = window.setTimeout(settle, STOPPED);
+            show(true);
         };
         const onOver = (e: PointerEvent) => {
             const next = resolve(e.target as Element);
@@ -111,7 +148,7 @@ export function DiamondCursor() {
             }
         };
         const onLeave = (e: PointerEvent) => {
-            if (!e.relatedTarget) setShown(false);
+            if (!e.relatedTarget) show(false);
         };
         const onDown = (e: PointerEvent) => {
             if (e.pointerType !== "mouse") return;
@@ -122,7 +159,7 @@ export function DiamondCursor() {
             window.setTimeout(() => setSparks((s) => s.filter((p) => p.id !== id)), 700);
         };
         const onUp = () => setDown(false);
-        const onBlur = () => setShown(false);
+        const onBlur = () => show(false);
         window.addEventListener("pointermove", onMove, { passive: true });
         document.addEventListener("pointerover", onOver, { passive: true });
         document.addEventListener("pointerout", onLeave, { passive: true });
@@ -131,6 +168,7 @@ export function DiamondCursor() {
         window.addEventListener("blur", onBlur);
         return () => {
             root.classList.remove("dc-on");
+            window.clearTimeout(stop);
             window.removeEventListener("pointermove", onMove);
             document.removeEventListener("pointerover", onOver);
             document.removeEventListener("pointerout", onLeave);
@@ -138,7 +176,7 @@ export function DiamondCursor() {
             window.removeEventListener("pointerup", onUp);
             window.removeEventListener("blur", onBlur);
         };
-    }, [enabled, x, y]);
+    }, [enabled]);
 
     if (!enabled) return null;
 
@@ -147,7 +185,7 @@ export function DiamondCursor() {
     return (
         <div aria-hidden="true">
             {/* the shape on the pointer: diamond at rest, an icon bubble over things */}
-            <motion.div className={look ? "dc-follow" : "dc-follow dc-blend"} style={{ x, y, rotate: look ? 0 : lean }}>
+            <div ref={shapeRef} className={look ? "dc-follow" : "dc-follow dc-blend dc-lean"}>
                 <motion.div
                     className={look ? "dc-shape" : "dc-shape dc-shape-rest"}
                     initial={false}
@@ -181,12 +219,12 @@ export function DiamondCursor() {
                         )}
                     </AnimatePresence>
                 </motion.div>
-            </motion.div>
+            </div>
 
             {/* the dot sits exactly on the pointer */}
-            <motion.div className="dc-follow dc-blend" style={{ x, y }}>
+            <div ref={dotRef} className="dc-follow dc-blend">
                 <motion.div className="dc-dot" initial={false} animate={{ scale: visible && (!look || look.offset) ? (down ? 1.8 : 1) : 0 }} transition={{ type: "spring", stiffness: 600, damping: 30 }} />
-            </motion.div>
+            </div>
 
             {/* sparkles thrown off by a click */}
             {sparks.map((s) => (

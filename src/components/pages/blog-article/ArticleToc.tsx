@@ -58,7 +58,6 @@ export function ArticleToc({ items, label }: { items: { id: string; text: string
                 ref={navRef}
                 aria-label={label}
                 className="flex max-h-[calc(100vh-200px)] flex-col gap-1 overflow-y-auto py-2 [mask-image:linear-gradient(to_bottom,transparent,#000_20px,#000_calc(100%-28px),transparent)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-                data-lenis-prevent=""
             >
                 {items.map((h) => {
                     const on = h.id === active;

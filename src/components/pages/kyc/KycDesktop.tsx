@@ -11,6 +11,7 @@ import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
 import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./kyc.css";
+import { enter } from "@/components/site/enter";
 
 /* ---------- shared bits ---------- */
 
@@ -128,11 +129,10 @@ const ctaBtn: CSSProperties = { display: "flex", alignItems: "center", gap: 16, 
 const ctaKnob: CSSProperties = { width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
 
 function Hero() {
-    const reduce = useReducedMotion();
     const t = useTranslations("kyc.hero");
     const tc = useTranslations("common.cta");
     const tn = useTranslations("common.nav");
-    const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
+    const rise = (i: number) => enter(0.05 + i * 0.1);
 
     return (
         <section style={{ position: "relative", padding: "104px 24px 96px", overflowX: "clip" }}>
@@ -181,9 +181,7 @@ function Hero() {
             {/* product video, framed like the home page's dashboard */}
             <motion.div
                 style={{ marginTop: 72 }}
-                initial={reduce ? false : { opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
+                {...enter(0.45)}
             >
                 <Showcase>
                     <VideoSlot video="kyc" />

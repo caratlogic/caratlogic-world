@@ -10,6 +10,7 @@ import { useGuides } from "./guides";
 import { GuideCard, ProductChips } from "./GuideParts";
 import { Link } from "@/i18n/navigation";
 import "./product-guides-mobile.css";
+import { enter } from "@/components/site/enter";
 
 function Arrow({ stroke }: { stroke: string }) {
     return (
@@ -36,20 +37,18 @@ export function ProductGuidesMobile() {
             {/* page header */}
             <section style={{ position: "relative", padding: "44px 20px 0", textAlign: "center" }}>
                 <span aria-hidden="true" className="gdm-glow" />
-                <motion.div initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }} style={{ position: "relative" }}>
+                <motion.div {...enter()} style={{ position: "relative" }}>
                     <PlatformPill>{tn("resources")}</PlatformPill>
                 </motion.div>
                 <motion.h1
-                    initial={reduce ? false : { opacity: 0, y: 18 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7, ease: EASE }}
+                    {...enter()}
                     style={{ position: "relative", margin: "16px 0 0", fontSize: 42, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
                 >
                     <AccentLast text={t("title")} />
                 </motion.h1>
                 <p style={{ position: "relative", margin: "14px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{t("meta.description")}</p>
                 {/* products: one row that scrolls sideways */}
-                <div className="gdm-chips" data-lenis-prevent="">
+                <div className="gdm-chips">
                     <ProductChips products={products} value={product} onChange={setProduct} counts={counts} idPrefix="gdm" />
                 </div>
                 <div style={{ height: 110 }} />
@@ -78,7 +77,7 @@ export function ProductGuidesMobile() {
 
             {/* posts */}
             <section style={{ padding: "8px 16px 64px", display: "flex", flexDirection: "column", gap: 36 }}>
-                <AnimatePresence mode="popLayout">
+                <AnimatePresence mode="popLayout" initial={false}>
                     {shown.map((g) => (
                         <GuideCard key={g.t} g={g} compact />
                     ))}

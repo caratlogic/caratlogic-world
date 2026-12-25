@@ -245,4 +245,117 @@
     }
 }
 
+/* The first screen's entrance (components/site/enter.ts): it runs from the first paint, before any script. */
+@media (prefers-reduced-motion: no-preference) {
+    [data-enter] {
+        animation: cl-enter 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+    [data-enter-soft] {
+        animation-name: cl-enter-soft;
+    }
+    [data-enter="1"] {
+        animation-delay: 0.05s;
+    }
+    [data-enter="2"] {
+        animation-delay: 0.10s;
+    }
+    [data-enter="3"] {
+        animation-delay: 0.15s;
+    }
+    [data-enter="4"] {
+        animation-delay: 0.20s;
+    }
+    [data-enter="5"] {
+        animation-delay: 0.25s;
+    }
+    [data-enter="6"] {
+        animation-delay: 0.30s;
+    }
+    [data-enter="7"] {
+        animation-delay: 0.35s;
+    }
+    [data-enter="8"] {
+        animation-delay: 0.40s;
+    }
+    [data-enter="9"] {
+        animation-delay: 0.45s;
+    }
+    [data-enter="10"] {
+        animation-delay: 0.50s;
+    }
+    [data-enter="11"] {
+        animation-delay: 0.55s;
+    }
+    [data-enter="12"] {
+        animation-delay: 0.60s;
+    }
+    [data-enter="13"] {
+        animation-delay: 0.65s;
+    }
+    [data-enter="14"] {
+        animation-delay: 0.70s;
+    }
+    [data-enter="15"] {
+        animation-delay: 0.75s;
+    }
+    [data-enter="16"] {
+        animation-delay: 0.80s;
+    }
+    [data-enter="17"] {
+        animation-delay: 0.85s;
+    }
+    [data-enter="18"] {
+        animation-delay: 0.90s;
+    }
+    [data-enter="19"] {
+        animation-delay: 0.95s;
+    }
+    [data-enter="20"] {
+        animation-delay: 1.00s;
+    }
+    [data-enter="21"] {
+        animation-delay: 1.05s;
+    }
+    [data-enter="22"] {
+        animation-delay: 1.10s;
+    }
+    [data-enter="23"] {
+        animation-delay: 1.15s;
+    }
+    [data-enter="24"] {
+        animation-delay: 1.20s;
+    }
+    [data-enter="25"] {
+        animation-delay: 1.25s;
+    }
+    [data-enter="26"] {
+        animation-delay: 1.30s;
+    }
+    [data-enter="27"] {
+        animation-delay: 1.35s;
+    }
+    [data-enter="28"] {
+        animation-delay: 1.40s;
+    }
+    [data-enter="29"] {
+        animation-delay: 1.45s;
+    }
+    [data-enter="30"] {
+        animation-delay: 1.50s;
+    }
+}
+@keyframes cl-enter {
+    from {
+        opacity: 0;
+        translate: 0 18px;
+    }
+}
+@keyframes cl-enter-soft {
+    from {
+        opacity: 0;
+        translate: 0 18px;
+        filter: blur(8px);
+    }
+}
+
 @source "../components";

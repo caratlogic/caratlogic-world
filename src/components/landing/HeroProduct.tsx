@@ -2,13 +2,14 @@
 
 import { useCallback, useEffect, useReducer, useRef, useSyncExternalStore, type CSSProperties, type ReactNode, type RefObject } from "react";
 import dynamic from "next/dynamic";
-import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "motion/react";
+import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useTranslations } from "next-intl";
 import { EASE } from "./motion";
 import { LiveNumber } from "./hero-fx";
 import { HeroToasts, type ToastFeedItem } from "./HeroToasts";
 import { ledgerAt, type Ledger, type Step } from "./demo/demo-data";
 import type { DemoEvent } from "./demo/LiveDemo";
+import { enter } from "@/components/site/enter";
 
 /*
  * The desktop hero's product: the frame that straightens as it scrolls up, the live demo working inside it, the bar
@@ -35,21 +36,48 @@ const BARS: [string, string][] = [
     ["100%", ACCENT],
 ];
 
-export type Pointer = { px: MotionValue<number>; py: MotionValue<number>; scrollY: MotionValue<number> };
-
 /** False while the server renders and the page hydrates, true after: for choices the server can't make. */
 const noSubscribe = () => () => {};
 const useHydrated = () => useSyncExternalStore(noSubscribe, () => true, () => false);
 
+/** How often a floating card takes a new place while the pointer moves (ms); the glide between is a CSS transition. */
+const FOLLOW_EVERY = 90;
+
 /**
- * Places a floating element at a depth: it follows the pointer and drifts up with the scroll by `depth`,
- * so nearer things (larger depth) move more than the product frame behind them.
+ * Places a floating element at a depth: it follows the pointer and drifts up with the scroll by `depth`, so nearer
+ * things (larger depth) move more than the product frame behind them. Both movements are CSS (`.hx-side`), so they
+ * stay smooth while the page is busy: the script only says where to go, a few times a second.
  */
-function Depth({ depth, pointer, className, children }: { depth: number; pointer: Pointer; className: string; children: ReactNode }) {
+function Depth({ depth, className, children }: { depth: number; className: string; children: ReactNode }) {
+    const ref = useRef<HTMLDivElement>(null);
     const reduce = useReducedMotion();
-    const x = useTransform(pointer.px, (v) => v * depth * 34);
-    const y = useTransform([pointer.py, pointer.scrollY], ([p, s]: number[]) => p * depth * 26 - s * depth * 0.1);
-    return <motion.div className={className} style={{ position: "absolute", x: reduce ? 0 : x, y: reduce ? 0 : y }}>{children}</motion.div>;
+    useEffect(() => {
+        const el = ref.current;
+        if (!el || reduce) return;
+        let timer = 0;
+        let x = 0;
+        let y = 0;
+        const place = () => {
+            timer = 0;
+            el.style.translate = `${((x / window.innerWidth - 0.5) * depth * 34).toFixed(1)}px ${((y / window.innerHeight - 0.5) * depth * 26).toFixed(1)}px`;
+        };
+        const onMove = (e: PointerEvent) => {
+            if (e.pointerType !== "mouse" || window.scrollY > window.innerHeight) return;
+            x = e.clientX;
+            y = e.clientY;
+            if (!timer) timer = window.setTimeout(place, FOLLOW_EVERY);
+        };
+        window.addEventListener("pointermove", onMove, { passive: true });
+        return () => {
+            window.clearTimeout(timer);
+            window.removeEventListener("pointermove", onMove);
+        };
+    }, [reduce, depth]);
+    return (
+        <div ref={ref} className={className} style={{ position: "absolute", "--depth": depth } as CSSProperties}>
+            {children}
+        </div>
+    );
 }
 
 /** The product frame leans back and sits a little smaller, then straightens to full size as it scrolls up. */
@@ -70,7 +98,7 @@ const whole = (n: number) => String(Math.round(n));
 type DemoState = { on: boolean; paused: boolean; playing: boolean; step: Step | null; jump: { n: number; step: Step }; run: number; ledger: Ledger; feed: ToastFeedItem[] | null; seen: number };
 const START: DemoState = { on: false, paused: false, playing: false, step: null, jump: { n: 0, step: "add" }, run: 0, ledger: ledgerAt("add"), feed: null, seen: 0 };
 
-export function HeroProduct({ pointer, wrapRef, gap }: { pointer: Pointer; wrapRef: RefObject<HTMLDivElement | null>; gap: string }) {
+export function HeroProduct({ wrapRef, gap }: { wrapRef: RefObject<HTMLDivElement | null>; gap: string }) {
     const reduce = useReducedMotion();
     const t = useTranslations("home.hero");
     const { ref: frameRef, scale, rotateX } = useFrameTilt();
@@ -132,7 +160,7 @@ export function HeroProduct({ pointer, wrapRef, gap }: { pointer: Pointer; wrapR
             <div aria-hidden="true" className="hx-fire" />
 
             {/* the book's two totals, above the frame on either side of the copy: they move as the demo adds, sends and sells */}
-            <Depth depth={0.9} pointer={pointer} className="hx-side hx-side-l">
+            <Depth depth={0.9} className="hx-side hx-side-l">
                 <motion.div {...fade(0)} aria-hidden="true" data-field-avoid className="cl-float cl-bob cl-glass hx-solid hx-card" style={{ ...chipBase, width: 228, padding: 16, flexDirection: "column", gap: 12, rotate: -5 }}>
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                         <span style={{ fontSize: 14.5, fontWeight: 500, color: "#5b6360" }}>{t("chips.totalCost")}</span>
@@ -156,7 +184,7 @@ export function HeroProduct({ pointer, wrapRef, gap }: { pointer: Pointer; wrapR
                     </motion.div>
                 </motion.div>
             </Depth>
-            <Depth depth={0.7} pointer={pointer} className="hx-side hx-side-r">
+            <Depth depth={0.7} className="hx-side hx-side-r">
                 <motion.div {...fade(1)} aria-hidden="true" data-field-avoid className="cl-float cl-bob2 cl-glass hx-solid hx-card" style={{ ...chipBase, width: 228, padding: 16, flexDirection: "column", gap: 12, rotate: 4 }}>
                     <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
                         <span style={{ width: 42, height: 42, borderRadius: 12, background: ACCENT, display: "grid", placeItems: "center", boxShadow: "0 6px 14px rgba(44,111,75,0.35)" }}>
@@ -184,7 +212,7 @@ export function HeroProduct({ pointer, wrapRef, gap }: { pointer: Pointer; wrapR
 
             <motion.div ref={frameRef} style={{ position: "relative", scale, rotateX, transformOrigin: "50% 0%", willChange: "transform" }}>
                 <motion.div
-                    {...(reduce ? {} : { initial: { opacity: 0, y: 64 }, animate: { opacity: 1, y: 0 }, transition: { duration: 1.2, ease: EASE, delay: 0.5 } })}
+                    {...enter(0.2)}
                     className="hx-frame"
                     data-cursor={on ? undefined : "view"}
                     style={{ position: "relative", padding: 14, borderRadius: 26, boxSizing: "border-box" }}
@@ -210,13 +238,13 @@ export function HeroProduct({ pointer, wrapRef, gap }: { pointer: Pointer; wrapR
                         </div>
                         <div style={{ position: "relative" }}>
                             {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src="/design/dashboard.png" alt={t("dashboardAlt")} aria-hidden={on || undefined} style={{ display: "block", width: "100%", height: "auto" }} />
+                            <img src="/design/dashboard.webp" alt={t("dashboardAlt")} aria-hidden={on || undefined} style={{ display: "block", width: "100%", height: "auto" }} />
                             {on && <LiveDemo paused={paused} jump={jump} onStep={onStep} onPlaying={onPlaying} onLedger={onLedger} onEvent={onEvent} />}
                         </div>
                     </div>
 
                     {/* what the demo has just done, over the browser bar: clear of the app's own buttons */}
-                    <motion.div {...(reduce ? {} : { initial: { opacity: 0, y: 20 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, ease: EASE, delay: 1.0 } })} className="cl-float" style={{ position: "absolute", right: CARD_SIDE, top: -6, zIndex: 4 }}>
+                    <motion.div {...enter(1.0)} className="cl-float" style={{ position: "absolute", right: CARD_SIDE, top: -6, zIndex: 4 }}>
                         <HeroToasts width={310} feed={toasts} />
                     </motion.div>
                     <div className="hx-dock">

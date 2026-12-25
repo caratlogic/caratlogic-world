@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion, type Variants } from "motion/react";
 import type { CSSProperties, ReactNode } from "react";
+import { enter } from "@/components/site/enter";
 
 /** Shared easing for UI interactions (menus, tabs, accordions). */
 export const EASE = [0.22, 1, 0.36, 1] as const;
@@ -24,11 +25,21 @@ type RevealProps = {
     /** @deprecated Reveals are opacity-only; kept so existing call sites still type-check. */
     y?: number;
     as?: "div" | "section" | "li" | "span" | "header" | "article";
+    /** On the first screen: enters from the first paint, without waiting for the page's scripts. */
+    first?: boolean;
 };
 
 /** Fades an element in once when it scrolls into view. */
-export function Reveal({ children, style, className, delay = 0, as = "div" }: RevealProps) {
+export function Reveal({ children, style, className, delay = 0, as = "div", first = false }: RevealProps) {
     const reduce = useReducedMotion();
+    if (first) {
+        const T = as;
+        return (
+            <T className={className} style={style} {...enter(delay)}>
+                {children}
+            </T>
+        );
+    }
     const M = motion[as];
     return (
         <M
@@ -55,8 +66,16 @@ export const itemVariants: Variants = {
 };
 
 /** Container that staggers its <StaggerItem> children in when scrolled into view. */
-export function Stagger({ children, style, className, stagger = 0.08 }: { children: ReactNode; style?: CSSProperties; className?: string; stagger?: number }) {
+export function Stagger({ children, style, className, stagger = 0.08, first = false }: { children: ReactNode; style?: CSSProperties; className?: string; stagger?: number; first?: boolean }) {
     const reduce = useReducedMotion();
+    // on the first screen it enters as one piece, from the first paint
+    if (first) {
+        return (
+            <div className={className} style={style} {...enter(0.1)}>
+                {children}
+            </div>
+        );
+    }
     return (
         <motion.div
             className={className}

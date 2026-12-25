@@ -13,6 +13,7 @@ import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
 import { ScreenShot, type ScreenKey } from "@/components/site/ScreenShot";
 import "./inventory-mobile.css";
+import { enter } from "@/components/site/enter";
 
 function Icon({ size, stroke, width, children }: { size: number; stroke: string; width: number; children: ReactNode }) {
     return (
@@ -45,13 +46,12 @@ const STONES: { meta: string; bg: string; fg: string }[] = [
 const tinyChip = (bg: string, fg: string): CSSProperties => ({ padding: "2px 8px", borderRadius: 999, background: bg, color: fg, fontSize: 9, fontWeight: 700, whiteSpace: "nowrap" });
 
 function Hero() {
-    const reduce = useReducedMotion();
     const t = useTranslations("inventory.hero");
     const tp = useTranslations("inventory.phone");
     const stones = tp.raw("stones") as { name: string; status: string }[];
     const filters = tp.raw("filters") as string[];
     const tn = useTranslations("common.nav");
-    const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
+    const rise = (i: number) => enter(0.05 + i * 0.1);
     return (
         <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
             <motion.div {...rise(0)} style={{ marginBottom: 16 }}>
@@ -80,9 +80,7 @@ function Hero() {
             </motion.ul>
             <motion.div
                 style={{ position: "relative", margin: "40px auto 0", width: 268, textAlign: "left" }}
-                initial={reduce ? false : { opacity: 0, y: 48 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.9, ease: EASE, delay: 0.35 }}
+                {...enter(0.35)}
             >
                 <div style={{ height: 430, padding: "10px 10px 0", borderRadius: "46px 46px 0 0", background: "linear-gradient(160deg, #2a2e2c 0%, #0c0f0e 100%)", boxShadow: "inset 0 0 0 2px #3a3f3c, 0 30px 60px rgba(16,24,20,0.22)", boxSizing: "border-box" }}>
                     <div style={{ position: "relative", height: "100%", borderRadius: "36px 36px 0 0", overflow: "hidden", background: "#f6f7f7", display: "flex", flexDirection: "column" }}>
@@ -118,9 +116,7 @@ function Hero() {
                                 <motion.div
                                     key={s.meta}
                                     style={{ display: "flex", alignItems: "center", gap: 10, padding: "9px 10px", borderRadius: 12, background: "#ffffff", border: "1px solid #edf0ee" }}
-                                    initial={reduce ? false : { opacity: 0, y: 10 }}
-                                    animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.5, ease: EASE, delay: 0.8 + i * 0.08 }}
+                                    {...enter(0.8 + i * 0.08)}
                                 >
                                     <span style={{ flex: "none", width: 34, height: 34, borderRadius: 10, background: "#f1f5f2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                         <Icon size={16} stroke="#317a51" width={2}>
@@ -170,16 +166,13 @@ function Hero() {
 /* ---------- sticky action bar ---------- */
 
 function ActionBar() {
-    const reduce = useReducedMotion();
     const tc = useTranslations("common.cta");
     const base: CSSProperties = { flex: 1, minHeight: 52, display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, padding: "5px 5px 5px 18px", borderRadius: 999, color: "#ffffff", fontSize: 15, fontWeight: 600 };
     const knob: CSSProperties = { flex: "none", width: 40, height: 40, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
     return (
         <motion.div
             className="cl-actionbar"
-            initial={reduce ? false : { opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: EASE, delay: 0.6 }}
+            {...enter(0.6)}
             style={{ position: "sticky", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
         >
             <Link href="/contact-us" className="cl-cta" style={{ ...base, background: "#1e4d33", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" }}>

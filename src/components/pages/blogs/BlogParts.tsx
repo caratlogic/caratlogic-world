@@ -7,6 +7,7 @@ import { EASE } from "@/components/landing/motion";
 import type { BlogCategory } from "@/content/blogs";
 import { BLOG_CATEGORIES, BLOG_DATE_FORMAT, blogDate, type BlogPost } from "./posts";
 import "./blog-parts.css";
+import { enter } from "@/components/site/enter";
 
 /*
  * Pieces shared by the desktop and phone blog listings: the category filter, the post card (with its category on
@@ -84,7 +85,7 @@ export function PostCard({ p, compact = false }: { p: BlogPost; compact?: boolea
 export function FeaturedCard({ p, compact = false }: { p: BlogPost; compact?: boolean }) {
     const t = useTranslations("blogs");
     return (
-        <MotionLink href={p.href} className={compact ? "bl-feat bl-feat-m" : "bl-feat"} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE, delay: 0.15 }}>
+        <MotionLink href={p.href} className={compact ? "bl-feat bl-feat-m" : "bl-feat"} {...enter(0.15)}>
             <Cover p={p} wide />
             <span className="bl-feat-body">
                 <Meta p={p} />

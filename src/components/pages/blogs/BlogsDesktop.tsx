@@ -9,6 +9,7 @@ import { PlatformPill } from "@/components/landing/Platform";
 import { BLOG_CATEGORIES, PAGE_SIZE, filterPosts, type BlogPost } from "./posts";
 import { CategoryChips, FeaturedCard, PostCard, type CategoryFilter } from "./BlogParts";
 import "./blogs.css";
+import { enter } from "@/components/site/enter";
 
 /*
  * Blog listing, desktop: the "Resources" pill, the title (in the serif) and lead, a search field and the category
@@ -43,18 +44,18 @@ export function BlogsDesktop({ posts: all }: { posts: BlogPost[] }) {
             <section className="bl-hero">
                 <span aria-hidden="true" className="bl-glow" />
                 <div className="bl-hero-in">
-                    <motion.div initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }}>
+                    <motion.div {...enter()}>
                         <PlatformPill>{tn("resources")}</PlatformPill>
                     </motion.div>
-                    <motion.h1 initial={reduce ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease: EASE }}>
+                    <motion.h1 {...enter()}>
                         <AccentLast text={t("title")} />
                     </motion.h1>
-                    <motion.p className="bl-lead" initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE, delay: 0.08 }}>
+                    <motion.p className="bl-lead" {...enter(0.08)}>
                         {t("meta.description")}
                     </motion.p>
 
                     {/* search: filters the posts below by title / excerpt */}
-                    <motion.form role="search" onSubmit={(e) => e.preventDefault()} initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE, delay: 0.12 }} className="bl-search">
+                    <motion.form role="search" onSubmit={(e) => e.preventDefault()} {...enter(0.12)} className="bl-search">
                         <label htmlFor={searchId} className="cl-sr">
                             {t("search")}
                         </label>
@@ -64,7 +65,7 @@ export function BlogsDesktop({ posts: all }: { posts: BlogPost[] }) {
                         </svg>
                         <input id={searchId} type="search" className="cl-in" placeholder={t("search")} value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 48 }} />
                     </motion.form>
-                    <motion.div initial={reduce ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6, delay: 0.2 }}>
+                    <motion.div {...enter(0.2)}>
                         <CategoryChips
                             value={cat}
                             counts={counts}

@@ -91,9 +91,19 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
         let stop = () => {};
         const control = { run: () => {}, pause: () => {} };
 
+        // Building the scene (the reflections, the shaders) keeps the graphics card busy long enough to freeze a scroll,
+        // so each heavy step waits until the page has stood still for a moment.
+        let scrolled = 0;
+        const onScroll = () => (scrolled = performance.now());
+        window.addEventListener("scroll", onScroll, { passive: true });
+        const atRest = async () => {
+            while (!disposed && performance.now() - scrolled < 250) await new Promise((r) => setTimeout(r, 80));
+        };
+
         const start = async () => {
             started = true;
             const THREE = await import("three");
+            await atRest();
             if (disposed) return;
 
             let renderer: THREE_NS.WebGLRenderer;
@@ -292,8 +302,11 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
             document.addEventListener("visibilitychange", onVisibility);
 
             pose(0, 1);
+            await atRest();
+            if (disposed) return;
             // compile the shaders without blocking the page, then draw the first frame
             await renderer.compileAsync(scene, camera);
+            await atRest();
             if (disposed) return;
             renderer.render(scene, camera);
             setReady(true);
@@ -324,16 +337,15 @@ export function IntegrationHub3D({ pingRef, still = false }: { pingRef?: RefObje
             { rootMargin: "200px 0px" },
         );
         io.observe(host);
-        // Build the scene ahead of time while the browser is idle, so scrolling down to it never stalls.
-        const idle = window.requestIdleCallback
-            ? window.requestIdleCallback(() => !started && void start(), { timeout: 4000 })
-            : window.setTimeout(() => !started && void start(), 2500);
+        // Build the scene two screens ahead, so it is ready on arrival; readers who never come near it never download it.
+        const ahead = new IntersectionObserver(([entry]) => entry.isIntersecting && !started && void start(), { rootMargin: "200% 0px" });
+        ahead.observe(host);
 
         return () => {
             disposed = true;
+            window.removeEventListener("scroll", onScroll);
             io.disconnect();
-            if (window.cancelIdleCallback) window.cancelIdleCallback(idle);
-            else window.clearTimeout(idle);
+            ahead.disconnect();
             stop();
         };
     }, [still, pingRef]);

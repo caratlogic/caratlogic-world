@@ -83,18 +83,18 @@ export function IntegrationsIndex() {
             <section className="cl-head">
                 <span aria-hidden="true" className="cl-glow" />
                 <div style={{ position: "relative", maxWidth: 920, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
-                    <Reveal>
+                    <Reveal first>
                         <PlatformPill>{t("kicker")}</PlatformPill>
                     </Reveal>
-                    <Reveal as="div" delay={0.04}>
+                    <Reveal first as="div" delay={0.04}>
                         <h1 className="cl-h1">
                             <AccentLast text={t("title")} />
                         </h1>
                     </Reveal>
-                    <Reveal delay={0.08}>
+                    <Reveal first delay={0.08}>
                         <p className="cl-lead">{t("lead")}</p>
                     </Reveal>
-                    <Reveal delay={0.16} style={{ marginTop: 8 }}>
+                    <Reveal first delay={0.16} style={{ marginTop: 8 }}>
                         <MotionLink href="/contact-us?tab=demo" className="cl-btn cl-btn-green" whileHover={reduce ? undefined : "hover"}>
                             <span style={{ color: "#ffffff" }}>{tc("bookDemo")}</span>
                             <motion.span variants={{ hover: { x: 3 } }} className="cl-btn-knob">

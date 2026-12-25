@@ -1,21 +1,20 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion } from "motion/react";
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { EASE } from "@/components/landing/motion";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { PlatformPill } from "@/components/landing/Platform";
 import { useGuides } from "./guides";
 import { GuideCard, ProductChips } from "./GuideParts";
 import "./product-guides.css";
+import { enter } from "@/components/site/enter";
 
 /*
  * Product Guides, desktop (in the blog listing's style): the "Resources" pill, the title with its last word in the
  * serif and the lead, a filter by product, then the guides as cards with their product on the screenshot.
  */
 export function ProductGuidesDesktop() {
-    const reduce = useReducedMotion();
     const t = useTranslations("productGuides");
     const tn = useTranslations("common.nav");
     const GUIDES = useGuides();
@@ -23,7 +22,7 @@ export function ProductGuidesDesktop() {
     const products = [...new Set(GUIDES.map((g) => g.d))];
     const counts: Record<string, number> = Object.fromEntries([["", GUIDES.length], ...products.map((p) => [p, GUIDES.filter((g) => g.d === p).length])]);
     const shown = product ? GUIDES.filter((g) => g.d === product) : GUIDES;
-    const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: i * 0.07 } });
+    const rise = (i: number) => enter(i * 0.07);
 
     return (
         <div className="pg-guides" style={{ color: "#111114", background: "#ffffff" }}>
@@ -49,7 +48,7 @@ export function ProductGuidesDesktop() {
             {/* ============ GUIDES ============ */}
             <section style={{ padding: "0 24px 120px" }}>
                 <motion.div className="cl-blog" style={{ position: "relative", maxWidth: 1200, margin: "0 auto" }}>
-                    <AnimatePresence mode="popLayout">
+                    <AnimatePresence mode="popLayout" initial={false}>
                         {shown.map((g) => (
                             <GuideCard key={g.t} g={g} />
                         ))}

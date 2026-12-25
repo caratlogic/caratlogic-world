@@ -101,7 +101,7 @@ export function BlogArticle({ post, blocks, more }: { post: BlogMeta; blocks: Md
         <article className="bg-white font-[family-name:var(--font-geist-sans)] text-[#111114]">
             {/* ============ HEADER ============ */}
             <header className="px-5 pb-12 pt-14 md:px-6 md:pb-16 md:pt-24">
-                <Reveal className="mx-auto flex max-w-[860px] flex-col items-center gap-5 text-center">
+                <Reveal first className="mx-auto flex max-w-[860px] flex-col items-center gap-5 text-center">
                     <nav aria-label={t("article.breadcrumb")} className="flex items-center gap-2 text-[13px] font-medium text-[#6b736f]">
                         <Link href="/blogs" className="transition-colors hover:text-[#245c3e]">
                             {t("title")}

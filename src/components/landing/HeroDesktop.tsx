@@ -1,14 +1,14 @@
 "use client";
 
-import { useRef, type CSSProperties, type PointerEvent } from "react";
-import { motion, useMotionValue, useReducedMotion, useScroll, useSpring } from "motion/react";
+import { useRef, type CSSProperties } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { MotionLink } from "@/i18n/MotionLink";
-import { EASE } from "./motion";
 import { AccentLast, Glint, RevealWords } from "./hero-fx";
 import { HeroField } from "./HeroField";
 import { HeroProduct } from "./HeroProduct";
 import "./hero.css";
+import { enter } from "@/components/site/enter";
 
 /*
  * Title: large and balanced over two or three rows (the design's scale), sized by the viewport's width and
@@ -34,33 +34,16 @@ export function HeroDesktop() {
     const reduce = useReducedMotion();
     const t = useTranslations("home.hero");
 
-    // Pointer, as -0.5…0.5 across the hero (smoothed).
-    const sectionRef = useRef<HTMLElement>(null);
-    const rawX = useMotionValue(0);
-    const rawY = useMotionValue(0);
-    const px = useSpring(rawX, { stiffness: 50, damping: 18, mass: 0.6 });
-    const py = useSpring(rawY, { stiffness: 50, damping: 18, mass: 0.6 });
     const copyRef = useRef<HTMLDivElement>(null);
     const frameWrapRef = useRef<HTMLDivElement>(null);
-    const { scrollY } = useScroll();
-
-    const onPointerMove = (e: PointerEvent<HTMLElement>) => {
-        const r = sectionRef.current?.getBoundingClientRect();
-        if (!r) return;
-        rawX.set((e.clientX - r.left) / r.width - 0.5);
-        rawY.set((e.clientY - r.top) / Math.min(r.height, window.innerHeight) - 0.5);
-    };
 
     // Load-in: the copy rises in sequence.
-    const rise = (i: number) =>
-        reduce ? {} : { initial: { opacity: 0, y: 18, filter: "blur(8px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { duration: 0.9, ease: EASE, delay: 0.35 + i * 0.12 } };
+    const rise = (i: number) => enter(i * 0.08, true);
 
     return (
         <div className="cl-root">
             {/* HERO */}
             <section
-                ref={sectionRef}
-                onPointerMove={onPointerMove}
                 style={{ position: "relative", marginTop: -UNDER_NAV, overflowX: "clip", padding: `calc(${HERO_TOP_SPACE} + ${UNDER_NAV}px) 24px 56px`, boxSizing: "border-box" }}
             >
                 {/* backdrop: white panel ending partway down the product image, aura and the diamond-dot field */}
@@ -91,7 +74,7 @@ export function HeroDesktop() {
                     <h1 style={{ margin: "clamp(0px, 1vh, 8px) 0 0", maxWidth: 1200, fontSize: TITLE_SIZE, lineHeight: 1, fontWeight: 600, letterSpacing: "-0.034em", color: "#0c0c10", textWrap: "balance" }}>
                         <RevealWords text={t("title")} />{" "}
                         <motion.span
-                            {...(reduce ? {} : { initial: { opacity: 0, y: 22, filter: "blur(10px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { duration: 1, ease: EASE, delay: 0.62 } })}
+                            {...enter(0.25, true)}
                             style={{ display: "block", marginTop: "0.04em", color: "#7a817e", paddingBottom: "0.08em" }}
                         >
                             <AccentLast text={t("titleMuted")} />
@@ -103,7 +86,7 @@ export function HeroDesktop() {
                 </div>
 
                 {/* the product, worked live by the demo's cursor */}
-                <HeroProduct pointer={{ px, py, scrollY }} wrapRef={frameWrapRef} gap={FRAME_GAP} />
+                <HeroProduct wrapRef={frameWrapRef} gap={FRAME_GAP} />
             </section>
         </div>
     );

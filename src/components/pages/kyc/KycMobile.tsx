@@ -12,6 +12,7 @@ import { PlatformPill } from "@/components/landing/Platform";
 import { ScreenShot } from "@/components/site/ScreenShot";
 import { STATUS_COLORS, useStatusLabel, type KycStatus } from "./status";
 import "./kyc-mobile.css";
+import { enter } from "@/components/site/enter";
 
 /* ---------- shared bits ---------- */
 
@@ -134,13 +135,12 @@ const PHONE_ROWS: [string, KycStatus][] = [
 const floatCard: CSSProperties = { position: "absolute", borderRadius: 14, background: "rgba(255,255,255,0.96)", border: "1px solid #e6e9e8", boxShadow: "0 16px 32px rgba(16,24,20,0.16)" };
 
 function Hero() {
-    const reduce = useReducedMotion();
     const t = useTranslations("kyc.hero");
     const tp = useTranslations("kyc.phone");
     const ts = useTranslations("common.kycStatus");
     const rowTypes = tp.raw("rowTypes") as string[];
     const tn = useTranslations("common.nav");
-    const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
+    const rise = (i: number) => enter(0.05 + i * 0.1);
 
     return (
         <section style={{ padding: "48px 20px 0", textAlign: "center" }}>
@@ -171,9 +171,7 @@ function Hero() {
 
             <motion.div
                 style={{ position: "relative", margin: "40px auto 0", width: 268, textAlign: "left" }}
-                initial={reduce ? false : { opacity: 0, y: 60 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.9, ease: EASE, delay: 0.35 }}
+                {...enter(0.35)}
             >
                 <div style={{ height: 430, padding: "10px 10px 0", borderRadius: "46px 46px 0 0", background: "linear-gradient(160deg, #2a2e2c 0%, #0c0f0e 100%)", boxShadow: "inset 0 0 0 2px #3a3f3c, 0 30px 60px rgba(16,24,20,0.22)", boxSizing: "border-box" }}>
                     <div style={{ position: "relative", height: "100%", borderRadius: "36px 36px 0 0", overflow: "hidden", background: "#f6f7f7", display: "flex", flexDirection: "column" }}>
@@ -202,9 +200,7 @@ function Hero() {
                             {PHONE_ROWS.map(([name, status], i) => (
                                 <motion.div
                                     key={name}
-                                    initial={reduce ? false : { opacity: 0, y: 10 }}
-                                    animate={{ opacity: 1, y: 0 }}
-                                    transition={{ duration: 0.5, ease: EASE, delay: 0.8 + i * 0.08 }}
+                                    {...enter(0.8 + i * 0.08)}
                                     style={{ display: "flex", alignItems: "center", gap: 10, padding: "9px 10px", borderRadius: 12, background: "#ffffff", border: "1px solid #edf0ee" }}
                                 >
                                     <span style={{ flex: "none", width: 32, height: 32, borderRadius: 999, background: "#e3f1e7", color: "#245c3e", fontSize: 12, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center" }}>{name[0]}</span>

@@ -14,6 +14,7 @@ import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { BLOCKS, INVOICING_HREF, MEMO_ICONS, type Block, type BlockCopy, type BlockKey, type MemoCardCopy, type TextCard } from "./data";
 import { ScreenShot } from "@/components/site/ScreenShot";
 import "./inventory.css";
+import { enter } from "@/components/site/enter";
 
 /* ---------- shared bits ---------- */
 
@@ -57,11 +58,10 @@ function Callout({ pos, bg, label, value, children }: { pos: CSSProperties; bg: 
 /* ---------- hero ---------- */
 
 function Hero() {
-    const reduce = useReducedMotion();
     const t = useTranslations("inventory.hero");
     const tc = useTranslations("common.cta");
     const tn = useTranslations("common.nav");
-    const rise = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 18 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.05 + i * 0.1 } });
+    const rise = (i: number) => enter(0.05 + i * 0.1);
     const pill: CSSProperties = { display: "flex", alignItems: "center", gap: 16, padding: "10px 10px 10px 30px", borderRadius: 999, color: "#ffffff", fontSize: 19, fontWeight: 600 };
     const knob: CSSProperties = { width: 44, height: 44, borderRadius: 999, background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center" };
 
@@ -113,9 +113,7 @@ function Hero() {
             {/* product video, framed like the home page's dashboard */}
             <motion.div
                 style={{ marginTop: 72 }}
-                initial={reduce ? false : { opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.9, ease: EASE, delay: 0.45 }}
+                {...enter(0.45)}
             >
                 <Showcase>
                     <VideoSlot video="inventory" />
