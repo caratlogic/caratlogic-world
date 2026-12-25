@@ -11,7 +11,7 @@ export type Step = (typeof STEPS)[number];
 
 /** Each chapter's icon, and about how long it plays (for the dock's progress). */
 export const STEP_ICON: Record<Step, string> = { add: "plus", barcode: "barcode", edit: "pencil", memo: "send", invoice: "invoice", import: "upload", overview: "pie" };
-export const STEP_MS: Record<Step, number> = { add: 18600, barcode: 7300, edit: 8650, memo: 14000, invoice: 13500, import: 20200, overview: 13400 };
+export const STEP_MS: Record<Step, number> = { add: 14900, barcode: 6300, edit: 6900, memo: 11200, invoice: 10800, import: 16200, overview: 10700 };
 
 export type GemType = "Ruby" | "Sapphire" | "Emerald" | "Spinel" | "Tanzanite" | "Tourmaline" | "Aquamarine" | "Garnet";
 export type Shape = "Oval" | "Cushion" | "Pear" | "Heart" | "Round" | "Asscher" | "Emerald";

@@ -10,8 +10,8 @@ import { cubicBezier } from "motion/react";
 export const W = 1440;
 export const H = 689;
 
-/** The whole demo's speed: 1 is full speed, 0.6 is 40% slower. The pointer, the camera and the script all follow it. */
-export const PACE = 0.6;
+/** The whole demo's speed: 1 is full speed, 0.75 is a quarter slower. The pointer, the camera and the script all follow it. */
+export const PACE = 0.75;
 
 export type Point = { x: number; y: number };
 type Cam = { z: number; u: number; v: number };
