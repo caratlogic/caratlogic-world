@@ -11,8 +11,9 @@ import { HeroField } from "./HeroField";
 import { HeroToasts } from "./HeroToasts";
 import "./hero.css";
 import "./hero-mobile.css";
+import { enter, enterRise, NO_IMAGE } from "@/components/site/enter";
 
-const PHONE_SHOT = "/design/dd0c33c162c5ffcd836fd0c11b18e95c.png";
+const PHONE_SHOT = "/design/dd0c33c162c5ffcd836fd0c11b18e95c.webp";
 
 function Arrow({ stroke }: { stroke: string }) {
     return (
@@ -65,8 +66,7 @@ export function HeroMobile() {
     const t = useTranslations("home.hero");
     const copyRef = useRef<HTMLDivElement>(null);
     const phoneRef = useRef<HTMLDivElement>(null);
-    const rise = (i: number) =>
-        reduce ? {} : { initial: { opacity: 0, y: 16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, ease: EASE, delay: 0.1 + i * 0.1 } };
+    const rise = (i: number) => enter(0.1 + i * 0.1);
     const fade = (i: number) =>
         reduce ? {} : { initial: { opacity: 0, filter: "blur(6px)" }, animate: { opacity: 1, filter: "blur(0px)" }, transition: { duration: 0.8, ease: EASE, delay: 0.7 + i * 0.15 } };
 
@@ -91,7 +91,7 @@ export function HeroMobile() {
                     <h1 style={{ margin: "4px 0 0", fontSize: 40, lineHeight: 1.04, fontWeight: 600, letterSpacing: "-0.034em", color: "#0c0c10", textWrap: "balance" }}>
                         <RevealWords text={t("title")} style={{ display: "inline" }} />{" "}
                         <motion.span
-                            {...(reduce ? {} : { initial: { opacity: 0, y: 14, filter: "blur(8px)" }, animate: { opacity: 1, y: 0, filter: "blur(0px)" }, transition: { duration: 0.9, ease: EASE, delay: 0.55 } })}
+                            {...enter(0.55, true)}
                             style={{ display: "inline-block", color: "#7a817e", paddingBottom: "0.08em" }}
                         >
                             <AccentLast text={t("titleMuted")} />
@@ -105,18 +105,20 @@ export function HeroMobile() {
                 {/* phone mockup with mobile dashboard */}
                 <div ref={phoneRef} style={{ position: "relative", margin: "48px auto 0", width: 272 }}>
                     <motion.div
-                        {...(reduce ? {} : { initial: { opacity: 0, y: 60 }, animate: { opacity: 1, y: 0 }, transition: { duration: 1, ease: EASE, delay: 0.4 } })}
+                        {...enterRise}
                         style={{ height: 520, padding: "10px 10px 0", borderRadius: "46px 46px 0 0", background: "linear-gradient(160deg, #2a2e2c 0%, #0c0f0e 100%)", boxShadow: "inset 0 0 0 2px #3a3f3c, 0 30px 60px rgba(16,24,20,0.22)", boxSizing: "border-box" }}
                     >
                         <div style={{ position: "relative", height: "100%", borderRadius: "36px 36px 0 0", overflow: "hidden", background: "#ffffff" }}>
                             <div style={{ position: "relative", height: 38, display: "flex", alignItems: "center", justifyContent: "center", background: "#ffffff" }}>
                                 <span aria-hidden="true" style={{ width: 84, height: 22, borderRadius: 999, background: "#0c0f0e" }} />
                             </div>
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src={PHONE_SHOT} alt={t("phoneAlt")} style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            <picture>
+                                <source media="(min-width: 768px)" srcSet={NO_IMAGE} />
+                                <img src={PHONE_SHOT} alt={t("phoneAlt")} width={280} height={602} fetchPriority="high" style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            </picture>
                             {/* live activity, arriving like the phone's own notifications */}
                             <motion.div
-                                {...(reduce ? {} : { initial: { opacity: 0, y: -16 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, ease: EASE, delay: 1.0 } })}
+                                {...enter(1.0)}
                                 style={{ position: "absolute", left: 10, right: 10, top: 46, display: "flex", justifyContent: "center" }}
                             >
                                 <HeroToasts width={232} compact />

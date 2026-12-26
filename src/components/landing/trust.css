@@ -684,13 +684,17 @@
 .tr-live:not(.tr-live-in) .tr-days li {
     opacity: 0;
 }
-.tr-live-in .tr-days li {
-    animation: trBar 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+/* a row draws in as one piece, oldest day first: 270 bars animating on their own made the page stutter. The clip is
+   gone once it has played, so the tips above the bars are never cut. */
+.tr-live-in .tr-days {
+    animation: trDays 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s backwards;
 }
-@keyframes trBar {
+@keyframes trDays {
     from {
-        transform: scaleY(0.15);
-        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+    }
+    to {
+        clip-path: inset(0 0 0 0);
     }
 }
 .tr-days li:hover {
@@ -870,7 +874,7 @@
     .tr-live-chip i,
     .tr-beacon::before,
     .tr-beacon::after,
-    .tr-live-in .tr-days li,
+    .tr-live-in .tr-days,
     .tr-live-in .tr-svc {
         animation: none;
     }

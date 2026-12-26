@@ -260,7 +260,7 @@ function DayBars({ history, label }: { history: DayState[]; label: string }) {
                 date.setDate(today.getDate() - (days.length - 1 - i));
                 const tip = `${format.dateTime(date, { day: "numeric", month: "short" })} · ${t(`day.${d}`)}`;
                 const side = i < days.length / 3 ? " tr-tip-l" : i >= (days.length * 2) / 3 ? " tr-tip-r" : "";
-                return <li key={i} className={`tr-d-${d}${side}`} data-tip={tip} style={{ animationDelay: `${0.25 + i * 0.006}s` }} />;
+                return <li key={i} className={`tr-d-${d}${side}`} data-tip={tip} />;
             })}
         </ol>
     );

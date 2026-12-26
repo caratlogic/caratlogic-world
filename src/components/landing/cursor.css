@@ -22,7 +22,16 @@ html.dc-on [data-cursor="system"] :is(a[href], button, [role="button"]) * {
     left: 0;
     z-index: 2147483000;
     pointer-events: none;
-    will-change: transform;
+    will-change: translate, rotate;
+    translate: -100px -100px;
+}
+/* the diamond leans into fast movements */
+.dc-lean {
+    rotate: var(--lean, 0deg);
+    transform-origin: 0 0;
+}
+.dc-lean[data-still] {
+    transition: rotate 0.2s ease-out;
 }
 /* at rest the diamond and dot invert what is under them, so they read on light and dark sections */
 .dc-blend {
@@ -39,14 +48,10 @@ html.dc-on [data-cursor="system"] :is(a[href], button, [role="button"]) * {
     justify-content: center;
     box-sizing: border-box;
     border: 1.5px solid transparent;
-    -webkit-backdrop-filter: blur(6px);
-    backdrop-filter: blur(6px);
     transition: border-color 0.2s ease;
 }
 .dc-shape-rest {
     border-color: #ffffff;
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
 }
 
 .dc-icon {

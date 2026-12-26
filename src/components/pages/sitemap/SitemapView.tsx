@@ -57,7 +57,7 @@ export function SitemapView({ compact = false }: { compact?: boolean }) {
     return (
         <div style={{ color: "#111114", background: "#ffffff" }}>
             <section style={s.head}>
-                <Reveal style={{ maxWidth: 820, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: s.gap }}>
+                <Reveal first style={{ maxWidth: 820, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: s.gap }}>
                     <span style={kicker}>{t("kicker")}</span>
                     <h1 style={{ margin: 0, fontSize: s.h1, lineHeight: compact ? 1.1 : 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}>{t("title")}</h1>
                     <p style={{ margin: 0, fontSize: s.lead, lineHeight: 1.6, color: "#5f6663" }}>{t("intro")}</p>
@@ -65,7 +65,7 @@ export function SitemapView({ compact = false }: { compact?: boolean }) {
             </section>
 
             <section aria-label={t("kicker")} style={{ padding: compact ? "0 20px 64px" : "0 24px 112px" }}>
-                <Stagger stagger={0.06} className={compact ? "cl-smap-m" : "cl-smap"} style={{ maxWidth: 1200, margin: "0 auto" }}>
+                <Stagger first stagger={0.06} className={compact ? "cl-smap-m" : "cl-smap"} style={{ maxWidth: 1200, margin: "0 auto" }}>
                     {GROUPS.map((g) => (
                         <StaggerItem key={g.key} style={{ display: "flex", flexDirection: "column", ...s.card, background: "#ffffff", border: "1px solid #e6e9e8" }}>
                             <nav aria-label={t(`groups.${g.key}`)} style={{ display: "flex", flexDirection: "column", gap: s.card.gap }}>

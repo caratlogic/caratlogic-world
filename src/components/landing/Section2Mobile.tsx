@@ -33,7 +33,7 @@ function Pill({ bg, color, children }: { bg: string; color: string; children: Re
     return <span style={{ padding: "2px 8px", borderRadius: 999, background: bg, color, fontWeight: 600, fontSize: 11 }}>{children}</span>;
 }
 
-const cardTransition = { default: { type: "spring", stiffness: 220, damping: 22 }, opacity: { duration: 0.35 }, filter: { duration: 0.45 } } as const;
+const cardTransition = { default: { type: "spring", stiffness: 220, damping: 22 }, opacity: { duration: 0.35 } } as const;
 
 /** One step of the flow: its number lights up and its card swings in once the green line reaches it. */
 function Step({ n, title, text, children }: { n: number; title: string; text: string; children: ReactNode }) {
@@ -68,20 +68,16 @@ function Step({ n, title, text, children }: { n: number; title: string; text: st
                 {n}
             </motion.span>
             <div style={{ flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 14, paddingBottom: 36 }}>
-                <motion.div
-                    style={{ display: "flex", flexDirection: "column", gap: 6, paddingTop: 4 }}
-                    initial={false}
-                    animate={{ opacity: on ? 1 : 0.4 }}
-                    transition={{ duration: 0.5 }}
-                >
-                    <h3 style={{ margin: 0, fontSize: 18, fontWeight: 600, color: "#0c0c10", lineHeight: 1.3 }}>{title}</h3>
-                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: "#5f6663" }}>{text}</p>
-                </motion.div>
+                {/* a waiting step is a softer grey (still 4.5:1 on white), not faded out */}
+                <div style={{ display: "flex", flexDirection: "column", gap: 6, paddingTop: 4 }}>
+                    <h3 style={{ margin: 0, fontSize: 18, fontWeight: 600, color: on ? "#0c0c10" : "#717875", lineHeight: 1.3, transition: "color 0.5s ease" }}>{title}</h3>
+                    <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: on ? "#5f6663" : "#717875", transition: "color 0.5s ease" }}>{text}</p>
+                </div>
                 <div style={{ perspective: 900 }}>
                     <motion.div
                         style={{ transformOrigin: "0% 50%" }}
                         initial={false}
-                        animate={on ? { opacity: 1, x: 0, rotateY: 0, filter: "blur(0px)" } : { opacity: 0, x: 36, rotateY: -24, filter: "blur(6px)" }}
+                        animate={on ? { opacity: 1, x: 0, rotateY: 0 } : { opacity: 0, x: 36, rotateY: -24 }}
                         transition={cardTransition}
                     >
                         {children}
@@ -218,8 +214,8 @@ type Copy = { title: string; text: string };
 
 const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
 const benefitIn: Variants = {
-    hidden: { opacity: 0, y: 32, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
-    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.7, ease: EASE } },
+    hidden: { opacity: 0, y: 32, rotateX: 14, transformPerspective: 900 },
+    show: { opacity: 1, y: 0, rotateX: 0, transformPerspective: 900, transition: { duration: 0.7, ease: EASE } },
 };
 
 export function Section2Mobile() {

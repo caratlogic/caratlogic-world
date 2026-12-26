@@ -42,6 +42,40 @@
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
         ],
+        "demo": {
+            "label": "Une démonstration en direct de CaratLogic : une pierre est ajoutée à Gem Inventory et étiquetée avec un code-barres, un prix est modifié, un mémo et une facture sont créés, une liste de stock est importée, et la vue d’ensemble se met à jour.",
+            "dock": "Aller à une partie de la démo",
+            "pause": "Mettre la démo en pause",
+            "play": "Lire la démo",
+            "chapters": {
+                "add": "Ajouter une pierre",
+                "barcode": "Code-barres",
+                "edit": "Modifier",
+                "memo": "Mémo",
+                "invoice": "Facture",
+                "import": "Import",
+                "overview": "Vue d’ensemble"
+            },
+            "steps": {
+                "open": "Ouverture de Gem Inventory",
+                "add": "Ajout d’une nouvelle pierre",
+                "barcode": "Impression de son étiquette code-barres",
+                "edit": "Modification d’une pierre",
+                "memo": "Envoi d’une pierre en mémo",
+                "invoice": "Création d’une facture",
+                "import": "Import d’une liste de stock",
+                "overview": "Chaque changement dans la vue d’ensemble"
+            },
+            "events": {
+                "added": "Pierre ajoutée",
+                "label": "Étiquette code-barres imprimée",
+                "saved": "Pierre mise à jour",
+                "memo": "Mémo créé",
+                "invoice": "Facture créée",
+                "imported": "Liste de stock importée",
+                "importedText": "{count} pierres · {carats} ct"
+            }
+        },
         "field": [
             "DM-2041 · Disponible",
             "#M-1042 · En mémo",

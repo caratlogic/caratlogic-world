@@ -139,18 +139,18 @@ export function PricingPageDesktop() {
                 <span aria-hidden="true" className="pp-glow" />
                 <span aria-hidden="true" className="pp-dots" />
                 <div className="pp-hero-in">
-                    <Reveal>
+                    <Reveal first>
                         <PlatformPill>{tn("pricing")}</PlatformPill>
                     </Reveal>
-                    <Reveal as="div" delay={0.04}>
+                    <Reveal first as="div" delay={0.04}>
                         <h1>
                             <AccentLast text={t("title")} />
                         </h1>
                     </Reveal>
-                    <Reveal delay={0.1}>
+                    <Reveal first delay={0.1}>
                         <p className="pp-lead">{t("lead")}</p>
                     </Reveal>
-                    <Stagger className="pp-ticks" stagger={0.06}>
+                    <Stagger first as="ul" className="pp-ticks" stagger={0.06}>
                         {(t.raw("highlights") as string[]).map((h) => (
                             <motion.li key={h} variants={itemVariants}>
                                 <span className="pp-tick">

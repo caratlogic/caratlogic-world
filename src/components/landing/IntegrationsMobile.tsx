@@ -178,7 +178,7 @@ export function IntegrationsMobile() {
                     {/* centre hub */}
                     <motion.div className="cl-hub" variants={hubVariants} style={{ position: "absolute", left: `${(HX / W) * 100}%`, top: `${(HY / H) * 100}%`, x: "-50%", y: "-50%", width: 84, height: 84, borderRadius: 24, background: "#ffffff", border: "1px solid #dfe8e2", display: "flex", alignItems: "center", justifyContent: "center" }}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src="/design/0fc523af826128299a3c79d997fe5e16.png" alt="CaratLogic" style={{ width: "58%", height: "auto", display: "block" }} />
+                        <img src="/design/0fc523af826128299a3c79d997fe5e16.webp" alt="CaratLogic" width={132} height={126} loading="lazy" style={{ width: "58%", height: "auto", display: "block" }} />
                     </motion.div>
 
                     {/* nodes */}

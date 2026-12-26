@@ -1,8 +1,8 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { useState, type CSSProperties } from "react";
-import { EASE, Reveal, Stagger } from "@/components/landing/motion";
+import { Reveal, Stagger } from "@/components/landing/motion";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -12,6 +12,7 @@ import { DocBlocks } from "./DocBlocks";
 import { Arrow, DocFaqItem, DocNote, GREEN_CARD, GroupPill } from "./DocParts";
 import type { FeatureDocContent } from "./types";
 import "./feature-doc-mobile.css";
+import { enter } from "@/components/site/enter";
 
 const secStyle = (first: boolean): CSSProperties =>
     first
@@ -24,22 +25,21 @@ const barIcon: CSSProperties = { flex: "none", width: 40, height: 40, borderRadi
 export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
     const tc = useTranslations("common");
     const { key, title, intro, video, sections, example, faq, cta } = content;
-    const reduce = useReducedMotion();
     const [open, setOpen] = useState(0);
 
     return (
         <div className="pg-fdoc-m" style={{ position: "relative", overflowX: "clip", boxSizing: "border-box", color: "#111114", background: "#ffffff" }}>
             {/* page header */}
             <section style={{ padding: "48px 20px 0", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center" }}>
-                <Reveal>
+                <Reveal first>
                     <GroupPill />
                 </Reveal>
-                <Reveal as="div">
+                <Reveal first as="div">
                     <h1 style={{ margin: "16px 0 0", fontSize: 34, lineHeight: 1.1, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10", textWrap: "balance" }}>
                         <AccentLast text={title} />
                     </h1>
                 </Reveal>
-                <Reveal delay={0.08}>
+                <Reveal first delay={0.08}>
                     <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>{intro}</p>
                 </Reveal>
                 <div style={{ height: 120 }} />
@@ -47,9 +47,7 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
 
             {/* action bar: sits over the bottom of the hero on first load, then stays pinned to the bottom of the screen while scrolling */}
             <motion.div
-                initial={reduce ? false : { opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
+                {...enter(0.2)}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
                 <Link href="/contact-us" className="cl-bar" style={{ ...barBtn, background: "#1e4d33", boxShadow: "inset 0 1px 0 rgba(255,255,255,0.14), 0 8px 18px rgba(30,77,51,0.22)" }}>
@@ -78,7 +76,7 @@ export function FeatureDocMobile({ content }: { content: FeatureDocContent }) {
             <div style={{ padding: "8px 20px 64px" }}>
                 {sections.map((s, i) => (
                     <section key={s.id} id={`m-${s.id}`} className="cl-m" style={secStyle(i === 0)}>
-                        <Reveal style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+                        <Reveal first={i === 0} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
                             <h2>{s.title}</h2>
                             {s.paragraphs.map((p) => (
                                 <p key={p}>{p}</p>

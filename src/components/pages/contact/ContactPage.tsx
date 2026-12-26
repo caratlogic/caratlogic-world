@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useState, type CSSProperties, type FormEvent } from "react";
+import { Suspense, useEffect, useState, type CSSProperties, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 import { EASE, Reveal, Stagger, StaggerItem } from "@/components/landing/motion";
 import "./contact.css";
@@ -35,7 +35,7 @@ const API_ERRORS: Record<string, "invalid" | "nameEmail" | "email" | "nameEmailM
 
 const modeFromParam = (tab: string | null): Mode => (tab === "query" ? "query" : "demo");
 
-const muted: CSSProperties = { fontWeight: 400, color: "#8a908d" };
+const muted: CSSProperties = { fontWeight: 400, color: "#6b736f" };
 
 function CheckIcon({ size = 12, width = 3 }: { size?: number; width?: number }) {
     return (
@@ -57,6 +57,16 @@ function ArrowUpRight() {
 const linkCard: CSSProperties = { display: "flex", alignItems: "center", gap: 16, minHeight: 44, padding: "18px 20px", borderRadius: 18, background: "#ffffff", border: "1px solid #e6e9e8", boxShadow: "0 1px 2px rgba(16,24,20,0.04)" };
 const linkIcon: CSSProperties = { flex: "none", width: 46, height: 46, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center" };
 
+/**
+ * Follows `?tab=` in the address (the header's "Book a demo" link). On its own, so the rest of the page is in the HTML
+ * from the start: a page that reads the address can only be drawn once its scripts run.
+ */
+function TabFromUrl({ onTab }: { onTab: (mode: Mode) => void }) {
+    const tab = useSearchParams().get("tab");
+    useEffect(() => onTab(modeFromParam(tab)), [tab, onTab]);
+    return null;
+}
+
 export function ContactPage() {
     const reduce = useReducedMotion();
     const tr = useTranslations("contact");
@@ -67,16 +77,7 @@ export function ContactPage() {
     const topicLabels = tr.raw("options.topics") as string[];
     const router = useRouter();
     const pathname = usePathname();
-    const searchParams = useSearchParams();
-    const tabParam = searchParams.get("tab");
-
-    const [mode, setMode] = useState<Mode>(() => modeFromParam(tabParam));
-    // keep the tab in sync when the URL changes from outside (e.g. header "Book a demo" link)
-    const [prevParam, setPrevParam] = useState(tabParam);
-    if (tabParam !== prevParam) {
-        setPrevParam(tabParam);
-        setMode(modeFromParam(tabParam));
-    }
+    const [mode, setMode] = useState<Mode>(() => modeFromParam(null));
 
     const [ints, setInts] = useState<Record<Interest, boolean>>({ inv: true, kyc: false });
     const [form, setForm] = useState({
@@ -104,7 +105,7 @@ export function ContactPage() {
         if (m === mode) return;
         setMode(m);
         setError(null);
-        const params = new URLSearchParams(searchParams.toString());
+        const params = new URLSearchParams(window.location.search);
         params.set("tab", m);
         router.replace(`${pathname}?${params.toString()}`, { scroll: false });
     };
@@ -198,10 +199,13 @@ export function ContactPage() {
 
     return (
         <div className="pg-contact">
+            <Suspense fallback={null}>
+                <TabFromUrl onTab={setMode} />
+            </Suspense>
             <section className="pgc-section">
                 <div className="cl-contact" style={{ maxWidth: 1200, margin: "0 auto" }}>
                     {/* left */}
-                    <Stagger style={{ display: "flex", flexDirection: "column", gap: 22, paddingTop: 8 }}>
+                    <Stagger first style={{ display: "flex", flexDirection: "column", gap: 22, paddingTop: 8 }}>
                         <StaggerItem>
                             <h1 className="pgc-h1">{tr("title")}</h1>
                         </StaggerItem>
@@ -258,7 +262,7 @@ export function ContactPage() {
                     </Stagger>
 
                     {/* right: form card */}
-                    <Reveal delay={0.1} className="pgc-card-outer">
+                    <Reveal first delay={0.1} className="pgc-card-outer">
                         <div className="pgc-card">
                             <AnimatePresence mode="wait" initial={false}>
                                 {status !== "sent" ? (
@@ -293,10 +297,8 @@ export function ContactPage() {
                                             })}
                                         </div>
 
+                                        <div id="cf-panel" role="tabpanel" aria-labelledby={`cf-tab-${mode}`}>
                                         <form
-                                            id="cf-panel"
-                                            role="tabpanel"
-                                            aria-labelledby={`cf-tab-${mode}`}
                                             onSubmit={submit}
                                             style={{ marginTop: 26, display: "flex", flexDirection: "column", gap: 18 }}
                                         >
@@ -485,6 +487,7 @@ export function ContactPage() {
                                                 </button>
                                             </div>
                                         </form>
+                                        </div>
                                     </motion.div>
                                 ) : (
                                     <motion.div

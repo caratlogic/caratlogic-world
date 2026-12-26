@@ -42,6 +42,40 @@
                 "text": "RD 1.02 ct · F · VS1 · GIA"
             }
         ],
+        "demo": {
+            "label": "A live walk-through of CaratLogic: a stone is added to Gem Inventory and labelled with a barcode, a price is edited, a memo and an invoice are made, a stock sheet is imported, and the overview updates.",
+            "dock": "Jump to a part of the demo",
+            "pause": "Pause the demo",
+            "play": "Play the demo",
+            "chapters": {
+                "add": "Add a stone",
+                "barcode": "Barcode",
+                "edit": "Edit",
+                "memo": "Memo",
+                "invoice": "Invoice",
+                "import": "Import",
+                "overview": "Overview"
+            },
+            "steps": {
+                "open": "Opening Gem Inventory",
+                "add": "Adding a new stone",
+                "barcode": "Printing its barcode label",
+                "edit": "Editing a stone",
+                "memo": "Sending a stone on memo",
+                "invoice": "Creating an invoice",
+                "import": "Importing a stock sheet",
+                "overview": "Every change on the overview"
+            },
+            "events": {
+                "added": "Stone added",
+                "label": "Barcode label printed",
+                "saved": "Stone updated",
+                "memo": "Memo out created",
+                "invoice": "Invoice created",
+                "imported": "Stock sheet imported",
+                "importedText": "{count} stones · {carats} ct"
+            }
+        },
         "field": [
             "DM-2041 · Available",
             "#M-1042 · Out on memo",

@@ -1,15 +1,16 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { EASE, Reveal } from "@/components/landing/motion";
+import { Reveal } from "@/components/landing/motion";
 import { MobileCtas } from "@/components/landing/HeroMobile";
 import { AccentLast } from "@/components/landing/hero-fx";
 import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { CHAPTERS } from "./chapters";
 import { AmbientVideo, ChapterCards } from "./WalkthroughParts";
 import "./walkthrough.css";
+import { enter } from "@/components/site/enter";
 
 const Check = () => (
     <span style={{ flex: "none", marginTop: 1, width: 18, height: 18, borderRadius: 999, background: "#e3f1e7", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -20,7 +21,6 @@ const Check = () => (
 );
 
 export function WalkthroughMobile() {
-    const reduce = useReducedMotion();
     const t = useTranslations("walkthrough");
 
     return (
@@ -28,7 +28,7 @@ export function WalkthroughMobile() {
             {/* page header */}
             <section style={{ position: "relative", padding: "44px 20px 0", textAlign: "center" }}>
                 <span aria-hidden="true" className="wkm-glow" />
-                <Reveal style={{ position: "relative" }}>
+                <Reveal first style={{ position: "relative" }}>
                     <span className="wk-pill">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M8 5.5v13l10.5-6.5z" />
@@ -36,12 +36,12 @@ export function WalkthroughMobile() {
                         {t("hero.pill", { count: CHAPTERS.length })}
                     </span>
                 </Reveal>
-                <Reveal style={{ position: "relative" }}>
+                <Reveal first style={{ position: "relative" }}>
                     <h1 style={{ margin: "16px 0 0", fontSize: 36, lineHeight: 1.08, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10", textWrap: "balance" }}>
                         <AccentLast text={t("hero.title")} />
                     </h1>
                 </Reveal>
-                <Reveal delay={0.08}>
+                <Reveal first delay={0.08}>
                     <p style={{ margin: "16px 0 0", fontSize: 16, lineHeight: 1.6, color: "#5f6663" }}>
                         {t("hero.lead")}
                     </p>
@@ -51,9 +51,7 @@ export function WalkthroughMobile() {
 
             {/* action bar: sits over the bottom of the hero on first load, then stays pinned to the bottom of the screen while scrolling */}
             <motion.div
-                initial={reduce ? false : { opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
+                {...enter(0.2)}
                 style={{ position: "sticky", top: "calc(100vh - 86px)", margin: "-86px 12px 18px", zIndex: 10, padding: 8, borderRadius: 999, background: "rgba(255,255,255,0.9)", backdropFilter: "blur(18px)", WebkitBackdropFilter: "blur(18px)", border: "1px solid #e3e6e5", boxShadow: "0 18px 40px rgba(16,24,20,0.16), 0 2px 6px rgba(16,24,20,0.06)", display: "flex", gap: 8, boxSizing: "border-box" }}
             >
                 <MobileCtas />

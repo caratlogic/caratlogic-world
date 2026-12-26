@@ -10,6 +10,7 @@ import { Link } from "@/i18n/navigation";
 import { BLOG_CATEGORIES, PAGE_SIZE, filterPosts, type BlogPost } from "./posts";
 import { CategoryChips, FeaturedCard, PostCard, type CategoryFilter } from "./BlogParts";
 import "./blogs-mobile.css";
+import { enter } from "@/components/site/enter";
 
 const listVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.08 } } };
 
@@ -46,13 +47,11 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
             {/* page header */}
             <section style={{ position: "relative", padding: "44px 20px 0", textAlign: "center" }}>
                 <span aria-hidden="true" className="blm-glow" />
-                <motion.div initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease: EASE }} style={{ position: "relative" }}>
+                <motion.div {...enter()} style={{ position: "relative" }}>
                     <PlatformPill>{tc("nav.resources")}</PlatformPill>
                 </motion.div>
                 <motion.h1
-                    initial={reduce ? false : { opacity: 0, y: 18 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7, ease: EASE }}
+                    {...enter()}
                     style={{ position: "relative", margin: "16px 0 0", fontSize: 48, lineHeight: 1.05, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10" }}
                 >
                     <AccentLast text={t("title")} />
@@ -63,9 +62,7 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                 <motion.form
                     role="search"
                     onSubmit={(e) => e.preventDefault()}
-                    initial={reduce ? false : { opacity: 0, y: 14 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.7, ease: EASE, delay: 0.1 }}
+                    {...enter(0.1)}
                     style={{ position: "relative", marginTop: 24, textAlign: "left" }}
                 >
                     <label htmlFor={searchId} className="cl-sr">
@@ -78,7 +75,7 @@ export function BlogsMobile({ posts: all }: { posts: BlogPost[] }) {
                     <input id={searchId} type="search" className="cl-in" placeholder={t("search")} value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" style={{ paddingLeft: 46 }} />
                 </motion.form>
                 {/* categories: one row that scrolls sideways */}
-                <div className="blm-chips" data-lenis-prevent="">
+                <div className="blm-chips">
                     <CategoryChips
                         value={cat}
                         counts={counts}

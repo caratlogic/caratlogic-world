@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useId, type CSSProperties } from "react";
-import { animate, motion, useMotionValue, useReducedMotion, useTransform, type Variants } from "motion/react";
-import { EASE } from "./motion";
+import { useEffect, useId, useRef, type CSSProperties } from "react";
+import { animate, motion, useMotionValue, useReducedMotion, useTransform } from "motion/react";
+import { enter } from "@/components/site/enter";
 
 /* Small effects shared by the desktop and mobile hero (styles in hero.css, prefixed hx-). */
 
@@ -19,27 +19,34 @@ export function CountUp({ to, prefix = "", suffix = "", decimals = 0, delay = 0.
     return <motion.span>{text}</motion.span>;
 }
 
-const wordsVariants: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: 0.18 } } };
-const wordVariants: Variants = {
-    hidden: { opacity: 0, y: "0.32em", filter: "blur(10px)" },
-    show: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.9, ease: EASE } },
-};
-
-/** Reveals a line word by word (rise + unblur). The words stay on one line when `nowrap`. */
-export function RevealWords({ text, style }: { text: string; style?: CSSProperties }) {
+/** A figure that rolls to each new value it is given (the first time after `delay`). */
+export function LiveNumber({ v, format, delay = 1.1 }: { v: number; format: (n: number) => string; delay?: number }) {
     const reduce = useReducedMotion();
+    const value = useMotionValue(reduce ? v : 0);
+    const text = useTransform(value, format);
+    const first = useRef(true);
+    useEffect(() => {
+        const c = animate(value, v, { duration: reduce ? 0 : first.current ? 1.6 : 0.9, delay: reduce || !first.current ? 0 : delay, ease: [0.16, 1, 0.3, 1] });
+        first.current = false;
+        return () => c.stop();
+    }, [v, value, reduce, delay]);
+    return <motion.span>{text}</motion.span>;
+}
+
+/** Reveals a line word by word (rise + unblur) from the first paint. */
+export function RevealWords({ text, style }: { text: string; style?: CSSProperties }) {
     const words = text.split(" ");
     return (
-        <motion.span variants={wordsVariants} initial={reduce ? false : "hidden"} animate="show" style={{ display: "block", ...style }}>
+        <span style={{ display: "block", ...style }}>
             {words.map((w, i) => (
                 <span key={i}>
-                    <motion.span variants={wordVariants} style={{ display: "inline-block", willChange: "transform, filter, opacity" }}>
+                    <span {...enter(i * 0.05, true)} style={{ display: "inline-block" }}>
                         {w}
-                    </motion.span>
+                    </span>
                     {i < words.length - 1 ? " " : null}
                 </span>
             ))}
-        </motion.span>
+        </span>
     );
 }
 

@@ -10,11 +10,13 @@ import { useReducedMotion } from "motion/react";
  * - Every so often a ping ripples out from a dot with a small product label ("#M-1042 · Out on memo"), and a click
  *   on the background drops one right there.
  * - Dots stay faint behind the copy and fade out above the product frame, so nothing competes with the text.
- * Drawn on one canvas; paused when off screen or the tab is hidden; a still field for reduced motion.
+ * Drawn on one canvas, only as tall as the field shows, about 30 times a second (a soft light needs no more; a click's
+ * sparks get every frame); stopped when off screen or the tab is hidden; a still field for reduced motion.
+ * Its drift and fade on scroll are in hero.css.
  */
 
-/** A ripple from one dot; `box` is where its label sits (null: no room for one). */
-type Ping = { x: number; y: number; r: number; age: number; life: number; label: string; box: Box | null; strong: boolean };
+/** A ripple from one dot; `box` is where its label sits (null: no room for one), `tag` the label's picture. */
+type Ping = { x: number; y: number; r: number; age: number; life: number; tag: HTMLCanvasElement | null; box: Box | null; strong: boolean };
 /** A spark thrown out by a click: a small diamond flying outwards and fading. */
 type Spark = { x: number; y: number; vx: number; vy: number; age: number; life: number; size: number };
 type Box = { l: number; t: number; r: number; b: number };
@@ -70,7 +72,9 @@ export function HeroField({
         let limit = 0; // y where the field ends (just above the product frame)
         let clear: Box = { l: 0, t: 0, r: 0, b: 0 };
         let clearBoxes: Box[] = []; // the copy's actual text lines and buttons
-        let pts = new Float32Array(0); // x, y, strength
+        let pts = new Float32Array(0); // x, y, strength: whole rows of `grid.cols` dots, `gap` apart
+        let grid = { cols: 1, rows: 0, ox: 0 };
+        const resting = document.createElement("canvas"); // the dots at rest, drawn once per layout
         let pings: Ping[] = [];
         let sparks: Spark[] = [];
         let nextPing = 0;
@@ -88,12 +92,14 @@ export function HeroField({
             const dpr = Math.min(2, window.devicePixelRatio || 1);
             w = wrap.clientWidth;
             h = wrap.clientHeight;
+            const stop = stopRef.current;
+            limit = Math.min(h - 30, stop ? rel(stop, base).t - 24 : h - 30);
+            h = Math.min(h, Math.ceil(limit + 80)); // the dots have faded out by there
+            canvas.style.height = `${h}px`;
             canvas.width = Math.round(w * dpr);
             canvas.height = Math.round(h * dpr);
             ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-            const stop = stopRef.current;
-            limit = Math.min(h - 30, stop ? rel(stop, base).t - 24 : h - 30);
             const copy = clearRef.current;
             if (copy) {
                 // the copy block is full width; measure its real text lines and controls instead
@@ -125,6 +131,7 @@ export function HeroField({
             const ox = (w - (cols - 1) * gap) / 2;
             const out: number[] = [];
             for (let r = 0; r < rows; r++) {
+                const row: number[] = [];
                 for (let k = 0; k < cols; k++) {
                     const x = ox + k * gap;
                     const y = 8 + r * gap;
@@ -132,10 +139,24 @@ export function HeroField({
                     const damp = Math.max(0.16, Math.min(1, 0.16 + (e - 0.55) * 1.1));
                     const fade = Math.max(0, Math.min(1, (limit + 60 - y) / 160));
                     const s = damp * fade;
-                    if (s > 0.01) out.push(x, y, s);
+                    row.push(x, y, s);
                 }
+                if (row.every((v, i) => i % 3 !== 2 || v <= 0.01)) break; // faded out from here down
+                out.push(...row);
             }
             pts = new Float32Array(out);
+            grid = { cols, rows: out.length / 3 / cols, ox };
+
+            resting.width = canvas.width;
+            resting.height = canvas.height;
+            const rc = resting.getContext("2d");
+            if (!rc) return;
+            rc.setTransform(dpr, 0, 0, dpr, 0, 0);
+            for (let i = 0; i < pts.length; i += 3) {
+                if (pts[i + 2] <= 0.01) continue;
+                rc.fillStyle = `rgba(36,92,62,${BUCKET_ALPHA[Math.min(3, Math.floor(pts[i + 2] * 4))]})`;
+                rc.fillRect(pts[i] - 0.8, pts[i + 1] - 0.8, 1.6, 1.6);
+            }
         };
 
         /** Labels must stay clear of the copy, the floating cards and the top edge. */
@@ -173,6 +194,41 @@ export function HeroField({
             return null;
         };
 
+        /** Room around a label's picture for its shadow. */
+        const TAG_PAD = 20;
+        /** The label as a small picture, drawn once: text drawn on every frame makes the browser redo the page's styles. */
+        const tagOf = (box: Box | null, label: string) => {
+            if (!box) return null;
+            const bw = box.r - box.l;
+            const dpr = Math.min(2, window.devicePixelRatio || 1);
+            const tag = document.createElement("canvas");
+            tag.width = Math.ceil((bw + TAG_PAD * 2) * dpr);
+            tag.height = Math.ceil((LABEL_H + TAG_PAD * 2) * dpr);
+            const c = tag.getContext("2d");
+            if (!c) return null;
+            c.setTransform(dpr, 0, 0, dpr, TAG_PAD * dpr, TAG_PAD * dpr);
+            c.shadowColor = "rgba(12,12,16,0.12)";
+            c.shadowBlur = 14;
+            c.shadowOffsetY = 4;
+            c.fillStyle = "#ffffff";
+            c.beginPath();
+            if (c.roundRect) c.roundRect(0, 0, bw, LABEL_H, 12);
+            else c.rect(0, 0, bw, LABEL_H);
+            c.fill();
+            c.shadowColor = "transparent";
+            c.strokeStyle = "rgba(36,92,62,0.16)";
+            c.stroke();
+            c.fillStyle = "#3f9463";
+            c.beginPath();
+            c.arc(12, LABEL_H / 2, 3, 0, Math.PI * 2);
+            c.fill();
+            c.fillStyle = "#2b302e";
+            c.font = font;
+            c.textBaseline = "middle";
+            c.fillText(label, 21, LABEL_H / 2 + 0.5);
+            return tag;
+        };
+
         const nextLabel = () => {
             const list = labelsRef.current;
             return list.length ? list[labelIdx++ % list.length] : "";
@@ -188,7 +244,7 @@ export function HeroField({
                 const label = nextLabel();
                 const box = place(x, y, label);
                 if (!box && !compact) continue; // keep looking for a dot with room for its label
-                pings.push({ x, y, r: 0, age: 0, life: LIFE, label, box, strong: false });
+                pings.push({ x, y, r: 0, age: 0, life: LIFE, tag: tagOf(box, label), box, strong: false });
                 return;
             }
         };
@@ -216,7 +272,8 @@ export function HeroField({
                 pings.splice(oldest, 1);
             }
             const label = nextLabel();
-            pings.push({ x, y, r: 0, age: 0, life: LIFE + 0.8, label, box: place(x, y, label), strong: true });
+            const box = place(x, y, label);
+            pings.push({ x, y, r: 0, age: 0, life: LIFE + 0.8, tag: tagOf(box, label), box, strong: true });
             // instant feedback on every click: a little burst of diamond sparks
             for (let k = 0; k < 9; k++) {
                 const an = (k / 9) * Math.PI * 2 + Math.random() * 0.5;
@@ -265,6 +322,51 @@ export function HeroField({
             sparks = sparks.filter((k) => k.age < k.life);
 
             ctx.clearRect(0, 0, w, h);
+            if (canvas.width) ctx.drawImage(resting, 0, 0, w, h);
+
+            // only the dots near the lens or a ping are worked out and drawn one by one, over the resting ones
+            const lit: number[] = [];
+            const near = (x: number, y: number, r: number, visit: (i: number) => void) => {
+                const c0 = Math.max(0, Math.ceil((x - r - grid.ox) / gap));
+                const c1 = Math.min(grid.cols - 1, Math.floor((x + r - grid.ox) / gap));
+                const r1 = Math.min(grid.rows - 1, Math.floor((y + r - 8) / gap));
+                for (let q = Math.max(0, Math.ceil((y - r - 8) / gap)); q <= r1; q++) {
+                    for (let c = c0; c <= c1; c++) {
+                        const i = (q * grid.cols + c) * 3;
+                        if (pts[i + 2] > 0.01) visit(i);
+                    }
+                }
+            };
+            const pulse = (p: Ping, x: number, y: number) => {
+                const band = Math.abs(Math.hypot(x - p.x, y - p.y) - p.r);
+                return band < 16 ? (1 - band / 16) * Math.max(0, 1 - p.r / (p.strong ? 320 : 230)) : 0;
+            };
+            const underLens = new Set<number>();
+            if (!still) {
+                near(lens.x, lens.y, lensR, (i) => {
+                    const x = pts[i];
+                    const y = pts[i + 1];
+                    const dx = x - lens.x;
+                    const dy = y - lens.y;
+                    const d2 = dx * dx + dy * dy;
+                    if (d2 >= R2) return;
+                    const q = 1 - Math.sqrt(d2) / lensR;
+                    const m = q * q * (3 - 2 * q);
+                    if (m < 0.02) return;
+                    let pu = 0;
+                    for (const p of pings) pu = Math.max(pu, pulse(p, x, y));
+                    underLens.add(i);
+                    ctx.clearRect(x - 1.5, y - 1.5, 3, 3); // the lens pushes it aside
+                    lit.push(x, y, pts[i + 2], m, pu, dx, dy);
+                });
+            }
+            for (const p of pings) {
+                if (p.r > (p.strong ? 320 : 230)) continue; // its ripple has died out
+                near(p.x, p.y, p.r + 16, (i) => {
+                    const pu = pulse(p, pts[i], pts[i + 1]);
+                    if (pu >= 0.02 && !underLens.has(i)) lit.push(pts[i], pts[i + 1], pts[i + 2], 0, pu, 0, 0);
+                });
+            }
 
             // the lens's soft green light
             if (!still) {
@@ -276,38 +378,6 @@ export function HeroField({
                 ctx.fillRect(lens.x - lensR * 1.5, lens.y - lensR * 1.5, lensR * 3, lensR * 3);
             }
 
-            // resting dots are batched by strength; dots touched by the lens or a ping are drawn one by one
-            const buckets: number[][] = [[], [], [], []];
-            const lit: number[] = [];
-            for (let i = 0; i < pts.length; i += 3) {
-                const x = pts[i];
-                const y = pts[i + 1];
-                const a = pts[i + 2];
-                const dx = x - lens.x;
-                const dy = y - lens.y;
-                const d2 = dx * dx + dy * dy;
-                let m = 0;
-                let pu = 0;
-                if (!still && d2 < R2) {
-                    const q = 1 - Math.sqrt(d2) / lensR;
-                    m = q * q * (3 - 2 * q);
-                }
-                for (const p of pings) {
-                    const band = Math.abs(Math.hypot(x - p.x, y - p.y) - p.r);
-                    const reach = p.strong ? 320 : 230;
-                    if (band < 16) pu = Math.max(pu, (1 - band / 16) * Math.max(0, 1 - p.r / reach));
-                }
-                if (m < 0.02 && pu < 0.02) buckets[Math.min(3, Math.floor(a * 4))].push(x, y);
-                else lit.push(x, y, a, m, pu, dx, dy);
-            }
-            for (let b = 0; b < 4; b++) {
-                const arr = buckets[b];
-                if (!arr.length) continue;
-                ctx.fillStyle = `rgba(36,92,62,${BUCKET_ALPHA[b]})`;
-                ctx.beginPath();
-                for (let i = 0; i < arr.length; i += 2) ctx.rect(arr[i] - 0.8, arr[i + 1] - 0.8, 1.6, 1.6);
-                ctx.fill();
-            }
             for (let i = 0; i < lit.length; i += 7) {
                 const a = lit[i + 2];
                 const m = lit[i + 3];
@@ -364,8 +434,6 @@ export function HeroField({
             }
 
             // pings and their labels
-            ctx.font = font;
-            ctx.textBaseline = "middle";
             for (const p of pings) {
                 // clicked labels show almost at once (fast clicks must read instantly); random ones ease in
                 const fadeIn = p.strong ? Math.min(1, 0.6 + p.age * 8) : Math.min(1, p.age * 5);
@@ -383,7 +451,7 @@ export function HeroField({
                     ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
                     ctx.stroke();
                 }
-                if (!p.box) continue;
+                if (!p.box || !p.tag) continue;
                 const bx = p.box.l;
                 const by = p.box.t;
                 const bw = p.box.r - p.box.l;
@@ -399,23 +467,7 @@ export function HeroField({
                     ctx.scale(pop, pop);
                     ctx.translate(-mx, -my);
                 }
-                ctx.shadowColor = "rgba(12,12,16,0.12)";
-                ctx.shadowBlur = 14;
-                ctx.shadowOffsetY = 4;
-                ctx.fillStyle = "#ffffff";
-                ctx.beginPath();
-                if (ctx.roundRect) ctx.roundRect(bx, by, bw, bh, 12);
-                else ctx.rect(bx, by, bw, bh);
-                ctx.fill();
-                ctx.shadowColor = "transparent";
-                ctx.strokeStyle = "rgba(36,92,62,0.16)";
-                ctx.stroke();
-                ctx.fillStyle = "#3f9463";
-                ctx.beginPath();
-                ctx.arc(bx + 12, by + bh / 2, 3, 0, Math.PI * 2);
-                ctx.fill();
-                ctx.fillStyle = "#2b302e";
-                ctx.fillText(p.label, bx + 21, by + bh / 2 + 0.5);
+                ctx.drawImage(p.tag, bx - TAG_PAD, by - TAG_PAD, bw + TAG_PAD * 2, bh + TAG_PAD * 2);
                 ctx.restore();
             }
         };
@@ -436,11 +488,13 @@ export function HeroField({
         let visible = true;
         const io = new IntersectionObserver(([en]) => {
             visible = en.isIntersecting;
+            run();
         });
-        io.observe(wrap);
+        io.observe(canvas);
+        document.addEventListener("visibilitychange", run);
 
         const onPointer = (e: PointerEvent) => {
-            if (e.pointerType === "touch") return;
+            if (e.pointerType === "touch" || !visible) return;
             const r = canvas.getBoundingClientRect();
             const x = e.clientX - r.left;
             const y = e.clientY - r.top;
@@ -502,23 +556,28 @@ export function HeroField({
         document.fonts?.ready.then(layout);
 
         let raf = 0;
+        let pause = 0;
         let last = performance.now();
         const loop = (now: number) => {
-            raf = requestAnimationFrame(loop);
+            // the wait between frames is a timer: asking for a frame, even one that draws nothing, puts the page to work
+            if (sparks.length) raf = requestAnimationFrame(loop);
+            else pause = window.setTimeout(() => (raf = requestAnimationFrame(loop)), 20);
             const dt = Math.min(0.05, (now - last) / 1000);
             last = now;
-            // drift up and fade out as the page scrolls past the hero
-            const sy = window.scrollY;
-            const vh = window.innerHeight;
-            wrap.style.transform = `translate3d(0, ${(sy * 0.35).toFixed(1)}px, 0)`;
-            wrap.style.opacity = (1 - Math.min(1, sy / (vh * 1.1))).toFixed(3);
-            if (!visible || document.hidden || sy > vh * 1.15) return;
             draw(now / 1000, dt, false);
         };
-        raf = requestAnimationFrame(loop);
+        /** Starts or stops the frames as the field comes on or goes off screen. */
+        function run() {
+            cancelAnimationFrame(raf);
+            window.clearTimeout(pause);
+            if (visible && !document.hidden) raf = requestAnimationFrame(loop);
+        }
+        run();
 
         return () => {
             cancelAnimationFrame(raf);
+            window.clearTimeout(pause);
+            document.removeEventListener("visibilitychange", run);
             window.clearTimeout(settle);
             window.removeEventListener("pointermove", onPointer);
             window.removeEventListener("pointerdown", onDown);

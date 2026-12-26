@@ -1,5 +1,6 @@
-import { SmoothScroll } from "@/components/site/SmoothScroll";
 import { AutoReveal } from "@/components/site/AutoReveal";
+import { RestOffscreen } from "@/components/site/RestOffscreen";
+import { WarmPages } from "@/components/site/WarmPages";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
@@ -61,7 +62,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
     const { common, chat } = await getMessages();
 
     return (
-        <html lang={locale} className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
+        <html lang={locale} data-scroll-behavior="smooth" className={cn("font-sans scroll-smooth", plusJakartaSans.variable)}>
             <body className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} ${plusJakartaSans.variable} antialiased`}>
                 <GoogleTagManager />
                 {/* The header, footer and chat only need the shared and chat strings; each page adds its own namespace (see PageMessages). */}
@@ -71,8 +72,9 @@ export default async function LocaleLayout({ children, params }: { children: Rea
                     {children}
                     <SiteFooter />
                     <ChatWidget />
-                    <SmoothScroll />
                     <AutoReveal />
+                    <RestOffscreen />
+                    <WarmPages />
                     {/* the diamond cursor on every page (mouse and trackpad only) */}
                     <DiamondCursor />
                 </NextIntlClientProvider>

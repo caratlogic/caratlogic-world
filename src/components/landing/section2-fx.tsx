@@ -8,8 +8,13 @@ import { accentRange, accentWord } from "./accent";
  * Small effects shared by Section 2 (desktop and mobile).
  */
 
+/* A waiting word is a mid grey that can still be read (at least 3:1 on the light sections, the accessibility minimum for
+   headings), not a faint ghost. Muted words are lighter to begin with, so they start less faded. */
+const WAITING = 0.5;
+const WAITING_MUTED = 0.8;
+
 function ScrubWord({ progress, range, color, children }: { progress: MotionValue<number>; range: [number, number]; color?: string; children: ReactNode }) {
-    const opacity = useTransform(progress, range, [0.16, 1]);
+    const opacity = useTransform(progress, range, [color ? WAITING_MUTED : WAITING, 1]);
     const y = useTransform(progress, range, ["0.14em", "0em"]);
     return <motion.span style={{ display: "inline-block", opacity, y, color }}>{children}</motion.span>;
 }

@@ -19,7 +19,8 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });`}
             </Script>
-            <Script id="gtm" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GTM_ID)}`} />
+            {/* the container itself (a large script) waits until the page has loaded; events are kept in dataLayer until then */}
+            <Script id="gtm" strategy="lazyOnload" src={`https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GTM_ID)}`} />
             {/* GTM's fallback for visitors without JavaScript */}
             <noscript>
                 <iframe src={`https://www.googletagmanager.com/ns.html?id=${encodeURIComponent(GTM_ID)}`} height="0" width="0" title="Google Tag Manager" style={{ display: "none", visibility: "hidden" }} />

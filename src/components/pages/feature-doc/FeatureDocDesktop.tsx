@@ -74,18 +74,18 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                 <span aria-hidden="true" className="fd-glow" />
                 <div style={{ position: "relative", maxWidth: 920, margin: "0 auto", textAlign: "center" }}>
                     <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 22 }}>
-                        <Reveal>
+                        <Reveal first>
                             <GroupPill />
                         </Reveal>
-                        <Reveal as="div">
+                        <Reveal first as="div">
                             <h1 style={{ margin: 0, fontSize: 56, lineHeight: 1.06, fontWeight: 600, letterSpacing: "-0.04em", color: "#0c0c10", textWrap: "balance" }}>
                                 <AccentLast text={title} />
                             </h1>
                         </Reveal>
-                        <Reveal delay={0.08}>
+                        <Reveal first delay={0.08}>
                             <p style={{ margin: 0, fontSize: 19, lineHeight: 1.6, color: "#5f6663" }}>{intro}</p>
                         </Reveal>
-                        <Reveal delay={0.16} style={{ alignSelf: "center", marginTop: 8 }}>
+                        <Reveal first delay={0.16} style={{ alignSelf: "center", marginTop: 8 }}>
                             <MotionLink
                                 href="/contact-us?tab=demo"
                                 className="cl-btn"
@@ -102,7 +102,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                     </div>
                 </div>
                 {video && (
-                    <Reveal delay={0.2} style={{ marginTop: 72 }}>
+                    <Reveal first delay={0.2} style={{ marginTop: 72 }}>
                         <Showcase>
                             <VideoSlot video={video} />
                         </Showcase>
@@ -114,7 +114,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
             <div style={{ padding: "0 24px 104px" }}>
                 <div className="cl-dbody" style={{ maxWidth: 1200, margin: "0 auto" }}>
                     <aside className="cl-tocwrap" style={{ position: "sticky", top: STICKY_TOP }}>
-                        <Reveal>
+                        <Reveal first>
                             <span style={{ display: "block", padding: "0 16px 12px", fontSize: 13, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#6b736f" }}>{tc("doc.onThisPage")}</span>
                             <nav className="cl-toc" aria-label={tc("doc.onThisPage")} style={{ display: "flex", flexDirection: "column", gap: 2 }}>
                                 {toc.map(([id, label], i) => {
@@ -132,7 +132,7 @@ export function FeatureDocDesktop({ content }: { content: FeatureDocContent }) {
                     <div style={{ display: "flex", flexDirection: "column", maxWidth: 820 }}>
                         {sections.map((s, i) => (
                             <section key={s.id} id={s.id} className="cl-sec" style={secStyle(i === 0)}>
-                                <Reveal style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+                                <Reveal first={i === 0} style={{ display: "flex", flexDirection: "column", gap: 18 }}>
                                     <h2>{s.title}</h2>
                                     {s.paragraphs.map((p) => (
                                         <p key={p}>{p}</p>

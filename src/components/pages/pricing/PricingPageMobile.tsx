@@ -15,6 +15,7 @@ import { GREEN_CARD } from "@/components/pages/feature-doc/DocParts";
 import { HL_INDEX, usePricing } from "./pricing-data";
 import { ADDON_ICONS, INCLUDED_ICONS, Ico } from "./pricing-icons";
 import "./pricing-page-mobile.css";
+import { enter } from "@/components/site/enter";
 
 const ROWS = [{ hidden: false }, { hidden: true }];
 const stripMask = "linear-gradient(90deg, rgba(0,0,0,0) 0%, #000000 14%, #000000 86%, rgba(0,0,0,0) 100%)";
@@ -108,7 +109,6 @@ function FaqItem({ q, a, open, onToggle, id }: { q: string; a: string; open: boo
 export function PricingPageMobile() {
     const [open, setOpen] = useState(0);
     const baseId = `m-${useId()}`;
-    const reduce = useReducedMotion();
     const { t, addons: ADDONS, cmpHead: CMP_HEAD, cmpRows, qa: QA } = usePricing();
     const tn = useTranslations("common.nav");
     const incl = t.raw("included.items") as { title: string; text: string }[];
@@ -126,16 +126,16 @@ export function PricingPageMobile() {
             {/* page header */}
             <section className="ppm-hero">
                 <span aria-hidden="true" className="ppm-glow" />
-                <Reveal>
+                <Reveal first>
                     <PlatformPill>{tn("pricing")}</PlatformPill>
                 </Reveal>
-                <motion.h1 initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }}>
+                <motion.h1 {...enter()}>
                     <AccentLast text={t("title")} />
                 </motion.h1>
-                <Reveal delay={0.08}>
+                <Reveal first delay={0.08}>
                     <p className="ppm-lead">{t("lead")}</p>
                 </Reveal>
-                <Stagger className="ppm-ticks" stagger={0.06}>
+                <Stagger first as="ul" className="ppm-ticks" stagger={0.06}>
                     {(t.raw("highlights") as string[]).map((h) => (
                         <motion.li key={h} variants={itemVariants}>
                             <Check />
