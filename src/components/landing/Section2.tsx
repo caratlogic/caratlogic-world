@@ -69,9 +69,10 @@ function Pill({ bg, color, children }: { bg: string; color: string; children: Re
 const STEP_COUNT = 5;
 const STEP_LEAD = 6;
 
-const cardIn = { opacity: 1, y: 0, rotateX: 0, scale: 1, filter: "blur(0px)" };
-const cardOut = { opacity: 0, y: -28, rotateX: 38, scale: 0.94, filter: "blur(6px)" };
-const cardTransition = { default: { type: "spring", stiffness: 240, damping: 21 }, opacity: { duration: 0.35 }, filter: { duration: 0.45 } } as const;
+/* No blur here: blurring a tilted card made the graphics chip stop for up to half a second the first time. */
+const cardIn = { opacity: 1, y: 0, rotateX: 0, scale: 1 };
+const cardOut = { opacity: 0, y: -28, rotateX: 38, scale: 0.94 };
+const cardTransition = { default: { type: "spring", stiffness: 240, damping: 21 }, opacity: { duration: 0.35 } } as const;
 
 function Step({ n, padTop, title, text, on, current, children }: { n: number; padTop: number; title: string; text: string; on: boolean; current: boolean; children: ReactNode }) {
     return (
@@ -103,10 +104,11 @@ function Step({ n, padTop, title, text, on, current, children }: { n: number; pa
                 >
                     {n}
                 </motion.span>
-                <motion.div style={{ display: "flex", flexDirection: "column", gap: 6 }} initial={false} animate={{ opacity: on ? 1 : 0.38 }} transition={{ duration: 0.5 }}>
-                    <h3 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: "#0c0c10", lineHeight: 1.3 }}>{title}</h3>
-                    <p style={{ margin: 0, fontSize: 14, lineHeight: 1.5, color: "#5f6663" }}>{text}</p>
-                </motion.div>
+                {/* a waiting step is a softer grey (still 4.5:1 on white), not faded out */}
+                <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                    <h3 style={{ margin: 0, fontSize: 16, fontWeight: 600, color: on ? "#0c0c10" : "#717875", lineHeight: 1.3, transition: "color 0.5s ease" }}>{title}</h3>
+                    <p style={{ margin: 0, fontSize: 14, lineHeight: 1.5, color: on ? "#5f6663" : "#717875", transition: "color 0.5s ease" }}>{text}</p>
+                </div>
             </div>
         </div>
     );
@@ -155,8 +157,8 @@ const PULSE_COUNT = PULSE_ROUTES.length * PULSES_PER_ROUTE;
 /** Benefit cards rise out of a slight backwards lean, one after another. */
 const benefitGroup: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.09 } } };
 const benefitIn: Variants = {
-    hidden: { opacity: 0, y: 40, rotateX: 14, filter: "blur(6px)", transformPerspective: 900 },
-    show: { opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)", transformPerspective: 900, transition: { duration: 0.75, ease: EASE } },
+    hidden: { opacity: 0, y: 40, rotateX: 14, transformPerspective: 900 },
+    show: { opacity: 1, y: 0, rotateX: 0, transformPerspective: 900, transition: { duration: 0.75, ease: EASE } },
 };
 
 export function Section2() {

@@ -35,7 +35,7 @@ const API_ERRORS: Record<string, "invalid" | "nameEmail" | "email" | "nameEmailM
 
 const modeFromParam = (tab: string | null): Mode => (tab === "query" ? "query" : "demo");
 
-const muted: CSSProperties = { fontWeight: 400, color: "#8a908d" };
+const muted: CSSProperties = { fontWeight: 400, color: "#6b736f" };
 
 function CheckIcon({ size = 12, width = 3 }: { size?: number; width?: number }) {
     return (
@@ -297,10 +297,8 @@ export function ContactPage() {
                                             })}
                                         </div>
 
+                                        <div id="cf-panel" role="tabpanel" aria-labelledby={`cf-tab-${mode}`}>
                                         <form
-                                            id="cf-panel"
-                                            role="tabpanel"
-                                            aria-labelledby={`cf-tab-${mode}`}
                                             onSubmit={submit}
                                             style={{ marginTop: 26, display: "flex", flexDirection: "column", gap: 18 }}
                                         >
@@ -489,6 +487,7 @@ export function ContactPage() {
                                                 </button>
                                             </div>
                                         </form>
+                                        </div>
                                     </motion.div>
                                 ) : (
                                     <motion.div

@@ -9,7 +9,7 @@ import { LiveNumber } from "./hero-fx";
 import { HeroToasts, type ToastFeedItem } from "./HeroToasts";
 import { ledgerAt, type Ledger, type Step } from "./demo/demo-data";
 import type { DemoEvent } from "./demo/LiveDemo";
-import { enter } from "@/components/site/enter";
+import { enter, enterRise, NO_IMAGE } from "@/components/site/enter";
 
 /*
  * The desktop hero's product: the frame that straightens as it scrolls up, the live demo working inside it, the bar
@@ -212,7 +212,7 @@ export function HeroProduct({ wrapRef, gap }: { wrapRef: RefObject<HTMLDivElemen
 
             <motion.div ref={frameRef} style={{ position: "relative", scale, rotateX, transformOrigin: "50% 0%", willChange: "transform" }}>
                 <motion.div
-                    {...enter(0.2)}
+                    {...enterRise}
                     className="hx-frame"
                     data-cursor={on ? undefined : "view"}
                     style={{ position: "relative", padding: 14, borderRadius: 26, boxSizing: "border-box" }}
@@ -237,8 +237,10 @@ export function HeroProduct({ wrapRef, gap }: { wrapRef: RefObject<HTMLDivElemen
                             </span>
                         </div>
                         <div style={{ position: "relative" }}>
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src="/design/dashboard.webp" alt={t("dashboardAlt")} aria-hidden={on || undefined} style={{ display: "block", width: "100%", height: "auto" }} />
+                            <picture>
+                                <source media="(max-width: 767px)" srcSet={NO_IMAGE} />
+                                <img src="/design/dashboard.webp" srcSet="/design/dashboard-1280.webp 1280w, /design/dashboard.webp 1912w" sizes="(min-width: 1360px) 1180px, 88vw" width={1912} height={915} fetchPriority="high" alt={t("dashboardAlt")} aria-hidden={on || undefined} style={{ display: "block", width: "100%", height: "auto" }} />
+                            </picture>
                             {on && <LiveDemo paused={paused} jump={jump} onStep={onStep} onPlaying={onPlaying} onLedger={onLedger} onEvent={onEvent} />}
                         </div>
                     </div>

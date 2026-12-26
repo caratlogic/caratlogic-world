@@ -97,7 +97,7 @@ function Hero() {
                                 </span>
                                 <span style={{ width: 28, height: 28, borderRadius: 9, background: "#317a51", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16, fontWeight: 600 }}>+</span>
                             </div>
-                            <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "7px 10px", borderRadius: 10, background: "#f3f5f4", fontSize: 10, color: "#8a908d" }}>
+                            <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "7px 10px", borderRadius: 10, background: "#f3f5f4", fontSize: 10, color: "#5f6663" }}>
                                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#8a908d" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
                                     <circle cx="11" cy="11" r="7" />
                                     <path d="m20 20-4-4" />

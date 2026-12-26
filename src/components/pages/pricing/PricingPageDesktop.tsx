@@ -150,7 +150,7 @@ export function PricingPageDesktop() {
                     <Reveal first delay={0.1}>
                         <p className="pp-lead">{t("lead")}</p>
                     </Reveal>
-                    <Stagger first className="pp-ticks" stagger={0.06}>
+                    <Stagger first as="ul" className="pp-ticks" stagger={0.06}>
                         {(t.raw("highlights") as string[]).map((h) => (
                             <motion.li key={h} variants={itemVariants}>
                                 <span className="pp-tick">

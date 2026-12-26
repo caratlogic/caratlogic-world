@@ -51,7 +51,7 @@
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 .pg-contact .cl-in::placeholder {
-    color: #8a908d;
+    color: #6b736f;
 }
 .pg-contact .cl-in:focus {
     outline: none;

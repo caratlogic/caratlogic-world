@@ -135,7 +135,7 @@ export function PricingPageMobile() {
                 <Reveal first delay={0.08}>
                     <p className="ppm-lead">{t("lead")}</p>
                 </Reveal>
-                <Stagger first className="ppm-ticks" stagger={0.06}>
+                <Stagger first as="ul" className="ppm-ticks" stagger={0.06}>
                     {(t.raw("highlights") as string[]).map((h) => (
                         <motion.li key={h} variants={itemVariants}>
                             <Check />

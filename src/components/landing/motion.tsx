@@ -66,14 +66,14 @@ export const itemVariants: Variants = {
 };
 
 /** Container that staggers its <StaggerItem> children in when scrolled into view. */
-export function Stagger({ children, style, className, stagger = 0.08, first = false }: { children: ReactNode; style?: CSSProperties; className?: string; stagger?: number; first?: boolean }) {
+export function Stagger({ children, style, className, stagger = 0.08, first = false, as: First = "div" }: { children: ReactNode; style?: CSSProperties; className?: string; stagger?: number; first?: boolean; /** With `first`: "ul" when the children are list items. */ as?: "div" | "ul" }) {
     const reduce = useReducedMotion();
     // on the first screen it enters as one piece, from the first paint
     if (first) {
         return (
-            <div className={className} style={style} {...enter(0.1)}>
+            <First className={className} style={style} {...enter(0.1)}>
                 {children}
-            </div>
+            </First>
         );
     }
     return (

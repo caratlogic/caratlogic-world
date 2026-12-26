@@ -11,9 +11,9 @@ import { HeroField } from "./HeroField";
 import { HeroToasts } from "./HeroToasts";
 import "./hero.css";
 import "./hero-mobile.css";
-import { enter } from "@/components/site/enter";
+import { enter, enterRise, NO_IMAGE } from "@/components/site/enter";
 
-const PHONE_SHOT = "/design/dd0c33c162c5ffcd836fd0c11b18e95c.png";
+const PHONE_SHOT = "/design/dd0c33c162c5ffcd836fd0c11b18e95c.webp";
 
 function Arrow({ stroke }: { stroke: string }) {
     return (
@@ -105,15 +105,17 @@ export function HeroMobile() {
                 {/* phone mockup with mobile dashboard */}
                 <div ref={phoneRef} style={{ position: "relative", margin: "48px auto 0", width: 272 }}>
                     <motion.div
-                        {...enter(0.4)}
+                        {...enterRise}
                         style={{ height: 520, padding: "10px 10px 0", borderRadius: "46px 46px 0 0", background: "linear-gradient(160deg, #2a2e2c 0%, #0c0f0e 100%)", boxShadow: "inset 0 0 0 2px #3a3f3c, 0 30px 60px rgba(16,24,20,0.22)", boxSizing: "border-box" }}
                     >
                         <div style={{ position: "relative", height: "100%", borderRadius: "36px 36px 0 0", overflow: "hidden", background: "#ffffff" }}>
                             <div style={{ position: "relative", height: 38, display: "flex", alignItems: "center", justifyContent: "center", background: "#ffffff" }}>
                                 <span aria-hidden="true" style={{ width: 84, height: 22, borderRadius: 999, background: "#0c0f0e" }} />
                             </div>
-                            {/* eslint-disable-next-line @next/next/no-img-element */}
-                            <img src={PHONE_SHOT} alt={t("phoneAlt")} style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            <picture>
+                                <source media="(min-width: 768px)" srcSet={NO_IMAGE} />
+                                <img src={PHONE_SHOT} alt={t("phoneAlt")} width={280} height={602} fetchPriority="high" style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto" }} />
+                            </picture>
                             {/* live activity, arriving like the phone's own notifications */}
                             <motion.div
                                 {...enter(1.0)}

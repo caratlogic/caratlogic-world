@@ -181,7 +181,7 @@ export function FAQ() {
                                     </div>
                                     { }
                                     <motion.img
-                                        src="/design/dd0c33c162c5ffcd836fd0c11b18e95c.png"
+                                        src="/design/dd0c33c162c5ffcd836fd0c11b18e95c.webp" width={280} height={602} loading="lazy"
                                         alt={th("phoneAlt")}
                                         style={{ display: "block", width: "calc(100% + 4px)", marginLeft: -2, height: "auto", y: reduce ? 0 : screenY }}
                                     />
